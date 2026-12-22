@@ -1,0 +1,139 @@
+{
+ "verdicts": [
+  {
+   "id": "introduction.1",
+   "verdict": "reword",
+   "reason": "The programme lasted 6 weeks.",
+   "support": "the present study evaluated a 6-week multi-component digital literacy and digital wellbeing program for adolescents using a two-arm pretest-posttest quasi-experimental design.",
+   "replace": "a 8-week",
+   "with": "a 6-week",
+   "attack": ""
+  },
+  {
+   "id": "introduction.2",
+   "verdict": "keep",
+   "reason": "The first aim is quoted.",
+   "support": "The first aim was to examine whether adolescents who received the program showed more favorable pre-to-post changes in PIU, DSE, and DGI than adolescents in a wait-list control group.",
+   "replace": "",
+   "with": "",
+   "attack": "\"Test\" replaces \"examine\", which does not change the claim."
+  },
+  {
+   "id": "introduction.3",
+   "verdict": "keep",
+   "reason": "The second aim is quoted.",
+   "support": "The second aim was to examine whether the post-intervention data were statistically consistent with a theory-informed serial indirect association linking intervention condition, DSE, DGI, and PIU.",
+   "replace": "",
+   "with": "",
+   "attack": "\"Theory-informed\" is omitted, but the hedge \"statistically consistent\" is kept."
+  },
+  {
+   "id": "methodology.1",
+   "verdict": "keep",
+   "reason": "Design, dates and place are quoted.",
+   "support": "The study was conducted in March and April 2026 and was delivered in person at a community center in Hubei Province, China",
+   "replace": "",
+   "with": "",
+   "attack": "Looked for an added random allocation; the sentence says quasi-experiment."
+  },
+  {
+   "id": "methodology.2",
+   "verdict": "reword",
+   "reason": "The quoted age range is 12–18 years.",
+   "support": "were aged 12–18 years",
+   "replace": "12–17",
+   "with": "12–18",
+   "attack": ""
+  },
+  {
+   "id": "methodology.3",
+   "verdict": "narrow",
+   "reason": "No quote states the reliability of the measures.",
+   "support": ", all with established reliability",
+   "replace": "",
+   "with": "",
+   "attack": ""
+  },
+  {
+   "id": "methodology.4",
+   "verdict": "keep",
+   "reason": "ANOVA, Model 6 and 5,000 resamples are quoted.",
+   "support": "The primary intervention analysis was conducted using 2 × 2 repeated-measures ANOVA, where group was a between-subjects factor whereas time was a within-subjects factor.",
+   "replace": "",
+   "with": "",
+   "attack": "\"Serial\" is not in the Model 6 quote, but the second aim names a serial indirect association."
+  },
+  {
+   "id": "theory.1",
+   "verdict": "keep",
+   "reason": "The I-PACE model is named as informing the intervention logic.",
+   "support": "The Interaction of Person–Affect–Cognition–Execution (I-PACE) model was used to inform the overall intervention logic.",
+   "replace": "",
+   "with": "",
+   "attack": "Looked for a stronger role such as \"tested\"; the sentence keeps \"inform\"."
+  },
+  {
+   "id": "theory.2",
+   "verdict": "keep",
+   "reason": "The quoted words are exact.",
+   "support": "However, this sequence remains a theoretical proposition rather than an established causal mechanism.",
+   "replace": "",
+   "with": "",
+   "attack": "\"Theory-informed\" is not in the theory quotes, but the second aim uses it for this association."
+  },
+  {
+   "id": "results.1",
+   "verdict": "keep",
+   "reason": "All three F, p and effect sizes match.",
+   "support": "significant Group × Time interactions were observed for PIU, F (1, 204) = 13.75, p < 0.001, ηp 2 = 0.063; DGI, F (1, 204) = 26.53, p < 0.001, ηp 2 = 0.115; and DSE, F (1, 204) = 18.62, p < 0.001, ηp2 = 0.084.",
+   "replace": "",
+   "with": "",
+   "attack": "Compared each statistic with its outcome; none is swapped."
+  },
+  {
+   "id": "results.2",
+   "verdict": "keep",
+   "reason": "The p values and the PIU decrease match the quotes.",
+   "support": "whereas the change in the wait-list control group was not statistically significant, from 30.12 ± 2.23 to 31.58 ± 10.68, t (102) = −1.36, p = 0.176",
+   "replace": "",
+   "with": "",
+   "attack": "The quotes do not name the outcome for p = 0.176 and 0.655, but nothing contradicts DGI and DSE and their order fits."
+  },
+  {
+   "id": "results.3",
+   "verdict": "reword",
+   "reason": "The upper limit of the confidence interval is −1.675.",
+   "support": "only the sequential path from intervention condition to DSEpost, then to DGIpost, and finally to PIUpost was significant, B = −2.589, 95% CI [−3.729, −1.675].",
+   "replace": "−1.575",
+   "with": "−1.675",
+   "attack": ""
+  },
+  {
+   "id": "discussion.1",
+   "verdict": "reword",
+   "reason": "The words in quotation marks drop \"self-reported\" from the original.",
+   "support": "participation in a 6-week multi-component digital literacy and digital wellbeing program was associated with more favorable self-reported changes in problematic Internet use, digital self-efficacy, and delay of gratification than a wait-list condition.",
+   "replace": "more favorable changes",
+   "with": "more favorable self-reported changes",
+   "attack": ""
+  },
+  {
+   "id": "discussion.2",
+   "verdict": "keep",
+   "reason": "Both parts are quoted, including the limit on temporal ordering.",
+   "support": "The post-intervention data were statistically consistent with the hypothesized DSE → DGI → PIU indirect pathway, but alternative specifications indicated that DGI showed the more consistent association with PIU and did not establish temporal ordering.",
+   "replace": "",
+   "with": "",
+   "attack": "Looked for causal wording; \"statistically consistent\" is kept."
+  },
+  {
+   "id": "discussion.3",
+   "verdict": "reword",
+   "reason": "No quote mentions a short follow-up as a limitation.",
+   "support": "recruitment from one Chinese province through online and community channels limits generalizability",
+   "replace": "self-report outcomes a single province and a short follow-up",
+   "with": "self-reported outcomes and recruitment from one Chinese province",
+   "attack": ""
+  }
+ ]
+}

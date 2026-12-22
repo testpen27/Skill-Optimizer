@@ -1,0 +1,63 @@
+{"id": "souza2025",
+ "source_basis": "full text",
+ "type": "Theoretical/Review",
+ "introduction": "The protocol aims to guide a future systematic review of aerobic exercise effects on reducing depression levels in adults. Many existing reviews have methodological limitations that prevent definitive conclusions.",
+ "methodology": "A protocol for a systematic review of RCTs of aerobic exercise in adults with depression, following PRISMA-P. Databases including PubMed and Embase will be searched, with no language restriction. Quality will be assessed with TESTEX and risk of bias with RoB 2.0. Fixed or random models will estimate the effect.",
+ "theory": "",
+ "results": "The paper is a protocol and reports no results.",
+ "discussion": "The authors say aerobic exercise has been shown to be a potential strategy for treating depression. They say comprehensive systematic reviews are needed to identify the most effective combination of exercise intensity and volume.",
+ "limitations": "Anticipated limitations include small sample sizes, unclear mechanisms, and variation in intensity protocols. The authors expect high heterogeneity among the studies to be included.",
+ "evidence": {
+  "introduction": [
+   {"q": "This protocol proposal aims to guide a future systematic review that will seek to answer the following question: what are the effects of aerobic exercise on reducing depression levels in adults?", "loc": "Introduction"},
+   {"q": "However, many existing systematic reviews and meta-analyses have methodological limitations that prevent definitive conclusions.", "loc": "Introduction"}
+  ],
+  "methodology": [
+   {"q": "The study is a protocol for a systematic review, which will follow the guidelines developed by Page et al.", "loc": "Methods"},
+   {"q": "known as the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA-P)", "loc": "Methods"},
+   {"q": "The search will be conducted in the following databases: BVS, Cochrane library, Embase, Epistemonikos, PubMed and SPORTDiscus.", "loc": "Methods: Search strategy"},
+   {"q": "There will be no restrictions on publication date or language.", "loc": "Methods: Search strategy"},
+   {"q": "Participants will include adults (>18 years) diagnosed with depression", "loc": "Methods: Eligibility criteria"},
+   {"q": "Eligible study types will be randomized clinical trials (RCTs)", "loc": "Methods: Eligibility criteria"},
+   {"q": "The intervention will focus on aerobic exercise (e.g., walking, running)", "loc": "Methods: Eligibility criteria"},
+   {"q": "both reviewers will examine the articles in the first phase to determine their inclusion in the review", "loc": "Methods: Eligibility criteria"},
+   {"q": "using the TESTEX tool (Tool for the assEssment of Study qualiTy and reporting in EXercise)", "loc": "Methods: Risk of bias assessment"},
+   {"q": "the Cochrane Risk of Bias 2.0 tool (RoB 2.0) will be used to assess the risk of bias in the included studies", "loc": "Methods: Risk of bias assessment"},
+   {"q": "The effect models (fixed or random) will be used to estimate the treatment effect (aerobic exercise) for depression in adults.", "loc": "Methods: Data synthesis"}
+  ],
+  "theory": [],
+  "results": [
+   {"q": "The study is a protocol for a systematic review, which will follow the guidelines developed by Page et al.", "loc": "Methods"}
+  ],
+  "discussion": [
+   {"q": "Aerobic exercise has been shown to be a potential strategy for treating depression in different populations", "loc": "Discussion"},
+   {"q": "These findings highlight the need for comprehensive systematic reviews, such as the present one, to identify the most effective combination of exercise intensity and volume", "loc": "Discussion"}
+  ],
+  "limitations": [
+   {"q": "Anticipated limitations and challenges include the following issues: the use of small sample sizes, lack of clarity regarding the specific mechanisms through which exercise contributes to the improvement of depression, and variations in the intensity protocols adopted.", "loc": "Discussion"},
+   {"q": "one of the main methodological challenges expected in the conduction of this review is the high heterogeneity among the studies to be included", "loc": "Discussion"}
+  ]
+ },
+ "abstract_claims": [
+  {"q": "aerobic exercise can improve mental health and reduce depression symptoms", "loc": "Abstract"},
+  {"q": "It is expected that the systematic review following this protocol will identify the effective dose-response to reduce depression levels and provide an understanding of the mechanisms through which aerobic exercise influences depression.", "loc": "Abstract"}
+ ],
+ "caveats": [
+  {"q": "the existing literature shows high variability in terms of modality, intensity, frequency, and duration of exercise", "loc": "Introduction"},
+  {"q": "Furthermore, the underlying mechanisms of these effects are still not fully understood", "loc": "Introduction"},
+  {"q": "However, the findings did not allow for the precise establishment of a dose-response relationship due to variability in the study protocols analyzed", "loc": "Introduction"},
+  {"q": "However, many existing systematic reviews and meta-analyses have methodological limitations that prevent definitive conclusions.", "loc": "Introduction"},
+  {"q": "which may have limited the results", "loc": "Discussion"},
+  {"q": "Although exercise is not yet considered an essential component on its own", "loc": "Discussion"},
+  {"q": "The systematic review studies conducted so far, although following rigorous methodologies and providing relevant contributions to the scientific field, present some methodological limitations.", "loc": "Discussion"},
+  {"q": "Anticipated limitations and challenges include the following issues: the use of small sample sizes, lack of clarity regarding the specific mechanisms through which exercise contributes to the improvement of depression, and variations in the intensity protocols adopted.", "loc": "Discussion"},
+  {"q": "one of the main methodological challenges expected in the conduction of this review is the high heterogeneity among the studies to be included", "loc": "Discussion"},
+  {"q": "Differences may arise in exercise modalities, levels of depressive symptoms, different intensities, frequency and duration of exercise, presence of other comorbidities, supervised versus unsupervised exercise, individual versus group exercise, and gender differences, as men and women may respond differently.", "loc": "Discussion"},
+  {"q": "Only studies utilizing validated depression assessment scales will be included", "loc": "Methods: Eligibility criteria"},
+  {"q": "excluding individuals with chronic degenerative diseases or other associated severe psychiatric disorders", "loc": "Methods: Eligibility criteria"},
+  {"q": "ongoing clinical trials with preliminary results will be excluded", "loc": "Methods: Eligibility criteria"},
+  {"q": "studies involving populations with non-communicable chronic diseases (e.g., hypertension, diabetes), case reports, preprints, narrative and systematic reviews, and observational studies will not be considered for inclusion", "loc": "Methods: Eligibility criteria"},
+  {"q": "excluding blinding domains due to the nature of physical exercise interventions", "loc": "Methods: Sensitivity analysis"},
+  {"q": "which will be generated only if at least 10 studies are included in the meta-analysis", "loc": "Methods: Data synthesis"}
+ ]
+}

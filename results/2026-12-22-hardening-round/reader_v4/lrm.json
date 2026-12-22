@@ -1,0 +1,3072 @@
+{
+  "title": "Physical activity and depression",
+  "field": "Psychiatry and Mental Health",
+  "years": "2019-2026",
+  "papers": [
+    {
+      "id": "coletta2024",
+      "doi": "10.1371/journal.pone.0312992",
+      "title": "A live online exercise program for older adults improves depression and life-space mobility: A mixed-methods pilot randomized controlled trial",
+      "authors": [
+        "Coletta, G.",
+        "Noguchi, K. S.",
+        "Beaudoin, K. D.",
+        "McQuarrie, A.",
+        "Tang, A.",
+        "Griffin, M.",
+        "Ganann, R.",
+        "Phillips, S. M."
+      ],
+      "year": 2024,
+      "notices": [],
+      "journal": "PLOS ONE",
+      "volume": "19",
+      "issue": "11",
+      "pages": "e0312992",
+      "issn": "1932-6203",
+      "crossref": "verified",
+      "quartile": "Q1 (SJR 2024, Multidisciplinary; not in Psychiatry and Mental Health)",
+      "source_basis": "full text",
+      "type": "Mixed-methods",
+      "introduction": "The study aimed to test the preliminary effectiveness of a live online exercise program on older adults' PA levels compared with a waitlist control group. Older adults report barriers to exercise, including lack of access to places to exercise.",
+      "methodology": "A pilot convergent parallel mixed-methods randomized controlled trial. Community-dwelling women and men aged 65 to 80 were recruited from Hamilton, Ontario, and the surrounding area. Thirty-three participated. Participants were randomized to ACTIVE or a waitlist control. ACTIVE had 8 weeks of thrice-weekly 60-minute online classes via Zoom. Two-way repeated measures ANOVA analyzed pre-to-post-intervention changes in quantitative outcome measures.",
+      "theory": "",
+      "results": "Depression decreased in the ACTIVE group from pre to post intervention (interaction p = 0.012). Life-space mobility increased in the ACTIVE group (interaction p = 0.014). No group differences were found for daily steps, anxiety or loneliness. Attendance rates were 97% in the ACTIVE group. Participants were satisfied or very satisfied 98% of the time.",
+      "discussion": "The study reports that the program did not change habitual physical activity but reduced depressive symptoms and improved life-space mobility. The authors state that online exercise programs are viable service-delivery options, particularly when in-person programming is unavailable. They say the program has the potential to support synchronous exercise programs at home.",
+      "limitations": "The study had a small sample size and was underpowered to determine an interaction for the primary outcome. Assessors and participants were not blinded to group allocation. Only English-speaking individuals with home internet access were included. Future studies should include marginalized populations and different language options. The findings will inform a larger RCT.",
+      "evidence": {
+        "introduction": [
+          {
+            "q": "The primary objective of this pilot randomized controlled trial (RCT) was to determine the preliminary effectiveness of a live online exercise program from qualified instructors on older adults’ levels of PA compared to a waitlist control group.",
+            "loc": "Introduction"
+          },
+          {
+            "q": "older adults have described numerous barriers to participating in PA and exercise, including lack of access to places to exercise",
+            "loc": "Introduction"
+          }
+        ],
+        "methodology": [
+          {
+            "q": "This pilot convergent parallel mixed-methods RCT was guided by the CONSORT 2010 statement",
+            "loc": "Materials and methods: Study design"
+          },
+          {
+            "q": "Older community-dwelling women and men between the ages of 65 and 80 were recruited from Hamilton, Ontario, and the surrounding area.",
+            "loc": "Materials and methods: Participants"
+          },
+          {
+            "q": "Thirty-three older women and men participated in this study.",
+            "loc": "Results: Participants’ characteristics"
+          },
+          {
+            "q": "Eligible participants were randomized (block sizes from 4–8) to either the intervention group (ACTIVE) or the waitlist control group (CON).",
+            "loc": "Materials and methods: Randomization"
+          },
+          {
+            "q": "Participants underwent an 8-week intervention consisting of thrice-weekly 60-minute online exercise classes (totalling 24 exercise classes) delivered online via Zoom.",
+            "loc": "Materials and methods: Intervention"
+          },
+          {
+            "q": "The Geriatric Depression Scale Short Form (GDS-SF) assesses depressive symptoms",
+            "loc": "Materials and methods: Mental health"
+          },
+          {
+            "q": "The University of Alabama Life Space Assessment, UA-LSA, was used to assess participants’ life-space mobility",
+            "loc": "Materials and methods: Life-space mobility"
+          },
+          {
+            "q": "Pre-to-post-intervention changes in quantitative outcome measures were analyzed using a two-way repeated measures ANOVA",
+            "loc": "Materials and methods: Analysis"
+          }
+        ],
+        "theory": [],
+        "results": [
+          {
+            "q": "We observed an interaction (p = 0.012) for the Geriatric Depression Scale where the ACTIVE group decreased from pre-to-post intervention",
+            "loc": "Results: Mental health"
+          },
+          {
+            "q": "We observed an interaction (p = 0.014) for life-space mobility where the ACTIVE group increased from pre-to-post intervention",
+            "loc": "Results: Life-space mobility"
+          },
+          {
+            "q": "There were no differences between groups for daily steps and daily active energy expenditure measured by the accelerometer following the intervention compared to the CON",
+            "loc": "Results: Habitual physical activity levels"
+          },
+          {
+            "q": "There were no significant between or within-group differences for symptoms of anxiety and loneliness",
+            "loc": "Results: Mental health"
+          },
+          {
+            "q": "Attendance rates were 97% in the ACTIVE group",
+            "loc": "Results: Feasibility"
+          },
+          {
+            "q": "participants reported being either satisfied or very satisfied with the intervention 98% of the time",
+            "loc": "Results: Feasibility"
+          },
+          {
+            "q": "Five overarching themes and eight sub-themes were identified",
+            "loc": "Results: Qualitative"
+          }
+        ],
+        "discussion": [
+          {
+            "q": "The program did not affect participants’ habitual PA levels but reduced depressive symptoms, improved life-space mobility",
+            "loc": "Discussion"
+          },
+          {
+            "q": "Online exercise programs are viable service-delivery options, particularly when in-person programming is unavailable due to physical distance",
+            "loc": "Discussion"
+          },
+          {
+            "q": "our online exercise program has the potential to support synchronous exercise programs at home",
+            "loc": "Conclusions"
+          }
+        ],
+        "limitations": [
+          {
+            "q": "The study was a pilot and, therefore, underpowered to determine if there was an interaction for our primary outcome.",
+            "loc": "Discussion"
+          },
+          {
+            "q": "we acknowledge the small sample size",
+            "loc": "Discussion"
+          },
+          {
+            "q": "Another limitation of the study includes a lack of blinding for our assessors and participants to group allocation.",
+            "loc": "Discussion"
+          },
+          {
+            "q": "Our study only included English-speaking individuals with internet access at home with a tablet, computer, or phone.",
+            "loc": "Discussion"
+          },
+          {
+            "q": "Future studies should attempt to include marginalized populations to improve generalizability with different language options, including subtitles.",
+            "loc": "Discussion"
+          },
+          {
+            "q": "The findings will inform a larger RCT utilizing synchronous online exercise programming delivered by healthcare professionals",
+            "loc": "Conclusions"
+          }
+        ]
+      },
+      "abstract_claims": [
+        {
+          "q": "Following the intervention, participants in the ACTIVE group reported reduced symptoms of depression",
+          "loc": "Abstract"
+        },
+        {
+          "q": "and improved life-space mobility",
+          "loc": "Abstract"
+        },
+        {
+          "q": "The ACTIVE group had good adherence (97%) and acceptability (98%).",
+          "loc": "Abstract"
+        },
+        {
+          "q": "Our online exercise program was acceptable to older adults, had good adherence, reduced depression, and increased life space.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "Participants reported improved functional and mental health benefits.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "Further research is warranted to expand on these findings.",
+          "loc": "Abstract"
+        }
+      ],
+      "caveats": [
+        {
+          "q": "Given the nature of the study, it was impossible to blind the participants or investigators to the intervention.",
+          "loc": "Materials and methods: Randomization"
+        },
+        {
+          "q": "One participant in the ACTIVE group withdrew from the intervention due to an injury not attributed to the intervention.",
+          "loc": "Results: Participants’ characteristics"
+        },
+        {
+          "q": "One participant in the CON group exceeded the 150 moderate-to-vigorous PA per week at baseline and, therefore, did not meet the eligibility criteria and was removed from the analysis.",
+          "loc": "Results: Participants’ characteristics"
+        },
+        {
+          "q": "Linear regression was used to impute missing data",
+          "loc": "Results: Participants’ characteristics"
+        },
+        {
+          "q": "There were no differences between groups for daily steps and daily active energy expenditure measured by the accelerometer following the intervention compared to the CON",
+          "loc": "Results: Habitual physical activity levels"
+        },
+        {
+          "q": "However, a main effect of time was observed from pre-to-post intervention for daily steps and active energy expenditure (p < 0.05).",
+          "loc": "Results: Habitual physical activity levels"
+        },
+        {
+          "q": "14 participants complied with the full 7-day protocol in the ACTIVE group",
+          "loc": "Results: Habitual physical activity levels"
+        },
+        {
+          "q": "At the two-month follow-up, the ACTIVE group showed no significant differences from post-intervention",
+          "loc": "Results: Habitual physical activity levels"
+        },
+        {
+          "q": "There were no significant between or within-group differences for symptoms of anxiety and loneliness",
+          "loc": "Results: Mental health"
+        },
+        {
+          "q": "However, a main effect of time was observed from pre-to-post intervention (p = 0.014).",
+          "loc": "Results: Nutrition risk"
+        },
+        {
+          "q": "There were no between-group differences in nutrition risk",
+          "loc": "Results: Nutrition risk"
+        },
+        {
+          "q": "However, participants’ SCREENII scores were categorized as high nutrition risk.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Four participants reported being ‘somewhat satisfied’ between 1–4 times.",
+          "loc": "Results: Feasibility"
+        },
+        {
+          "q": "Habitual PA did not change pre- to post-intervention or at the 2-month follow-up for the ACTIVE group.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "however, there were no between-group differences in these outcomes",
+          "loc": "Discussion"
+        },
+        {
+          "q": "which may have resulted in a floor effect",
+          "loc": "Discussion"
+        },
+        {
+          "q": "The study was a pilot and, therefore, underpowered to determine if there was an interaction for our primary outcome.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "There are several limitations with our study; however, primarily, we acknowledge the small sample size.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Another limitation of the study includes a lack of blinding for our assessors and participants to group allocation.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Our study only included English-speaking individuals with internet access at home with a tablet, computer, or phone.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Questions were not provided or piloted with participants prior to the interview.",
+          "loc": "Materials and methods: Qualitative data collection"
+        },
+        {
+          "q": "participants were aware that this research topic was of interest to the interviewer",
+          "loc": "Materials and methods: Qualitative data collection"
+        },
+        {
+          "q": "Transcripts were not returned to participants.",
+          "loc": "Materials and methods: Qualitative data collection"
+        },
+        {
+          "q": "Participants did not provide feedback on the findings.",
+          "loc": "Materials and methods: Qualitative analysis"
+        },
+        {
+          "q": "The qualitative data contradicted our quantitative findings",
+          "loc": "Results: Perceived health benefits and improvements"
+        },
+        {
+          "q": "The findings will inform a larger RCT utilizing synchronous online exercise programming delivered by healthcare professionals with modifications to the protocol regarding progressions, longer training periods, and a larger sample size.",
+          "loc": "Conclusions"
+        }
+      ],
+      "text_notes": [
+        "numbers of table(s) 1, 2, 3, 4 could not be read"
+      ],
+      "overclaims": [],
+      "overclaims_unplaced": [],
+      "overclaims_unsettled": [
+        "Participants reported improved functional and mental health benefits."
+      ],
+      "verified_by": {
+        "introduction": [
+          {
+            "sentence": "The study aimed to test the preliminary effectiveness of a live online exercise program on older adults' PA levels compared with a waitlist control group.",
+            "quotes": [
+              "The primary objective of this pilot randomized controlled trial (RCT) was to determine the preliminary effectiveness of a live online exercise program from qualified instructors on older adults’ levels of PA compared to a waitlist control group."
+            ]
+          },
+          {
+            "sentence": "Older adults report barriers to exercise, including lack of access to places to exercise.",
+            "quotes": [
+              "older adults have described numerous barriers to participating in PA and exercise, including lack of access to places to exercise"
+            ]
+          }
+        ],
+        "methodology": [
+          {
+            "sentence": "A pilot convergent parallel mixed-methods randomized controlled trial.",
+            "quotes": [
+              "This pilot convergent parallel mixed-methods RCT was guided by the CONSORT 2010 statement"
+            ]
+          },
+          {
+            "sentence": "Community-dwelling women and men aged 65 to 80 were recruited from Hamilton, Ontario, and the surrounding area.",
+            "quotes": [
+              "Older community-dwelling women and men between the ages of 65 and 80 were recruited from Hamilton, Ontario, and the surrounding area."
+            ]
+          },
+          {
+            "sentence": "Thirty-three participated.",
+            "quotes": [
+              "Thirty-three older women and men participated in this study."
+            ]
+          },
+          {
+            "sentence": "Participants were randomized to ACTIVE or a waitlist control.",
+            "quotes": [
+              "Eligible participants were randomized (block sizes from 4–8) to either the intervention group (ACTIVE) or the waitlist control group (CON)."
+            ]
+          },
+          {
+            "sentence": "ACTIVE had 8 weeks of thrice-weekly 60-minute online classes via Zoom.",
+            "quotes": [
+              "Participants underwent an 8-week intervention consisting of thrice-weekly 60-minute online exercise classes (totalling 24 exercise classes) delivered online via Zoom."
+            ]
+          },
+          {
+            "sentence": "Two-way repeated measures ANOVA analyzed pre-to-post-intervention changes in quantitative outcome measures.",
+            "quotes": [
+              "Pre-to-post-intervention changes in quantitative outcome measures were analyzed using a two-way repeated measures ANOVA"
+            ]
+          }
+        ],
+        "theory": [],
+        "results": [
+          {
+            "sentence": "Depression decreased in the ACTIVE group from pre to post intervention (interaction p = 0.012).",
+            "quotes": [
+              "We observed an interaction (p = 0.012) for the Geriatric Depression Scale where the ACTIVE group decreased from pre-to-post intervention"
+            ]
+          },
+          {
+            "sentence": "Life-space mobility increased in the ACTIVE group (interaction p = 0.014).",
+            "quotes": [
+              "We observed an interaction (p = 0.014) for life-space mobility where the ACTIVE group increased from pre-to-post intervention"
+            ]
+          },
+          {
+            "sentence": "No group differences were found for daily steps, anxiety or loneliness.",
+            "quotes": [
+              "There were no significant between or within-group differences for symptoms of anxiety and loneliness"
+            ]
+          },
+          {
+            "sentence": "Attendance rates were 97% in the ACTIVE group.",
+            "quotes": [
+              "Attendance rates were 97% in the ACTIVE group"
+            ]
+          },
+          {
+            "sentence": "Participants were satisfied or very satisfied 98% of the time.",
+            "quotes": [
+              "participants reported being either satisfied or very satisfied with the intervention 98% of the time"
+            ]
+          }
+        ],
+        "discussion": [
+          {
+            "sentence": "The study reports that the program did not change habitual physical activity but reduced depressive symptoms and improved life-space mobility.",
+            "quotes": [
+              "The program did not affect participants’ habitual PA levels but reduced depressive symptoms, improved life-space mobility"
+            ]
+          },
+          {
+            "sentence": "The authors state that online exercise programs are viable service-delivery options, particularly when in-person programming is unavailable.",
+            "quotes": [
+              "Online exercise programs are viable service-delivery options, particularly when in-person programming is unavailable due to physical distance"
+            ]
+          },
+          {
+            "sentence": "They say the program has the potential to support synchronous exercise programs at home.",
+            "quotes": [
+              "our online exercise program has the potential to support synchronous exercise programs at home"
+            ]
+          }
+        ],
+        "limitations": [
+          {
+            "sentence": "The study had a small sample size and was underpowered to determine an interaction for the primary outcome.",
+            "quotes": [
+              "The study was a pilot and, therefore, underpowered to determine if there was an interaction for our primary outcome."
+            ]
+          },
+          {
+            "sentence": "Assessors and participants were not blinded to group allocation.",
+            "quotes": [
+              "Another limitation of the study includes a lack of blinding for our assessors and participants to group allocation."
+            ]
+          },
+          {
+            "sentence": "Only English-speaking individuals with home internet access were included.",
+            "quotes": [
+              "Our study only included English-speaking individuals with internet access at home with a tablet, computer, or phone."
+            ]
+          },
+          {
+            "sentence": "Future studies should include marginalized populations and different language options.",
+            "quotes": [
+              "Future studies should attempt to include marginalized populations to improve generalizability with different language options, including subtitles."
+            ]
+          },
+          {
+            "sentence": "The findings will inform a larger RCT.",
+            "quotes": [
+              "The findings will inform a larger RCT utilizing synchronous online exercise programming delivered by healthcare professionals"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "xiao2026",
+      "doi": "10.1371/journal.pone.0352173",
+      "title": "Effectiveness of exercise-based rehabilitation for depressive symptoms, anxiety, and health-related quality of life in adults with rheumatoid arthritis: A systematic review and meta-analysis of randomized controlled trials",
+      "volume": "21",
+      "journal": "PLOS One",
+      "notices": [],
+      "authors": [
+        "Xiao, Y.",
+        "Zhong, J.",
+        "Zhang, K.",
+        "Yang, X."
+      ],
+      "year": 2026,
+      "issue": "7",
+      "pages": "e0352173",
+      "issn": "1932-6203",
+      "crossref": "verified",
+      "quartile": "Q1 (SJR 2025, Multidisciplinary; not in Psychiatry and Mental Health)",
+      "source_basis": "full text",
+      "type": "Theoretical/Review",
+      "introduction": "The review aimed to evaluate structured exercise effects on depressive symptoms, anxiety and HRQoL in adults with RA. Less attention has been given to these as primary outcomes of exercise interventions.",
+      "methodology": "A systematic review and meta-analysis reported in accordance with PRISMA 2020. Databases were searched to 26 November 2025. Two reviewers screened studies and extracted data. Eligible studies were randomized trials of structured exercise against a non-exercise comparator. Random-effects meta-analysis pooled Hedges’ g; RoB 2 and GRADE assessed bias and certainty.",
+      "theory": "",
+      "results": "The 15 included trials involved 1652 participants. Exercise was associated with lower depressive symptom scores (SMD = −0.49; 95% CI, −0.70 to −0.28; P < 0.001) and anxiety scores (SMD = −0.45; 95% CI, −0.65 to −0.25; P < 0.001). It was associated with significantly improved QoL/HRQoL (SMD = 0.45; 95% CI, 0.18 to 0.71; P = 0.001).",
+      "discussion": "The authors suggest that exercise may provide psychological and quality-of-life benefits as an adjunct to standard RA care. Current evidence is insufficient to identify the most effective exercise modality, dose, supervision strategy, or delivery format. Exercise should not be viewed as a substitute for pharmacologic disease control or formal mental-health care when these are indicated.",
+      "limitations": "The included trials were generally small and varied in intervention characteristics, comparator conditions and outcome instruments. Most psychological and HRQoL outcomes were self-reported. Few studies per outcome limited subgroup precision. Only English-language full-text articles were included, which may have introduced language bias. Future RA exercise trials should prespecify psychological and HRQoL outcomes and include longer follow-up.",
+      "evidence": {
+        "introduction": [
+          {
+            "q": "Accordingly, this systematic review and meta-analysis aimed to evaluate the effects of structured exercise interventions on depressive symptoms, anxiety, and HRQoL in adults with RA.",
+            "loc": "Introduction"
+          },
+          {
+            "q": "Less attention has been given to depressive symptoms, anxiety, and HRQoL as primary outcomes of exercise interventions in adults with RA.",
+            "loc": "Introduction"
+          }
+        ],
+        "methodology": [
+          {
+            "q": "This systematic review and meta-analysis was conducted and reported in accordance with the PRISMA 2020 statement",
+            "loc": "Methods: Protocol and reporting"
+          },
+          {
+            "q": "We systematically searched PubMed, Embase, the Cochrane Central Register of Controlled Trials (CENTRAL), Web of Science Core Collection, Scopus, PsycINFO, and an additional EBSCOhost search from database inception to 26 November 2025.",
+            "loc": "Methods: Search strategy"
+          },
+          {
+            "q": "Two reviewers independently screened titles and abstracts, assessed full texts for eligibility, and extracted data using predefined forms.",
+            "loc": "Methods: Study selection and data extraction"
+          },
+          {
+            "q": "(1) randomized controlled trials; (2) adults aged 18 years or older with RA",
+            "loc": "Methods: Eligibility criteria"
+          },
+          {
+            "q": "(3) evaluation of a structured exercise intervention; (4) inclusion of a non-exercise comparator",
+            "loc": "Methods: Eligibility criteria"
+          },
+          {
+            "q": "Random-effects meta-analyses were conducted",
+            "loc": "Methods: Statistical analysis"
+          },
+          {
+            "q": "standardized mean differences (SMDs; Hedges’ g)",
+            "loc": "Methods: Statistical analysis"
+          },
+          {
+            "q": "Risk of bias was assessed at the outcome level using the Cochrane Risk of Bias 2 tool (RoB 2)",
+            "loc": "Methods: Risk of bias and certainty of evidence"
+          },
+          {
+            "q": "The certainty of evidence for each pooled outcome was assessed using the GRADE framework",
+            "loc": "Methods: Risk of bias and certainty of evidence"
+          }
+        ],
+        "theory": [],
+        "results": [
+          {
+            "q": "The 15 included trials involved 1652 participants",
+            "loc": "Results: Study and participant characteristics"
+          },
+          {
+            "q": "Eleven trials involving 685 participants reported depressive symptom outcomes",
+            "loc": "Results: Effects on depressive symptoms"
+          },
+          {
+            "q": "exercise was associated with lower depressive symptom scores than non-exercise control conditions",
+            "loc": "Results: Effects on depressive symptoms"
+          },
+          {
+            "q": "SMD = −0.49; 95% CI, −0.70 to −0.28; P < 0.001",
+            "loc": "Results: Effects on depressive symptoms"
+          },
+          {
+            "q": "Seven trials involving 403 participants reported anxiety outcomes",
+            "loc": "Results: Effects on anxiety"
+          },
+          {
+            "q": "exercise was associated with lower anxiety scores than control conditions",
+            "loc": "Results: Effects on anxiety"
+          },
+          {
+            "q": "SMD = −0.45; 95% CI, −0.65 to −0.25; P < 0.001",
+            "loc": "Results: Effects on anxiety"
+          },
+          {
+            "q": "Seven trials involving 564 participants reported quality-of-life or health-related quality-of-life (QoL/HRQoL) outcomes",
+            "loc": "Results: Effects on health-related quality of life"
+          },
+          {
+            "q": "exercise was associated with significantly improved QoL/HRQoL compared with control conditions",
+            "loc": "Results: Effects on health-related quality of life"
+          },
+          {
+            "q": "SMD = 0.45; 95% CI, 0.18 to 0.71; P = 0.001",
+            "loc": "Results: Effects on health-related quality of life"
+          }
+        ],
+        "discussion": [
+          {
+            "q": "These findings suggest that exercise may provide psychological and quality-of-life benefits as an adjunct to standard RA care.",
+            "loc": "Discussion"
+          },
+          {
+            "q": "However, current evidence is insufficient to identify the most effective exercise modality, dose, supervision strategy, or delivery format.",
+            "loc": "Discussion"
+          },
+          {
+            "q": "Exercise should not be viewed as a substitute for pharmacologic disease control or formal mental-health care when these are indicated.",
+            "loc": "Conclusions"
+          }
+        ],
+        "limitations": [
+          {
+            "q": "The included trials were generally small and varied substantially in intervention characteristics, comparator conditions, and outcome instruments.",
+            "loc": "Discussion"
+          },
+          {
+            "q": "Most psychological and HRQoL outcomes were self-reported",
+            "loc": "Discussion"
+          },
+          {
+            "q": "The number of studies contributing to each outcome was limited, reducing the precision of subgroup analyses and limiting the ability to assess publication bias",
+            "loc": "Discussion"
+          },
+          {
+            "q": "only English-language full-text articles were included in the final review because translation resources were not available",
+            "loc": "Methods: Protocol and reporting"
+          },
+          {
+            "q": "This restriction may have introduced language bias and is acknowledged as a limitation.",
+            "loc": "Methods: Protocol and reporting"
+          },
+          {
+            "q": "Future RA exercise trials should prespecify psychological and HRQoL outcomes, enroll samples large enough to detect clinically meaningful differences, report complete arm-level data at each time point, and include longer follow-up.",
+            "loc": "Discussion"
+          }
+        ]
+      },
+      "abstract_claims": [
+        {
+          "q": "structured exercise reduced depressive symptoms",
+          "loc": "Abstract"
+        },
+        {
+          "q": "Low-certainty evidence suggested reductions in anxiety",
+          "loc": "Abstract"
+        },
+        {
+          "q": "improvements in quality of life or health-related quality of life",
+          "loc": "Abstract"
+        },
+        {
+          "q": "Subgroup analyses showed no statistically significant difference between conventional exercise and mind-body exercise.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "Structured exercise probably reduces depressive symptoms and may reduce anxiety and improve quality of life in adults with rheumatoid arthritis, supporting its use as an adjunct to comprehensive care.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "Larger, better-reported trials with longer follow-up are needed to clarify durability, clinical importance, and optimal delivery.",
+          "loc": "Abstract"
+        }
+      ],
+      "caveats": [
+        {
+          "q": "Because exercise interventions are behavioral in nature, blinding of participants and intervention personnel was generally infeasible.",
+          "loc": "Results: Risk of bias"
+        },
+        {
+          "q": "In addition, depressive symptoms, anxiety, and HRQoL were mainly assessed using self-reported questionnaires, which may have increased the risk of expectancy or response bias.",
+          "loc": "Results: Risk of bias"
+        },
+        {
+          "q": "In several studies, reporting detail was insufficient to fully judge allocation procedures or prespecification of outcomes.",
+          "loc": "Results: Risk of bias"
+        },
+        {
+          "q": "Missing outcome data were not consistently reported across all trials, although they were generally not the main source of concern.",
+          "loc": "Results: Risk of bias"
+        },
+        {
+          "q": "Several trials were small, with six trials enrolling fewer than 60 participants in total, which should be considered when interpreting the precision and robustness of the pooled estimates.",
+          "loc": "Results: Study and participant characteristics"
+        },
+        {
+          "q": "Depression outcomes were measured using different instruments, and minimally important change thresholds were not consistently reported in the primary trials.",
+          "loc": "Results: Effects on depressive symptoms"
+        },
+        {
+          "q": "Statistical heterogeneity was moderate (I² = 42%).",
+          "loc": "Results: Effects on depressive symptoms"
+        },
+        {
+          "q": "The absence of statistically significant subgroup differences between conventional and mind-body exercise should not be interpreted as evidence of equivalence.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Statistical heterogeneity was moderate (I² = 50%).",
+          "loc": "Results: Effects on health-related quality of life"
+        },
+        {
+          "q": "MCID thresholds or proportions of participants achieving clinically important improvement were not consistently reported across trials",
+          "loc": "Results: Study and participant characteristics"
+        },
+        {
+          "q": "Only seven studies provided global or summary HRQoL data suitable for quantitative pooling",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Interpretation of the HRQoL findings is influenced by the limited number of contributing studies and heterogeneity in measurement instruments.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "rather than definitive evidence that all quality-of-life domains improve consistently",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Although the pooled effects were generally favorable, their clinical interpretation depends on the measurement instruments used",
+          "loc": "Discussion"
+        },
+        {
+          "q": "but they are less intuitive for clinical decision-making",
+          "loc": "Discussion"
+        },
+        {
+          "q": "such interpretation was limited in this review because thresholds vary by instrument, population, baseline severity, and anchor method",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Moreover, most trials did not report the proportion of participants achieving clinically meaningful improvement.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Both categories included diverse interventions, and subgroup analyses were limited by small study numbers and within-category heterogeneity.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "rather than evidence for a single optimal prescription",
+          "loc": "Discussion"
+        },
+        {
+          "q": "These findings support flexibility in exercise selection but do not establish that all exercise formats are interchangeable.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "However, mechanistic variables were rarely measured directly in the included trials.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "These explanations should therefore be regarded as hypotheses rather than confirmed causal pathways.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "However, small-study effects and publication bias could not be excluded because only 11 trials contributed to this outcome",
+          "loc": "Results: Small-study effects, adverse events, and certainty of evidence"
+        },
+        {
+          "q": "Funnel plots for anxiety and HRQoL were presented descriptively only",
+          "loc": "Results: Small-study effects, adverse events, and certainty of evidence"
+        },
+        {
+          "q": "Adverse-event information was available for 11 trials, although the level of reporting detail varied.",
+          "loc": "Results: Small-study effects, adverse events, and certainty of evidence"
+        },
+        {
+          "q": "The main reasons for downgrading were risk of bias related to deviations from intended interventions and self-reported outcome measurement, imprecision due to small sample sizes and few contributing trials, and limited ability to assess publication bias.",
+          "loc": "Results: Small-study effects, adverse events, and certainty of evidence"
+        },
+        {
+          "q": "The evidence is promising but not definitive.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Incomplete reporting of participant flow, adverse events, arm-level outcome data, and predefined or protocol-specified outcomes in the primary trials also limited verification and quantitative synthesis for some outcomes.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Most analyses used immediate post-intervention outcomes because long-term follow-up data were limited; therefore, the durability of benefit remains uncertain.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Only articles published in English were eligible for inclusion.",
+          "loc": "Methods: Search strategy"
+        },
+        {
+          "q": "Grey literature sources were not systematically searched.",
+          "loc": "Methods: Search strategy"
+        },
+        {
+          "q": "Two deviations from the registered protocol should be noted.",
+          "loc": "Methods: Protocol and reporting"
+        },
+        {
+          "q": "The review protocol was retrospectively registered with INPLASY (INPLASY202610082) after completion of the database search",
+          "loc": "Methods: Protocol and reporting"
+        }
+      ],
+      "text_notes": [
+        "numbers of table(s) 1 could not be read"
+      ],
+      "overclaims": [],
+      "overclaims_unplaced": [],
+      "overclaims_unsettled": [],
+      "verified_by": {
+        "introduction": [
+          {
+            "sentence": "The review aimed to evaluate structured exercise effects on depressive symptoms, anxiety and HRQoL in adults with RA.",
+            "quotes": [
+              "Accordingly, this systematic review and meta-analysis aimed to evaluate the effects of structured exercise interventions on depressive symptoms, anxiety, and HRQoL in adults with RA."
+            ]
+          },
+          {
+            "sentence": "Less attention has been given to these as primary outcomes of exercise interventions.",
+            "quotes": [
+              "Less attention has been given to depressive symptoms, anxiety, and HRQoL as primary outcomes of exercise interventions in adults with RA."
+            ]
+          }
+        ],
+        "methodology": [
+          {
+            "sentence": "A systematic review and meta-analysis reported in accordance with PRISMA 2020.",
+            "quotes": [
+              "This systematic review and meta-analysis was conducted and reported in accordance with the PRISMA 2020 statement"
+            ]
+          },
+          {
+            "sentence": "Databases were searched to 26 November 2025.",
+            "quotes": [
+              "We systematically searched PubMed, Embase, the Cochrane Central Register of Controlled Trials (CENTRAL), Web of Science Core Collection, Scopus, PsycINFO, and an additional EBSCOhost search from database inception to 26 November 2025."
+            ]
+          },
+          {
+            "sentence": "Two reviewers screened studies and extracted data.",
+            "quotes": [
+              "Two reviewers independently screened titles and abstracts, assessed full texts for eligibility, and extracted data using predefined forms."
+            ]
+          },
+          {
+            "sentence": "Eligible studies were randomized trials of structured exercise against a non-exercise comparator.",
+            "quotes": [
+              "(3) evaluation of a structured exercise intervention; (4) inclusion of a non-exercise comparator"
+            ]
+          },
+          {
+            "sentence": "Random-effects meta-analysis pooled Hedges’ g; RoB 2 and GRADE assessed bias and certainty.",
+            "quotes": [
+              "The certainty of evidence for each pooled outcome was assessed using the GRADE framework"
+            ]
+          }
+        ],
+        "theory": [],
+        "results": [
+          {
+            "sentence": "The 15 included trials involved 1652 participants.",
+            "quotes": [
+              "The 15 included trials involved 1652 participants"
+            ]
+          },
+          {
+            "sentence": "Exercise was associated with lower depressive symptom scores (SMD = −0.49; 95% CI, −0.70 to −0.28; P < 0.001) and anxiety scores (SMD = −0.45; 95% CI, −0.65 to −0.25; P < 0.001).",
+            "quotes": [
+              "exercise was associated with lower depressive symptom scores than non-exercise control conditions"
+            ]
+          },
+          {
+            "sentence": "It was associated with significantly improved QoL/HRQoL (SMD = 0.45; 95% CI, 0.18 to 0.71; P = 0.001).",
+            "quotes": [
+              "exercise was associated with significantly improved QoL/HRQoL compared with control conditions"
+            ]
+          }
+        ],
+        "discussion": [
+          {
+            "sentence": "The authors suggest that exercise may provide psychological and quality-of-life benefits as an adjunct to standard RA care.",
+            "quotes": [
+              "These findings suggest that exercise may provide psychological and quality-of-life benefits as an adjunct to standard RA care."
+            ]
+          },
+          {
+            "sentence": "Current evidence is insufficient to identify the most effective exercise modality, dose, supervision strategy, or delivery format.",
+            "quotes": [
+              "However, current evidence is insufficient to identify the most effective exercise modality, dose, supervision strategy, or delivery format."
+            ]
+          },
+          {
+            "sentence": "Exercise should not be viewed as a substitute for pharmacologic disease control or formal mental-health care when these are indicated.",
+            "quotes": [
+              "Exercise should not be viewed as a substitute for pharmacologic disease control or formal mental-health care when these are indicated."
+            ]
+          }
+        ],
+        "limitations": [
+          {
+            "sentence": "The included trials were generally small and varied in intervention characteristics, comparator conditions and outcome instruments.",
+            "quotes": [
+              "The included trials were generally small and varied substantially in intervention characteristics, comparator conditions, and outcome instruments."
+            ]
+          },
+          {
+            "sentence": "Most psychological and HRQoL outcomes were self-reported.",
+            "quotes": [
+              "Most psychological and HRQoL outcomes were self-reported"
+            ]
+          },
+          {
+            "sentence": "Few studies per outcome limited subgroup precision.",
+            "quotes": [
+              "The number of studies contributing to each outcome was limited, reducing the precision of subgroup analyses and limiting the ability to assess publication bias"
+            ]
+          },
+          {
+            "sentence": "Only English-language full-text articles were included, which may have introduced language bias.",
+            "quotes": [
+              "This restriction may have introduced language bias and is acknowledged as a limitation."
+            ]
+          },
+          {
+            "sentence": "Future RA exercise trials should prespecify psychological and HRQoL outcomes and include longer follow-up.",
+            "quotes": [
+              "Future RA exercise trials should prespecify psychological and HRQoL outcomes, enroll samples large enough to detect clinically meaningful differences, report complete arm-level data at each time point, and include longer follow-up."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "souza2025",
+      "doi": "10.1371/journal.pone.0314846",
+      "title": "Effectiveness of aerobic physical exercise on depression symptoms in adults: A protocol for developing a systematic review and meta-analysis of randomized clinical trials",
+      "notices": [],
+      "authors": [
+        "de Souza, L. N.",
+        "de Araújo, S. M.",
+        "da Silva Paiva, E.",
+        "Eliege da Silva, A.",
+        "da Costa Neto, J. F.",
+        "Lima de Assis, J. C.",
+        "dos Santos, I. K.",
+        "Mesquita Soares, T. C.",
+        "Pinto, E. F.",
+        "da Silva Júnior, R. R.",
+        "Knackfuss, M. I."
+      ],
+      "year": 2025,
+      "journal": "PLOS One",
+      "volume": "20",
+      "issue": "6",
+      "pages": "e0314846",
+      "issn": "1932-6203",
+      "crossref": "verified",
+      "quartile": "Q1 (SJR 2025, Multidisciplinary; not in Psychiatry and Mental Health)",
+      "source_basis": "full text",
+      "type": "Theoretical/Review",
+      "introduction": "The protocol aims to guide a future systematic review of aerobic exercise effects on reducing depression levels in adults. Many existing reviews have methodological limitations that prevent definitive conclusions.",
+      "methodology": "A protocol for a systematic review of RCTs of aerobic exercise in adults with depression, following PRISMA-P. Databases including PubMed and Embase will be searched, with no language restriction. Quality will be assessed with TESTEX and risk of bias with RoB 2.0. Fixed or random effects models will estimate the effect.",
+      "theory": "",
+      "results": "The paper is a protocol and reports no results.",
+      "discussion": "The authors say aerobic exercise has been shown to be a potential strategy for treating depression. They say comprehensive systematic reviews are needed to identify the most effective combination of exercise intensity and volume.",
+      "limitations": "Anticipated limitations include small sample sizes, unclear mechanisms, and variation in intensity protocols. The authors expect high heterogeneity among the studies to be included.",
+      "evidence": {
+        "introduction": [
+          {
+            "q": "This protocol proposal aims to guide a future systematic review that will seek to answer the following question: what are the effects of aerobic exercise on reducing depression levels in adults?",
+            "loc": "Introduction"
+          },
+          {
+            "q": "However, many existing systematic reviews and meta-analyses have methodological limitations that prevent definitive conclusions.",
+            "loc": "Introduction"
+          }
+        ],
+        "methodology": [
+          {
+            "q": "The study is a protocol for a systematic review, which will follow the guidelines developed by Page et al.",
+            "loc": "Methods"
+          },
+          {
+            "q": "known as the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA-P)",
+            "loc": "Methods"
+          },
+          {
+            "q": "The search will be conducted in the following databases: BVS, Cochrane library, Embase, Epistemonikos, PubMed and SPORTDiscus.",
+            "loc": "Methods: Search strategy"
+          },
+          {
+            "q": "There will be no restrictions on publication date or language.",
+            "loc": "Methods: Search strategy"
+          },
+          {
+            "q": "Participants will include adults (>18 years) diagnosed with depression",
+            "loc": "Methods: Eligibility criteria"
+          },
+          {
+            "q": "Eligible study types will be randomized clinical trials (RCTs)",
+            "loc": "Methods: Eligibility criteria"
+          },
+          {
+            "q": "The intervention will focus on aerobic exercise (e.g., walking, running)",
+            "loc": "Methods: Eligibility criteria"
+          },
+          {
+            "q": "both reviewers will examine the articles in the first phase to determine their inclusion in the review",
+            "loc": "Methods: Eligibility criteria"
+          },
+          {
+            "q": "using the TESTEX tool (Tool for the assEssment of Study qualiTy and reporting in EXercise)",
+            "loc": "Methods: Risk of bias assessment"
+          },
+          {
+            "q": "the Cochrane Risk of Bias 2.0 tool (RoB 2.0) will be used to assess the risk of bias in the included studies",
+            "loc": "Methods: Risk of bias assessment"
+          },
+          {
+            "q": "The effect models (fixed or random) will be used to estimate the treatment effect (aerobic exercise) for depression in adults.",
+            "loc": "Methods: Data synthesis"
+          }
+        ],
+        "theory": [],
+        "results": [
+          {
+            "q": "The study is a protocol for a systematic review, which will follow the guidelines developed by Page et al.",
+            "loc": "Methods"
+          }
+        ],
+        "discussion": [
+          {
+            "q": "Aerobic exercise has been shown to be a potential strategy for treating depression in different populations",
+            "loc": "Discussion"
+          },
+          {
+            "q": "These findings highlight the need for comprehensive systematic reviews, such as the present one, to identify the most effective combination of exercise intensity and volume",
+            "loc": "Discussion"
+          }
+        ],
+        "limitations": [
+          {
+            "q": "Anticipated limitations and challenges include the following issues: the use of small sample sizes, lack of clarity regarding the specific mechanisms through which exercise contributes to the improvement of depression, and variations in the intensity protocols adopted.",
+            "loc": "Discussion"
+          },
+          {
+            "q": "one of the main methodological challenges expected in the conduction of this review is the high heterogeneity among the studies to be included",
+            "loc": "Discussion"
+          }
+        ]
+      },
+      "abstract_claims": [
+        {
+          "q": "aerobic exercise can improve mental health and reduce depression symptoms",
+          "loc": "Abstract"
+        },
+        {
+          "q": "It is expected that the systematic review following this protocol will identify the effective dose-response to reduce depression levels and provide an understanding of the mechanisms through which aerobic exercise influences depression.",
+          "loc": "Abstract"
+        }
+      ],
+      "caveats": [
+        {
+          "q": "the existing literature shows high variability in terms of modality, intensity, frequency, and duration of exercise",
+          "loc": "Introduction"
+        },
+        {
+          "q": "Furthermore, the underlying mechanisms of these effects are still not fully understood",
+          "loc": "Introduction"
+        },
+        {
+          "q": "However, the findings did not allow for the precise establishment of a dose-response relationship due to variability in the study protocols analyzed",
+          "loc": "Introduction"
+        },
+        {
+          "q": "However, many existing systematic reviews and meta-analyses have methodological limitations that prevent definitive conclusions.",
+          "loc": "Introduction"
+        },
+        {
+          "q": "which may have limited the results",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Although exercise is not yet considered an essential component on its own",
+          "loc": "Discussion"
+        },
+        {
+          "q": "The systematic review studies conducted so far, although following rigorous methodologies and providing relevant contributions to the scientific field, present some methodological limitations.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Anticipated limitations and challenges include the following issues: the use of small sample sizes, lack of clarity regarding the specific mechanisms through which exercise contributes to the improvement of depression, and variations in the intensity protocols adopted.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "one of the main methodological challenges expected in the conduction of this review is the high heterogeneity among the studies to be included",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Differences may arise in exercise modalities, levels of depressive symptoms, different intensities, frequency and duration of exercise, presence of other comorbidities, supervised versus unsupervised exercise, individual versus group exercise, and gender differences, as men and women may respond differently.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Only studies utilizing validated depression assessment scales will be included",
+          "loc": "Methods: Eligibility criteria"
+        },
+        {
+          "q": "excluding individuals with chronic degenerative diseases or other associated severe psychiatric disorders",
+          "loc": "Methods: Eligibility criteria"
+        },
+        {
+          "q": "ongoing clinical trials with preliminary results will be excluded",
+          "loc": "Methods: Eligibility criteria"
+        },
+        {
+          "q": "studies involving populations with non-communicable chronic diseases (e.g., hypertension, diabetes), case reports, preprints, narrative and systematic reviews, and observational studies will not be considered for inclusion",
+          "loc": "Methods: Eligibility criteria"
+        },
+        {
+          "q": "excluding blinding domains due to the nature of physical exercise interventions",
+          "loc": "Methods: Sensitivity analysis"
+        },
+        {
+          "q": "which will be generated only if at least 10 studies are included in the meta-analysis",
+          "loc": "Methods: Data synthesis"
+        }
+      ],
+      "text_notes": [],
+      "overclaims": [],
+      "overclaims_unplaced": [],
+      "overclaims_unsettled": [
+        "It is expected that the systematic review following this protocol will identify the effective dose-response to reduce depression levels and provide an understanding of the mechanisms through which aerobic exercise influences depression."
+      ],
+      "verified_by": {
+        "introduction": [
+          {
+            "sentence": "The protocol aims to guide a future systematic review of aerobic exercise effects on reducing depression levels in adults.",
+            "quotes": [
+              "This protocol proposal aims to guide a future systematic review that will seek to answer the following question: what are the effects of aerobic exercise on reducing depression levels in adults?"
+            ]
+          },
+          {
+            "sentence": "Many existing reviews have methodological limitations that prevent definitive conclusions.",
+            "quotes": [
+              "However, many existing systematic reviews and meta-analyses have methodological limitations that prevent definitive conclusions."
+            ]
+          }
+        ],
+        "methodology": [
+          {
+            "sentence": "A protocol for a systematic review of RCTs of aerobic exercise in adults with depression, following PRISMA-P.",
+            "quotes": [
+              "The study is a protocol for a systematic review, which will follow the guidelines developed by Page et al."
+            ]
+          },
+          {
+            "sentence": "Databases including PubMed and Embase will be searched, with no language restriction.",
+            "quotes": [
+              "There will be no restrictions on publication date or language."
+            ]
+          },
+          {
+            "sentence": "Quality will be assessed with TESTEX and risk of bias with RoB 2.0.",
+            "quotes": [
+              "the Cochrane Risk of Bias 2.0 tool (RoB 2.0) will be used to assess the risk of bias in the included studies"
+            ]
+          },
+          {
+            "sentence": "Fixed or random effects models will estimate the effect.",
+            "quotes": [
+              "The effect models (fixed or random) will be used to estimate the treatment effect (aerobic exercise) for depression in adults."
+            ]
+          }
+        ],
+        "theory": [],
+        "results": [
+          {
+            "sentence": "The paper is a protocol and reports no results.",
+            "quotes": [
+              "The study is a protocol for a systematic review, which will follow the guidelines developed by Page et al."
+            ]
+          }
+        ],
+        "discussion": [
+          {
+            "sentence": "The authors say aerobic exercise has been shown to be a potential strategy for treating depression.",
+            "quotes": [
+              "Aerobic exercise has been shown to be a potential strategy for treating depression in different populations"
+            ]
+          },
+          {
+            "sentence": "They say comprehensive systematic reviews are needed to identify the most effective combination of exercise intensity and volume.",
+            "quotes": [
+              "These findings highlight the need for comprehensive systematic reviews, such as the present one, to identify the most effective combination of exercise intensity and volume"
+            ]
+          }
+        ],
+        "limitations": [
+          {
+            "sentence": "Anticipated limitations include small sample sizes, unclear mechanisms, and variation in intensity protocols.",
+            "quotes": [
+              "Anticipated limitations and challenges include the following issues: the use of small sample sizes, lack of clarity regarding the specific mechanisms through which exercise contributes to the improvement of depression, and variations in the intensity protocols adopted."
+            ]
+          },
+          {
+            "sentence": "The authors expect high heterogeneity among the studies to be included.",
+            "quotes": [
+              "one of the main methodological challenges expected in the conduction of this review is the high heterogeneity among the studies to be included"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "chen2026",
+      "doi": "10.3389/fpsyg.2026.1704433",
+      "title": "Physical activity and depressive symptoms among college students: positive mental health as a mediator",
+      "journal": "Frontiers in Psychology",
+      "year": 2026,
+      "notices": [],
+      "authors": [
+        "Chen, Y.",
+        "Zhang, J."
+      ],
+      "volume": "17",
+      "issn": "1664-1078",
+      "crossref": "verified",
+      "quartile": "Q1 (SJR 2025, Psychology (miscellaneous); not in Psychiatry and Mental Health)",
+      "source_basis": "full text",
+      "type": "Quantitative",
+      "introduction": "The study examines whether and how physical activity reduces depressive symptoms through positive mental health among university students. The psychological mechanisms through which physical activity exerts its positive effects remain a key issue.",
+      "methodology": "Cross-sectional study of 3,140 Chinese college students aged 18–27, recruited by convenience sampling. Data came from an electronic questionnaire measuring physical activity (PARS-3), positive mental health and depressive symptoms (PHQ-9). Analysis used a latent structural equation model.",
+      "theory": "Self-Determination Theory frames the study: satisfying needs for autonomy, competence and relatedness enhances positive mental health (eudaimonia and vitality).",
+      "results": "Physical activity was positively associated with positive mental health (a = 0.027, p < 0.001). Positive mental health was negatively associated with depressive symptoms (b = −0.250, p < 0.001). The direct effect became non-significant (c’ = −0.008, p = 0.080). The indirect effect was significant (ab = −0.007).",
+      "discussion": "Physical activity was not directly associated with depressive symptoms; its association was primarily explained by a modest indirect pathway through positive mental health. Positive mental health plays a modest mediating role, with a small indirect effect. Colleges should develop spaces, facilities and sports programs to boost participation.",
+      "limitations": "Cross-sectional design prevents confirmation of causal sequences. Self-reported positive mental health measures may not fully capture culturally distinct well-being. PARS-3 internal consistency was modest (α = 0.634). Convenience sampling limits generalizability, and the sample was exclusively Chinese university students. Future work: longitudinal experience-sampling studies, replication in probabilistically sampled populations, and cross-cultural validation.",
+      "evidence": {
+        "introduction": [
+          {
+            "q": "the present study employs path analysis to examine whether and how physical activity reduces depressive symptoms through the enhancement of positive mental health among university students",
+            "loc": "1. Introduction"
+          },
+          {
+            "q": "exactly through what psychological mechanisms physical activity exerts its positive effects remains a key issue that current research is striving to reveal",
+            "loc": "1. Introduction"
+          }
+        ],
+        "methodology": [
+          {
+            "q": "This cross-sectional study employed a convenience sampling method to collect data from Chinese college students",
+            "loc": "2.1. Participants and procedures"
+          },
+          {
+            "q": "The final analytic sample comprised 3,140 participants from 22 provinces in China",
+            "loc": "2.1. Participants and procedures"
+          },
+          {
+            "q": "Participants were aged 18–27 years",
+            "loc": "2.1. Participants and procedures"
+          },
+          {
+            "q": "the electronic questionnaire link",
+            "loc": "2.1. Participants and procedures"
+          },
+          {
+            "q": "the Physical Activity Rank Scale-3 (PARS-3)",
+            "loc": "2.2. Measures: Physical activity"
+          },
+          {
+            "q": "The current investigation assessed participants’ positive mental health using the validated Positive Mental Health Scale",
+            "loc": "2.2. Measures: Positive mental health"
+          },
+          {
+            "q": "The Patient Health Questionnaire-9 (PHQ-9)",
+            "loc": "2.2. Measures: Depressive symptoms"
+          },
+          {
+            "q": "examining the latent structural equation model",
+            "loc": "2.3. Statistical analysis"
+          }
+        ],
+        "theory": [
+          {
+            "q": "is anchored in Self-Determination Theory (SDT)",
+            "loc": "Theoretical background: Theoretical framework"
+          },
+          {
+            "q": "identifies autonomy, competence, and relatedness as three innate psychological needs",
+            "loc": "Theoretical background: Theoretical framework"
+          },
+          {
+            "q": "this need satisfaction enhances positive mental health (eudaimonia and vitality)",
+            "loc": "Theoretical background: Theoretical framework"
+          }
+        ],
+        "results": [
+          {
+            "q": "physical activity showed a positive association with positive mental health (the **a path**), _a_ = 0.027, _p_ < 0.001, 95% CI \\[0.018, 0.036\\]",
+            "loc": "3. Results: Positive mental health as a mediator"
+          },
+          {
+            "q": "Positive mental health, in turn, was negatively associated with depressive symptoms (the **b path**), _b_ = −0.250, _p_ < 0.001, 95% CI \\[−0.284, −0.216\\]",
+            "loc": "3. Results: Positive mental health as a mediator"
+          },
+          {
+            "q": "The direct effect of physical activity on depressive symptoms (the **c’ path**) became non-significant, _c’_ = −0.008, _p_ = 0.080, 95% CI \\[−0.017, 0.001\\]",
+            "loc": "3. Results: Positive mental health as a mediator"
+          },
+          {
+            "q": "The indirect effect ( _a × b_) through positive mental health was significant, _ab_ = −0.007, 95% CI \\[−0.010, −0.004\\]",
+            "loc": "3. Results: Positive mental health as a mediator"
+          }
+        ],
+        "discussion": [
+          {
+            "q": "The results of the mediation analysis indicated that physical activity was not directly associated with depressive symptoms.",
+            "loc": "4. Discussion"
+          },
+          {
+            "q": "Instead, its association was primarily explained by a significant, yet modest, indirect pathway through the enhancement of positive mental health.",
+            "loc": "4. Discussion"
+          },
+          {
+            "q": "Positive mental health plays a modest mediating role in this process, although the indirect effect size is relatively small.",
+            "loc": "4. Discussion"
+          },
+          {
+            "q": "Colleges should develop conducive spaces, facilities, and engaging sports programs to boost overall participation.",
+            "loc": "4. Discussion"
+          }
+        ],
+        "limitations": [
+          {
+            "q": "the cross-sectional design introduces temporal ambiguity in the mediation pathways, as it prevents confirmation of causal sequences",
+            "loc": "Limitations and future research"
+          },
+          {
+            "q": "self-reported positive mental health measures may not fully capture culturally distinct manifestations of well-being in Chinese students",
+            "loc": "Limitations and future research"
+          },
+          {
+            "q": "the internal consistency of the PARS-3 scale was modest (α = 0.634)",
+            "loc": "Limitations and future research"
+          },
+          {
+            "q": "the use of a convenience sampling frame limits the generalizability of the results",
+            "loc": "Limitations and future research"
+          },
+          {
+            "q": "as the sample consisted exclusively of Chinese university students",
+            "loc": "Limitations and future research"
+          },
+          {
+            "q": "future longitudinal studies using experience sampling methods could track weekly fluctuations",
+            "loc": "Limitations and future research"
+          },
+          {
+            "q": "future work should seek to replicate these findings in more diverse, probabilistically sampled populations",
+            "loc": "Limitations and future research"
+          },
+          {
+            "q": "Future research should therefore prioritize cross-cultural validation.",
+            "loc": "Limitations and future research"
+          }
+        ]
+      },
+      "abstract_claims": [
+        {
+          "q": "The findings showed significant correlations among the three variables, with positive mental health strongly associated with reduced depressive symptoms.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "Bootstrap mediation analysis (5,000 iterations) confirmed a mediating role of positive mental health.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "This study advances theoretical understanding by identifying positive mental health as one possible pathway linking physical activity to better mental health outcomes.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "The findings provide conceptual support for integrating positive mental health promotion into physical activity-based interventions targeting college students’ depressive symptoms, with no causal inferences implied due to the cross-sectional design.",
+          "loc": "Abstract"
+        }
+      ],
+      "caveats": [
+        {
+          "q": "While this value falls below the conventional threshold of 0.7 for confirmatory research",
+          "loc": "2.2. Measures: Physical activity"
+        },
+        {
+          "q": "This level of internal consistency could potentially attenuate observed correlations and mediation effects, possibly leading to an underestimation of the true relationships under investigation.",
+          "loc": "2.2. Measures: Physical activity"
+        },
+        {
+          "q": "Although the unstandardized effect size appears numerically small, it represents a meaningful relationship when considered in context",
+          "loc": "3. Results: Positive mental health as a mediator"
+        },
+        {
+          "q": "It is noteworthy that this significant _a_ path was identified within a model that explains a limited portion of variance in the mediator",
+          "loc": "3. Results: Positive mental health as a mediator"
+        },
+        {
+          "q": "Physical activity showed divergent associations",
+          "loc": "3.2. Preliminary analyses"
+        },
+        {
+          "q": "a weaker negative connection to depressive symptoms",
+          "loc": "3.2. Preliminary analyses"
+        },
+        {
+          "q": "The results of the mediation analysis indicated that physical activity was not directly associated with depressive symptoms.",
+          "loc": "4. Discussion"
+        },
+        {
+          "q": "this indirect effect is small in magnitude",
+          "loc": "3.3. Sensitivity analysis"
+        },
+        {
+          "q": "Positive mental health plays a modest mediating role in this process, although the indirect effect size is relatively small.",
+          "loc": "4. Discussion"
+        },
+        {
+          "q": "While the unstandardized indirect effect ( _ab_ = −0.007) may appear modest at the individual level",
+          "loc": "4. Discussion"
+        },
+        {
+          "q": "is small and likely of limited clinical relevance at the individual level",
+          "loc": "4. Discussion"
+        },
+        {
+          "q": "any population-level claims are speculative and require dedicated intervention and longitudinal studies in the future.",
+          "loc": "4. Discussion"
+        },
+        {
+          "q": "Although the data were collected from Chinese college students, the findings hold broader practical implications",
+          "loc": "4. Discussion"
+        },
+        {
+          "q": "Due to the limitations of this study, the research results should be interpreted with caution.",
+          "loc": "5. Conclusion"
+        },
+        {
+          "q": "the cross-sectional design introduces temporal ambiguity in the mediation pathways, as it prevents confirmation of causal sequences",
+          "loc": "Limitations and future research"
+        },
+        {
+          "q": "self-reported positive mental health measures may not fully capture culturally distinct manifestations of well-being in Chinese students",
+          "loc": "Limitations and future research"
+        },
+        {
+          "q": "the internal consistency of the PARS-3 scale was modest (α = 0.634), potentially affecting measurement precision",
+          "loc": "Limitations and future research"
+        },
+        {
+          "q": "the use of a convenience sampling frame limits the generalizability of the results",
+          "loc": "Limitations and future research"
+        },
+        {
+          "q": "the variance in positive mental health explained by physical activity and the covariates in our model was low",
+          "loc": "Limitations and future research"
+        },
+        {
+          "q": "as the sample consisted exclusively of Chinese university students, the cultural specificity of the findings must be considered",
+          "loc": "Limitations and future research"
+        },
+        {
+          "q": "The applicability of the proposed mediation model to other populations requires verification.",
+          "loc": "Limitations and future research"
+        }
+      ],
+      "text_notes": [],
+      "overclaims": [],
+      "overclaims_unplaced": [],
+      "overclaims_unsettled": [
+        "The findings showed significant correlations among the three variables, with positive mental health strongly associated with reduced depressive symptoms."
+      ],
+      "verified_by": {
+        "introduction": [
+          {
+            "sentence": "The study examines whether and how physical activity reduces depressive symptoms through positive mental health among university students.",
+            "quotes": [
+              "the present study employs path analysis to examine whether and how physical activity reduces depressive symptoms through the enhancement of positive mental health among university students"
+            ]
+          },
+          {
+            "sentence": "The psychological mechanisms through which physical activity exerts its positive effects remain a key issue.",
+            "quotes": [
+              "exactly through what psychological mechanisms physical activity exerts its positive effects remains a key issue that current research is striving to reveal"
+            ]
+          }
+        ],
+        "methodology": [
+          {
+            "sentence": "Cross-sectional study of 3,140 Chinese college students aged 18–27, recruited by convenience sampling.",
+            "quotes": [
+              "This cross-sectional study employed a convenience sampling method to collect data from Chinese college students"
+            ]
+          },
+          {
+            "sentence": "Data came from an electronic questionnaire measuring physical activity (PARS-3), positive mental health and depressive symptoms (PHQ-9).",
+            "quotes": [
+              "the Physical Activity Rank Scale-3 (PARS-3)"
+            ]
+          },
+          {
+            "sentence": "Analysis used a latent structural equation model.",
+            "quotes": [
+              "examining the latent structural equation model"
+            ]
+          }
+        ],
+        "theory": [
+          {
+            "sentence": "Self-Determination Theory frames the study: satisfying needs for autonomy, competence and relatedness enhances positive mental health (eudaimonia and vitality).",
+            "quotes": [
+              "is anchored in Self-Determination Theory (SDT)"
+            ]
+          }
+        ],
+        "results": [
+          {
+            "sentence": "Physical activity was positively associated with positive mental health (a = 0.027, p < 0.001).",
+            "quotes": [
+              "physical activity showed a positive association with positive mental health (the **a path**), _a_ = 0.027, _p_ < 0.001, 95% CI \\[0.018, 0.036\\]"
+            ]
+          },
+          {
+            "sentence": "Positive mental health was negatively associated with depressive symptoms (b = −0.250, p < 0.001).",
+            "quotes": [
+              "Positive mental health, in turn, was negatively associated with depressive symptoms (the **b path**), _b_ = −0.250, _p_ < 0.001, 95% CI \\[−0.284, −0.216\\]"
+            ]
+          },
+          {
+            "sentence": "The direct effect became non-significant (c’ = −0.008, p = 0.080).",
+            "quotes": [
+              "The direct effect of physical activity on depressive symptoms (the **c’ path**) became non-significant, _c’_ = −0.008, _p_ = 0.080, 95% CI \\[−0.017, 0.001\\]"
+            ]
+          },
+          {
+            "sentence": "The indirect effect was significant (ab = −0.007).",
+            "quotes": [
+              "The indirect effect ( _a × b_) through positive mental health was significant, _ab_ = −0.007, 95% CI \\[−0.010, −0.004\\]"
+            ]
+          }
+        ],
+        "discussion": [
+          {
+            "sentence": "Physical activity was not directly associated with depressive symptoms; its association was primarily explained by a modest indirect pathway through positive mental health.",
+            "quotes": [
+              "Instead, its association was primarily explained by a significant, yet modest, indirect pathway through the enhancement of positive mental health."
+            ]
+          },
+          {
+            "sentence": "Positive mental health plays a modest mediating role, with a small indirect effect.",
+            "quotes": [
+              "Positive mental health plays a modest mediating role in this process, although the indirect effect size is relatively small."
+            ]
+          },
+          {
+            "sentence": "Colleges should develop spaces, facilities and sports programs to boost participation.",
+            "quotes": [
+              "Colleges should develop conducive spaces, facilities, and engaging sports programs to boost overall participation."
+            ]
+          }
+        ],
+        "limitations": [
+          {
+            "sentence": "Cross-sectional design prevents confirmation of causal sequences.",
+            "quotes": [
+              "the cross-sectional design introduces temporal ambiguity in the mediation pathways, as it prevents confirmation of causal sequences"
+            ]
+          },
+          {
+            "sentence": "Self-reported positive mental health measures may not fully capture culturally distinct well-being.",
+            "quotes": [
+              "self-reported positive mental health measures may not fully capture culturally distinct manifestations of well-being in Chinese students"
+            ]
+          },
+          {
+            "sentence": "PARS-3 internal consistency was modest (α = 0.634).",
+            "quotes": [
+              "the internal consistency of the PARS-3 scale was modest (α = 0.634)"
+            ]
+          },
+          {
+            "sentence": "Convenience sampling limits generalizability, and the sample was exclusively Chinese university students.",
+            "quotes": [
+              "the use of a convenience sampling frame limits the generalizability of the results"
+            ]
+          },
+          {
+            "sentence": "Future work: longitudinal experience-sampling studies, replication in probabilistically sampled populations, and cross-cultural validation.",
+            "quotes": [
+              "future work should seek to replicate these findings in more diverse, probabilistically sampled populations"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "zalewska2023",
+      "doi": "10.3390/jcm12072541",
+      "title": "A Pilot Cross-Sectional Study on the Level of Depression and Physical Activity among Students in Poland and Portugal in the Second Year of the COVID-19 Pandemic",
+      "notices": [],
+      "authors": [
+        "Zalewska, A.",
+        "Gałczyk, M.",
+        "Sobolewski, M.",
+        "Fernandes, H."
+      ],
+      "year": 2023,
+      "journal": "Journal of Clinical Medicine",
+      "volume": "12",
+      "issue": "7",
+      "pages": "2541",
+      "issn": "2077-0383",
+      "crossref": "verified",
+      "quartile": "Q1 (SJR 2023, Medicine (miscellaneous); not in Psychiatry and Mental Health)",
+      "source_basis": "full text",
+      "type": "Quantitative",
+      "introduction": "The study assesses depression rates, physical activity levels and their relationship among Polish and Portuguese students during the pandemic. Restrictions on exercise largely led to a decline in daily physical activity.",
+      "methodology": "Online cross-sectional survey of 398 students aged 17 to 26: 229 from Poland and 169 from Portugal, completed in October 2022. Depression was measured with the Beck Depression Inventory (BDI) and physical activity with an abbreviated International Physical Activity Questionnaire (IPAQ), in each country’s language. Spearman correlations were used.",
+      "theory": "",
+      "results": "Moderate depression affected 20–35% of respondents. Depression was generally lower in men, with no significant difference in BDI between countries. Physical activity did not differ significantly between countries, except Portuguese women showed lower intensive-effort activity. More frequent walking had the strongest effect on reducing BDI (in Poland, rS = −0.42; in Portugal, rS = −0.28).",
+      "discussion": "Moderate depression still affected 20–35% of respondents in the second pandemic year, which the authors called alarming. The study shows a tendency for depression severity to decrease with more physical activity. Further research is needed on the optimal level of physical activity for alleviating negative mental symptoms.",
+      "limitations": "Cross-sectional design gives no robust causal evidence. The sample was small and the findings preliminary. The identity of online respondents is not known, and social media may distort the data and the sample’s representativeness. Self-report questionnaires may bias responses. Future studies should target a larger sample and more objective methods.",
+      "evidence": {
+        "introduction": [
+          {
+            "q": "The aim of the study was to make a preliminary assessment of depression rates and levels of physical activity as well as relationship between physical activity and depression among Polish and Portuguese students in the further year of the COVID-19 pandemic.",
+            "loc": "1. Introduction"
+          },
+          {
+            "q": "Restrictions on exercise, and bans on gyms, swimming pools, and health clubs have largely led to a decline in daily physical activity \\[4\\]",
+            "loc": "1. Introduction"
+          }
+        ],
+        "methodology": [
+          {
+            "q": "students from Poland and Portugal participated in an online cross-sectional survey",
+            "loc": "2.1. Participants and Procedure"
+          },
+          {
+            "q": "In October 2022,",
+            "loc": "2.1. Participants and Procedure"
+          },
+          {
+            "q": "A total of 398 questionnaires were correctly completed and this group was analyzed.",
+            "loc": "2.1. Participants and Procedure"
+          },
+          {
+            "q": "The study included 229 questionnaires from Poland and 169 from Portugal.",
+            "loc": "2.1. Participants and Procedure"
+          },
+          {
+            "q": "The students polled ranged in age from 17 to 26 years.",
+            "loc": "2.1. Participants and Procedure"
+          },
+          {
+            "q": "In the groups for Polish students, the questionnaire was in Polish and in the groups for Portuguese students, the questionnaire was in Portuguese.",
+            "loc": "2.1. Participants and Procedure"
+          },
+          {
+            "q": "The level of depression was assessed using the Beck Depression Inventory (BDI) in Polish and in Portuguese.",
+            "loc": "2.2.1. Beck Depression Inventory"
+          },
+          {
+            "q": "The level of physical activity was assessed using an abbreviated version of the International Physical Activity Questionnaire (IPAQ)",
+            "loc": "2.2.2. International Physical Activity Questionnaire"
+          },
+          {
+            "q": "Spearman’s rank correlation coefficient was used to calculate correlations between depression severity and physical activity.",
+            "loc": "2.3. Statistical Methods"
+          },
+          {
+            "q": "dictated the use of non-parametric methods",
+            "loc": "2.3. Statistical Methods"
+          }
+        ],
+        "theory": [],
+        "results": [
+          {
+            "q": "Moderate depression affected 20–35% of the respondents",
+            "loc": "3.2. Comparison of Depression among Students in Both Countries by Gender"
+          },
+          {
+            "q": "Depression levels are generally lower among men",
+            "loc": "3.2. Comparison of Depression among Students in Both Countries by Gender"
+          },
+          {
+            "q": "no statistically significant difference in BDI values between the two countries",
+            "loc": "3.2. Comparison of Depression among Students in Both Countries by Gender"
+          },
+          {
+            "q": "No statistically significant differences were found in the physical activity levels of young people from the two countries",
+            "loc": "3.3. Comparison of Activities by Student Gender"
+          },
+          {
+            "q": "there is a significantly lower level of activity among Portuguese female students on the intensive effort measure (p = 0.0039",
+            "loc": "3.3. Comparison of Activities by Student Gender"
+          },
+          {
+            "q": "In both countries, more frequent walking had the strongest effect on reducing BDI (in Poland, rS = −0.42; in Portugal, rS = −0.28)",
+            "loc": "3.4. Depression and Physical Activity"
+          }
+        ],
+        "discussion": [
+          {
+            "q": "it was alarming that, in the second year of the pandemic, after most sanitary restrictions had been lifted and the vaccine COVID-19 had been released for general use, 20-35% of respondents were still affected by moderate depression",
+            "loc": "4. Discussion"
+          },
+          {
+            "q": "Our study also shows a tendency for depression severity to decrease with increased physical activity.",
+            "loc": "4. Discussion"
+          },
+          {
+            "q": "Further research should be conducted on the impact of physical activity on mental health in different populations, with the aim of adjusting the optimal level of physical activity for the alleviation of negative mental symptoms.",
+            "loc": "5. Conclusions"
+          }
+        ],
+        "limitations": [
+          {
+            "q": "the cross-sectional nature of the study does not provide robust and causal evidence for the observed associations",
+            "loc": "4. Discussion"
+          },
+          {
+            "q": "The second limitation was the small sample group and preliminary findings.",
+            "loc": "4. Discussion"
+          },
+          {
+            "q": "the identity of those who responded is not known",
+            "loc": "4. Discussion"
+          },
+          {
+            "q": "Social media particularly attracts stressed individuals looking for support, which may distort the data and affect the representativeness of the sample.",
+            "loc": "4. Discussion"
+          },
+          {
+            "q": "All data were collected using self-report questionnaires, which may bias responses",
+            "loc": "4. Discussion"
+          },
+          {
+            "q": "Future studies should target a larger sample and use more objective methods to assess the parameters studied.",
+            "loc": "4. Discussion"
+          }
+        ]
+      },
+      "abstract_claims": [
+        {
+          "q": "Overall, 20–35% of respondents suffered from moderate depression, with a lower proportion among men.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "There were no differences in the percentage distribution of depression classification between Polish and Portuguese students.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "A decrease in the severity of depression was observed with increasing physical activity.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "In both countries, walking more often had the strongest effect on reducing depression scores.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "further research on the impact of physical activity on mental health in different populations should be conducted to adjust the optimal level of physical activity for alleviating negative psychiatric symptoms.",
+          "loc": "Abstract"
+        }
+      ],
+      "caveats": [
+        {
+          "q": "There were also no differences between Polish and Portuguese students in the percentage distribution of depression classifications.",
+          "loc": "3.2. Comparison of Depression among Students in Both Countries by Gender"
+        },
+        {
+          "q": "although there are no differences between countries on the overall measure",
+          "loc": "3.3. Comparison of Activities by Student Gender"
+        },
+        {
+          "q": "the differences between the two countries are not statistically significant",
+          "loc": "3.3. Comparison of Activities by Student Gender"
+        },
+        {
+          "q": "In Portuguese women, there was no statistically significant correlation between activity and depression",
+          "loc": "3.4. Depression and Physical Activity"
+        },
+        {
+          "q": "but very weak correlation (rS = −0.21) was between walking intensity and depression",
+          "loc": "3.4. Depression and Physical Activity"
+        },
+        {
+          "q": "resulting in a minimal reduction in the severity of depression",
+          "loc": "3.4. Depression and Physical Activity"
+        },
+        {
+          "q": "When the IPAQ is split into groups, some information is lost, and it is therefore more difficult to obtain a statistically significant relationship.",
+          "loc": "3.4. Depression and Physical Activity"
+        },
+        {
+          "q": "because the differences in depression severity between groups with varying levels of physical activity were not statistically significant, the preceding observation should be regarded as a hypothesis for further research rather than a definitive conclusion",
+          "loc": "3.4. Depression and Physical Activity"
+        },
+        {
+          "q": "The p-value was less than 0.1 only for male students from Poland, indicating a difference close to statistical significance.",
+          "loc": "3.4. Depression and Physical Activity"
+        },
+        {
+          "q": "Although our own study found that the majority of students were not depressed",
+          "loc": "4. Discussion"
+        },
+        {
+          "q": "Our study also shows a tendency for depression severity to decrease with increased physical activity.",
+          "loc": "4. Discussion"
+        },
+        {
+          "q": "it is difficult to clearly explain this difference",
+          "loc": "4. Discussion"
+        },
+        {
+          "q": "The present study has several limitations that should be noted.",
+          "loc": "4. Discussion"
+        },
+        {
+          "q": "the cross-sectional nature of the study does not provide robust and causal evidence for the observed associations",
+          "loc": "4. Discussion"
+        },
+        {
+          "q": "The second limitation was the small sample group and preliminary findings.",
+          "loc": "4. Discussion"
+        },
+        {
+          "q": "All data were collected using self-report questionnaires, which may bias responses",
+          "loc": "4. Discussion"
+        },
+        {
+          "q": "Pilot studies have shown that there are not many statistically significant differences in depression and physical activity levels between students in Poland and Portugal.",
+          "loc": "5. Conclusions"
+        }
+      ],
+      "text_notes": [
+        "numbers of table(s) 1, 2, 3, 4, 5, 6, 7, 8 could not be read"
+      ],
+      "overclaims": [
+        {
+          "field": "discussion",
+          "text": "The study shows a tendency for depression severity to decrease with more physical activity.",
+          "abstract": "A decrease in the severity of depression was observed with increasing physical activity.",
+          "body": "because the differences in depression severity between groups with varying levels of physical activity were not statistically significant, the preceding observation should be regarded as a hypothesis for further research rather than a definitive conclusion",
+          "body_loc": ""
+        }
+      ],
+      "overclaims_unplaced": [],
+      "overclaims_unsettled": [],
+      "verified_by": {
+        "introduction": [
+          {
+            "sentence": "The study assesses depression rates, physical activity levels and their relationship among Polish and Portuguese students during the pandemic.",
+            "quotes": [
+              "The aim of the study was to make a preliminary assessment of depression rates and levels of physical activity as well as relationship between physical activity and depression among Polish and Portuguese students in the further year of the COVID-19 pandemic."
+            ]
+          },
+          {
+            "sentence": "Restrictions on exercise largely led to a decline in daily physical activity.",
+            "quotes": [
+              "Restrictions on exercise, and bans on gyms, swimming pools, and health clubs have largely led to a decline in daily physical activity \\[4\\]"
+            ]
+          }
+        ],
+        "methodology": [
+          {
+            "sentence": "Online cross-sectional survey of 398 students aged 17 to 26: 229 from Poland and 169 from Portugal, completed in October 2022.",
+            "quotes": [
+              "The study included 229 questionnaires from Poland and 169 from Portugal."
+            ]
+          },
+          {
+            "sentence": "Depression was measured with the Beck Depression Inventory (BDI) and physical activity with an abbreviated International Physical Activity Questionnaire (IPAQ), in each country’s language.",
+            "quotes": [
+              "The level of physical activity was assessed using an abbreviated version of the International Physical Activity Questionnaire (IPAQ)"
+            ]
+          },
+          {
+            "sentence": "Spearman correlations were used.",
+            "quotes": [
+              "Spearman’s rank correlation coefficient was used to calculate correlations between depression severity and physical activity."
+            ]
+          }
+        ],
+        "theory": [],
+        "results": [
+          {
+            "sentence": "Moderate depression affected 20–35% of respondents.",
+            "quotes": [
+              "Moderate depression affected 20–35% of the respondents"
+            ]
+          },
+          {
+            "sentence": "Depression was generally lower in men, with no significant difference in BDI between countries.",
+            "quotes": [
+              "Depression levels are generally lower among men"
+            ]
+          },
+          {
+            "sentence": "Physical activity did not differ significantly between countries, except Portuguese women showed lower intensive-effort activity.",
+            "quotes": [
+              "there is a significantly lower level of activity among Portuguese female students on the intensive effort measure (p = 0.0039"
+            ]
+          },
+          {
+            "sentence": "More frequent walking had the strongest effect on reducing BDI (in Poland, rS = −0.42; in Portugal, rS = −0.28).",
+            "quotes": [
+              "In both countries, more frequent walking had the strongest effect on reducing BDI (in Poland, rS = −0.42; in Portugal, rS = −0.28)"
+            ]
+          }
+        ],
+        "discussion": [
+          {
+            "sentence": "Moderate depression still affected 20–35% of respondents in the second pandemic year, which the authors called alarming.",
+            "quotes": [
+              "it was alarming that, in the second year of the pandemic, after most sanitary restrictions had been lifted and the vaccine COVID-19 had been released for general use, 20-35% of respondents were still affected by moderate depression"
+            ]
+          },
+          {
+            "sentence": "The study shows a tendency for depression severity to decrease with more physical activity.",
+            "quotes": [
+              "Our study also shows a tendency for depression severity to decrease with increased physical activity."
+            ]
+          },
+          {
+            "sentence": "Further research is needed on the optimal level of physical activity for alleviating negative mental symptoms.",
+            "quotes": [
+              "Further research should be conducted on the impact of physical activity on mental health in different populations, with the aim of adjusting the optimal level of physical activity for the alleviation of negative mental symptoms."
+            ]
+          }
+        ],
+        "limitations": [
+          {
+            "sentence": "Cross-sectional design gives no robust causal evidence.",
+            "quotes": [
+              "the cross-sectional nature of the study does not provide robust and causal evidence for the observed associations"
+            ]
+          },
+          {
+            "sentence": "The sample was small and the findings preliminary.",
+            "quotes": [
+              "The second limitation was the small sample group and preliminary findings."
+            ]
+          },
+          {
+            "sentence": "The identity of online respondents is not known, and social media may distort the data and the sample’s representativeness.",
+            "quotes": [
+              "Social media particularly attracts stressed individuals looking for support, which may distort the data and affect the representativeness of the sample."
+            ]
+          },
+          {
+            "sentence": "Self-report questionnaires may bias responses.",
+            "quotes": [
+              "All data were collected using self-report questionnaires, which may bias responses"
+            ]
+          },
+          {
+            "sentence": "Future studies should target a larger sample and more objective methods.",
+            "quotes": [
+              "Future studies should target a larger sample and use more objective methods to assess the parameters studied."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bystad2026",
+      "doi": "10.3389/fpsyt.2026.1907931",
+      "title": "Experiences of exercise and mental well-being among psychiatric inpatients: a qualitative study",
+      "notices": [],
+      "authors": [
+        "Bystad, M.",
+        "Lodewijks, A.",
+        "Rydland, S.",
+        "Pettersen, G.",
+        "García-Fernández, L.",
+        "Rodriguez-Jimenez, R.",
+        "Wynn, R."
+      ],
+      "year": 2026,
+      "journal": "Frontiers in Psychiatry",
+      "volume": "17",
+      "issn": "1664-0640",
+      "crossref": "verified",
+      "quartile": "Q1 (SJR 2025, Psychiatry and Mental Health)",
+      "source_basis": "full text",
+      "type": "Qualitative",
+      "introduction": "The study aims to explore psychiatric inpatients’ experiences of exercise and its perceived impact on mental well-being during hospitalization. Research focusing specifically on physical exercise among psychiatric inpatients remains limited.",
+      "methodology": "Qualitative study with a purposive sample of eight inpatients at the University Hospital of North Norway. Five were male and three were female, with a mean age of 53.9. Semi-structured telephone interviews were analysed with reflexive thematic analysis.",
+      "theory": "",
+      "results": "Four themes: follow-up support, symptom reduction, sense of mastery, and activation during hospitalization. Participants described improvements in mood and emotional balance. Some were uncertain about effects on sleep or energy, and one reported little noticeable change in some areas.",
+      "discussion": "Participants described exercise as having a positive role in their perceived mental state. The results suggest that adequate support and follow-up are key to successfully implementing exercise for inpatients. The results may suggest that more inpatients should get the chance to exercise regularly. These findings are not evidence of treatment efficacy or causal effects.",
+      "limitations": "Sample of eight participants is relatively small, with possible selection and social desirability bias. No comparator, so exercise effects are hard to separate from other inpatient treatment. Telephone interviews limited access to non-verbal cues. Single-center setting may limit transferability. Future studies should include a broader and more diverse sample. Further research is needed on efficacy and active components.",
+      "evidence": {
+        "introduction": [
+          {
+            "q": "The present study therefore aimed to explore psychiatric inpatients’ experiences of exercise and its perceived impact on mental well-being during hospitalization.",
+            "loc": "1. Introduction"
+          },
+          {
+            "q": "Research focusing specifically on physical exercise among psychiatric inpatients remains limited",
+            "loc": "1. Introduction"
+          }
+        ],
+        "methodology": [
+          {
+            "q": "This was a qualitative study, based on a purposive sample of eight inpatients",
+            "loc": "2.1. Study design"
+          },
+          {
+            "q": "The study took place in the Division of Substance Use and Mental Health at the University Hospital of North Norway.",
+            "loc": "2. Materials and methods"
+          },
+          {
+            "q": "The participants had a mean age of 53.9",
+            "loc": "2.2. Participants"
+          },
+          {
+            "q": "Five were male and three were female.",
+            "loc": "2.2. Participants"
+          },
+          {
+            "q": "The interview guide was semi-structured, with open-ended questions.",
+            "loc": "2.3. Interviews"
+          },
+          {
+            "q": "Each participant took part in a telephone interview",
+            "loc": "2.3. Interviews"
+          },
+          {
+            "q": "This study employed reflexive thematic analysis",
+            "loc": "2.4. Analysis"
+          }
+        ],
+        "theory": [],
+        "results": [
+          {
+            "q": "The participants’ responses were divided into four main themes: 1) ‘Follow-up support’, 2) ‘Symptom reduction’, 3) ‘Sense of mastery’ and 4) ‘Activation during hospitalization’.",
+            "loc": "3. Results"
+          },
+          {
+            "q": "The participants stated that they experienced that exercising led to improvements in mood and emotional balance.",
+            "loc": "3.2. Symptom reduction"
+          },
+          {
+            "q": "Some participants were uncertain whether exercise affected specific symptoms such as sleep or energy, and one participant reported little noticeable change in some areas.",
+            "loc": "3.2. Symptom reduction"
+          }
+        ],
+        "discussion": [
+          {
+            "q": "Overall, participants described exercise as having a positive role in their perceived mental state.",
+            "loc": "4.1. General discussion"
+          },
+          {
+            "q": "Our results suggest that adequate support and follow-up are key to successfully implementing physical exercise interventions for inpatients in psychiatric care.",
+            "loc": "4.1. General discussion"
+          },
+          {
+            "q": "The results may suggest that more inpatients should be given the opportunity to participate in regular physical exercise.",
+            "loc": "4.2. Clinical implications"
+          },
+          {
+            "q": "These findings reflect participants’ subjective experiences and should not be interpreted as evidence of treatment efficacy or causal effects of exercise.",
+            "loc": "4.1. General discussion"
+          }
+        ],
+        "limitations": [
+          {
+            "q": "the sample size of eight participants is relatively small",
+            "loc": "4.3. Strengths and limitations"
+          },
+          {
+            "q": "This may have introduced selection and social desirability bias",
+            "loc": "4.3. Strengths and limitations"
+          },
+          {
+            "q": "As exercise was provided within ongoing inpatient treatment and the study had no comparator, it is difficult to distinguish the perceived effects of exercise from those of other aspects of inpatient treatment.",
+            "loc": "4.3. Strengths and limitations"
+          },
+          {
+            "q": "telephone-based interviews limited access to non-verbal cues",
+            "loc": "4.3. Strengths and limitations"
+          },
+          {
+            "q": "the single-center Norwegian setting may limit the transferability of the findings to other inpatient settings",
+            "loc": "4.3. Strengths and limitations"
+          },
+          {
+            "q": "Future studies should aim to include a broader and more diverse sample to capture a wider range of experiences.",
+            "loc": "4.2. Clinical implications"
+          },
+          {
+            "q": "Further research is needed to examine efficacy, identify active components of the exercise intervention",
+            "loc": "5. Conclusions"
+          }
+        ]
+      },
+      "abstract_claims": [
+        {
+          "q": "We identified four key themes: follow-up support, symptom reduction, sense of mastery, and activation during hospitalization.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "A particularly notable finding was that participants reported immediate improvements in mood and perceived mental well-being following exercise.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "The presence of an exercise physiologist was described as a crucial source of motivation and support.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "Overall, the study suggests that structured opportunities for exercise with individualized professional support may be a valuable component of psychiatric inpatient care.",
+          "loc": "Abstract"
+        }
+      ],
+      "caveats": [
+        {
+          "q": "Although previous studies have identified important barriers to exercise in inpatient psychiatry and suggest potential psychological benefits, less is known about how psychiatric inpatients experience exercise.",
+          "loc": "1. Introduction"
+        },
+        {
+          "q": "Given the small and heterogeneous sample, subgroup analyses were not performed.",
+          "loc": "2.2. Participants"
+        },
+        {
+          "q": "The total number of exercise sessions completed varied between participants; however, exact participant-level session counts were not available for the present analysis.",
+          "loc": "2.2. Participants"
+        },
+        {
+          "q": "However, the perceived effects were not uniformly strong.",
+          "loc": "3.2. Symptom reduction"
+        },
+        {
+          "q": "Some participants were uncertain whether exercise affected specific symptoms such as sleep or energy, and one participant reported little noticeable change in some areas.",
+          "loc": "3.2. Symptom reduction"
+        },
+        {
+          "q": "Another emphasized that exercise did not remove depressive thoughts, but rather helped make difficult days more manageable",
+          "loc": "3.2. Symptom reduction"
+        },
+        {
+          "q": "These findings reflect participants’ subjective experiences and should not be interpreted as evidence of treatment efficacy or causal effects of exercise.",
+          "loc": "4.1. General discussion"
+        },
+        {
+          "q": "However, the present qualitative design does not allow us to determine whether these perceived changes were caused by exercise itself.",
+          "loc": "4.1. General discussion"
+        },
+        {
+          "q": "However, as behavioral mechanisms were not directly examined, this interpretation remains theoretical.",
+          "loc": "4.1. General discussion"
+        },
+        {
+          "q": "Importantly, the perceived improvements cannot necessarily be explained by exercise alone.",
+          "loc": "4.1. General discussion"
+        },
+        {
+          "q": "As the study did not include a comparison condition, their relative contributions cannot be determined.",
+          "loc": "4.1. General discussion"
+        },
+        {
+          "q": "Thus, the findings should be understood as reflecting participants’ experiences of professionally supported exercise rather than effects specific to exercise itself.",
+          "loc": "4.1. General discussion"
+        },
+        {
+          "q": "None of our participants reported such experiences.",
+          "loc": "4.1. General discussion"
+        },
+        {
+          "q": "Exercise can serve as a treatment in addition to medication and psychotherapy during hospitalization, but it is typically not intended to replace standard treatment.",
+          "loc": "4.1. General discussion"
+        },
+        {
+          "q": "However, the present qualitative study was not designed to examine treatment efficacy or optimal exercise dose, or to make comparisons with other interventions.",
+          "loc": "4.2. Clinical implications"
+        },
+        {
+          "q": "However, the present study has some limitations.",
+          "loc": "4.3. Strengths and limitations"
+        },
+        {
+          "q": "While qualitative interview-based studies such as the present typically have few participants, the sample size of eight participants is relatively small.",
+          "loc": "4.3. Strengths and limitations"
+        },
+        {
+          "q": "Consequently, this has affected our ability to recruit a sufficiently large and diverse sample, thereby limiting the breadth of experiences represented in the study.",
+          "loc": "4.3. Strengths and limitations"
+        },
+        {
+          "q": "Caution is required when considering the transferability of our findings to other settings or populations.",
+          "loc": "4.3. Strengths and limitations"
+        },
+        {
+          "q": "A second limitation is a possible selection bias, as those who chose to participate may have been more positively inclined toward exercise.",
+          "loc": "4.3. Strengths and limitations"
+        },
+        {
+          "q": "This may have introduced selection and social desirability bias, as patients with more positive experiences could have been more willing to participate or to offer a positive evaluation.",
+          "loc": "4.3. Strengths and limitations"
+        },
+        {
+          "q": "The results may not fully represent the experiences of all psychiatric inpatients.",
+          "loc": "4.3. Strengths and limitations"
+        },
+        {
+          "q": "As exercise was provided within ongoing inpatient treatment and the study had no comparator, it is difficult to distinguish the perceived effects of exercise from those of other aspects of inpatient treatment.",
+          "loc": "4.3. Strengths and limitations"
+        },
+        {
+          "q": "The heterogeneity of psychiatric diagnoses and variation in exercise exposure may have influenced participants’ experiences.",
+          "loc": "4.3. Strengths and limitations"
+        },
+        {
+          "q": "Other limitations should also be considered.",
+          "loc": "4.3. Strengths and limitations"
+        },
+        {
+          "q": "The timing of interviews relative to exercise sessions may also have influenced participants’ accounts.",
+          "loc": "4.3. Strengths and limitations"
+        }
+      ],
+      "text_notes": [],
+      "overclaims": [],
+      "overclaims_unplaced": [],
+      "overclaims_unsettled": [
+        "A particularly notable finding was that participants reported immediate improvements in mood and perceived mental well-being following exercise."
+      ],
+      "verified_by": {
+        "introduction": [
+          {
+            "sentence": "The study aims to explore psychiatric inpatients’ experiences of exercise and its perceived impact on mental well-being during hospitalization.",
+            "quotes": [
+              "The present study therefore aimed to explore psychiatric inpatients’ experiences of exercise and its perceived impact on mental well-being during hospitalization."
+            ]
+          },
+          {
+            "sentence": "Research focusing specifically on physical exercise among psychiatric inpatients remains limited.",
+            "quotes": [
+              "Research focusing specifically on physical exercise among psychiatric inpatients remains limited"
+            ]
+          }
+        ],
+        "methodology": [
+          {
+            "sentence": "Qualitative study with a purposive sample of eight inpatients at the University Hospital of North Norway.",
+            "quotes": [
+              "This was a qualitative study, based on a purposive sample of eight inpatients"
+            ]
+          },
+          {
+            "sentence": "Five were male and three were female, with a mean age of 53.9.",
+            "quotes": [
+              "Five were male and three were female."
+            ]
+          },
+          {
+            "sentence": "Semi-structured telephone interviews were analysed with reflexive thematic analysis.",
+            "quotes": [
+              "This study employed reflexive thematic analysis"
+            ]
+          }
+        ],
+        "theory": [],
+        "results": [
+          {
+            "sentence": "Four themes: follow-up support, symptom reduction, sense of mastery, and activation during hospitalization.",
+            "quotes": [
+              "The participants’ responses were divided into four main themes: 1) ‘Follow-up support’, 2) ‘Symptom reduction’, 3) ‘Sense of mastery’ and 4) ‘Activation during hospitalization’."
+            ]
+          },
+          {
+            "sentence": "Participants described improvements in mood and emotional balance.",
+            "quotes": [
+              "The participants stated that they experienced that exercising led to improvements in mood and emotional balance."
+            ]
+          },
+          {
+            "sentence": "Some were uncertain about effects on sleep or energy, and one reported little noticeable change in some areas.",
+            "quotes": [
+              "Some participants were uncertain whether exercise affected specific symptoms such as sleep or energy, and one participant reported little noticeable change in some areas."
+            ]
+          }
+        ],
+        "discussion": [
+          {
+            "sentence": "Participants described exercise as having a positive role in their perceived mental state.",
+            "quotes": [
+              "Overall, participants described exercise as having a positive role in their perceived mental state."
+            ]
+          },
+          {
+            "sentence": "The results suggest that adequate support and follow-up are key to successfully implementing exercise for inpatients.",
+            "quotes": [
+              "Our results suggest that adequate support and follow-up are key to successfully implementing physical exercise interventions for inpatients in psychiatric care."
+            ]
+          },
+          {
+            "sentence": "The results may suggest that more inpatients should get the chance to exercise regularly.",
+            "quotes": [
+              "The results may suggest that more inpatients should be given the opportunity to participate in regular physical exercise."
+            ]
+          },
+          {
+            "sentence": "These findings are not evidence of treatment efficacy or causal effects.",
+            "quotes": [
+              "These findings reflect participants’ subjective experiences and should not be interpreted as evidence of treatment efficacy or causal effects of exercise."
+            ]
+          }
+        ],
+        "limitations": [
+          {
+            "sentence": "Sample of eight participants is relatively small, with possible selection and social desirability bias.",
+            "quotes": [
+              "This may have introduced selection and social desirability bias"
+            ]
+          },
+          {
+            "sentence": "No comparator, so exercise effects are hard to separate from other inpatient treatment.",
+            "quotes": [
+              "As exercise was provided within ongoing inpatient treatment and the study had no comparator, it is difficult to distinguish the perceived effects of exercise from those of other aspects of inpatient treatment."
+            ]
+          },
+          {
+            "sentence": "Telephone interviews limited access to non-verbal cues.",
+            "quotes": [
+              "telephone-based interviews limited access to non-verbal cues"
+            ]
+          },
+          {
+            "sentence": "Single-center setting may limit transferability.",
+            "quotes": [
+              "the single-center Norwegian setting may limit the transferability of the findings to other inpatient settings"
+            ]
+          },
+          {
+            "sentence": "Future studies should include a broader and more diverse sample.",
+            "quotes": [
+              "Future studies should aim to include a broader and more diverse sample to capture a wider range of experiences."
+            ]
+          },
+          {
+            "sentence": "Further research is needed on efficacy and active components.",
+            "quotes": [
+              "Further research is needed to examine efficacy, identify active components of the exercise intervention"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "welcomechamberlain2025",
+      "doi": "10.3389/fdgth.2025.1394647",
+      "title": "Improvements in physical activity and depression symptoms: an observational study of users of a multi-modal digital mental health platform",
+      "notices": [
+        {
+          "type": "correction",
+          "date": "2025-12-09",
+          "source": "publisher",
+          "doi": "10.3389/fdgth.2025.1755165"
+        }
+      ],
+      "authors": [
+        "Welcome Chamberlain, C. E.",
+        "Lindsay, S.",
+        "Smith, B. J.",
+        "Sagui Henson, S.",
+        "Castro Sweet, C.",
+        "Levens, S. M."
+      ],
+      "year": 2025,
+      "journal": "Frontiers in Digital Health",
+      "volume": "7",
+      "issn": "2673-253X",
+      "crossref": "verified",
+      "quartile": "Q1 (SJR 2025, Biomedical Engineering; 3 other categories also Q1; not in Psychiatry and Mental Health)",
+      "source_basis": "full text",
+      "type": "Quantitative",
+      "introduction": "The study examined depression and physical activity in employees with access to a multi-modal digital mental health platform. It notes a paucity of data on the impact of a multi-modal digital mental health platform like this on different areas of health and well-being.",
+      "methodology": "A prospective, observational study of individuals who recently sought services through an employer-sponsored, multi-modal digital mental health platform. Participants were 18 years or older and lived in the United States. Data were collected online from September 2021 to May 2022. Physical activity (IPAQ) and depression (PHQ-9) were measured.",
+      "theory": "",
+      "results": "In 480 adults with complete data, the underactive group increased MVPA by 60.33 min/week, a 117% increase (p < .001), and 27.5% became active. Active participants showed no statistically significant change in their activity at follow-up. Participants screening positive (n = 178) fell 4.88 PHQ-9 points, a 35% reduction (p < .001).",
+      "discussion": "The study highlights a beneficial impact of a multi-modal platform across distinct but related health domains. It stresses the need for digital health platforms to broaden their focus beyond single domains and adopt comprehensive, multi-modal treatment models. Digital, remotely delivered interventions may be particularly beneficial for underactive adults seeking mental health support or aiming to increase physical activity.",
+      "limitations": "Being observational, the study was unable to determine the temporal sequence of changes. Its single-item measure has yet to be validated. Completers had a higher proportion of White-identifying participants, and employer sponsorship limits generalizability. An experimental design with random assignment is needed, with longer follow-up, perhaps 6 or 12 months.",
+      "evidence": {
+        "introduction": [
+          {
+            "q": "To contribute to literature on the link between mental and behavioral health within a single intervention, we examined levels of depression and physical activity in a real-world sample of employees with access to this digital mental health platform.",
+            "loc": "Introduction"
+          },
+          {
+            "q": "There is a paucity of data on the impact of a multi-modal digital mental health platform like this on different areas of health and well-being.",
+            "loc": "Introduction"
+          }
+        ],
+        "methodology": [
+          {
+            "q": "This investigation was a prospective, observational study of individuals who recently sought services through an employer-sponsored, multi-modal digital mental health benefits platform",
+            "loc": "Method, Design and participants"
+          },
+          {
+            "q": "Eligible participants were 18 years or older, lived in the United States",
+            "loc": "Method, Design and participants"
+          },
+          {
+            "q": "The study was conducted between September 2021 and May 2022.",
+            "loc": "Method, Design and participants"
+          },
+          {
+            "q": "All data were collected through a secure, online survey platform",
+            "loc": "Method, Procedures"
+          },
+          {
+            "q": "The International Physical Activity Questionnaire—Short Form (IPAQ) (35) measured volume of physical activity",
+            "loc": "Method, Measures"
+          },
+          {
+            "q": "The Patient Health Questionnaire (PHQ-9) (38) assessed the presence and severity of depression symptoms over the past two weeks.",
+            "loc": "Method, Measures"
+          }
+        ],
+        "theory": [],
+        "results": [
+          {
+            "q": "Four hundred and eighty adults (63.6%) provided complete IPAQ data for both surveys.",
+            "loc": "Results, Study participants"
+          },
+          {
+            "q": "Participants who were classified as underactive at baseline ( _n_ = 211) reported an average increase of 60.33 min/week in activity, representing a statistically significant 117% increase in MVPA ( _p_ < .001).",
+            "loc": "Results, Aim 3"
+          },
+          {
+            "q": "In addition, 27.5% of this sample improved their level of physical activity enough to be classified as active at follow-up",
+            "loc": "Results, Aim 3"
+          },
+          {
+            "q": "Participants who were classified as active at baseline ( _n_ = 269) reported no statistically significant change in their activity at follow-up",
+            "loc": "Results, Aim 3"
+          },
+          {
+            "q": "Participants with a positive depression screening at baseline ( _n_ = 178) reported an average decrease of 4.88 points on the PHQ-9",
+            "loc": "Results, Aim 3"
+          },
+          {
+            "q": "representing a statistically significant 35% reduction in depressive symptoms ( _p_ < .001)",
+            "loc": "Results, Aim 3"
+          },
+          {
+            "q": "Total N = 480",
+            "loc": "Results, table note"
+          }
+        ],
+        "discussion": [
+          {
+            "q": "These findings highlight the beneficial impact of a novel, multi-modal digital mental health platform in bringing about positive change in distinct, but related, domains of health.",
+            "loc": "Conclusions"
+          },
+          {
+            "q": "Our findings underscore the need for digital health platforms to broaden their focus beyond single domains and adopt comprehensive, multi-modal treatment models",
+            "loc": "Conclusions"
+          },
+          {
+            "q": "These findings contribute to growing evidence that digital, remotely delivered interventions are scalable and may be particularly beneficial for underactive adults seeking mental health support or aiming to increase physical activity",
+            "loc": "Discussion"
+          }
+        ],
+        "limitations": [
+          {
+            "q": "This study was observational in nature, meaning that while we were able to observe that depression symptoms and MVPA improved over time, we were unable to determine the temporal sequence of the changes.",
+            "loc": "Discussion, Limitations"
+          },
+          {
+            "q": "We also designed a single-item, self-report question to assess the impact of mental health issues on physical activity participation.",
+            "loc": "Discussion, Limitations"
+          },
+          {
+            "q": "this item has yet to be validated and may be inaccurately measuring the barrier that mental health may pose to participation in physical activity",
+            "loc": "Discussion, Limitations"
+          },
+          {
+            "q": "we observed a higher proportion of White-identifying participants among completers of the follow-up survey, compared to non-completers",
+            "loc": "Discussion, Limitations"
+          },
+          {
+            "q": "This, paired with the fact that platform access was gated by employer-sponsorship, limits the generalizability of our findings.",
+            "loc": "Discussion, Limitations"
+          },
+          {
+            "q": "A prospective, experimental design and random assignment to treatment conditions is needed to test the directionality and causality of these improvements",
+            "loc": "Discussion, Limitations"
+          },
+          {
+            "q": "future investigations should utilize a longer-term follow-up period (perhaps 6 or 12 months)",
+            "loc": "Conclusions"
+          },
+          {
+            "q": "future research could examine whether results differ when alternative cut-off thresholds or severity categories are applied",
+            "loc": "Discussion, Limitations"
+          },
+          {
+            "q": "future research could explore how occupational context may influence engagement with digital mental health tools and subsequent behavior change",
+            "loc": "Discussion, Limitations"
+          },
+          {
+            "q": "We also did not assess implementation-related factors (e.g., feasibility, organizational engagement, communication strategies), which are critical considerations for scaling digital mental health interventions and should be a focus of future research.",
+            "loc": "Discussion, Limitations"
+          }
+        ]
+      },
+      "abstract_claims": [
+        {
+          "q": "Approximately 47% of participants were physically underactive at baseline, defined as <150 min of physical activity per week.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "Men participated in more physical activity than women ( _p_ = 0.005), while women and individuals identifying as gender non-binary reported more depression symptoms than men ( _p_ s < 0.05).",
+          "loc": "Abstract"
+        },
+        {
+          "q": "Older adults reported fewer depression symptoms than younger adults ( _r_ = −0.16, _p_ < 0.001).",
+          "loc": "Abstract"
+        },
+        {
+          "q": "Baseline MVPA baseline was negatively correlated with depression symptoms ( _r_ = −0.19, _p_ < 0.001).",
+          "loc": "Abstract"
+        },
+        {
+          "q": "Depression scores significantly improved, with 66.9% of adults at risk of depression improving or recovering ( _p_ < 0.001) and 94% of adults with low depression symptoms maintaining this status over time ( _p_ = 0.004).",
+          "loc": "Abstract"
+        },
+        {
+          "q": "Physical activity participation improved by 117% among individuals deemed underactive at baseline ( _p_ < 0.001), while individuals who were active at baseline maintained high levels of physical activity ( _p_ = 0.06).",
+          "loc": "Abstract"
+        },
+        {
+          "q": "Adults with access to a multi-modal digital mental health platform reported significant beneficial changes in depression symptoms and physical activity participation.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "Digital mental health tools may have the potential to elicit positive change in physical health domains, as well as mental health.",
+          "loc": "Abstract"
+        }
+      ],
+      "caveats": [
+        {
+          "q": "Information about mental health diagnoses was not available.",
+          "loc": "Method, Procedures"
+        },
+        {
+          "q": "Data were not available for engagement in the group psychoeducational sessions as registration for those was anonymous.",
+          "loc": "Method, Platform engagement"
+        },
+        {
+          "q": "Baseline PHQ-9 scores were significantly lower among completers, and we observed a higher proportion of White-identifying participants among completers compared to non-completers.",
+          "loc": "Results, Study participants"
+        },
+        {
+          "q": "There were no significant differences in MVPA, age, or gender between completers and non-completers.",
+          "loc": "Results, Study participants"
+        },
+        {
+          "q": "the standard deviation within each group indicated substantial heterogeneity",
+          "loc": "Results, Aim 1"
+        },
+        {
+          "q": "There were no significant differences in PHQ-9 score across races and ethnicities ( _p_ = 0.85).",
+          "loc": "Results, Aim 1"
+        },
+        {
+          "q": "There were no significant differences in MVPA based on other gender identities or races and ethnicities ( _p_ s > 0.07), and no significant correlation between MVPA and age ( _p_ = 0.43).",
+          "loc": "Results, Aim 1"
+        },
+        {
+          "q": "comparisons revealed a statistically—but not clinically—significant difference",
+          "loc": "Results, Aim 1"
+        },
+        {
+          "q": "though the standard deviations indicate substantial heterogeneity in the sample",
+          "loc": "Results, Aim 2"
+        },
+        {
+          "q": "These levels of improvement in depression were statistically significant but potentially not clinically significant given the average change was less than the 5 points deemed clinically meaningful change on the PHQ-9.",
+          "loc": "Results, Aim 3"
+        },
+        {
+          "q": "though there was considerable heterogeneity in this group",
+          "loc": "Results, Aim 3"
+        },
+        {
+          "q": "Participants who were classified as active at baseline ( _n_ = 269) reported no statistically significant change in their activity at follow-up",
+          "loc": "Results, Aim 3"
+        },
+        {
+          "q": "Although we observed a slight, non-significant decrease of 28 min per week",
+          "loc": "Discussion"
+        },
+        {
+          "q": "Although these improvements are promising, the group's average activity at follow-up remained below the recommended 150 min of MVPA per week, likely because the platform was not explicitly designed to promote physical activity.",
+          "loc": "Discussion"
+        },
+        {
+          "q": "This study was observational in nature, meaning that while we were able to observe that depression symptoms and MVPA improved over time, we were unable to determine the temporal sequence of the changes.",
+          "loc": "Discussion, Limitations"
+        },
+        {
+          "q": "We also designed a single-item, self-report question to assess the impact of mental health issues on physical activity participation.",
+          "loc": "Discussion, Limitations"
+        },
+        {
+          "q": "this item has yet to be validated and may be inaccurately measuring the barrier that mental health may pose to participation in physical activity",
+          "loc": "Discussion, Limitations"
+        },
+        {
+          "q": "we did not examine whether outcomes varied by industry sector",
+          "loc": "Discussion, Limitations"
+        },
+        {
+          "q": "We also did not assess implementation-related factors (e.g., feasibility, organizational engagement, communication strategies), which are critical considerations for scaling digital mental health interventions and should be a focus of future research.",
+          "loc": "Discussion, Limitations"
+        },
+        {
+          "q": "This, paired with the fact that platform access was gated by employer-sponsorship, limits the generalizability of our findings.",
+          "loc": "Discussion, Limitations"
+        },
+        {
+          "q": "Given the observational nature of the present study, future investigations should incorporate an experimental design to determine the causality of improvement in physical activity engagement and depressive symptoms.",
+          "loc": "Conclusions"
+        },
+        {
+          "q": "given the relatively short duration of the present study",
+          "loc": "Conclusions"
+        }
+      ],
+      "text_notes": [],
+      "overclaims": [
+        {
+          "field": "results",
+          "text": "Active participants showed no statistically significant change in their activity at follow-up.",
+          "abstract": "Adults with access to a multi-modal digital mental health platform reported significant beneficial changes in depression symptoms and physical activity participation.",
+          "body": "Participants who were classified as active at baseline ( _n_ = 269) reported no statistically significant change in their activity at follow-up",
+          "body_loc": ""
+        }
+      ],
+      "overclaims_unplaced": [],
+      "overclaims_unsettled": [],
+      "verified_by": {
+        "introduction": [
+          {
+            "sentence": "The study examined depression and physical activity in employees with access to a multi-modal digital mental health platform.",
+            "quotes": [
+              "To contribute to literature on the link between mental and behavioral health within a single intervention, we examined levels of depression and physical activity in a real-world sample of employees with access to this digital mental health platform."
+            ]
+          },
+          {
+            "sentence": "It notes a paucity of data on the impact of a multi-modal digital mental health platform like this on different areas of health and well-being.",
+            "quotes": [
+              "There is a paucity of data on the impact of a multi-modal digital mental health platform like this on different areas of health and well-being."
+            ]
+          }
+        ],
+        "methodology": [
+          {
+            "sentence": "A prospective, observational study of individuals who recently sought services through an employer-sponsored, multi-modal digital mental health platform.",
+            "quotes": [
+              "This investigation was a prospective, observational study of individuals who recently sought services through an employer-sponsored, multi-modal digital mental health benefits platform"
+            ]
+          },
+          {
+            "sentence": "Participants were 18 years or older and lived in the United States.",
+            "quotes": [
+              "Eligible participants were 18 years or older, lived in the United States"
+            ]
+          },
+          {
+            "sentence": "Data were collected online from September 2021 to May 2022.",
+            "quotes": [
+              "The study was conducted between September 2021 and May 2022."
+            ]
+          },
+          {
+            "sentence": "Physical activity (IPAQ) and depression (PHQ-9) were measured.",
+            "quotes": [
+              "The International Physical Activity Questionnaire—Short Form (IPAQ) (35) measured volume of physical activity"
+            ]
+          }
+        ],
+        "theory": [],
+        "results": [
+          {
+            "sentence": "In 480 adults with complete data, the underactive group increased MVPA by 60.33 min/week, a 117% increase (p < .001), and 27.5% became active.",
+            "quotes": [
+              "Participants who were classified as underactive at baseline ( _n_ = 211) reported an average increase of 60.33 min/week in activity, representing a statistically significant 117% increase in MVPA ( _p_ < .001)."
+            ]
+          },
+          {
+            "sentence": "Active participants showed no statistically significant change in their activity at follow-up.",
+            "quotes": [
+              "Participants who were classified as active at baseline ( _n_ = 269) reported no statistically significant change in their activity at follow-up"
+            ]
+          },
+          {
+            "sentence": "Participants screening positive (n = 178) fell 4.88 PHQ-9 points, a 35% reduction (p < .001).",
+            "quotes": [
+              "Participants with a positive depression screening at baseline ( _n_ = 178) reported an average decrease of 4.88 points on the PHQ-9"
+            ]
+          }
+        ],
+        "discussion": [
+          {
+            "sentence": "The study highlights a beneficial impact of a multi-modal platform across distinct but related health domains.",
+            "quotes": [
+              "These findings highlight the beneficial impact of a novel, multi-modal digital mental health platform in bringing about positive change in distinct, but related, domains of health."
+            ]
+          },
+          {
+            "sentence": "It stresses the need for digital health platforms to broaden their focus beyond single domains and adopt comprehensive, multi-modal treatment models.",
+            "quotes": [
+              "Our findings underscore the need for digital health platforms to broaden their focus beyond single domains and adopt comprehensive, multi-modal treatment models"
+            ]
+          },
+          {
+            "sentence": "Digital, remotely delivered interventions may be particularly beneficial for underactive adults seeking mental health support or aiming to increase physical activity.",
+            "quotes": [
+              "These findings contribute to growing evidence that digital, remotely delivered interventions are scalable and may be particularly beneficial for underactive adults seeking mental health support or aiming to increase physical activity"
+            ]
+          }
+        ],
+        "limitations": [
+          {
+            "sentence": "Being observational, the study was unable to determine the temporal sequence of changes.",
+            "quotes": [
+              "This study was observational in nature, meaning that while we were able to observe that depression symptoms and MVPA improved over time, we were unable to determine the temporal sequence of the changes."
+            ]
+          },
+          {
+            "sentence": "Its single-item measure has yet to be validated.",
+            "quotes": [
+              "this item has yet to be validated and may be inaccurately measuring the barrier that mental health may pose to participation in physical activity"
+            ]
+          },
+          {
+            "sentence": "Completers had a higher proportion of White-identifying participants, and employer sponsorship limits generalizability.",
+            "quotes": [
+              "This, paired with the fact that platform access was gated by employer-sponsorship, limits the generalizability of our findings."
+            ]
+          },
+          {
+            "sentence": "An experimental design with random assignment is needed, with longer follow-up, perhaps 6 or 12 months.",
+            "quotes": [
+              "A prospective, experimental design and random assignment to treatment conditions is needed to test the directionality and causality of these improvements"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mack2024",
+      "doi": "10.1371/journal.pone.0297348",
+      "title": "Chronic exercise effects on overall depression severity and distinct depressive symptoms in older adults: A protocol of a systematic and meta-analytic review",
+      "notices": [
+        {
+          "type": "correction",
+          "date": "2025-11-17",
+          "source": "publisher",
+          "doi": "10.1371/journal.pone.0337031"
+        }
+      ],
+      "authors": [
+        "Mack, M.",
+        "Badache, A.",
+        "Erden, A.",
+        "Giannaki, C. D.",
+        "Haider, S.",
+        "Kaltsatou, A.",
+        "Kömürcü Akik, B.",
+        "Netz, Y.",
+        "Pavlova, I.",
+        "Stavrinou, P. S.",
+        "Voelcker-Rehage, C.",
+        "Audiffren, M.",
+        "on behalf of the PhysAgeNet"
+      ],
+      "year": 2024,
+      "journal": "PLOS ONE",
+      "volume": "19",
+      "issue": "5",
+      "pages": "e0297348",
+      "issn": "1932-6203",
+      "crossref": "verified",
+      "quartile": "Q1 (SJR 2024, Multidisciplinary; not in Psychiatry and Mental Health)",
+      "source_basis": "full text",
+      "type": "Theoretical/Review",
+      "introduction": "This protocol investigates how intervention and individual characteristics moderate chronic exercise effects on depression severity and its symptoms in older adults. It is unclear whether exercise affects those symptoms differentially.",
+      "methodology": "The review will include only RCTs with parallel-group or cluster designs, with a mean age of 60 years or above in each arm. Two independent reviewers will select studies, extract data and rate quality with ROB2. A random-effects model will be used for the meta-analysis.",
+      "theory": "The protocol names a working model of the role of intervention and individual characteristics in exercise intervention effects on late-life depression.",
+      "results": "The paper is a protocol and reports no results.",
+      "discussion": "The protocol expects a moderate exercise effect on depression compared to active and passive control groups with no exercise components, moderated by intervention and individual characteristics. Its conclusions may serve as a basis for evidence-based recommendations for individualized exercise programs that alleviate depression in older adults. Review results may also reveal research gaps for further RCTs.",
+      "limitations": "The review excludes RCTs testing pharmacological treatment and / or psychotherapy, so it draws no conclusions on add-on exercise. It anticipates heterogeneous data and varied reporting of exercise and individual characteristics. It aims to interpret results cautiously. Results may reveal gaps for further RCTs.",
+      "evidence": {
+        "introduction": [
+          {
+            "q": "Therefore, this protocol outlines a review aiming to investigate how the above-mentioned intervention characteristics and individual characteristics moderate the effects of chronic exercise on overall depression severity and the different symptoms of depression in older adults.",
+            "loc": "Introduction, Rationale and objective"
+          },
+          {
+            "q": "it is unclear whether chronic exercise differentially affects the various symptoms of depression",
+            "loc": "Introduction, Rationale and objective"
+          }
+        ],
+        "methodology": [
+          {
+            "q": "Eligible studies only include RCTs with either a parallel-group design",
+            "loc": "Method, Study design"
+          },
+          {
+            "q": "(1) age: the mean age of each arm of the RCT is 60 years or above",
+            "loc": "Method, Population"
+          },
+          {
+            "q": "Pairs of two reviewers will be involved in the study selection process.",
+            "loc": "Method, Study selection"
+          },
+          {
+            "q": "Pairs of two reviewers will be involved in the data extraction process.",
+            "loc": "Method, Data extraction and management"
+          },
+          {
+            "q": "The two reviewers will independently rate the quality of the included studies with ROB2.",
+            "loc": "Method, Assessment of evidence and study quality"
+          },
+          {
+            "q": "As it is expected that there will be considerable heterogeneity, a random-effects model will be used for the meta-analysis.",
+            "loc": "Method, Data synthesis"
+          }
+        ],
+        "theory": [
+          {
+            "q": "Working model of the role of intervention characteristics and individual characteristics in exercise interventions effects on late-life depression.",
+            "loc": "Discussion and conclusion, Fig 2 caption"
+          },
+          {
+            "q": "We further expect the results to be moderated by intervention characteristics and individual characteristics",
+            "loc": "Discussion and conclusion"
+          }
+        ],
+        "results": [
+          {
+            "q": "In this article, we have outlined a protocol for a systematic and meta-analytical review on the effects of chronic exercise on depression in older adults",
+            "loc": "Discussion and conclusion"
+          }
+        ],
+        "discussion": [
+          {
+            "q": "In line with the already published meta-analyses, we expect to find a moderate effect of exercise on depression compared to active and passive control groups with no exercise components",
+            "loc": "Discussion and conclusion"
+          },
+          {
+            "q": "We further expect the results to be moderated by intervention characteristics and individual characteristics",
+            "loc": "Discussion and conclusion"
+          },
+          {
+            "q": "the conclusions drawn from this review may serve as a basis for developing evidence-based recommendations for individualized exercise programs that can help alleviate depression in older adults",
+            "loc": "Discussion and conclusion"
+          },
+          {
+            "q": "the review results may reveal research gaps that can stimulate the formulation of research questions for further RCTs",
+            "loc": "Discussion and conclusion"
+          }
+        ],
+        "limitations": [
+          {
+            "q": "We plan to exclude RCTs with tested effects of pharmacological treatment and / or psychotherapy.",
+            "loc": "Discussion and conclusion, Limitations"
+          },
+          {
+            "q": "Therefore, no conclusions can be drawn for exercise interventions as add-on treatment.",
+            "loc": "Discussion and conclusion, Limitations"
+          },
+          {
+            "q": "We further anticipate limitations in form of heterogenous data and a wide variance in the reporting of the exercise characteristics (e.g., detailedness) and the individual characteristics.",
+            "loc": "Discussion and conclusion, Limitations"
+          },
+          {
+            "q": "We aim to deal with those limitations by being cautious in interpreting the results.",
+            "loc": "Discussion and conclusion, Limitations"
+          },
+          {
+            "q": "the review results may reveal research gaps that can stimulate the formulation of research questions for further RCTs",
+            "loc": "Discussion and conclusion"
+          }
+        ]
+      },
+      "abstract_claims": [
+        {
+          "q": "There is high evidence that chronic exercise benefits overall depression severity in older adults.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "The results of the proposed review are anticipated to have a substantial impact on research and clinical practice.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "On the one hand, the review’s conclusions could form the foundation for developing evidence-based recommendations for individualized exercise programs that alleviate depression in older adults.",
+          "loc": "Abstract"
+        },
+        {
+          "q": "On the other hand, by revealing research gaps, the review results could encourage the formulation of research questions for further RCTs.",
+          "loc": "Abstract"
+        }
+      ],
+      "caveats": [
+        {
+          "q": "However, the heterogeneity of the effects is high, which might be caused by variations between exercise interventions.",
+          "loc": "Introduction, Intervention characteristics"
+        },
+        {
+          "q": "These precautions might imply that the impact of exercise is insufficient for reducing depression.",
+          "loc": "Introduction, Individual characteristics"
+        },
+        {
+          "q": "Although these connections have not been investigated yet, they hold significance in the context of geriatric depression.",
+          "loc": "Introduction, Individual characteristics"
+        },
+        {
+          "q": "However, for exercise interventions with psychosocial or behavioral components, it is difficult to identify appropriate control groups",
+          "loc": "Introduction, Intervention characteristics"
+        },
+        {
+          "q": "This might lead to methodological issues in the choice of the control group that might influence the results",
+          "loc": "Introduction, Intervention characteristics"
+        },
+        {
+          "q": "Meaningful responses may be only visible when the exercises are conducted with a certain frequency and duration",
+          "loc": "Introduction, Intervention characteristics"
+        },
+        {
+          "q": "Nevertheless, one single score provides only limited information on the severity of the specific symptoms",
+          "loc": "Introduction, Individual characteristics"
+        },
+        {
+          "q": "We are aware that regular exercise might influence BMI changes and that this variable carries the potential for misinterpretation",
+          "loc": "Method, Secondary outcomes"
+        },
+        {
+          "q": "If not enough studies (less than three out of a total of approximately 100 studies) report a valid measure for a particular symptom, we will not assess that symptom as secondary outcome.",
+          "loc": "Method, Secondary outcomes"
+        },
+        {
+          "q": "However, this only applies if the cognitive behavioral therapy or pharmacotherapy component is specifically manipulated and tested in the study.",
+          "loc": "Method, Intervention"
+        },
+        {
+          "q": "Furthermore, we will only include studies in which frequency of exercise sessions, duration of exercise sessions, duration of the intervention and type of exercise are reported.",
+          "loc": "Method, Intervention"
+        },
+        {
+          "q": "Intervention arms comprising a chronic exercise component additionally to other intervention components, such as nutrition, cognitive behavioral therapy, or pharmacotherapy, are not eligible.",
+          "loc": "Method, Intervention"
+        },
+        {
+          "q": "by analyzing only the available data (i.e., ignoring the missing data)",
+          "loc": "Method, Dealing with missing data"
+        },
+        {
+          "q": "Although there are quite many RCTs examining the effects of chronic exercise on specific symptoms of depression",
+          "loc": "Introduction, State of research"
+        },
+        {
+          "q": "Most of those overview articles on the effects of exercise on late-life depression target only overall depression severity as an outcome variable of interest",
+          "loc": "Introduction, State of research"
+        },
+        {
+          "q": "a third study found no moderating effect of age",
+          "loc": "Introduction, State of research"
+        },
+        {
+          "q": "The results show, on the one hand, a high degree of heterogeneity for the exercise characteristics and, on the other hand, partly different results for the individual characteristics.",
+          "loc": "Introduction, State of research"
+        },
+        {
+          "q": "the numerous reviews that have already examined the moderating effects of intervention characteristics and individual characteristics have unfortunately found heterogeneous and partly differential results",
+          "loc": "Introduction, Rationale and objective"
+        },
+        {
+          "q": "In a recent umbrella review on the effects of chronic exercise on depression in older adults, only one of the twelve included reviews was considered to be of high methodological quality",
+          "loc": "Introduction, State of research"
+        },
+        {
+          "q": "Since publication bias is seldom calculated, further evidence is needed to strengthen the evidence.",
+          "loc": "Introduction, State of research"
+        },
+        {
+          "q": "We plan to exclude RCTs with tested effects of pharmacological treatment and / or psychotherapy.",
+          "loc": "Discussion and conclusion"
+        },
+        {
+          "q": "Therefore, no conclusions can be drawn for exercise interventions as add-on treatment.",
+          "loc": "Discussion and conclusion"
+        },
+        {
+          "q": "We are aware that by that we might miss some clinically relevant insights.",
+          "loc": "Discussion and conclusion"
+        },
+        {
+          "q": "We further anticipate limitations in form of heterogenous data and a wide variance in the reporting of the exercise characteristics (e.g., detailedness) and the individual characteristics.",
+          "loc": "Discussion and conclusion"
+        }
+      ],
+      "text_notes": [],
+      "overclaims": [],
+      "overclaims_unplaced": [
+        {
+          "abstract": "There is high evidence that chronic exercise benefits overall depression severity in older adults.",
+          "body": "Since publication bias is seldom calculated, further evidence is needed to strengthen the evidence.",
+          "body_loc": ""
+        }
+      ],
+      "overclaims_unsettled": [],
+      "verified_by": {
+        "introduction": [
+          {
+            "sentence": "This protocol investigates how intervention and individual characteristics moderate chronic exercise effects on depression severity and its symptoms in older adults.",
+            "quotes": [
+              "Therefore, this protocol outlines a review aiming to investigate how the above-mentioned intervention characteristics and individual characteristics moderate the effects of chronic exercise on overall depression severity and the different symptoms of depression in older adults."
+            ]
+          },
+          {
+            "sentence": "It is unclear whether exercise affects those symptoms differentially.",
+            "quotes": [
+              "it is unclear whether chronic exercise differentially affects the various symptoms of depression"
+            ]
+          }
+        ],
+        "methodology": [
+          {
+            "sentence": "The review will include only RCTs with parallel-group or cluster designs, with a mean age of 60 years or above in each arm.",
+            "quotes": [
+              "Eligible studies only include RCTs with either a parallel-group design"
+            ]
+          },
+          {
+            "sentence": "Two independent reviewers will select studies, extract data and rate quality with ROB2.",
+            "quotes": [
+              "The two reviewers will independently rate the quality of the included studies with ROB2."
+            ]
+          },
+          {
+            "sentence": "A random-effects model will be used for the meta-analysis.",
+            "quotes": [
+              "As it is expected that there will be considerable heterogeneity, a random-effects model will be used for the meta-analysis."
+            ]
+          }
+        ],
+        "theory": [
+          {
+            "sentence": "The protocol names a working model of the role of intervention and individual characteristics in exercise intervention effects on late-life depression.",
+            "quotes": [
+              "Working model of the role of intervention characteristics and individual characteristics in exercise interventions effects on late-life depression."
+            ]
+          }
+        ],
+        "results": [
+          {
+            "sentence": "The paper is a protocol and reports no results.",
+            "quotes": [
+              "In this article, we have outlined a protocol for a systematic and meta-analytical review on the effects of chronic exercise on depression in older adults"
+            ]
+          }
+        ],
+        "discussion": [
+          {
+            "sentence": "The protocol expects a moderate exercise effect on depression compared to active and passive control groups with no exercise components, moderated by intervention and individual characteristics.",
+            "quotes": [
+              "In line with the already published meta-analyses, we expect to find a moderate effect of exercise on depression compared to active and passive control groups with no exercise components"
+            ]
+          },
+          {
+            "sentence": "Its conclusions may serve as a basis for evidence-based recommendations for individualized exercise programs that alleviate depression in older adults.",
+            "quotes": [
+              "the conclusions drawn from this review may serve as a basis for developing evidence-based recommendations for individualized exercise programs that can help alleviate depression in older adults"
+            ]
+          },
+          {
+            "sentence": "Review results may also reveal research gaps for further RCTs.",
+            "quotes": [
+              "the review results may reveal research gaps that can stimulate the formulation of research questions for further RCTs"
+            ]
+          }
+        ],
+        "limitations": [
+          {
+            "sentence": "The review excludes RCTs testing pharmacological treatment and / or psychotherapy, so it draws no conclusions on add-on exercise.",
+            "quotes": [
+              "We plan to exclude RCTs with tested effects of pharmacological treatment and / or psychotherapy."
+            ]
+          },
+          {
+            "sentence": "It anticipates heterogeneous data and varied reporting of exercise and individual characteristics.",
+            "quotes": [
+              "We further anticipate limitations in form of heterogenous data and a wide variance in the reporting of the exercise characteristics (e.g., detailedness) and the individual characteristics."
+            ]
+          },
+          {
+            "sentence": "It aims to interpret results cautiously.",
+            "quotes": [
+              "We aim to deal with those limitations by being cautious in interpreting the results."
+            ]
+          },
+          {
+            "sentence": "Results may reveal gaps for further RCTs.",
+            "quotes": [
+              "the review results may reveal research gaps that can stimulate the formulation of research questions for further RCTs"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

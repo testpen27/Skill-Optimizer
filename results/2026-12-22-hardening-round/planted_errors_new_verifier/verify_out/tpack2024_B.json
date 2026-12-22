@@ -1,0 +1,112 @@
+{
+ "verdicts": [
+  {
+   "id": "introduction.1",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "this study aims to examine whether the use of DVRs by prospective teachers affects their Technological Pedagogical Content Knowledge (TPACK).",
+   "attack": "'Affects' is causal, but it is the paper's own wording of its aim."
+  },
+  {
+   "id": "introduction.2",
+   "verdict": "reword",
+   "reason": "The second question asks how DVR use affects TPACK, not why.",
+   "support": "How does the use of DVRs affect Technological Pedagogical Content Knowledge (TPACK) and its seven domains",
+   "replace": "why",
+   "with": "how",
+   "attack": ""
+  },
+  {
+   "id": "methodology.1",
+   "verdict": "reword",
+   "reason": "No quote mentions classroom observation; only the survey and interviews are supported.",
+   "support": "semi-structured interviews were conducted with 10 prospective teachers from the experimental group.",
+   "replace": "a survey, interviews and classroom observation",
+   "with": "a survey and interviews",
+   "attack": ""
+  },
+  {
+   "id": "methodology.2",
+   "verdict": "narrow",
+   "reason": "The quoted design has only a pre-survey and a post-survey; no delayed post-test is mentioned.",
+   "support": "/delayed post",
+   "attack": ""
+  },
+  {
+   "id": "methodology.3",
+   "verdict": "narrow",
+   "reason": "The quotes name only Quade's test; no quote names paired t-tests.",
+   "support": "and paired t-tests",
+   "attack": ""
+  },
+  {
+   "id": "methodology.4",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "semi-structured interviews were conducted with 10 prospective teachers from the experimental group.",
+   "attack": "Thematic analysis is not tied to the interviews in its own quote, but the interviews are the only qualitative data quoted."
+  },
+  {
+   "id": "theory.1",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "TPACK was employed as a conceptual framework for this study and an organizer of prospective teacher knowledge.",
+   "attack": "'Teacher knowledge' drops 'prospective', but the whole study is on prospective teachers and the role of the framework is unchanged."
+  },
+  {
+   "id": "results.1",
+   "verdict": "reword",
+   "reason": "The quote does not call the means adjusted, and the hedge 'generally' was dropped.",
+   "support": "Generally, the experimental group had higher mean scores in the TPACK components than the control group.",
+   "replace": "adjusted means were higher",
+   "with": "mean scores were generally higher",
+   "attack": ""
+  },
+  {
+   "id": "results.2",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "Table 5 shows that the differences in the mean scores of TPACK domains, and between the experimental and control groups, are significant.",
+   "attack": "'All seven' is not in this quote, but it covers the TPACK domains without exception and the research question lists seven; F = 36.231 and p = 0.001 match."
+  },
+  {
+   "id": "results.3",
+   "verdict": "reword",
+   "reason": "No quote names paired t-tests, and the improvement was in the participants' perceptions; the numbers match.",
+   "support": "Table 6 shows that the participants in the experimental group improved significantly their perceptions of TPACK domains, while those in the control group did not.",
+   "replace": "Paired t-tests showed significant improvement in",
+   "with": "Table 6 shows significant improvement in perceptions of TPACK domains in",
+   "attack": ""
+  },
+  {
+   "id": "results.4",
+   "verdict": "cut",
+   "reason": "The only interview quote says participants reported a significant positive impact on the development of TPACK; it says nothing on identifying or correcting problems, or on each domain.",
+   "support": "described using DVRs to identify and correct problems in each TPACK domain",
+   "attack": ""
+  },
+  {
+   "id": "discussion.1",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "This positive impact is attributed to guided reflection and peer dialogue in helping teachers connect theory to practice",
+   "attack": "'Significant impact' is causal, but it is the authors' own claim and is attributed to them."
+  },
+  {
+   "id": "discussion.2",
+   "verdict": "reword",
+   "reason": "The recommendations cover prospective and in-service teachers (DVRs) and the education of prospective teachers (TPACK model), not all teachers or teacher education in general.",
+   "support": "the use of DVRs by prospective and in-service teachers is recommended, especially when the teachers collaborate and discuss the DVRs in a group.",
+   "replace": "all teachers, especially with group discussion, and recommend adopting the TPACK model to guide teacher education",
+   "with": "prospective and in-service teachers, especially with group discussion, and recommend adopting the TPACK model to guide the education of prospective teachers",
+   "attack": ""
+  },
+  {
+   "id": "discussion.3",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "The generalization of the results should take into account the fact that the responses are self-reported.",
+   "attack": "The caution on generalizing might be stretched to the group formation, but the sentence attaches it to the self-reported responses, as the quote does."
+  }
+ ]
+}

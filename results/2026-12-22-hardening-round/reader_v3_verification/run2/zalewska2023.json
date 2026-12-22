@@ -1,0 +1,95 @@
+{
+ "verdicts": [
+  {
+   "id": "introduction.1",
+   "verdict": "keep",
+   "reason": "The aim is restated from the quote.",
+   "support": "The aim of the study was to make a preliminary assessment of depression rates and levels of physical activity as well as relationship between physical activity and depression among Polish and Portuguese students",
+   "attack": "Tried 'relationship between them' as vague, but it refers to the same two variables as the quote."
+  },
+  {
+   "id": "introduction.2",
+   "verdict": "keep",
+   "reason": "Both the lockdown fact and the stated link to the comparison are quoted.",
+   "support": "Consequently, the researchers decided to compare samples of the student populations from both countries.",
+   "attack": "Tried 'so' as an added cause, but the quote itself says 'Consequently'; the lockdown claim is quoted too."
+  },
+  {
+   "id": "methodology.1",
+   "verdict": "keep",
+   "reason": "Design, date, total, split and age range all match.",
+   "support": "The study included 229 questionnaires from Poland and 169 from Portugal.",
+   "attack": "Tried the numbers: 229 + 169 = 398, and the age range 17 to 26 is quoted for the students polled."
+  },
+  {
+   "id": "methodology.2",
+   "verdict": "keep",
+   "reason": "Both instruments are named in the quotes.",
+   "support": "an abbreviated version of the International Physical Activity Questionnaire (IPAQ)",
+   "attack": "Looked for an added property such as 'validated'; there is none."
+  },
+  {
+   "id": "methodology.3",
+   "verdict": "keep",
+   "reason": "All four tests are quoted.",
+   "support": "The Kruskal–Wallis test was used",
+   "attack": "Tried to find a test without a quote; each of the four has one."
+  },
+  {
+   "id": "results.1",
+   "verdict": "keep",
+   "reason": "The null result matches for both sexes.",
+   "support": "there is no statistically significant difference in BDI values between the two countries—neither for men nor for women",
+   "attack": "Tried 'no difference' as an overstatement, but 'statistically significant' is retained."
+  },
+  {
+   "id": "results.2",
+   "verdict": "keep",
+   "reason": "Figure and group are identical.",
+   "support": "Moderate depression affected 20–35% of the respondents",
+   "attack": "Tried a scope shift, but both say respondents."
+  },
+  {
+   "id": "results.3",
+   "verdict": "keep",
+   "reason": "Same subgroup and same null result.",
+   "support": "In Portuguese women, there was no statistically significant correlation between activity and depression",
+   "attack": "Tried a subgroup stretch, but the sentence stays with Portuguese women."
+  },
+  {
+   "id": "results.4",
+   "verdict": "keep",
+   "reason": "Wording and both coefficients match.",
+   "support": "In both countries, more frequent walking had the strongest effect on reducing BDI (in Poland, rS = −0.42; in Portugal, rS = −0.28)",
+   "attack": "Tried 'effect on reducing' as causal wording for a correlation, but it is the paper's own wording."
+  },
+  {
+   "id": "discussion.1",
+   "verdict": "narrow",
+   "reason": "The quote 'it was alarming that' is cut off and never says what was alarming; keep only the pilot-studies part.",
+   "support": "call the prevalence of moderate depression alarming",
+   "attack": ""
+  },
+  {
+   "id": "discussion.2",
+   "verdict": "keep",
+   "reason": "The call for research and its purpose are quoted.",
+   "support": "Further research should be conducted on the impact of physical activity on mental health in different populations, with the aim of adjusting the optimal level of physical activity",
+   "attack": "Tried the dropped word 'impact', but omitting it makes the sentence weaker, not stronger."
+  },
+  {
+   "id": "limitations.1",
+   "verdict": "keep",
+   "reason": "All four limitations are quoted.",
+   "support": "First, the cross-sectional nature of the study does not provide robust and causal evidence for the observed associations.",
+   "attack": "Tried a dropped hedge on self-report, but 'may bias responses' is retained; small sample, preliminary findings and unknown identity are each quoted."
+  },
+  {
+   "id": "limitations.2",
+   "verdict": "keep",
+   "reason": "Matches the quote almost word for word.",
+   "support": "Future studies should target a larger sample and use more objective methods to assess the parameters studied.",
+   "attack": "Found no added word or scope."
+  }
+ ]
+}

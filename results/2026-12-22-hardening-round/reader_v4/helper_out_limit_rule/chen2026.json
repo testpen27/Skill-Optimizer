@@ -1,0 +1,245 @@
+{
+ "id": "chen2026",
+ "source_basis": "full text",
+ "type": "Quantitative",
+ "introduction": "The study tests whether and how physical activity reduces depressive symptoms through positive mental health among university students. Prior work mainly explains the effect through direct relief of negative emotions and stress; the mechanisms remain unclear.",
+ "methodology": "Cross-sectional design, convenience sampling of Chinese college students via an online survey, May and June 2025. Final sample 3,140 participants from 22 provinces, aged 18–27. Measures: Physical Activity Rank Scale-3 (PARS-3), a Positive Mental Health Scale and the PHQ-9. Analysis: mediation, indirect effect tested with 5,000 bootstrap resamples.",
+ "theory": "Anchored in Self-Determination Theory (SDT): physical activity satisfies autonomy, competence and relatedness needs, which enhances positive mental health and mitigates depressive symptom risk.",
+ "results": "Positive mental health mediated the link, though the indirect effect is small: ab = −0.007, 95% CI −0.010, −0.004. Physical activity predicted positive mental health (a = 0.027, p < 0.001); positive mental health predicted lower depressive symptoms (b = −0.250, p < 0.001). Direct effect non-significant (c’ = −0.008, p = 0.080). R2 = 0.014 for positive mental health.",
+ "discussion": "The study proposes positive mental health as a conceptual focus for future research. It recommends that colleges boost participation through sports programs, provide mental health education courses, and consider physical activity prescriptions in personalized care plans.",
+ "limitations": "The cross-sectional design prevents confirming causal sequence, and convenience sampling limits generalizability. PARS-3 reliability was modest (α = 0.634). Future work: longitudinal studies with experience sampling, replication in probabilistically sampled populations, and cross-cultural validation.",
+ "evidence": {
+  "introduction": [
+   {
+    "q": "examine whether and how physical activity reduces depressive symptoms through the enhancement of positive mental health among university students",
+    "loc": "Introduction"
+   },
+   {
+    "q": "Traditional explanations have mostly focused on the direct relief of negative emotions and stress through physical activity",
+    "loc": "Introduction"
+   },
+   {
+    "q": "exactly through what psychological mechanisms physical activity exerts its positive effects remains a key issue that current research is striving to reveal",
+    "loc": "Introduction"
+   }
+  ],
+  "methodology": [
+   {
+    "q": "This cross-sectional study employed a convenience sampling method to collect data from Chinese college students",
+    "loc": "Methods: Participants and procedures"
+   },
+   {
+    "q": "via the Wenjuanxing online survey platform",
+    "loc": "Methods: Participants and procedures"
+   },
+   {
+    "q": "between May and June 2025",
+    "loc": "Methods: Participants and procedures"
+   },
+   {
+    "q": "The final analytic sample comprised 3,140 participants from 22 provinces in China",
+    "loc": "Methods: Participants and procedures"
+   },
+   {
+    "q": "Participants were aged 18–27 years",
+    "loc": "Methods: Participants and procedures"
+   },
+   {
+    "q": "the Physical Activity Rank Scale-3 (PARS-3)",
+    "loc": "Methods: Measures"
+   },
+   {
+    "q": "the validated Positive Mental Health Scale",
+    "loc": "Methods: Measures"
+   },
+   {
+    "q": "The Patient Health Questionnaire-9 (PHQ-9)",
+    "loc": "Methods: Measures"
+   },
+   {
+    "q": "Mediation analysis was performed using the PROCESS macro",
+    "loc": "Methods: Statistical analysis"
+   },
+   {
+    "q": "The significance of indirect effects was tested using a bias-corrected bootstrap approach with 5,000 resamples",
+    "loc": "Methods: Statistical analysis"
+   }
+  ],
+  "theory": [
+   {
+    "q": "anchored in Self-Determination Theory (SDT)",
+    "loc": "Theoretical background: Theoretical framework"
+   },
+   {
+    "q": "physical activity facilitates the satisfaction of autonomy, competence, and relatedness needs among college students; this need satisfaction enhances positive mental health (eudaimonia and vitality); and this elevated well-being ultimately mitigates depressive symptom risk",
+    "loc": "Theoretical background: Theoretical framework"
+   }
+  ],
+  "results": [
+   {
+    "q": "through positive mental health was significant",
+    "loc": "Results: Positive mental health as a mediator"
+   },
+   {
+    "q": "_ab_ = −0.007",
+    "loc": "Results: Positive mental health as a mediator"
+   },
+   {
+    "q": "−0.010, −0.004",
+    "loc": "Results: Positive mental health as a mediator"
+   },
+   {
+    "q": "this indirect effect is small in magnitude",
+    "loc": "Results: Sensitivity analysis"
+   },
+   {
+    "q": "_a_ = 0.027, _p_ < 0.001",
+    "loc": "Results: Positive mental health as a mediator"
+   },
+   {
+    "q": "_b_ = −0.250, _p_ < 0.001",
+    "loc": "Results: Positive mental health as a mediator"
+   },
+   {
+    "q": "became non-significant",
+    "loc": "Results: Positive mental health as a mediator"
+   },
+   {
+    "q": "_c’_ = −0.008, _p_ = 0.080",
+    "loc": "Results: Positive mental health as a mediator"
+   },
+   {
+    "q": "_R_ 2 = 0.014 for positive mental health",
+    "loc": "Results: Positive mental health as a mediator"
+   }
+  ],
+  "discussion": [
+   {
+    "q": "Consequently, our primary theoretical contribution lies in proposing positive mental health as a useful conceptual focus for future research.",
+    "loc": "Discussion"
+   },
+   {
+    "q": "Colleges should develop conducive spaces, facilities, and engaging sports programs to boost overall participation.",
+    "loc": "Discussion"
+   },
+   {
+    "q": "colleges should provide effective mental health education courses",
+    "loc": "Discussion"
+   },
+   {
+    "q": "mental health professionals should consider integrating physical activity prescriptions into personalized care plans",
+    "loc": "Discussion"
+   }
+  ],
+  "limitations": [
+   {
+    "q": "the cross-sectional design introduces temporal ambiguity in the mediation pathways, as it prevents confirmation of causal sequences",
+    "loc": "Limitations and future research"
+   },
+   {
+    "q": "the use of a convenience sampling frame limits the generalizability of the results",
+    "loc": "Limitations and future research"
+   },
+   {
+    "q": "the internal consistency of the PARS-3 scale was modest (α = 0.634)",
+    "loc": "Limitations and future research"
+   },
+   {
+    "q": "future longitudinal studies using experience sampling methods could track weekly fluctuations",
+    "loc": "Limitations and future research"
+   },
+   {
+    "q": "future work should seek to replicate these findings in more diverse, probabilistically sampled populations",
+    "loc": "Limitations and future research"
+   },
+   {
+    "q": "Future research should therefore prioritize cross-cultural validation",
+    "loc": "Limitations and future research"
+   }
+  ]
+ },
+ "abstract_claims": [
+  {
+   "q": "Results showed 69.39% of participants had low physical activity, and 19.24% reported clinically significant depressive symptoms.",
+   "loc": "Abstract"
+  },
+  {
+   "q": "positive mental health strongly associated with reduced depressive symptoms",
+   "loc": "Abstract"
+  },
+  {
+   "q": "Bootstrap mediation analysis (5,000 iterations) confirmed a mediating role of positive mental health.",
+   "loc": "Abstract"
+  },
+  {
+   "q": "This study advances theoretical understanding by identifying positive mental health as one possible pathway linking physical activity to better mental health outcomes.",
+   "loc": "Abstract"
+  },
+  {
+   "q": "The findings provide conceptual support for integrating positive mental health promotion into physical activity-based interventions targeting college students’ depressive symptoms",
+   "loc": "Abstract"
+  }
+ ],
+ "caveats": [
+  {
+   "q": "While this value falls below the conventional threshold of 0.7 for confirmatory research",
+   "loc": "Methods: Measures"
+  },
+  {
+   "q": "This level of internal consistency could potentially attenuate observed correlations and mediation effects, possibly leading to an underestimation of the true relationships under investigation.",
+   "loc": "Methods: Measures"
+  },
+  {
+   "q": "a weaker negative connection to depressive symptoms",
+   "loc": "Results: Preliminary analyses"
+  },
+  {
+   "q": "It is noteworthy that this significant _a_ path was identified within a model that explains a limited portion of variance in the mediator",
+   "loc": "Results: Positive mental health as a mediator"
+  },
+  {
+   "q": "Although the unstandardized effect size appears numerically small",
+   "loc": "Results: Positive mental health as a mediator"
+  },
+  {
+   "q": "this indirect effect is small in magnitude",
+   "loc": "Results: Sensitivity analysis"
+  },
+  {
+   "q": "The results of the mediation analysis indicated that physical activity was not directly associated with depressive symptoms.",
+   "loc": "Discussion"
+  },
+  {
+   "q": "Positive mental health plays a modest mediating role in this process, although the indirect effect size is relatively small.",
+   "loc": "Discussion"
+  },
+  {
+   "q": "Although the effect is statistically significant, the indirect effect size",
+   "loc": "Discussion"
+  },
+  {
+   "q": "the cross-sectional design introduces temporal ambiguity in the mediation pathways",
+   "loc": "Limitations and future research"
+  },
+  {
+   "q": "numerous other unmeasured factors (e.g., personality traits, social relationships) likely contribute substantially to an individual’s level of positive mental health",
+   "loc": "Limitations and future research"
+  },
+  {
+   "q": "self-reported positive mental health measures may not fully capture culturally distinct manifestations of well-being",
+   "loc": "Limitations and future research"
+  },
+  {
+   "q": "as the sample consisted exclusively of Chinese university students",
+   "loc": "Limitations and future research"
+  },
+  {
+   "q": "Future experimental and longitudinal research is needed to establish causality",
+   "loc": "Conclusion"
+  },
+  {
+   "q": "Due to the limitations of this study, the research results should be interpreted with caution.",
+   "loc": "Conclusion"
+  }
+ ]
+}

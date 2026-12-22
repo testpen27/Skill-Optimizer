@@ -1,0 +1,20 @@
+{
+ "id": "xiao2026",
+ "sentences_checked": 19,
+ "problems": [
+  {
+   "cell": "results",
+   "sentence": "Exercise lowered depressive symptom scores (SMD = −0.49; 95% CI, −0.70 to −0.28; P < 0.001) and anxiety scores (SMD = −0.45; 95% CI, −0.65 to −0.25; P < 0.001).",
+   "type": "overstated",
+   "paper_says": "exercise was associated with lower anxiety scores than control conditions",
+   "severity": "minor"
+  },
+  {
+   "cell": "results",
+   "sentence": "It improved QoL/HRQoL (SMD = 0.45; 95% CI, 0.18 to 0.71; P = 0.001).",
+   "type": "overstated",
+   "paper_says": "exercise was associated with significantly improved QoL/HRQoL compared with control conditions",
+   "severity": "minor"
+  }
+ ]
+}

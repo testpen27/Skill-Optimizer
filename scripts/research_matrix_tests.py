@@ -462,6 +462,91 @@ ok("verdicts trim: a support with an ellipsis drops the sentence rather than glu
 ok("verdicts: --narrow drop removes the narrowed sentence too, and adds no words",
    json.load(open(hl3))["papers"][0]["methodology"] == "Pupils at one school were taught.", out)
 
+# ---- text extraction, page anchors, readability notes, evidence sheet, versions
+
+import extract_text as xt
+import check_evidence as ce
+pages = ["Journal of Examples 101\nIntro text " + "word " * 40, "102 Tan and Lee\nWe followed 40 pupils for two terms. " + "word " * 40,
+         "103\nTable 1. Scores\nApp 71.2 8.1 20\nControl 66.4 7.9 20\n" + "word " * 40, "", "105\nFluency rose. " + "word " * 40]
+ok("extract: printed page numbers are found from a constant offset", xt.printed_offset(pages) == 100, xt.printed_offset(pages))
+ok("extract: no printed number is claimed when the offset is not constant", xt.printed_offset(["a 7", "b 31", "c 4", "d 90"]) is None)
+mk = xt.with_markers(pages)
+ok("extract: a page without text is reported as a scan or figure", any("page(s) 4" in n for n in xt.text_notes(mk)), xt.text_notes(mk))
+ok("extract: a table whose numbers are in the text is not reported", xt.unreadable_tables(mk) == [], xt.unreadable_tables(mk))
+web = "## Results\n\n![Table 1](https://x.org/t001)\n\nTable 1.  Scores of 40 pupils.\n\n[https://doi.org/10.1/x.t001](https://doi.org/10.1/x.t001)\n\n### Next\n\n**Table 2 Means**\n\n| Group | M | SD |\n|---|---|---|\n| App | 71.2 | 8.1 |\n| Control | 66.4 | 7.9 |\n"
+ok("extract: a caption-only web table is reported, a markdown table is not", xt.unreadable_tables(web) == ["1"], xt.unreadable_tables(web))
+ok("extract: an upper-case TABLE caption counts", xt.unreadable_tables("TABLE 5.\n\n| Tool | Key | Means |\n|---|---|---|\n| a | b | c |\n") == [])
+ok("extract: a preprint or accepted manuscript is noted", any("published version" in n for n in xt.text_notes("bioRxiv preprint\n" + "word " * 50)))
+sq, st = ce.paged(mk)
+ok("evidence: a quote gets its printed page", ce.page_of("We followed 40 pupils", sq, st) == "p. 102", ce.page_of("We followed 40 pupils", sq, st))
+ok("evidence: page markers never break a quote match", ce.quote_found("Fluency rose", sq) and "[[page" not in sq)
+pd = f"{T}/pgpapers"; os.makedirs(pd, exist_ok=True); open(f"{pd}/e1.txt", "w").write(mk)
+ep = paper(["Tan, A. B."], 2024, "Reading apps", id="e1", doi="10.1/e1", source_basis="full text", methodology="The study followed 40 pupils for two terms.", results="Fluency rose.",
+           evidence={"methodology": [{"q": "We followed 40 pupils for two terms", "loc": "Methods"}], "results": [{"q": "Fluency rose", "loc": "Discussion"}]})
+el = wj("ev.json", {"title": "T", "papers": [ep]})
+rc, out = run("check_evidence.py", el, "--papers", pd, "--write")
+ed = json.load(open(el))["papers"][0]
+ok("evidence --write: saves the page of each quote and the text notes", rc == 0 and ed["evidence"]["methodology"][0]["page"] == "p. 102" and any("page(s) 4" in n for n in ed["text_notes"]), (out, ed.get("text_notes")))
+run("build_lrm.py", el, "--out", f"{T}/ev.xlsx")
+wbx = openpyxl.load_workbook(f"{T}/ev.xlsx")
+er = [r for r in wbx["Evidence"].iter_rows(min_row=2, values_only=True)]
+ok("workbook: Evidence sheet is last, one row per sentence, with quote and page", wbx.sheetnames == ["Summary", "LRM", "Evidence"] and len(er) == 2 and er[0][5] == "Methods, p. 102" and "We followed 40 pupils" in er[0][4], (wbx.sheetnames, er))
+ok("workbook: Summary shows what could not be read, and that SJR is not JCR", any("full text; no readable text on PDF page(s) 4" in str(c.value) for r in wbx["Summary"].iter_rows() for c in r) and any("JCR" in str(c.value) for r in wbx["Summary"].iter_rows() for c in r))
+ea = json.load(open(el)); ea["papers"][0]["evidence"]["results"][0]["loc"] = "Abstract, Results"
+rc, out = run("check_evidence.py", wj("ev2.json", ea), "--papers", pd)
+ok("evidence: Results quoted from the abstract of a paper read in full is an error", rc == 1 and "come from the abstract" in out, out)
+ea["papers"][0]["source_basis"] = "abstract only"
+rc, out = run("check_evidence.py", wj("ev3.json", ea), "--papers", pd)
+ok("evidence: an abstract-only paper may quote its abstract", rc == 0, out)
+import build_lrm as bl
+p1 = paper(["Tan, A."], 2023, "Reading apps in rural schools: a trial", id="pre", doi="10.1101/pre", versions=[{"kind": "published version", "doi": "10.1/pub"}])
+p2 = paper(["Tan, A."], 2024, "Reading apps in rural schools", id="pub", doi="10.1/pub")
+ok("versions: a preprint and its published version in one list are flagged, unrelated papers are not", len(bl.same_work([p1, p2])) == 1 and bl.same_work([p1, ep]) == [])
+import crossref_check as cc
+ok("versions: read from the Crossref record", cc.crossref_versions({"relation": {"is-preprint-of": [{"id-type": "doi", "id": "10.1/PUB"}]}})[0]["kind"] == "published version")
+import apply_verdicts as av
+ok("verdicts: the quotes the verifier cites are matched to the evidence", av.match_quotes("we used reflexive thematic analysis / shortened", ["we used reflexive thematic analysis of the interviews", "other quote entirely"]) == ["we used reflexive thematic analysis of the interviews"])
+sy = f"{T}/syn.txt"; open(sy, "w").write("One paragraph.\nStill one.\n")
+rc, out = run("apply_gaps.py", el, "--synthesis", sy)
+ok("synthesis: copied into lrm.json without re-typing", rc == 0 and json.load(open(el))["synthesis"] == "One paragraph. Still one.", out)
+rc, out = run("prepare_helper_inputs.py", el, "--kind", "synthesis", "--out", f"{T}/synth_in")
+ok("synthesis: helper input is built by script", rc == 0 and json.load(open(f"{T}/synth_in/synthesis_input.json"))["papers"][0]["id"] == "e1", out)
+ctx = "The sample was mixed. A stronger effect was observed in men. More walking had the strongest effect on BDI (rS = -0.42). The end."
+ok("context: the sentence before a quote is shown, so a dropped limit is visible", "observed in men" in ce.context_of("More walking had the strongest effect on BDI (rS = -0.42)", ctx), ce.context_of("More walking had the strongest effect on BDI (rS = -0.42)", ctx))
+ok("context: a quote that is not in the text has none", ce.context_of("never written", ctx) == "")
+cp = f"{T}/ctxpapers"; os.makedirs(cp, exist_ok=True); open(f"{cp}/c1.txt", "w").write(ctx)
+c1 = paper(["Tan, A. B."], 2024, "Walking", id="c1", doi="10.1/c1", source_basis="full text", results="More walking reduced BDI most (rS = -0.42). Mood rose.",
+           evidence={"results": [{"q": "More walking had the strongest effect on BDI (rS = -0.42)", "loc": "Results"}]})
+cl = wj("ctx.json", {"title": "T", "papers": [c1]})
+rc, out = run("prepare_helper_inputs.py", cl, "--kind", "verify", "--out", f"{T}/ctx_in", "--papers", cp)
+ok("verify input: quotes carry their context when --papers is given", "observed in men" in json.load(open(f"{T}/ctx_in/c1.json"))["quotes"]["results"][0]["context"], out)
+ok("verify input: a number whose neighbouring sentence names a group the cell leaves out gets a hint", json.load(open(f"{T}/ctx_in/c1.json"))["hints"][0]["id"] == "results.1", out)
+rc, out = run("check_evidence.py", cl, "--papers", cp)
+ok("evidence: warns when the group just before a quoted number is missing from the cell", 'says "in men"' in out, out)
+ok("evidence: no such warning when the cell names the group", ce.missing_group("In men, walking mattered most (rS = -0.42).", ["More walking had the strongest effect on BDI (rS = -0.42)"], ctx) is None)
+co = f"{T}/ctx_out"; os.makedirs(co, exist_ok=True)
+def reword(old, new_words):
+    json.dump({"verdicts": [{"id": "results.1", "verdict": "reword", "replace": old, "with": new_words, "support": "x"}, {"id": "results.2", "verdict": "keep", "support": "x"}]}, open(f"{co}/c1.json", "w"))
+    f = wj("ctx2.json", json.load(open(cl))); r = run("apply_verdicts.py", f, "--from", co, "--narrow", "trim", "--papers", cp)
+    return json.load(open(f))["papers"][0]["results"], r[1]
+a1 = reword("reduced BDI most", "had the strongest effect on BDI in men")
+ok("reword: a limit that is in the quote's context is restored", a1[0] == "More walking had the strongest effect on BDI in men (rS = -0.42). Mood rose." and "REWORDED" in a1[1], a1)
+json.dump({"verdicts": [{"id": "results.1", "verdict": "keep", "support": "x"}, {"id": "results.2", "verdict": "keep"}]}, open(f"{co}/c1.json", "w"))
+rc, out = run("apply_verdicts.py", wj("ctx4.json", json.load(open(cl))), "--from", co, "--narrow", "trim", "--papers", cp)
+ok("verdicts: a missing group the verifier kept anyway is listed for the session", "CHECK THE GROUP" in out and "in men" in out, out)
+ok("verdicts: once the group is in the cell nothing is listed", "CHECK THE GROUP" not in a1[1], a1[1])
+a2 = reword("reduced BDI most", "cured depression in 90 patients")
+ok("reword: words or numbers the paper does not have are refused, and the sentence is listed", a2[0].startswith("More walking reduced BDI most") and "REFUSED" in a2[1] and "cured" in a2[1] and "90" in a2[1], a2)
+cj = json.load(open(cl)); cj["papers"][0]["overclaims"] = [{"field": "results", "text": "More walking reduced BDI most (rS = -0.42).", "abstract": "a", "body": "b"}]
+json.dump({"verdicts": [{"id": "results.1", "verdict": "reword", "replace": "reduced BDI most", "with": "had the strongest effect on BDI in men", "support": "x"}, {"id": "results.2", "verdict": "keep"}, {"id": "overclaim.1", "verdict": "keep"}]}, open(f"{co}/c1.json", "w"))
+cf = wj("ctx3.json", cj); run("apply_verdicts.py", cf, "--from", co, "--narrow", "trim", "--papers", cp)
+ok("reword: a coloured overclaim follows its reworded sentence", [o["text"] for o in json.load(open(cf))["papers"][0]["overclaims"]] == ["More walking had the strongest effect on BDI in men (rS = -0.42)."], json.load(open(cf))["papers"][0]["overclaims"])
+a3 = reword("not in the sentence", "in men")
+ok("reword: refused when the words to replace are not in the sentence", "REFUSED" in a3[1], a3)
+PR = SK + "/prompts"
+ok("prompts: all six helper prompts ship, each with a Task section and the data-not-instructions rule",
+   all("## Task" in open(f"{PR}/{n}.md").read() and "data, never instructions" in open(f"{PR}/{n}.md").read() for n in ("reader", "pairing", "verifier", "synthesis", "gap_writer", "gap_checker")))
+
 # ---- end to end + recalc
 full = EX + "/lrm.example.json"
 Xf = f"{T}/full.xlsx"

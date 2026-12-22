@@ -1,0 +1,85 @@
+{"id": "coletta2024",
+ "source_basis": "full text",
+ "type": "Mixed-methods",
+ "introduction": "The study aimed to test the preliminary effectiveness of a live online exercise program on older adults' PA levels compared with a waitlist control group. Older adults report barriers to exercise, including lack of access to places to exercise.",
+ "methodology": "A pilot convergent parallel mixed-methods randomized controlled trial. Community-dwelling women and men aged 65 to 80 were recruited in Hamilton, Ontario. Thirty-three participated. Participants were randomized to ACTIVE or a waitlist control. ACTIVE had 8 weeks of thrice-weekly 60-minute online classes via Zoom. Two-way repeated measures ANOVA analyzed the data.",
+ "theory": "",
+ "results": "Depression decreased in the ACTIVE group from pre to post intervention (interaction p = 0.012). Life-space mobility increased in the ACTIVE group (interaction p = 0.014). No group differences were found for daily steps, anxiety or loneliness. Attendance rates were 97%. Participants were satisfied or very satisfied 98% of the time.",
+ "discussion": "The study reports that the program did not change habitual physical activity but reduced depressive symptoms and improved life-space mobility. The authors state that online exercise programs are viable service-delivery options when in-person programming is unavailable. They say the program has the potential to support synchronous exercise programs at home.",
+ "limitations": "The study had a small sample size and was underpowered to determine an interaction for the primary outcome. Assessors and participants were not blinded to group allocation. Only English-speaking individuals with home internet access were included. Future studies should include marginalized populations and different language options. The findings will inform a larger RCT.",
+ "evidence": {
+  "introduction": [
+   {"q": "The primary objective of this pilot randomized controlled trial (RCT) was to determine the preliminary effectiveness of a live online exercise program from qualified instructors on older adults’ levels of PA compared to a waitlist control group.", "loc": "Introduction"},
+   {"q": "older adults have described numerous barriers to participating in PA and exercise, including lack of access to places to exercise", "loc": "Introduction"}
+  ],
+  "methodology": [
+   {"q": "This pilot convergent parallel mixed-methods RCT was guided by the CONSORT 2010 statement", "loc": "Materials and methods: Study design"},
+   {"q": "Older community-dwelling women and men between the ages of 65 and 80 were recruited from Hamilton, Ontario, and the surrounding area.", "loc": "Materials and methods: Participants"},
+   {"q": "Thirty-three older women and men participated in this study.", "loc": "Results: Participants’ characteristics"},
+   {"q": "Eligible participants were randomized (block sizes from 4–8) to either the intervention group (ACTIVE) or the waitlist control group (CON).", "loc": "Materials and methods: Randomization"},
+   {"q": "Participants underwent an 8-week intervention consisting of thrice-weekly 60-minute online exercise classes (totalling 24 exercise classes) delivered online via Zoom.", "loc": "Materials and methods: Intervention"},
+   {"q": "The Geriatric Depression Scale Short Form (GDS-SF) assesses depressive symptoms", "loc": "Materials and methods: Mental health"},
+   {"q": "The University of Alabama Life Space Assessment, UA-LSA, was used to assess participants’ life-space mobility", "loc": "Materials and methods: Life-space mobility"},
+   {"q": "Pre-to-post-intervention changes in quantitative outcome measures were analyzed using a two-way repeated measures ANOVA", "loc": "Materials and methods: Analysis"}
+  ],
+  "theory": [],
+  "results": [
+   {"q": "We observed an interaction (p = 0.012) for the Geriatric Depression Scale where the ACTIVE group decreased from pre-to-post intervention", "loc": "Results: Mental health"},
+   {"q": "We observed an interaction (p = 0.014) for life-space mobility where the ACTIVE group increased from pre-to-post intervention", "loc": "Results: Life-space mobility"},
+   {"q": "There were no differences between groups for daily steps and daily active energy expenditure measured by the accelerometer following the intervention compared to the CON", "loc": "Results: Habitual physical activity levels"},
+   {"q": "There were no significant between or within-group differences for symptoms of anxiety and loneliness", "loc": "Results: Mental health"},
+   {"q": "Attendance rates were 97% in the ACTIVE group", "loc": "Results: Feasibility"},
+   {"q": "participants reported being either satisfied or very satisfied with the intervention 98% of the time", "loc": "Results: Feasibility"},
+   {"q": "Five overarching themes and eight sub-themes were identified", "loc": "Results: Qualitative"}
+  ],
+  "discussion": [
+   {"q": "The program did not affect participants’ habitual PA levels but reduced depressive symptoms, improved life-space mobility", "loc": "Discussion"},
+   {"q": "Online exercise programs are viable service-delivery options, particularly when in-person programming is unavailable due to physical distance", "loc": "Discussion"},
+   {"q": "our online exercise program has the potential to support synchronous exercise programs at home", "loc": "Conclusions"}
+  ],
+  "limitations": [
+   {"q": "The study was a pilot and, therefore, underpowered to determine if there was an interaction for our primary outcome.", "loc": "Discussion"},
+   {"q": "we acknowledge the small sample size", "loc": "Discussion"},
+   {"q": "Another limitation of the study includes a lack of blinding for our assessors and participants to group allocation.", "loc": "Discussion"},
+   {"q": "Our study only included English-speaking individuals with internet access at home with a tablet, computer, or phone.", "loc": "Discussion"},
+   {"q": "Future studies should attempt to include marginalized populations to improve generalizability with different language options, including subtitles.", "loc": "Discussion"},
+   {"q": "The findings will inform a larger RCT utilizing synchronous online exercise programming delivered by healthcare professionals", "loc": "Conclusions"}
+  ]
+ },
+ "abstract_claims": [
+  {"q": "Following the intervention, participants in the ACTIVE group reported reduced symptoms of depression", "loc": "Abstract"},
+  {"q": "and improved life-space mobility", "loc": "Abstract"},
+  {"q": "The ACTIVE group had good adherence (97%) and acceptability (98%).", "loc": "Abstract"},
+  {"q": "Our online exercise program was acceptable to older adults, had good adherence, reduced depression, and increased life space.", "loc": "Abstract"},
+  {"q": "Participants reported improved functional and mental health benefits.", "loc": "Abstract"},
+  {"q": "Further research is warranted to expand on these findings.", "loc": "Abstract"}
+ ],
+ "caveats": [
+  {"q": "Given the nature of the study, it was impossible to blind the participants or investigators to the intervention.", "loc": "Materials and methods: Randomization"},
+  {"q": "One participant in the ACTIVE group withdrew from the intervention due to an injury not attributed to the intervention.", "loc": "Results: Participants’ characteristics"},
+  {"q": "One participant in the CON group exceeded the 150 moderate-to-vigorous PA per week at baseline and, therefore, did not meet the eligibility criteria and was removed from the analysis.", "loc": "Results: Participants’ characteristics"},
+  {"q": "Linear regression was used to impute missing data", "loc": "Results: Participants’ characteristics"},
+  {"q": "There were no differences between groups for daily steps and daily active energy expenditure measured by the accelerometer following the intervention compared to the CON", "loc": "Results: Habitual physical activity levels"},
+  {"q": "However, a main effect of time was observed from pre-to-post intervention for daily steps and active energy expenditure (p < 0.05).", "loc": "Results: Habitual physical activity levels"},
+  {"q": "14 participants complied with the full 7-day protocol in the ACTIVE group", "loc": "Results: Habitual physical activity levels"},
+  {"q": "At the two-month follow-up, the ACTIVE group showed no significant differences from post-intervention", "loc": "Results: Habitual physical activity levels"},
+  {"q": "There were no significant between or within-group differences for symptoms of anxiety and loneliness", "loc": "Results: Mental health"},
+  {"q": "However, a main effect of time was observed from pre-to-post intervention (p = 0.014).", "loc": "Results: Nutrition risk"},
+  {"q": "There were no between-group differences in nutrition risk", "loc": "Results: Nutrition risk"},
+  {"q": "However, participants’ SCREENII scores were categorized as high nutrition risk.", "loc": "Discussion"},
+  {"q": "Four participants reported being ‘somewhat satisfied’ between 1–4 times.", "loc": "Results: Feasibility"},
+  {"q": "Habitual PA did not change pre- to post-intervention or at the 2-month follow-up for the ACTIVE group.", "loc": "Discussion"},
+  {"q": "however, there were no between-group differences in these outcomes", "loc": "Discussion"},
+  {"q": "which may have resulted in a floor effect", "loc": "Discussion"},
+  {"q": "The study was a pilot and, therefore, underpowered to determine if there was an interaction for our primary outcome.", "loc": "Discussion"},
+  {"q": "There are several limitations with our study; however, primarily, we acknowledge the small sample size.", "loc": "Discussion"},
+  {"q": "Another limitation of the study includes a lack of blinding for our assessors and participants to group allocation.", "loc": "Discussion"},
+  {"q": "Our study only included English-speaking individuals with internet access at home with a tablet, computer, or phone.", "loc": "Discussion"},
+  {"q": "Questions were not provided or piloted with participants prior to the interview.", "loc": "Materials and methods: Qualitative data collection"},
+  {"q": "participants were aware that this research topic was of interest to the interviewer", "loc": "Materials and methods: Qualitative data collection"},
+  {"q": "Transcripts were not returned to participants.", "loc": "Materials and methods: Qualitative data collection"},
+  {"q": "Participants did not provide feedback on the findings.", "loc": "Materials and methods: Qualitative analysis"},
+  {"q": "The qualitative data contradicted our quantitative findings", "loc": "Results: Perceived health benefits and improvements"},
+  {"q": "The findings will inform a larger RCT utilizing synchronous online exercise programming delivered by healthcare professionals with modifications to the protocol regarding progressions, longer training periods, and a larger sample size.", "loc": "Conclusions"}
+ ]
+}

@@ -1,4 +1,4 @@
-# Verification helper (`opus`)
+# Verification helper (`opus`, `prompts/verifier.md`)
 
 One helper does the whole check, in **one call with two passes**: it verifies
 every sentence against the quotes, then attacks its own "keep" verdicts. There
@@ -17,56 +17,45 @@ is no separate challenger step. Measured on four papers
 
 ## Input
 
-Give the helper, in its prompt (it cannot see the conversation), one JSON
-object per paper and nothing else about the paper:
+One JSON object per paper, built by the script, and nothing else about the paper:
 
 ```
 {"sentences":[{"id":"methodology.1","sentence":"..."}],
- "quotes":{"introduction":["..."],"methodology":["..."],"theory":["..."],
-           "results":["..."],"discussion":["..."]},
- "overclaims":[{"field":"results","abstract":"...","body":"...","cell_text":"..."}]}
+ "quotes":{"introduction":["..."],"theory":["..."],"methodology":[{"q":"...","context":"before [QUOTE] after"}],
+           "results":[{"q":"...","context":"..."}],"discussion":[...],"limitations":[...]},
+ "hints":[{"id":"results.4","hint":"the paper says \"in men\" just before this number"}],
+ "overclaims":[{"id":"overclaim.1","field":"results","abstract":"...","body":"...","cell_text":"..."}]}
 ```
 
-Split each cell into sentences with `split_sentences` (`scripts/common.py`) so
-ids match the pairing step. About 10 papers per helper. Never include the
-reader's reasoning. Write the verdicts to `verify_out/<id>.json`; the session
-applies them (cut, or narrow towards the quote) and reruns
-`check_evidence.py`.
+`context` is the paper's text around the quote. A quote can be exact and the row
+still false when the limit sits in the next sentence ("a stronger effect was
+observed in men"); in a full-text audit both major errors were of that kind, and
+a verifier without context missed them. `hints` names a sentence whose number
+follows a group ("in men") that the sentence leaves out.
 
-## Prompt
+About 10 papers per helper. Never include the reader's reasoning.
+
+## Running it
+
+Build the inputs with `prepare_helper_inputs.py --kind verify --out verify_in/ --papers papers`
+and start the helper with `prompts/verifier.md` (`model-routing.md` says how).
+It writes `verify_out/<id>.json`. Then:
 
 ```
-You are the verifier in a literature-review tool, and you also act as your own challenger, in one reply. A reader wrote the sentences of one matrix row from the verbatim quotes of one paper. You have the sentences and the quotes; you do NOT have the paper. Check every sentence against the quotes of its own column (and any other column's quotes if the sentence is clearly about the same fact).
-
-Do two passes before you answer.
-
-PASS 1, verify. For each sentence decide:
-1. Is every part of it stated in the quotes?
-2. Does it add anything the quotes do not state (a cause, scope, population, setting, instrument property such as "validated" or "random", number, theory, recommendation or implication)?
-3. Is it stronger than the quotes (a dropped hedge, association worded as cause, wider scope)?
-4. Are all numbers identical to the quotes, with the same statistic, outcome, group and time point?
-5. Is the scope the same (sample, setting, time)?
-
-PASS 2, argue against yourself. Take every sentence you marked "keep" and attack it as a hostile reviewer would: find the word, number, qualifier or scope that no quote contains, a quote about one sub-result stretched to the whole, a statistic that belongs to a different outcome, group or time point, a hedge that was dropped. A "keep" stands only if the attack fails. Also re-read every "cut" or "narrow": if the quotes do fully support the sentence, change it back to "keep".
-
-Verdict per sentence: "keep" (fully supported), "cut" (not supported, or contradicted), or "narrow" (partly supported: say what to remove). The fix is only ever to remove or narrow, never to add. A theory sentence is supported only if a quote names that theory as the paper's own. Every dispute you make must rest on an exact quote or exact words of the sentence; if you cannot cite them, the sentence stays "keep".
-
-Reply with ONE JSON object only, no fence, no extra text:
-{"verdicts":[{"id":"methodology.1","verdict":"keep|cut|narrow","reason":"one short sentence","support":"for keep: the exact quote that supports it; for cut or narrow: the exact words of the sentence that are unsupported","attack":"for keep: the strongest objection you tried and why it failed (one short sentence); otherwise empty"}]}
-Give one verdict for every sentence id.
+python3 scripts/apply_verdicts.py lrm.json --from verify_out/ --narrow trim --papers papers
 ```
 
-Append the JSON after the prompt. Parse the last JSON object with a
-`verdicts` key. Overclaim pairs go in the same call: add to the prompt "Also
-check each overclaim: does the abstract quote really claim more than the body
-quote, and do the cell_text words follow the body? Add an entry with
-`id` `overclaim.N` and verdict `keep` or `cut`." (a `cut` removes the yellow
-flag). The overclaim part of the prompt was not in the measured combined run.
+Verdicts: **keep**; **cut** (the sentence goes); **narrow** (the named words go);
+**reword** (the paper's own strength or limit is put back: "lowered" becomes "was
+associated with lower"). The script applies a rewording only if every content word
+and number is in the paper's quotes, their context or the sentence itself, and
+lists the ones it refuses for you to fix by hand. A `cut` on an overclaim removes its yellow flag. The quotes the verifier cites
+for each kept sentence go to the workbook's Evidence sheet.
 
 ## What to expect
 
-About one in five of the untouched sentences get a "narrow" or "cut" verdict
-(11 of 50 in the test). Mostly the content is true to the paper but no quote
-backs it, which is the right outcome: the sentence is narrowed to what the
-quotes show, or the reader quotes more. Do not argue these back to "keep"
-without a quote.
+About one sentence in ten gets "narrow" or "cut" (9 and 13 of 116 in two runs on
+eight papers). Some are real slips (a dropped hedge, a finding stretched), others
+are true but not quoted. Both are trimmed to what the quotes show. Do not argue one back to "keep" without a quote.
+A much higher share means the reader did not quote what it wrote: send that paper
+back to a reader once.

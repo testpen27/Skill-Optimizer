@@ -1,0 +1,130 @@
+{
+ "verdicts": [
+  {
+   "id": "introduction.1",
+   "verdict": "reword",
+   "reason": "The aim is to examine whether DVR use affects TPACK, not whether it improves it.",
+   "support": "this study aims to examine whether the use of DVRs by prospective teachers affects their Technological Pedagogical Content Knowledge (TPACK).",
+   "replace": "improves",
+   "with": "affects",
+   "attack": ""
+  },
+  {
+   "id": "introduction.2",
+   "verdict": "keep",
+   "reason": "Both questions are quoted.",
+   "support": "What is the impact of prospective teachers’ use of DVRs on their Technological Pedagogical Content Knowledge (TPACK) and its seven domains: (TK, PK, CK, PCK, TCK, TPK, TPACK)?",
+   "replace": "",
+   "with": "",
+   "attack": "Looked for a missing or added domain; the sentence says seven, as the quote does."
+  },
+  {
+   "id": "methodology.1",
+   "verdict": "keep",
+   "reason": "The mixed methods approach is quoted.",
+   "support": "The study employed a mixed methods approach, combining both quantitative and qualitative methods",
+   "replace": "",
+   "with": "",
+   "attack": "Nothing is added to the quote."
+  },
+  {
+   "id": "methodology.2",
+   "verdict": "narrow",
+   "reason": "No quote states the year of study.",
+   "support": ", in their final year of study",
+   "replace": "",
+   "with": "",
+   "attack": ""
+  },
+  {
+   "id": "methodology.3",
+   "verdict": "keep",
+   "reason": "The self-report questionnaire and Quade's test are quoted, and the Table 6 rows give the within-group tests.",
+   "support": "The present research utilized a self-report questionnaire for the TPACK domains and subdomains before and after the experiment",
+   "replace": "",
+   "with": "",
+   "attack": "\"Paired t-tests\" is not spelled out in a quote, but in Table 6 the effect size equals the statistic divided by the square root of 35, as in a paired t-test."
+  },
+  {
+   "id": "methodology.4",
+   "verdict": "reword",
+   "reason": "Only 10 teachers from the experimental group were interviewed.",
+   "support": "semi-structured interviews were conducted with 10 prospective teachers from the experimental group.",
+   "replace": "each group",
+   "with": "the experimental group",
+   "attack": ""
+  },
+  {
+   "id": "theory.1",
+   "verdict": "keep",
+   "reason": "Both roles of the framework are quoted.",
+   "support": "TPACK was employed as a conceptual framework for this study and an organizer of prospective teacher knowledge.",
+   "replace": "",
+   "with": "",
+   "attack": "Looked for a borrowed theory; the paper names TPACK as its own framework."
+  },
+  {
+   "id": "results.1",
+   "verdict": "reword",
+   "reason": "The quote does not say \"adjusted\", and its hedge \"Generally\" was dropped.",
+   "support": "Generally, the experimental group had higher mean scores in the TPACK components than the control group.",
+   "replace": "Post-survey adjusted means were higher",
+   "with": "Generally, mean scores in the TPACK components were higher",
+   "attack": ""
+  },
+  {
+   "id": "results.2",
+   "verdict": "reword",
+   "reason": "The overall p value in the table is 0.001.",
+   "support": "| Overall | Group | 9683.887 | 1 | 9683.88 | 36.231 | 0.001 | 0.348 |",
+   "replace": "p = 0.01",
+   "with": "p = 0.001",
+   "attack": ""
+  },
+  {
+   "id": "results.3",
+   "verdict": "keep",
+   "reason": "The statistics of both groups match the table rows.",
+   "support": "| Experimental | Posttest | 4.3432 | 0.41337 | 6.876 | 0.001 | 1.162 |",
+   "replace": "",
+   "with": "",
+   "attack": "The improvement is in self-reported perceptions, but the sentence gives the overall questionnaire scale and claims no wider outcome."
+  },
+  {
+   "id": "results.4",
+   "verdict": "cut",
+   "reason": "The quotes say only that participants reported a significant positive impact on the development of TPACK.",
+   "support": "identify and correct problems in each TPACK domain",
+   "replace": "",
+   "with": "",
+   "attack": ""
+  },
+  {
+   "id": "discussion.1",
+   "verdict": "reword",
+   "reason": "No quote attributes the impact to teaching experience.",
+   "support": "This positive impact is attributed to guided reflection and peer dialogue in helping teachers connect theory to practice",
+   "replace": "guided reflection, peer dialogue and teaching experience",
+   "with": "guided reflection and peer dialogue",
+   "attack": ""
+  },
+  {
+   "id": "discussion.2",
+   "verdict": "keep",
+   "reason": "Both recommendations are quoted.",
+   "support": "the use of DVRs by prospective and in-service teachers is recommended, especially when the teachers collaborate and discuss the DVRs in a group.",
+   "replace": "",
+   "with": "",
+   "attack": "Looked for a wider recommendation; teachers, group discussion and the model all match."
+  },
+  {
+   "id": "discussion.3",
+   "verdict": "narrow",
+   "reason": "The quotes call the responses self-reported, never unvalidated.",
+   "support": "and unvalidated",
+   "replace": "",
+   "with": "",
+   "attack": ""
+  }
+ ]
+}

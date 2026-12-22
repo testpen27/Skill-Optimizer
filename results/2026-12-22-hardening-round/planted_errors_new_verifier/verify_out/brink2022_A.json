@@ -1,0 +1,130 @@
+{
+ "verdicts": [
+  {
+   "id": "introduction.1",
+   "verdict": "keep",
+   "reason": "The aim is stated in the same words.",
+   "support": "The aim of this study is to describe lower secondary technology teachers’ experiences of teaching digital models using digital tools. Very little is known about this teaching conducted in compulsory schools today.",
+   "replace": "",
+   "with": "",
+   "attack": "Tried a wider scope; level, subject and tools all match the quote."
+  },
+  {
+   "id": "introduction.2",
+   "verdict": "reword",
+   "reason": "The paper says very little is known, not nothing.",
+   "support": "The aim of this study is to describe lower secondary technology teachers’ experiences of teaching digital models using digital tools. Very little is known about this teaching conducted in compulsory schools today.",
+   "replace": "nothing",
+   "with": "very little",
+   "attack": ""
+  },
+  {
+   "id": "introduction.3",
+   "verdict": "keep",
+   "reason": "This is the stated research question.",
+   "support": "How do lower secondary technology teachers experience the teaching of digital models?",
+   "replace": "",
+   "with": "",
+   "attack": "\"These teachers\" could be vague, but it refers to the lower secondary technology teachers of the quote."
+  },
+  {
+   "id": "methodology.1",
+   "verdict": "reword",
+   "reason": "The gender counts are swapped.",
+   "support": "Twelve technology teachers, five males and seven females, were strategically chosen for this study",
+   "replace": "seven males, five females",
+   "with": "five males and seven females",
+   "attack": ""
+  },
+  {
+   "id": "methodology.2",
+   "verdict": "keep",
+   "reason": "Interviewer, guide and dates are all quoted.",
+   "support": "All twelve interviews were conducted by the first author, during October 2018 and September 2019",
+   "replace": "",
+   "with": "",
+   "attack": "\"Between\" replaces \"during\", but the two dates are identical and the guide is quoted separately."
+  },
+  {
+   "id": "methodology.3",
+   "verdict": "reword",
+   "reason": "The first author transcribed the interviews, not an external service.",
+   "support": "The interviews were transcribed in full by the first author.",
+   "replace": "an external service",
+   "with": "the first author",
+   "attack": ""
+  },
+  {
+   "id": "methodology.4",
+   "verdict": "keep",
+   "reason": "Transcription, thematic analysis and the inductive method without pre-existing frames are quoted.",
+   "support": "an inductive method without pre-existing coding frames for reporting patterns or themes is also helpful",
+   "replace": "",
+   "with": "",
+   "attack": "The inductive quote is phrased as \"helpful\", but it describes the method used in this study."
+  },
+  {
+   "id": "theory.1",
+   "verdict": "keep",
+   "reason": "The approach and the definition of experience are both quoted.",
+   "support": "With the phenomenological lifeworld (Bengtsson 2013. With the lifeworld as ground. A research approach for empirical research in education: The Gothenburg tradition. Indo-Pacific Journal of Phenomenology, 13(1), 01–18.\")) as ontological and epistemological approach",
+   "replace": "",
+   "with": "",
+   "attack": "Looked for an added theory; the lifeworld approach is named as the paper's own."
+  },
+  {
+   "id": "results.1",
+   "verdict": "reword",
+   "reason": "The theme concerns the pupils, not the teachers.",
+   "support": "Visualizing technology to the pupils,",
+   "replace": "Visualizing technology to the teachers",
+   "with": "Visualizing technology to the pupils",
+   "attack": ""
+  },
+  {
+   "id": "results.2",
+   "verdict": "narrow",
+   "reason": "The quotes say only that the themes partly overlap, not through what.",
+   "support": "through shared teaching aspects",
+   "replace": "",
+   "with": "",
+   "attack": ""
+  },
+  {
+   "id": "results.3",
+   "verdict": "reword",
+   "reason": "The quote says \"the teachers\", with no \"most\".",
+   "support": "the teachers did not experience the teaching of digital models as one single idea but as an amalgam of multiple ideas",
+   "replace": "Most teachers",
+   "with": "The teachers",
+   "attack": ""
+  },
+  {
+   "id": "discussion.1",
+   "verdict": "keep",
+   "reason": "Both conclusions are quoted.",
+   "support": "The overall result from this study is that there is not _one_ way to experience digital models, and therefore not _one_ way to teach digital models.",
+   "replace": "",
+   "with": "",
+   "attack": "\"Conclude\" could be too strong, but the paper itself calls it the overall result and a conclusion."
+  },
+  {
+   "id": "discussion.2",
+   "verdict": "narrow",
+   "reason": "No quote links the lack of reflection to teacher education.",
+   "support": ", a gap they link to teacher education",
+   "replace": "",
+   "with": "",
+   "attack": ""
+  },
+  {
+   "id": "discussion.3",
+   "verdict": "narrow",
+   "reason": "No quote names CAD as a topic for further research.",
+   "support": "on CAD and",
+   "replace": "",
+   "with": "",
+   "attack": ""
+  }
+ ]
+}

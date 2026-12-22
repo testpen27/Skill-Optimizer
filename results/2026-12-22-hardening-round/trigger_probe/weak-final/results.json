@@ -1,0 +1,65 @@
+{
+  "exit_reason": "all_passed (iteration 1)",
+  "original_description": "Build an academic literature review matrix (LRM, review matrix, literature matrix, table of previous studies, RRL, IMRAD, evidence or data extraction table) in Excel from scholarly papers the user already has, with one row per paper and an APA 7 citation checked against Crossref (retractions flagged), introduction, methodology, theory, results, discussion, limitations and Scimago (SJR) journal quartile, sorted A-Z, plus a research-gap list across those papers and the quote behind every cell. Also tabulates the user's papers by quartile, retraction status or method. Builds a synthesis matrix (themes by sources) or a Webster and Watson concept matrix only when the user asks for that exact matrix. Not for finding papers (search strings, PRISMA, database searches, downloads), writing the review chapter, summarising one paper or formatting references; never for SWOT, competitor, risk, decision or other non-academic matrices.",
+  "best_description": "Build an academic literature review matrix (LRM, review matrix, literature matrix, table of previous studies, RRL, IMRAD, evidence or data extraction table) in Excel from scholarly papers the user already has, with one row per paper and an APA 7 citation checked against Crossref (retractions flagged), introduction, methodology, theory, results, discussion, limitations and Scimago (SJR) journal quartile, sorted A-Z, plus a research-gap list across those papers and the quote behind every cell. Also tabulates the user's papers by quartile, retraction status or method. Builds a synthesis matrix (themes by sources) or a Webster and Watson concept matrix only when the user asks for that exact matrix. Not for finding papers (search strings, PRISMA, database searches, downloads), writing the review chapter, summarising one paper or formatting references; never for SWOT, competitor, risk, decision or other non-academic matrices.",
+  "best_score": "2/2",
+  "best_train_score": "2/2",
+  "best_test_score": null,
+  "final_description": "Build an academic literature review matrix (LRM, review matrix, literature matrix, table of previous studies, RRL, IMRAD, evidence or data extraction table) in Excel from scholarly papers the user already has, with one row per paper and an APA 7 citation checked against Crossref (retractions flagged), introduction, methodology, theory, results, discussion, limitations and Scimago (SJR) journal quartile, sorted A-Z, plus a research-gap list across those papers and the quote behind every cell. Also tabulates the user's papers by quartile, retraction status or method. Builds a synthesis matrix (themes by sources) or a Webster and Watson concept matrix only when the user asks for that exact matrix. Not for finding papers (search strings, PRISMA, database searches, downloads), writing the review chapter, summarising one paper or formatting references; never for SWOT, competitor, risk, decision or other non-academic matrices.",
+  "iterations_run": 1,
+  "holdout": 0.0,
+  "train_size": 2,
+  "test_size": 0,
+  "history": [
+    {
+      "iteration": 1,
+      "description": "Build an academic literature review matrix (LRM, review matrix, literature matrix, table of previous studies, RRL, IMRAD, evidence or data extraction table) in Excel from scholarly papers the user already has, with one row per paper and an APA 7 citation checked against Crossref (retractions flagged), introduction, methodology, theory, results, discussion, limitations and Scimago (SJR) journal quartile, sorted A-Z, plus a research-gap list across those papers and the quote behind every cell. Also tabulates the user's papers by quartile, retraction status or method. Builds a synthesis matrix (themes by sources) or a Webster and Watson concept matrix only when the user asks for that exact matrix. Not for finding papers (search strings, PRISMA, database searches, downloads), writing the review chapter, summarising one paper or formatting references; never for SWOT, competitor, risk, decision or other non-academic matrices.",
+      "train_passed": 2,
+      "train_failed": 0,
+      "train_total": 2,
+      "train_results": [
+        {
+          "query": "table of previous studies for my master's proposal, 8 journal articles, APA 7",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 8,
+          "runs": 8,
+          "pass": true
+        },
+        {
+          "query": "for each of these 12 DOIs show the journal quartile and whether the paper has been retracted, one table",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 8,
+          "runs": 8,
+          "pass": true
+        }
+      ],
+      "test_passed": null,
+      "test_failed": null,
+      "test_total": null,
+      "test_results": null,
+      "passed": 2,
+      "failed": 0,
+      "total": 2,
+      "results": [
+        {
+          "query": "table of previous studies for my master's proposal, 8 journal articles, APA 7",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 8,
+          "runs": 8,
+          "pass": true
+        },
+        {
+          "query": "for each of these 12 DOIs show the journal quartile and whether the paper has been retracted, one table",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 8,
+          "runs": 8,
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

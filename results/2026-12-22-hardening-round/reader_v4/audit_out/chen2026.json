@@ -1,0 +1,13 @@
+{
+ "id": "chen2026",
+ "sentences_checked": 19,
+ "problems": [
+  {
+   "cell": "methodology",
+   "sentence": "Analysis used a latent structural equation model.",
+   "type": "wrong_attribution",
+   "paper_says": "Mediation analysis was performed using the PROCESS macro (version 4.1) for SPSS, developed by Hayes (2018).",
+   "severity": "major"
+  }
+ ]
+}

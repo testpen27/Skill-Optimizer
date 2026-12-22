@@ -2,7 +2,12 @@
 """Check every LRM cell against the quotes it was written from, and every quote
 against the paper text it was taken from.
 
-    python3 check_evidence.py lrm.json --papers PAPERS_DIR
+    python3 check_evidence.py lrm.json --papers PAPERS_DIR [--write]
+
+--write saves two things back to lrm.json: the page of every quote ("page"), when
+the saved text has page markers (extract_text.py puts them there), and "text_notes",
+what could not be read in the saved text (scanned pages, tables without their
+numbers, signs of a preprint or accepted manuscript). Both appear in the workbook.
 
 Each paper in lrm.json carries, per text column, the verbatim quotes the cell
 was written from:
@@ -27,10 +32,13 @@ ERROR (exit 1), fix by cutting or narrowing the cell, never by adding:
     "..." inside a quote skips words, the pieces must appear in order;
   - a number in a cell that none of the paper's quotes contains
     (numbers are never computed, rounded or converted);
-  - no saved text for a paper that has quotes.
+  - no saved text for a paper that has quotes;
+  - a Results cell of a paper read in full whose quotes come from the abstract
+    (quote the Results section instead; a protocol's own sentence is exempt).
 WARN:
   - a column's quote is hedged ("may", "suggest", ...) and its cell is not;
   - a cell uses causal wording ("leads to", "improves", ...) its quotes do not;
+  - the text just before a quoted number names a group ("in men") the cell leaves out;
   - no source_basis recorded for the paper.
 """
 
@@ -46,7 +54,8 @@ import re
 import sys
 import unicodedata
 
-from common import clean_doi, scrub
+from common import clean_doi, scrub, split_sentences
+from extract_text import PAGE_MARK, text_notes
 
 TEXT_FIELDS = ["introduction", "methodology", "theory", "results", "discussion", "limitations"]
 BASES = {"full text", "partial", "abstract only"}
@@ -55,6 +64,7 @@ HEDGES = re.compile(r"\b(may|might|could|suggests?|suggested|appears?|appeared|p
 CAUSAL = re.compile(r"\b(caus(?:e|es|ed|ing)|leads? to|led to|results? in|resulted in|due to|because of|"
                     r"effects? of|impacts? (?:on|of)|improv(?:e|es|ed)|increas(?:e|es|ed)|"
                     r"reduc(?:e|es|ed)|drives?|drove)\b", re.I)
+PROTOCOL = re.compile(r"\bprotocol\b.*\bno results\b", re.I)
 NUMBER = re.compile(r"(?<![\w.])(?:\d[\d,]*(?:\.\d+)?|\.\d+)")
 
 
@@ -92,6 +102,64 @@ def quote_found(quote, text_sq):
     return True
 
 
+def paged(text):
+    """(squashed text without page markers, [(start offset, page label)]). The label is
+    "p. 105" when the marker carries the printed number, else "PDF p. 5"."""
+    marks = list(PAGE_MARK.finditer(text))
+    if not marks:
+        return squash(text), []
+    out, starts, n = [squash(text[:marks[0].start()])], [], 0
+    n = len(out[0])
+    for k, m in enumerate(marks):
+        body = squash(text[m.end():marks[k + 1].start() if k + 1 < len(marks) else len(text)])
+        starts.append((n, f"p. {m.group(2)}" if m.group(2) else f"PDF p. {m.group(1)}"))
+        out.append(body)
+        n += len(body)
+    return "".join(out), starts
+
+
+def page_of(quote, text_sq, starts):
+    """The page label where the quote starts, or None."""
+    piece = next((squash(x.strip(" .,;:")) for x in re.split(r"\s*(?:\.\.\.|\u2026)\s*", norm(quote)) if x.strip(" .,;:")), "")
+    i = text_sq.find(piece) if piece else -1
+    if i < 0 or not starts:
+        return None
+    label = None
+    for at, lab in starts:
+        if at <= i:
+            label = lab
+    return label
+
+
+def context_of(quote, text, before=320, after=160):
+    """The paper's text around a quote: '...before [QUOTE] after...', whole sentences where possible,
+    or "" when the quote is not found. A quote can be exact and still mislead when its limit (in men
+    only, at follow-up, in a sensitivity analysis) sits in the sentence next to it."""
+    keep, idx = [], []
+    for m in PAGE_MARK.finditer(text):
+        text = text[:m.start()] + " " * (m.end() - m.start()) + text[m.end():]
+    for i, ch in enumerate(text):
+        for c in squash(ch):
+            keep.append(c)
+            idx.append(i)
+    flat = "".join(keep)
+    pieces = [squash(x.strip(" .,;:")) for x in re.split(r"\s*(?:\.\.\.|\u2026)\s*", norm(quote)) if x.strip(" .,;:")]
+    if not pieces:
+        return ""
+    a = flat.find(pieces[0])
+    b = flat.find(pieces[-1], a) if a >= 0 else -1
+    if a < 0 or b < 0:
+        return ""
+    lo, hi = idx[a], idx[min(b + len(pieces[-1]), len(idx)) - 1] + 1
+    left, right = text[max(0, lo - before):lo], text[hi:hi + after]
+    m = re.search(r"(?<=[.!?])\s+(?=[A-Z\[*_])", left)           # start at a sentence, not mid-word
+    left = left[m.end():] if m and len(left) - m.end() > 60 else left
+    ends = [x.end() for x in re.finditer(r"[.!?](?=\s|$)", right)]
+    right = right[:ends[-1]] if ends else right
+    clean = lambda t: re.sub(r"\s+", " ", re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", t)).strip()
+    return f"{clean(left)} [QUOTE] {clean(right)}".strip()
+
+
 def numbers(s):
     """Numbers as written, normalised only so the same value matches: '1,234' ->
     '1234', '.03' -> '0.03'. No rounding: 0.031 and 0.03 stay different."""
@@ -117,6 +185,27 @@ def paper_text(papers_dir, p):
     return None, None
 
 
+GROUP = re.compile(r"\b(?:in|among|for|of) (?:the |older |younger |adult )?(men|women|males|females|boys|girls|"
+                   r"(?:\w+ )?(?:sub-?group|sub-?sample)s?)\b", re.I)
+
+
+def missing_group(sentence, quotes, text):
+    """A group ("in men") that the paper names in the two sentences before a quoted number, when
+    neither the quote nor the cell sentence names it; else None. A hint for a person, not a proof."""
+    nums = {n for n in numbers(sentence) if "." in n}
+    for q in quotes:
+        if not nums & numbers(q):
+            continue
+        before = context_of(q, text).split("[QUOTE]")[0]
+        near = " ".join(re.split(r"(?<=[.!?])\s+", before.strip())[-2:])
+        for m in GROUP.finditer(near):
+            word = m.group(1).lower()
+            stem = word.split()[-1].rstrip("s")
+            if not re.search(rf"\b{re.escape(stem)}", (sentence + " " + q).lower()):
+                return m.group(0)
+    return None
+
+
 def check(data, papers_dir):
     errors, warns = [], []
     for i, p in enumerate(data.get("papers") or [], 1):
@@ -139,7 +228,17 @@ def check(data, papers_dir):
         if quotes_all and text is None:
             errors.append(f"{tag}: no saved text in {papers_dir} named after its id or DOI; "
                           f"save the text that was read as <id>.txt")
-        text_n = squash(text) if text else None
+        text_n, starts = paged(text) if text else (None, [])
+        if text:
+            p["text_notes"] = text_notes(text)
+            for note in p["text_notes"]:
+                warns.append(f"{tag}: {note}")
+            for f in TEXT_FIELDS:
+                for item in ev.get(f) or []:
+                    if isinstance(item, dict) and starts:
+                        pg = page_of(item.get("q") or "", text_n, starts)
+                        if pg:
+                            item["page"] = pg
         all_nums = set()
         for f, q in quotes_all:
             if f != "_abstract_claims":      # body quotes (columns and caveats) back a cell's numbers; the abstract's claims never do
@@ -164,9 +263,21 @@ def check(data, papers_dir):
             if not qs:
                 errors.append(f"{tag} {f}: filled cell has no quotes in evidence")
                 continue
+            from_abs = [it for it in ev.get(f) or [] if isinstance(it, dict) and "abstract" in (it.get("loc") or "").lower()]
+            if from_abs and p.get("source_basis") == "full text" and f in ("results", "discussion") \
+                    and not PROTOCOL.search(p.get("results") or ""):
+                msg = (f"{tag} {f}: {len(from_abs)} of {len(ev[f])} quotes come from the abstract; "
+                       f"quote the {'Results section' if f == 'results' else 'discussion or conclusion'} instead")
+                (errors if f == "results" else warns).append(msg)
             missing = sorted(numbers(cell) - all_nums, key=lambda x: float(x))
             if missing:
                 errors.append(f"{tag} {f}: number(s) {', '.join(missing)} in the cell are in none of the paper's quotes")
+            if text and f == "results":
+                for sent in split_sentences(cell):
+                    g = missing_group(sent, qs, text)
+                    if g:
+                        warns.append(f'{tag} {f}: just before a quoted number the paper says "{g}", but the cell does not: '
+                                     f'"{sent[:80]}"; check which group the number is for')
             joined = " ".join(qs)
             if HEDGES.search(joined) and not HEDGES.search(cell):
                 h = HEDGES.search(joined).group(0)
@@ -182,6 +293,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("lrm")
     ap.add_argument("--papers", required=True, help="folder holding the saved text of each paper")
+    ap.add_argument("--write", action="store_true", help="save page numbers and text notes to lrm.json")
     a = ap.parse_args(argv)
     try:
         data = scrub(json.load(open(a.lrm, encoding="utf-8")))
@@ -189,6 +301,9 @@ def main(argv=None):
         print(f"Error: {e}", file=sys.stderr)
         return 1
     errors, warns = check(data, a.papers)
+    if a.write:
+        with open(a.lrm, "w", encoding="utf-8") as fh:
+            json.dump(data, fh, ensure_ascii=False, indent=2)
     for w in warns:
         print("WARN:  " + w)
     for e in errors:

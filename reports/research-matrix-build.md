@@ -622,3 +622,89 @@ Same 8 papers, same Haiku readers, same Opus verifier; only the reading instruct
   a rough guide (it catches 17 of 21 of v1's flagged sentences but also marks 32 unflagged ones), so v3 is expected to
   flag about as few as v2, not proven. Rerun the verifier on `v3_cells_before_verification.json` after the reset.
 - The rule is in `reading-and-writing.md` (v3 wording). A rescue helper for the remaining trims is not built.
+
+## Hardening round (2026-12-22)
+
+Raw files: `results/2026-12-22-hardening-round/`. Same 8 psychology and health papers as the November run.
+
+### Security check of the repository
+All 16 branches, 192 commits, every patch, 10 `.skill` packages and the GitHub Actions side were scanned for
+Shai-Hulud and related worm indicators (Unit 42, updated July 2026; Microsoft's ChainDrop report, August 2026): none
+found, no secrets in history, one workflow, no install scripts. Not covered: waves after August 2026 and the user's own
+computer.
+
+### `research-superpowers` compared
+It is a wiki, drafting and peer-review workflow for theology and archaeology (MIT): no matrix, quartile, retraction or
+overclaim check, so it does not duplicate this skill. Ideas taken, with our own code: a page anchor on every quote,
+detection of scanned pages and of preprints or accepted manuscripts, and running each behaviour scenario with and
+without the skill (that one it credits to obra/superpowers).
+
+### What changed
+1. **The exact helper prompts ship in `prompts/`.** Until now the tested reader instructions existed only in
+   `results/`, so every chat had to write its own. A helper is now started with one line. The chat reads about a quarter
+   less instruction text for an LRM (5,889 words against 8,057).
+2. **Evidence sheet.** Every cell sentence, the quotes behind it, and their page or section.
+3. **`extract_text.py`.** Page markers (printed page numbers only when one offset holds on most pages), scanned pages,
+   tables whose numbers were lost, signs of a preprint. 9 of 20 saved web texts had lost some or all table numbers while
+   labelled "full text"; the Summary sheet now says so and the skill prefers the PDF.
+4. **Results quoted from the abstract are an error.** The v3 reader did it for one paper of eight, which defeats the
+   overclaim check.
+5. **The verifier sees the text around each quote, and may restore wording.** A `reword` puts back a hedge or a limit;
+   the script applies it only if every content word and number is in the paper's quotes, their context or the sentence.
+6. **Missing-group check.** A warning, and a hint to the verifier, when the text just before a quoted number names a
+   group ("in men") that the cell leaves out.
+7. Smaller: papers are data and never instructions (written rule); preprint and published version of one work flagged;
+   SJR is not JCR (Summary note); reporting guidelines are not theories; stale lines in the references fixed.
+
+### Reader versions
+
+| | v1 | v3 | v4 (shipped prompt) |
+|---|---|---|---|
+| Cell words, 8 papers | 1,982 | 1,863 | 1,740 |
+| Cells over their word limit (of 48) | 13 | 2 | 1 |
+| Results quotes taken from the abstract | 1 | 4 | 0 |
+| Discussion and Limitations cells opening "The authors" (of 16) | 16 | 14 | 2 |
+| Sentences flagged by the quotes-only verifier | 21 of 108 | 9 and 13 of 116 (two runs) | 7 of 133 |
+| Full-text audit before verification | 3 minor in 117 | not audited | 4 minor, **2 major** in 141 |
+
+**The audit found what the flag count hid.** v4 has the fewest flags, and it had the two worst errors: a correlation for
+men reported for everyone (`zalewska2023`), and a preliminary model check reported as the main analysis (`chen2026`).
+Both cells matched their quotes exactly; the limit was in the neighbouring sentence. A low flag rate does not mean a
+true matrix. This is why changes 5 and 6 and the reader rule "quote a finding with its limit" were added.
+
+- Verifier with context: 13 sentences reworded, 0 trimmed, 2 cuts; the four minor problems fixed, both major ones still
+  passed.
+- Reader rule: `chen2026` and `xiao2026` correct on a re-read, `zalewska2023` still dropped "in men".
+- Missing-group check: one warning in 20 papers' matrices, on that error. As a silent hint the verifier ignored it; asked to answer the hint, it reworded the cell to
+  "In men, more frequent walking had the strongest negative correlation with BDI". A group it leaves out anyway is listed
+  for the session as CHECK THE GROUP.
+
+**Regression on 48 planted subtle errors:** 46 caught (47 in November; one of the two misses is the one every version
+misses). 34 were reworded, and all 34 rewordings removed the planted error with no outside word.
+
+### Description and triggering
+Probe model Opus 5.6, 25 competing skills installed, including all of `research-superpowers`. New set of 24 harder
+queries (`evals/trigger-eval-hard.json`).
+
+| Description | Hard set | Original set | Two weak queries, 8 runs each |
+|---|---|---|---|
+| November | 71 of 72 | not rerun | 8 of 16 |
+| Adds limitations, gap list, quotes, evidence and extraction table, retraction status | 70 of 72 | 74 of 74 | 14 of 16 |
+| Final: also "table of previous studies" | not rerun | not rerun | 16 of 16 |
+
+The November description was already near the ceiling. The gain is on two phrasings; the rest of the edit makes the
+description true to what the skill now does.
+
+### Behaviour
+Five new scenarios (JCR request, instructions hidden in a paper, preprint and published version, scanned PDFs, "where in
+the paper is this?"): 5 of 5 as the rules require. All 19 are in `evals/behaviour-scenarios.json`;
+`scripts/behaviour_pack.py` prints each one with or without the skill. One agent answered the five in one go, so they
+are not fully independent.
+
+### Limits
+- One run per version, 8 papers, one field; the auditor and the verifier are the same model family.
+- The final reader prompt was run on 3 of the 8 papers after its last rule was added, not on all 8.
+- A limit stated far from the number (not in the two sentences before it), or only in a table that could not be read,
+  is still missed. Prefer the PDF.
+- The hint paragraph was added to the verifier prompt after the 48-error regression, which has no hints in its inputs.
+- `extract_text.py` was tested on a generated PDF and on saved web texts, not on a publisher's PDF.

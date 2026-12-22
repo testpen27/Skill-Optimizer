@@ -1,0 +1,88 @@
+{
+ "verdicts": [
+  {
+   "id": "introduction.1",
+   "verdict": "keep",
+   "reason": "The aim matches the quote.",
+   "support": "this protocol outlines a review aiming to investigate how the above-mentioned intervention characteristics and individual characteristics moderate the effects of chronic exercise on overall depression severity and the different symptoms of depression in older adults",
+   "attack": "Tried a scope shift, but moderators, outcomes and population are the same."
+  },
+  {
+   "id": "introduction.2",
+   "verdict": "keep",
+   "reason": "The gap claim is quoted with its hedge.",
+   "support": "to our knowledge, there is no published review or meta-analysis that attempts to uncover the effects of chronic exercise on the broadest possible range of symptoms as described in the DSM",
+   "attack": "Tried the omitted 'published', but 'To the authors' knowledge' already limits the claim to reviews known to them."
+  },
+  {
+   "id": "methodology.1",
+   "verdict": "keep",
+   "reason": "Review type, RCT restriction, exercise topic and age threshold are quoted.",
+   "support": "the mean age of each arm of the RCT is 60 years or above",
+   "attack": "Tried 'chronic exercise' as an addition, but the quotes describe a review 'on the effects of chronic exercise on depression in older adults'."
+  },
+  {
+   "id": "methodology.2",
+   "verdict": "keep",
+   "reason": "The search start is quoted.",
+   "support": "The following electronic databases will be searched from inception to shortly before publishing the meta-analysis",
+   "attack": "Tried the omitted end date, but the omission adds no claim."
+  },
+  {
+   "id": "methodology.3",
+   "verdict": "keep",
+   "reason": "Independent screening and ROB2 rating are quoted.",
+   "support": "The two reviewers will independently rate the quality of the included studies with ROB2.",
+   "attack": "Tried 'screen studies' as wider than title and abstract, but the quote uses 'independently screen' for that stage and the sentence claims no other stage."
+  },
+  {
+   "id": "methodology.4",
+   "verdict": "keep",
+   "reason": "Model and effect size are quoted.",
+   "support": "Summary effects will be calculated as Hedges’ g using random-effects weights.",
+   "attack": "Tried a model and statistic mismatch, but the quote pairs the two."
+  },
+  {
+   "id": "results.1",
+   "verdict": "keep",
+   "reason": "The quote calls the article a protocol, and the search and analysis are quoted in the future tense.",
+   "support": "In this article, we have outlined a protocol for a systematic and meta-analytical review on the effects of chronic exercise on depression in older adults",
+   "attack": "Tried 'reports no results' as not stated word for word, but it follows from a protocol whose databases 'will be searched'."
+  },
+  {
+   "id": "discussion.1",
+   "verdict": "keep",
+   "reason": "The expectation and its size are quoted.",
+   "support": "we expect to find a moderate effect of exercise on depression compared to active and passive control groups with no exercise components",
+   "attack": "Tried it as a finding rather than an expectation, but 'expect' is retained."
+  },
+  {
+   "id": "discussion.2",
+   "verdict": "keep",
+   "reason": "Both statements are quoted with their hedges.",
+   "support": "the conclusions drawn from this review may serve as a basis for developing evidence-based recommendations for individualized exercise programs",
+   "attack": "Tried a dropped hedge, but 'may' is retained in both halves and the research-gap part is quoted."
+  },
+  {
+   "id": "limitations.1",
+   "verdict": "keep",
+   "reason": "The exclusion and its consequence are quoted.",
+   "support": "Therefore, no conclusions can be drawn for exercise interventions as add-on treatment.",
+   "attack": "Tried 'so' as an added cause, but the quote says 'Therefore'."
+  },
+  {
+   "id": "limitations.2",
+   "verdict": "keep",
+   "reason": "Both anticipated limitations are quoted.",
+   "support": "We further anticipate limitations in form of heterogenous data and a wide variance in the reporting of the exercise characteristics (e.g., detailedness) and the individual characteristics.",
+   "attack": "Tried it as an observed result, but 'anticipate' is retained."
+  },
+  {
+   "id": "limitations.3",
+   "verdict": "keep",
+   "reason": "The need for further research on these factors is quoted.",
+   "support": "such as comorbidities or physical fitness level still require further research to understand their influence",
+   "attack": "Tried the omitted 'such as', but naming only the examples does not widen the claim."
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "id": "welcomechamberlain2025",
+ "source_basis": "full text",
+ "type": "Quantitative",
+ "introduction": "The study examined depression and physical activity in employees with access to a multi-modal digital mental health platform. It notes a paucity of data on the platform's impact on different areas of health and well-being.",
+ "methodology": "A prospective, observational study of individuals who recently sought services through an employer-sponsored, multi-modal digital mental health platform. Participants were 18 years or older and lived in the United States. Data were collected online from September 2021 to May 2022. Physical activity (IPAQ) and depression (PHQ-9) were measured.",
+ "theory": "",
+ "results": "In 480 adults with complete data, the underactive group increased MVPA by 60.33 min/week, a 117% increase (p < .001), and 27.5% became active. Active participants showed no statistically significant change. Participants screening positive (n = 178) fell 4.88 PHQ-9 points, a 35% reduction (p < .001).",
+ "discussion": "The study highlights a beneficial impact of a multi-modal platform across distinct but related health domains. It stresses the need for digital health platforms to broaden their focus beyond single domains and adopt comprehensive, multi-modal treatment models. Digital, remotely delivered interventions may be particularly beneficial for underactive adults.",
+ "limitations": "Being observational, the study was unable to determine the temporal sequence of changes. Its single-item measure has yet to be validated. Completers had a higher proportion of White-identifying participants, and employer sponsorship limits generalizability. An experimental design with random assignment is needed, with longer follow-up, perhaps 6 or 12 months.",
+ "evidence": {
+  "introduction": [
+   {
+    "q": "To contribute to literature on the link between mental and behavioral health within a single intervention, we examined levels of depression and physical activity in a real-world sample of employees with access to this digital mental health platform.",
+    "loc": "Introduction"
+   },
+   {
+    "q": "There is a paucity of data on the impact of a multi-modal digital mental health platform like this on different areas of health and well-being.",
+    "loc": "Introduction"
+   }
+  ],
+  "methodology": [
+   {
+    "q": "This investigation was a prospective, observational study of individuals who recently sought services through an employer-sponsored, multi-modal digital mental health benefits platform",
+    "loc": "Method, Design and participants"
+   },
+   {
+    "q": "Eligible participants were 18 years or older, lived in the United States",
+    "loc": "Method, Design and participants"
+   },
+   {
+    "q": "The study was conducted between September 2021 and May 2022.",
+    "loc": "Method, Design and participants"
+   },
+   {
+    "q": "All data were collected through a secure, online survey platform",
+    "loc": "Method, Procedures"
+   },
+   {
+    "q": "The International Physical Activity Questionnaire—Short Form (IPAQ) (35) measured volume of physical activity",
+    "loc": "Method, Measures"
+   },
+   {
+    "q": "The Patient Health Questionnaire (PHQ-9) (38) assessed the presence and severity of depression symptoms over the past two weeks.",
+    "loc": "Method, Measures"
+   }
+  ],
+  "theory": [],
+  "results": [
+   {
+    "q": "Four hundred and eighty adults (63.6%) provided complete IPAQ data for both surveys.",
+    "loc": "Results, Study participants"
+   },
+   {
+    "q": "Participants who were classified as underactive at baseline ( _n_ = 211) reported an average increase of 60.33 min/week in activity, representing a statistically significant 117% increase in MVPA ( _p_ < .001).",
+    "loc": "Results, Aim 3"
+   },
+   {
+    "q": "In addition, 27.5% of this sample improved their level of physical activity enough to be classified as active at follow-up",
+    "loc": "Results, Aim 3"
+   },
+   {
+    "q": "Participants who were classified as active at baseline ( _n_ = 269) reported no statistically significant change in their activity at follow-up",
+    "loc": "Results, Aim 3"
+   },
+   {
+    "q": "Participants with a positive depression screening at baseline ( _n_ = 178) reported an average decrease of 4.88 points on the PHQ-9",
+    "loc": "Results, Aim 3"
+   },
+   {
+    "q": "representing a statistically significant 35% reduction in depressive symptoms ( _p_ < .001)",
+    "loc": "Results, Aim 3"
+   }
+  ],
+  "discussion": [
+   {
+    "q": "These findings highlight the beneficial impact of a novel, multi-modal digital mental health platform in bringing about positive change in distinct, but related, domains of health.",
+    "loc": "Conclusions"
+   },
+   {
+    "q": "Our findings underscore the need for digital health platforms to broaden their focus beyond single domains and adopt comprehensive, multi-modal treatment models",
+    "loc": "Conclusions"
+   },
+   {
+    "q": "These findings contribute to growing evidence that digital, remotely delivered interventions are scalable and may be particularly beneficial for underactive adults seeking mental health support or aiming to increase physical activity",
+    "loc": "Discussion"
+   }
+  ],
+  "limitations": [
+   {
+    "q": "This study was observational in nature, meaning that while we were able to observe that depression symptoms and MVPA improved over time, we were unable to determine the temporal sequence of the changes.",
+    "loc": "Discussion, Limitations"
+   },
+   {
+    "q": "We also designed a single-item, self-report question to assess the impact of mental health issues on physical activity participation.",
+    "loc": "Discussion, Limitations"
+   },
+   {
+    "q": "this item has yet to be validated and may be inaccurately measuring the barrier that mental health may pose to participation in physical activity",
+    "loc": "Discussion, Limitations"
+   },
+   {
+    "q": "we observed a higher proportion of White-identifying participants among completers of the follow-up survey, compared to non-completers",
+    "loc": "Discussion, Limitations"
+   },
+   {
+    "q": "This, paired with the fact that platform access was gated by employer-sponsorship, limits the generalizability of our findings.",
+    "loc": "Discussion, Limitations"
+   },
+   {
+    "q": "A prospective, experimental design and random assignment to treatment conditions is needed to test the directionality and causality of these improvements",
+    "loc": "Discussion, Limitations"
+   },
+   {
+    "q": "future investigations should utilize a longer-term follow-up period (perhaps 6 or 12 months)",
+    "loc": "Conclusions"
+   },
+   {
+    "q": "future research could examine whether results differ when alternative cut-off thresholds or severity categories are applied",
+    "loc": "Discussion, Limitations"
+   },
+   {
+    "q": "future research could explore how occupational context may influence engagement with digital mental health tools and subsequent behavior change",
+    "loc": "Discussion, Limitations"
+   },
+   {
+    "q": "We also did not assess implementation-related factors (e.g., feasibility, organizational engagement, communication strategies), which are critical considerations for scaling digital mental health interventions and should be a focus of future research.",
+    "loc": "Discussion, Limitations"
+   }
+  ]
+ },
+ "abstract_claims": [
+  {
+   "q": "Approximately 47% of participants were physically underactive at baseline, defined as <150 min of physical activity per week.",
+   "loc": "Abstract"
+  },
+  {
+   "q": "Men participated in more physical activity than women ( _p_ = 0.005), while women and individuals identifying as gender non-binary reported more depression symptoms than men ( _p_ s < 0.05).",
+   "loc": "Abstract"
+  },
+  {
+   "q": "Older adults reported fewer depression symptoms than younger adults ( _r_ = −0.16, _p_ < 0.001).",
+   "loc": "Abstract"
+  },
+  {
+   "q": "Baseline MVPA baseline was negatively correlated with depression symptoms ( _r_ = −0.19, _p_ < 0.001).",
+   "loc": "Abstract"
+  },
+  {
+   "q": "Depression scores significantly improved, with 66.9% of adults at risk of depression improving or recovering ( _p_ < 0.001) and 94% of adults with low depression symptoms maintaining this status over time ( _p_ = 0.004).",
+   "loc": "Abstract"
+  },
+  {
+   "q": "Physical activity participation improved by 117% among individuals deemed underactive at baseline ( _p_ < 0.001), while individuals who were active at baseline maintained high levels of physical activity ( _p_ = 0.06).",
+   "loc": "Abstract"
+  },
+  {
+   "q": "Adults with access to a multi-modal digital mental health platform reported significant beneficial changes in depression symptoms and physical activity participation.",
+   "loc": "Abstract"
+  },
+  {
+   "q": "Digital mental health tools may have the potential to elicit positive change in physical health domains, as well as mental health.",
+   "loc": "Abstract"
+  }
+ ],
+ "caveats": [
+  {
+   "q": "Information about mental health diagnoses was not available.",
+   "loc": "Method, Procedures"
+  },
+  {
+   "q": "Data were not available for engagement in the group psychoeducational sessions as registration for those was anonymous.",
+   "loc": "Method, Platform engagement"
+  },
+  {
+   "q": "Baseline PHQ-9 scores were significantly lower among completers, and we observed a higher proportion of White-identifying participants among completers compared to non-completers.",
+   "loc": "Results, Study participants"
+  },
+  {
+   "q": "There were no significant differences in MVPA, age, or gender between completers and non-completers.",
+   "loc": "Results, Study participants"
+  },
+  {
+   "q": "the standard deviation within each group indicated substantial heterogeneity",
+   "loc": "Results, Aim 1"
+  },
+  {
+   "q": "There were no significant differences in PHQ-9 score across races and ethnicities ( _p_ = 0.85).",
+   "loc": "Results, Aim 1"
+  },
+  {
+   "q": "There were no significant differences in MVPA based on other gender identities or races and ethnicities ( _p_ s > 0.07), and no significant correlation between MVPA and age ( _p_ = 0.43).",
+   "loc": "Results, Aim 1"
+  },
+  {
+   "q": "comparisons revealed a statistically—but not clinically—significant difference",
+   "loc": "Results, Aim 1"
+  },
+  {
+   "q": "though the standard deviations indicate substantial heterogeneity in the sample",
+   "loc": "Results, Aim 2"
+  },
+  {
+   "q": "These levels of improvement in depression were statistically significant but potentially not clinically significant given the average change was less than the 5 points deemed clinically meaningful change on the PHQ-9.",
+   "loc": "Results, Aim 3"
+  },
+  {
+   "q": "though there was considerable heterogeneity in this group",
+   "loc": "Results, Aim 3"
+  },
+  {
+   "q": "Participants who were classified as active at baseline ( _n_ = 269) reported no statistically significant change in their activity at follow-up",
+   "loc": "Results, Aim 3"
+  },
+  {
+   "q": "Although we observed a slight, non-significant decrease of 28 min per week",
+   "loc": "Discussion"
+  },
+  {
+   "q": "Although these improvements are promising, the group's average activity at follow-up remained below the recommended 150 min of MVPA per week, likely because the platform was not explicitly designed to promote physical activity.",
+   "loc": "Discussion"
+  },
+  {
+   "q": "This study was observational in nature, meaning that while we were able to observe that depression symptoms and MVPA improved over time, we were unable to determine the temporal sequence of the changes.",
+   "loc": "Discussion, Limitations"
+  },
+  {
+   "q": "We also designed a single-item, self-report question to assess the impact of mental health issues on physical activity participation.",
+   "loc": "Discussion, Limitations"
+  },
+  {
+   "q": "this item has yet to be validated and may be inaccurately measuring the barrier that mental health may pose to participation in physical activity",
+   "loc": "Discussion, Limitations"
+  },
+  {
+   "q": "we did not examine whether outcomes varied by industry sector",
+   "loc": "Discussion, Limitations"
+  },
+  {
+   "q": "We also did not assess implementation-related factors (e.g., feasibility, organizational engagement, communication strategies), which are critical considerations for scaling digital mental health interventions and should be a focus of future research.",
+   "loc": "Discussion, Limitations"
+  },
+  {
+   "q": "This, paired with the fact that platform access was gated by employer-sponsorship, limits the generalizability of our findings.",
+   "loc": "Discussion, Limitations"
+  },
+  {
+   "q": "Given the observational nature of the present study, future investigations should incorporate an experimental design to determine the causality of improvement in physical activity engagement and depressive symptoms.",
+   "loc": "Conclusions"
+  },
+  {
+   "q": "given the relatively short duration of the present study",
+   "loc": "Conclusions"
+  }
+ ]
+}

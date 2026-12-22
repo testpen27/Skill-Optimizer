@@ -1,0 +1,304 @@
+{
+ "id": "xiao2026",
+ "source_basis": "full text",
+ "type": "Theoretical/Review",
+ "introduction": "The review aimed to evaluate structured exercise effects on depressive symptoms, anxiety and HRQoL in adults with RA. Less attention has been given to these as primary outcomes of exercise interventions.",
+ "methodology": "A systematic review and meta-analysis reported in accordance with PRISMA 2020. Databases were searched to 26 November 2025. Two reviewers screened studies and extracted data. Eligible studies were randomized trials of structured exercise against a non-exercise comparator. Random-effects meta-analysis pooled Hedges’ g; RoB 2 and GRADE assessed bias and certainty.",
+ "theory": "",
+ "results": "The 15 included trials involved 1652 participants. Exercise lowered depressive symptom scores (SMD = −0.49; 95% CI, −0.70 to −0.28; P < 0.001) and anxiety scores (SMD = −0.45; 95% CI, −0.65 to −0.25; P < 0.001). It improved QoL/HRQoL (SMD = 0.45; 95% CI, 0.18 to 0.71; P = 0.001).",
+ "discussion": "The authors suggest that exercise may provide psychological and quality-of-life benefits as an adjunct to standard RA care. Current evidence is insufficient to identify the most effective exercise modality, dose, supervision strategy, or delivery format. Exercise should not be viewed as a substitute for pharmacologic disease control or formal mental-health care when these are indicated.",
+ "limitations": "The included trials were generally small and varied in intervention characteristics, comparator conditions and outcome instruments. Most psychological and HRQoL outcomes were self-reported. Few studies per outcome limited subgroup precision. Only English-language full-text articles were included, which may have introduced language bias. Future RA exercise trials should prespecify psychological and HRQoL outcomes and include longer follow-up.",
+ "evidence": {
+  "introduction": [
+   {
+    "q": "Accordingly, this systematic review and meta-analysis aimed to evaluate the effects of structured exercise interventions on depressive symptoms, anxiety, and HRQoL in adults with RA.",
+    "loc": "Introduction"
+   },
+   {
+    "q": "Less attention has been given to depressive symptoms, anxiety, and HRQoL as primary outcomes of exercise interventions in adults with RA.",
+    "loc": "Introduction"
+   }
+  ],
+  "methodology": [
+   {
+    "q": "This systematic review and meta-analysis was conducted and reported in accordance with the PRISMA 2020 statement",
+    "loc": "Methods: Protocol and reporting"
+   },
+   {
+    "q": "We systematically searched PubMed, Embase, the Cochrane Central Register of Controlled Trials (CENTRAL), Web of Science Core Collection, Scopus, PsycINFO, and an additional EBSCOhost search from database inception to 26 November 2025.",
+    "loc": "Methods: Search strategy"
+   },
+   {
+    "q": "Two reviewers independently screened titles and abstracts, assessed full texts for eligibility, and extracted data using predefined forms.",
+    "loc": "Methods: Study selection and data extraction"
+   },
+   {
+    "q": "(1) randomized controlled trials; (2) adults aged 18 years or older with RA",
+    "loc": "Methods: Eligibility criteria"
+   },
+   {
+    "q": "(3) evaluation of a structured exercise intervention; (4) inclusion of a non-exercise comparator",
+    "loc": "Methods: Eligibility criteria"
+   },
+   {
+    "q": "Random-effects meta-analyses were conducted",
+    "loc": "Methods: Statistical analysis"
+   },
+   {
+    "q": "standardized mean differences (SMDs; Hedges’ g)",
+    "loc": "Methods: Statistical analysis"
+   },
+   {
+    "q": "Risk of bias was assessed at the outcome level using the Cochrane Risk of Bias 2 tool (RoB 2)",
+    "loc": "Methods: Risk of bias and certainty of evidence"
+   },
+   {
+    "q": "The certainty of evidence for each pooled outcome was assessed using the GRADE framework",
+    "loc": "Methods: Risk of bias and certainty of evidence"
+   }
+  ],
+  "theory": [],
+  "results": [
+   {
+    "q": "The 15 included trials involved 1652 participants",
+    "loc": "Results: Study and participant characteristics"
+   },
+   {
+    "q": "Eleven trials involving 685 participants reported depressive symptom outcomes",
+    "loc": "Results: Effects on depressive symptoms"
+   },
+   {
+    "q": "exercise was associated with lower depressive symptom scores than non-exercise control conditions",
+    "loc": "Results: Effects on depressive symptoms"
+   },
+   {
+    "q": "SMD = −0.49; 95% CI, −0.70 to −0.28; P < 0.001",
+    "loc": "Results: Effects on depressive symptoms"
+   },
+   {
+    "q": "Seven trials involving 403 participants reported anxiety outcomes",
+    "loc": "Results: Effects on anxiety"
+   },
+   {
+    "q": "exercise was associated with lower anxiety scores than control conditions",
+    "loc": "Results: Effects on anxiety"
+   },
+   {
+    "q": "SMD = −0.45; 95% CI, −0.65 to −0.25; P < 0.001",
+    "loc": "Results: Effects on anxiety"
+   },
+   {
+    "q": "Seven trials involving 564 participants reported quality-of-life or health-related quality-of-life (QoL/HRQoL) outcomes",
+    "loc": "Results: Effects on health-related quality of life"
+   },
+   {
+    "q": "exercise was associated with significantly improved QoL/HRQoL compared with control conditions",
+    "loc": "Results: Effects on health-related quality of life"
+   },
+   {
+    "q": "SMD = 0.45; 95% CI, 0.18 to 0.71; P = 0.001",
+    "loc": "Results: Effects on health-related quality of life"
+   }
+  ],
+  "discussion": [
+   {
+    "q": "These findings suggest that exercise may provide psychological and quality-of-life benefits as an adjunct to standard RA care.",
+    "loc": "Discussion"
+   },
+   {
+    "q": "However, current evidence is insufficient to identify the most effective exercise modality, dose, supervision strategy, or delivery format.",
+    "loc": "Discussion"
+   },
+   {
+    "q": "Exercise should not be viewed as a substitute for pharmacologic disease control or formal mental-health care when these are indicated.",
+    "loc": "Conclusions"
+   }
+  ],
+  "limitations": [
+   {
+    "q": "The included trials were generally small and varied substantially in intervention characteristics, comparator conditions, and outcome instruments.",
+    "loc": "Discussion"
+   },
+   {
+    "q": "Most psychological and HRQoL outcomes were self-reported",
+    "loc": "Discussion"
+   },
+   {
+    "q": "The number of studies contributing to each outcome was limited, reducing the precision of subgroup analyses and limiting the ability to assess publication bias",
+    "loc": "Discussion"
+   },
+   {
+    "q": "only English-language full-text articles were included in the final review because translation resources were not available",
+    "loc": "Methods: Protocol and reporting"
+   },
+   {
+    "q": "This restriction may have introduced language bias and is acknowledged as a limitation.",
+    "loc": "Methods: Protocol and reporting"
+   },
+   {
+    "q": "Future RA exercise trials should prespecify psychological and HRQoL outcomes, enroll samples large enough to detect clinically meaningful differences, report complete arm-level data at each time point, and include longer follow-up.",
+    "loc": "Discussion"
+   }
+  ]
+ },
+ "abstract_claims": [
+  {
+   "q": "structured exercise reduced depressive symptoms",
+   "loc": "Abstract"
+  },
+  {
+   "q": "Low-certainty evidence suggested reductions in anxiety",
+   "loc": "Abstract"
+  },
+  {
+   "q": "improvements in quality of life or health-related quality of life",
+   "loc": "Abstract"
+  },
+  {
+   "q": "Subgroup analyses showed no statistically significant difference between conventional exercise and mind-body exercise.",
+   "loc": "Abstract"
+  },
+  {
+   "q": "Structured exercise probably reduces depressive symptoms and may reduce anxiety and improve quality of life in adults with rheumatoid arthritis, supporting its use as an adjunct to comprehensive care.",
+   "loc": "Abstract"
+  },
+  {
+   "q": "Larger, better-reported trials with longer follow-up are needed to clarify durability, clinical importance, and optimal delivery.",
+   "loc": "Abstract"
+  }
+ ],
+ "caveats": [
+  {
+   "q": "Because exercise interventions are behavioral in nature, blinding of participants and intervention personnel was generally infeasible.",
+   "loc": "Results: Risk of bias"
+  },
+  {
+   "q": "In addition, depressive symptoms, anxiety, and HRQoL were mainly assessed using self-reported questionnaires, which may have increased the risk of expectancy or response bias.",
+   "loc": "Results: Risk of bias"
+  },
+  {
+   "q": "In several studies, reporting detail was insufficient to fully judge allocation procedures or prespecification of outcomes.",
+   "loc": "Results: Risk of bias"
+  },
+  {
+   "q": "Missing outcome data were not consistently reported across all trials, although they were generally not the main source of concern.",
+   "loc": "Results: Risk of bias"
+  },
+  {
+   "q": "Several trials were small, with six trials enrolling fewer than 60 participants in total, which should be considered when interpreting the precision and robustness of the pooled estimates.",
+   "loc": "Results: Study and participant characteristics"
+  },
+  {
+   "q": "Depression outcomes were measured using different instruments, and minimally important change thresholds were not consistently reported in the primary trials.",
+   "loc": "Results: Effects on depressive symptoms"
+  },
+  {
+   "q": "Statistical heterogeneity was moderate (I² = 42%).",
+   "loc": "Results: Effects on depressive symptoms"
+  },
+  {
+   "q": "The absence of statistically significant subgroup differences between conventional and mind-body exercise should not be interpreted as evidence of equivalence.",
+   "loc": "Discussion"
+  },
+  {
+   "q": "Statistical heterogeneity was moderate (I² = 50%).",
+   "loc": "Results: Effects on health-related quality of life"
+  },
+  {
+   "q": "MCID thresholds or proportions of participants achieving clinically important improvement were not consistently reported across trials",
+   "loc": "Results: Study and participant characteristics"
+  },
+  {
+   "q": "Only seven studies provided global or summary HRQoL data suitable for quantitative pooling",
+   "loc": "Discussion"
+  },
+  {
+   "q": "Interpretation of the HRQoL findings is influenced by the limited number of contributing studies and heterogeneity in measurement instruments.",
+   "loc": "Discussion"
+  },
+  {
+   "q": "rather than definitive evidence that all quality-of-life domains improve consistently",
+   "loc": "Discussion"
+  },
+  {
+   "q": "Although the pooled effects were generally favorable, their clinical interpretation depends on the measurement instruments used",
+   "loc": "Discussion"
+  },
+  {
+   "q": "but they are less intuitive for clinical decision-making",
+   "loc": "Discussion"
+  },
+  {
+   "q": "such interpretation was limited in this review because thresholds vary by instrument, population, baseline severity, and anchor method",
+   "loc": "Discussion"
+  },
+  {
+   "q": "Moreover, most trials did not report the proportion of participants achieving clinically meaningful improvement.",
+   "loc": "Discussion"
+  },
+  {
+   "q": "Both categories included diverse interventions, and subgroup analyses were limited by small study numbers and within-category heterogeneity.",
+   "loc": "Discussion"
+  },
+  {
+   "q": "rather than evidence for a single optimal prescription",
+   "loc": "Discussion"
+  },
+  {
+   "q": "These findings support flexibility in exercise selection but do not establish that all exercise formats are interchangeable.",
+   "loc": "Discussion"
+  },
+  {
+   "q": "However, mechanistic variables were rarely measured directly in the included trials.",
+   "loc": "Discussion"
+  },
+  {
+   "q": "These explanations should therefore be regarded as hypotheses rather than confirmed causal pathways.",
+   "loc": "Discussion"
+  },
+  {
+   "q": "However, small-study effects and publication bias could not be excluded because only 11 trials contributed to this outcome",
+   "loc": "Results: Small-study effects, adverse events, and certainty of evidence"
+  },
+  {
+   "q": "Funnel plots for anxiety and HRQoL were presented descriptively only",
+   "loc": "Results: Small-study effects, adverse events, and certainty of evidence"
+  },
+  {
+   "q": "Adverse-event information was available for 11 trials, although the level of reporting detail varied.",
+   "loc": "Results: Small-study effects, adverse events, and certainty of evidence"
+  },
+  {
+   "q": "The main reasons for downgrading were risk of bias related to deviations from intended interventions and self-reported outcome measurement, imprecision due to small sample sizes and few contributing trials, and limited ability to assess publication bias.",
+   "loc": "Results: Small-study effects, adverse events, and certainty of evidence"
+  },
+  {
+   "q": "The evidence is promising but not definitive.",
+   "loc": "Discussion"
+  },
+  {
+   "q": "Incomplete reporting of participant flow, adverse events, arm-level outcome data, and predefined or protocol-specified outcomes in the primary trials also limited verification and quantitative synthesis for some outcomes.",
+   "loc": "Discussion"
+  },
+  {
+   "q": "Most analyses used immediate post-intervention outcomes because long-term follow-up data were limited; therefore, the durability of benefit remains uncertain.",
+   "loc": "Discussion"
+  },
+  {
+   "q": "Only articles published in English were eligible for inclusion.",
+   "loc": "Methods: Search strategy"
+  },
+  {
+   "q": "Grey literature sources were not systematically searched.",
+   "loc": "Methods: Search strategy"
+  },
+  {
+   "q": "Two deviations from the registered protocol should be noted.",
+   "loc": "Methods: Protocol and reporting"
+  },
+  {
+   "q": "The review protocol was retrospectively registered with INPLASY (INPLASY202610082) after completion of the database search",
+   "loc": "Methods: Protocol and reporting"
+  }
+ ]
+}

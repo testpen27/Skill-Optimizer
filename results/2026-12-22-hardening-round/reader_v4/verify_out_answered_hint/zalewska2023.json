@@ -1,0 +1,144 @@
+{
+ "verdicts": [
+  {
+   "id": "introduction.1",
+   "verdict": "reword",
+   "reason": "The paper calls its assessment preliminary and the sentence drops that hedge.",
+   "support": "The aim of the study was to make a preliminary assessment of depression rates and levels of physical activity as well as relationship between physical activity and depression among Polish and Portuguese students in the further year of the COVID-19 pandemic.",
+   "attack": "",
+   "replace": "The study assesses",
+   "with": "The study makes a preliminary assessment of"
+  },
+  {
+   "id": "introduction.2",
+   "verdict": "keep",
+   "reason": "The quote states the decline and its attribution, with the hedge \"largely\".",
+   "support": "Restrictions on exercise, and bans on gyms, swimming pools, and health clubs have largely led to a decline in daily physical activity \\[4\\]",
+   "attack": "The bans on gyms, pools and health clubs are omitted, but they are restrictions on exercise and \"largely\" is kept."
+  },
+  {
+   "id": "methodology.1",
+   "verdict": "keep",
+   "reason": "Design, counts, ages and date all match the quotes.",
+   "support": "The study included 229 questionnaires from Poland and 169 from Portugal. ; The students polled ranged in age from 17 to 26 years. ; students from Poland and Portugal participated in an online cross-sectional survey",
+   "attack": "502 responses were received, but 398 is the number completed and analysed, and October 2022 is the survey date in the context."
+  },
+  {
+   "id": "methodology.2",
+   "verdict": "keep",
+   "reason": "Both instruments, the abbreviated IPAQ and the languages are stated.",
+   "support": "The level of depression was assessed using the Beck Depression Inventory (BDI) in Polish and in Portuguese. ; The level of physical activity was assessed using an abbreviated version of the International Physical Activity Questionnaire (IPAQ)",
+   "attack": "The IPAQ quote itself lacks the languages, but its context reads \"in Polish and Portuguese\"."
+  },
+  {
+   "id": "methodology.3",
+   "verdict": "keep",
+   "reason": "The quote states that Spearman correlation was used.",
+   "support": "Spearman’s rank correlation coefficient was used to calculate correlations between depression severity and physical activity.",
+   "attack": "Other tests were also used, but the sentence does not say Spearman was the only one."
+  },
+  {
+   "id": "results.1",
+   "verdict": "keep",
+   "reason": "The figure and the group match the quote.",
+   "support": "Moderate depression affected 20–35% of the respondents",
+   "attack": "The share varies by gender and nationality, but the 20–35% range already covers those subgroups."
+  },
+  {
+   "id": "results.2",
+   "verdict": "keep",
+   "reason": "Both parts are stated, with \"generally\" kept.",
+   "support": "Depression levels are generally lower among men ; no statistically significant difference in BDI values between the two countries",
+   "attack": "The country comparison could be for one gender only, but the context says \"neither for men nor for women\"."
+  },
+  {
+   "id": "results.3",
+   "verdict": "keep",
+   "reason": "The overall null result and the exception for Portuguese women are both stated.",
+   "support": "No statistically significant differences were found in the physical activity levels of young people from the two countries ; there is a significantly lower level of activity among Portuguese female students on the intensive effort measure (p = 0.0039",
+   "attack": "The lower moderate-effort activity is omitted, but at p = 0.0801 it is not a significant exception."
+  },
+  {
+   "id": "results.4",
+   "verdict": "reword",
+   "reason": "The context places these numbers under the pattern in men, and they are correlations worded as an effect.",
+   "support": "A stronger effect of physical activity on reducing depression was observed in men. The correlations were slightly stronger in the Polish population. ; The negative sign of the correlation means that more walking had a positive effect on the psyche",
+   "attack": "",
+   "replace": "More frequent walking had the strongest effect on reducing BDI",
+   "with": "In men, more frequent walking had the strongest negative correlation with BDI",
+   "hint_answer": "applies: \"A stronger effect of physical activity on reducing depression was observed in men\", and no other group is named before the numbers"
+  },
+  {
+   "id": "discussion.1",
+   "verdict": "keep",
+   "reason": "Prevalence, timing and \"alarming\" are all in the quote.",
+   "support": "it was alarming that, in the second year of the pandemic, after most sanitary restrictions had been lifted and the vaccine COVID-19 had been released for general use, 20-35% of respondents were still affected by moderate depression",
+   "attack": "It could hide that most students were not depressed, but the sentence claims only the 20–35% share the quote gives."
+  },
+  {
+   "id": "discussion.2",
+   "verdict": "keep",
+   "reason": "The sentence matches the quote and keeps \"tendency\".",
+   "support": "Our study also shows a tendency for depression severity to decrease with increased physical activity.",
+   "attack": "The paper calls an observation a hypothesis because group differences were not significant, but the sentence claims only a \"tendency\", as the quote does, not a significant difference."
+  },
+  {
+   "id": "discussion.3",
+   "verdict": "reword",
+   "reason": "The paper asks for research on the impact of physical activity on mental health; the optimal level is its aim, not its topic.",
+   "support": "Further research should be conducted on the impact of physical activity on mental health in different populations, with the aim of adjusting the optimal level of physical activity for the alleviation of negative mental symptoms.",
+   "attack": "",
+   "replace": "is needed on the optimal level",
+   "with": "should be conducted on the impact of physical activity on mental health in different populations, with the aim of adjusting the optimal level"
+  },
+  {
+   "id": "limitations.1",
+   "verdict": "keep",
+   "reason": "The quote states this limit of the cross-sectional design.",
+   "support": "the cross-sectional nature of the study does not provide robust and causal evidence for the observed associations",
+   "attack": "\"Robust causal\" merges \"robust and causal\", but the meaning is the same."
+  },
+  {
+   "id": "limitations.2",
+   "verdict": "keep",
+   "reason": "Both parts are stated in the quote.",
+   "support": "The second limitation was the small sample group and preliminary findings.",
+   "attack": "No number defines \"small\", but the paper itself uses that word."
+  },
+  {
+   "id": "limitations.3",
+   "verdict": "keep",
+   "reason": "Both parts are stated and \"may\" is kept.",
+   "support": "the identity of those who responded is not known ; Social media particularly attracts stressed individuals looking for support, which may distort the data and affect the representativeness of the sample.",
+   "attack": "The reason (stressed individuals seeking support) is omitted, but this does not widen the claim."
+  },
+  {
+   "id": "limitations.4",
+   "verdict": "keep",
+   "reason": "The quote states this with the same hedge.",
+   "support": "All data were collected using self-report questionnaires, which may bias responses",
+   "attack": "It could be read as proven bias, but \"may\" is kept."
+  },
+  {
+   "id": "limitations.5",
+   "verdict": "keep",
+   "reason": "The quote makes both recommendations.",
+   "support": "Future studies should target a larger sample and use more objective methods to assess the parameters studied.",
+   "attack": "\"Target\" is stretched to cover the methods, but the quote also says to use more objective methods."
+  },
+  {
+   "id": "overclaim.1",
+   "verdict": "keep",
+   "reason": "The abstract reports an observed decrease, the body treats it as non-significant and a hypothesis, and the cell says only \"tendency\".",
+   "support": "A decrease in the severity of depression was observed with increasing physical activity. ; because the differences in depression severity between groups with varying levels of physical activity were not statistically significant, the preceding observation should be regarded as a hypothesis for further research rather than a definitive conclusion ; Our study also shows a tendency for depression severity to decrease with increased physical activity.",
+   "attack": "The cell does not say \"hypothesis\", but \"tendency\" is the body's own weaker wording."
+  },
+  {
+   "id": "overclaim.2",
+   "verdict": "cut",
+   "reason": "The abstract is more causal than the body, but the cell words repeat the causal wording \"effect on reducing\" instead of following the body.",
+   "support": "In both countries, walking more often had the strongest effect on reducing depression scores. ; the cross-sectional nature of the study does not provide robust and causal evidence for the observed associations ; More frequent walking had the strongest effect on reducing BDI (in Poland, rS = −0.42; in Portugal, rS = −0.28).",
+   "attack": ""
+  }
+ ]
+}

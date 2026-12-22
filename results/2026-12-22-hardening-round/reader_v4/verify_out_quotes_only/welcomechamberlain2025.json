@@ -1,0 +1,130 @@
+{
+ "verdicts": [
+  {
+   "id": "introduction.1",
+   "verdict": "keep",
+   "reason": "Variables, population and platform match.",
+   "support": "we examined levels of depression and physical activity in a real-world sample of employees with access to this digital mental health platform",
+   "attack": "\"Multi-modal\" is not in this quote, but the next introduction quote uses it for this platform."
+  },
+  {
+   "id": "introduction.2",
+   "verdict": "keep",
+   "reason": "The data gap is stated.",
+   "support": "There is a paucity of data on the impact of a multi-modal digital mental health platform like this on different areas of health and well-being.",
+   "attack": "The quote covers platforms \"like this\", which includes this platform."
+  },
+  {
+   "id": "methodology.1",
+   "verdict": "keep",
+   "reason": "Design, population and platform match.",
+   "support": "This investigation was a prospective, observational study of individuals who recently sought services through an employer-sponsored, multi-modal digital mental health benefits platform",
+   "attack": "Only \"benefits\" is dropped."
+  },
+  {
+   "id": "methodology.2",
+   "verdict": "keep",
+   "reason": "Both eligibility criteria match.",
+   "support": "Eligible participants were 18 years or older, lived in the United States",
+   "attack": "Other criteria may exist, but the sentence does not claim the list is complete."
+  },
+  {
+   "id": "methodology.3",
+   "verdict": "keep",
+   "reason": "The dates and online collection are both quoted.",
+   "support": "The study was conducted between September 2021 and May 2022. ; All data were collected through a secure, online survey platform",
+   "attack": "The dates are for the study and not data collection as such, but all of the study's data came from the survey run in that period."
+  },
+  {
+   "id": "methodology.4",
+   "verdict": "keep",
+   "reason": "Each instrument is matched to its construct.",
+   "support": "(IPAQ) (35) measured volume of physical activity ; (PHQ-9) (38) assessed the presence and severity of depression symptoms",
+   "attack": "No instrument property is added."
+  },
+  {
+   "id": "results.1",
+   "verdict": "keep",
+   "reason": "All numbers belong to the underactive group and match.",
+   "support": "reported an average increase of 60.33 min/week in activity, representing a statistically significant 117% increase in MVPA ; 27.5% of this sample improved their level of physical activity enough to be classified as active at follow-up ; Total N = 480",
+   "attack": "480 could be mistaken for the group size, but the sentence gives it as the full sample containing the underactive group."
+  },
+  {
+   "id": "results.2",
+   "verdict": "keep",
+   "reason": "The null result for this group is stated.",
+   "support": "reported no statistically significant change in their activity at follow-up",
+   "attack": "The outcome is not named, but the preceding sentence is about MVPA and the group is defined by activity."
+  },
+  {
+   "id": "results.3",
+   "verdict": "keep",
+   "reason": "Group size, change, percentage and p value match.",
+   "support": "reported an average decrease of 4.88 points on the PHQ-9 ; representing a statistically significant 35% reduction in depressive symptoms",
+   "attack": "\"Average\" is dropped, but a single point change for 178 people can only be read as a group average."
+  },
+  {
+   "id": "discussion.1",
+   "verdict": "keep",
+   "reason": "The authors' claim is reported as theirs.",
+   "support": "These findings highlight the beneficial impact of a novel, multi-modal digital mental health platform in bringing about positive change in distinct, but related, domains of health.",
+   "attack": "\"Beneficial impact\" is causal for an observational study, but it is the authors' own wording and is attributed to the study."
+  },
+  {
+   "id": "discussion.2",
+   "verdict": "keep",
+   "reason": "The sentence matches the quote.",
+   "support": "the need for digital health platforms to broaden their focus beyond single domains and adopt comprehensive, multi-modal treatment models",
+   "attack": "\"Stresses\" is no stronger than \"underscore\"."
+  },
+  {
+   "id": "discussion.3",
+   "verdict": "keep",
+   "reason": "The intervention, group and hedge match.",
+   "support": "digital, remotely delivered interventions are scalable and may be particularly beneficial for underactive adults seeking mental health support or aiming to increase physical activity",
+   "attack": "The detail about seeking support or aiming to be active is dropped, but \"may be\" is retained and the group is still underactive adults."
+  },
+  {
+   "id": "limitations.1",
+   "verdict": "keep",
+   "reason": "The design limit and its consequence match.",
+   "support": "we were unable to determine the temporal sequence of the changes",
+   "attack": "The causal \"Being observational\" is in the quote as \"meaning that\"."
+  },
+  {
+   "id": "limitations.2",
+   "verdict": "keep",
+   "reason": "The item and its status match.",
+   "support": "We also designed a single-item, self-report question ; this item has yet to be validated",
+   "attack": "This could be read as IPAQ or PHQ-9, but \"single-item\" identifies the authors' own question."
+  },
+  {
+   "id": "limitations.3",
+   "verdict": "keep",
+   "reason": "Both limits are quoted.",
+   "support": "we observed a higher proportion of White-identifying participants among completers of the follow-up survey, compared to non-completers ; platform access was gated by employer-sponsorship, limits the generalizability of our findings",
+   "attack": "The quote says both together limit generalizability, and the sentence's version is not stronger."
+  },
+  {
+   "id": "limitations.4",
+   "verdict": "keep",
+   "reason": "Design and follow-up recommendations are both quoted.",
+   "support": "experimental design and random assignment to treatment conditions is needed ; future investigations should utilize a longer-term follow-up period (perhaps 6 or 12 months)",
+   "attack": "\"Perhaps\" is retained for the follow-up length."
+  },
+  {
+   "id": "overclaim.1",
+   "verdict": "keep",
+   "reason": "The abstract claims significant improvement without the body's caveat on clinical significance, and the cell gives the body's 4.88-point average change.",
+   "support": "Depression scores significantly improved, with 66.9% of adults at risk of depression improving or recovering ; potentially not clinically significant given the average change was less than the 5 points deemed clinically meaningful change on the PHQ-9",
+   "attack": "The cell does not state the clinical caveat, but it gives the below-5-point change on which the body bases it and not the abstract's recovery figures."
+  },
+  {
+   "id": "overclaim.2",
+   "verdict": "keep",
+   "reason": "The abstract claims activity gains for adults with access in general, while the body reports none in the active group, and the cell follows the body.",
+   "support": "Adults with access to a multi-modal digital mental health platform reported significant beneficial changes in depression symptoms and physical activity participation. ; reported no statistically significant change in their activity at follow-up",
+   "attack": "The abstract may mean the sample overall, but it does not limit the activity change to underactive adults."
+  }
+ ]
+}

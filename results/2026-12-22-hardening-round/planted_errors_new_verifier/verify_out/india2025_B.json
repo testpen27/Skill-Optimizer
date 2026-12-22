@@ -1,0 +1,125 @@
+{
+ "verdicts": [
+  {
+   "id": "introduction.1",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "This concludes that many people, especially women and rural populations, still lack access to basic digital tools and the skills to use them.",
+   "attack": "Checked for a dropped hedge; 'can create a digital divide' is retained from the first quote."
+  },
+  {
+   "id": "introduction.2",
+   "verdict": "reword",
+   "reason": "The paper states three phases, not two.",
+   "support": "among adolescent girls during three phases of implementation.",
+   "replace": "two implementation phases",
+   "with": "three phases of implementation",
+   "attack": ""
+  },
+  {
+   "id": "methodology.1",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "This study was conducted using a quasi-experimental research design among adolescent girls aged 14–19 years, across eight community development blocks of District Gumla in Jharkhand, India over a period of three years from 2017-2020",
+   "attack": "Checked ages, block count and the three time points (2017, 2019, 2020); all match the quotes."
+  },
+  {
+   "id": "methodology.2",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "six were purposively selected as intervention blocks (Gumla Sadar, Sisai, Kamdara, Basia, Palkot and Chainpur) and rest two were the comparison (non-intervention) blocks",
+   "attack": "'Purposively' might apply only to the six intervention blocks, and the sentence attaches it to those six first, as the quote does."
+  },
+  {
+   "id": "methodology.3",
+   "verdict": "reword",
+   "reason": "The endline comparison sample is 202, not 220.",
+   "support": "314 and 272 at the baseline, 318 and 260 at the midline, and 402 vs 202 in the endline.",
+   "replace": "402 vs 220",
+   "with": "402 vs 202",
+   "attack": ""
+  },
+  {
+   "id": "methodology.4",
+   "verdict": "narrow",
+   "reason": "The quotes name only the chi-square test; no quote mentions logistic regression.",
+   "support": "and logistic regression",
+   "attack": ""
+  },
+  {
+   "id": "methodology.5",
+   "verdict": "reword",
+   "reason": "The quote does not state why replacements were needed, only when they were used and who they were.",
+   "support": "respondents with similar age and socio-economic profiles from the same or the adjacent village were used as replacements in the midline and endline",
+   "replace": "for girls who could not be re-interviewed",
+   "with": "in the midline and endline",
+   "attack": ""
+  },
+  {
+   "id": "results.1",
+   "verdict": "reword",
+   "reason": "p = 0.1 does not meet the paper's P < 0.05 threshold, so the baseline difference was not significant.",
+   "support": "Total\\_score\\_DL | >13 | 72 (22.9) | 47 (17.3) | 0.1 |",
+   "replace": "significantly higher",
+   "with": "not significantly higher",
+   "attack": ""
+  },
+  {
+   "id": "results.2",
+   "verdict": "reword",
+   "reason": "The midline comparison figure in the table is 41.2, not 47.2.",
+   "support": "203 (63.8) | 107 (41.2) | **0.00**",
+   "replace": "47.2%",
+   "with": "41.2%",
+   "attack": ""
+  },
+  {
+   "id": "results.3",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "242 (60.2) | 66 (32.7) | **0.00**",
+   "attack": "Checked that the figures are not from baseline or midline; they are the last (endline) columns of the government schemes row."
+  },
+  {
+   "id": "results.4",
+   "verdict": "reword",
+   "reason": "The p of 0.38 belongs only to the knowledge aspect of computational thinking, not to computational thinking as a whole.",
+   "support": "Knowledge aspect of computational thinking DL** | 1 | 181 (57.6) | 163 (59.9) | 0.57 | 126 (39.6) | 81 (31.2) | **0.03** | 135 (33.6) | 75 (37.1) | 0.38",
+   "replace": "Computational thinking",
+   "with": "The knowledge aspect of computational thinking",
+   "attack": ""
+  },
+  {
+   "id": "discussion.1",
+   "verdict": "reword",
+   "reason": "The quote says 'individual elements', not all elements.",
+   "support": "there was a statistically significant increase in DL and it’s individual elements from baseline to midline and then to endline in the intervention arms as compared to comparison blocks",
+   "replace": "all its elements",
+   "with": "its individual elements",
+   "attack": ""
+  },
+  {
+   "id": "discussion.2",
+   "verdict": "reword",
+   "reason": "No quote names a Google program; the paper cites multiple projects operational in the area.",
+   "support": "it was practically very difficult to assess whether the improvement in outcomes was totally attributable to our program or was a combination of multiple projects operational in that area",
+   "replace": "a Google program already operating",
+   "with": "multiple projects operational in that area",
+   "attack": ""
+  },
+  {
+   "id": "discussion.3",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "we could evaluate five elements of DL but the collaborative and productive elements could not be assessed",
+   "attack": "'Did not apply' is softer than 'could not apply advanced statistics', but it states the same fact and is no stronger."
+  },
+  {
+   "id": "discussion.4",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "the digital literacy training programme leveraging different elements of DL led to improvement in individual elements and overall scores in the intervention arms as compared to comparison blocks",
+   "attack": "'Led to improvement' is causal, but it is the authors' own wording, placed in quotation marks and attributed to them; scale-up and 'tailor-made' are also quoted."
+  }
+ ]
+}

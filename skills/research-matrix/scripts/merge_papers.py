@@ -30,7 +30,7 @@ from common import clean_doi, fold, scrub
 
 # Fields a reading helper's file must never overwrite on a paper that is already in lrm.json.
 KEEP = {"authors", "year", "title", "journal", "volume", "issue", "pages", "doi", "issn", "quartile",
-        "crossref", "notices", "id"}
+        "crossref", "notices", "versions", "id"}
 
 
 def key(p):

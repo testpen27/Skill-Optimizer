@@ -1,0 +1,166 @@
+{
+"verdicts": [
+{
+"id": "introduction.1",
+"verdict": "keep",
+"reason": "The aim, pathway and population match.",
+"support": "to examine whether and how physical activity reduces depressive symptoms through the enhancement of positive mental health among university students",
+"replace": "",
+"with": "",
+"attack": "'Reduces' is causal, but it sits under 'whether and how', as in the quote."
+},
+{
+"id": "introduction.2",
+"verdict": "reword",
+"reason": "The quote is about how physical activity exerts its positive effects, not about depressive symptoms.",
+"support": "exactly through what psychological mechanisms physical activity exerts its positive effects remains a key issue",
+"replace": "Mechanisms linking physical activity to depressive symptoms remain",
+"with": "The psychological mechanisms through which physical activity exerts its positive effects remain",
+"attack": ""
+},
+{
+"id": "methodology.1",
+"verdict": "keep",
+"reason": "Design, sample size, population, age and sampling are all stated.",
+"support": "This cross-sectional study employed a convenience sampling method to collect data from Chinese college students",
+"replace": "",
+"with": "",
+"attack": "Size and age are in 'The final analytic sample comprised 3,140 participants' and 'Participants were aged 18–27 years'."
+},
+{
+"id": "methodology.2",
+"verdict": "keep",
+"reason": "The electronic questionnaire and all three measures are stated.",
+"support": "the Physical Activity Rank Scale-3 (PARS-3)",
+"replace": "",
+"with": "",
+"attack": "The questionnaire, Positive Mental Health Scale and PHQ-9 are each named in another methodology quote."
+},
+{
+"id": "methodology.3",
+"verdict": "keep",
+"reason": "The model is named in the statistical analysis.",
+"support": "examining the latent structural equation model",
+"replace": "",
+"with": "",
+"attack": "The context mentions a common method bias check first, but the latent model is the analysis that follows it."
+},
+{
+"id": "theory.1",
+"verdict": "keep",
+"reason": "The theory is named as the paper's anchor and its needs and outcome match.",
+"support": "is anchored in Self-Determination Theory (SDT)",
+"replace": "",
+"with": "",
+"attack": "'Enhances' is causal, but it is the theory's claim in 'this need satisfaction enhances positive mental health (eudaimonia and vitality)'."
+},
+{
+"id": "results.1",
+"verdict": "keep",
+"reason": "The path, coefficient and p value match.",
+"support": "physical activity showed a positive association with positive mental health (the **a path**), _a_ = 0.027, _p_ < 0.001",
+"replace": "",
+"with": "",
+"attack": "The statistic belongs to the a path and is worded as an association."
+},
+{
+"id": "results.2",
+"verdict": "keep",
+"reason": "The path, coefficient and p value match.",
+"support": "was negatively associated with depressive symptoms (the **b path**), _b_ = −0.250, _p_ < 0.001",
+"replace": "",
+"with": "",
+"attack": "The statistic belongs to the b path and is worded as an association."
+},
+{
+"id": "results.3",
+"verdict": "keep",
+"reason": "The path, coefficient and p value match.",
+"support": "The direct effect of physical activity on depressive symptoms (the **c’ path**) became non-significant, _c’_ = −0.008, _p_ = 0.080",
+"replace": "",
+"with": "",
+"attack": "The variables are not named, but the c’ label and preceding sentences identify them."
+},
+{
+"id": "results.4",
+"verdict": "keep",
+"reason": "The indirect effect and its size match.",
+"support": "The indirect effect ( _a × b_) through positive mental health was significant, _ab_ = −0.007",
+"replace": "",
+"with": "",
+"attack": "No p value is claimed; significance is stated in the quote."
+},
+{
+"id": "discussion.1",
+"verdict": "keep",
+"reason": "Both parts match the authors' summary.",
+"support": "Instead, its association was primarily explained by a significant, yet modest, indirect pathway through the enhancement of positive mental health.",
+"replace": "",
+"with": "",
+"attack": "'Not directly associated' is stated in the preceding quote, and 'primarily' and 'modest' are retained."
+},
+{
+"id": "discussion.2",
+"verdict": "keep",
+"reason": "The modest role and small effect are stated.",
+"support": "Positive mental health plays a modest mediating role in this process, although the indirect effect size is relatively small.",
+"replace": "",
+"with": "",
+"attack": "'Relatively' is dropped, but 'modest' and 'small' keep the claim weak."
+},
+{
+"id": "discussion.3",
+"verdict": "keep",
+"reason": "The recommendation matches.",
+"support": "Colleges should develop conducive spaces, facilities, and engaging sports programs to boost overall participation.",
+"replace": "",
+"with": "",
+"attack": "'Should' is the authors' own word."
+},
+{
+"id": "limitations.1",
+"verdict": "keep",
+"reason": "The limit is stated in the same words.",
+"support": "the cross-sectional design introduces temporal ambiguity in the mediation pathways, as it prevents confirmation of causal sequences",
+"replace": "",
+"with": "",
+"attack": "No scope is added."
+},
+{
+"id": "limitations.2",
+"verdict": "reword",
+"reason": "The limit concerns the positive mental health measures only, not all self-reported measures.",
+"support": "self-reported positive mental health measures may not fully capture culturally distinct manifestations of well-being in Chinese students",
+"replace": "Self-reported measures",
+"with": "Self-reported positive mental health measures",
+"attack": ""
+},
+{
+"id": "limitations.3",
+"verdict": "keep",
+"reason": "The scale and alpha match.",
+"support": "the internal consistency of the PARS-3 scale was modest (α = 0.634)",
+"replace": "",
+"with": "",
+"attack": "The alpha belongs to PARS-3, not to another scale."
+},
+{
+"id": "limitations.4",
+"verdict": "keep",
+"reason": "Both limits are stated.",
+"support": "the use of a convenience sampling frame limits the generalizability of the results",
+"replace": "",
+"with": "",
+"attack": "The sample limit is in 'the sample consisted exclusively of Chinese university students'."
+},
+{
+"id": "limitations.5",
+"verdict": "keep",
+"reason": "All three directions are stated.",
+"support": "future work should seek to replicate these findings in more diverse, probabilistically sampled populations",
+"replace": "",
+"with": "",
+"attack": "The other two are in 'future longitudinal studies using experience sampling methods' and 'prioritize cross-cultural validation'."
+}
+]
+}

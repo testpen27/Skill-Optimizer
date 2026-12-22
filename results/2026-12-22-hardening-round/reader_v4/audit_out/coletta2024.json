@@ -1,0 +1,13 @@
+{
+ "id": "coletta2024",
+ "sentences_checked": 22,
+ "problems": [
+  {
+   "cell": "methodology",
+   "sentence": "Two-way repeated measures ANOVA analyzed the data.",
+   "type": "wrong_scope",
+   "paper_says": "Semi-structured interviews were thematically analyzed using the computer software Dedoose Version 9.0.17",
+   "severity": "minor"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Put the checked research-gap list into lrm.json.
+"""Put the checked research-gap list, and the synthesis paragraph, into lrm.json.
 
     python3 apply_gaps.py lrm.json --gaps gaps_out/gaps.json --verdicts gaps_check/verdicts.json
 
@@ -19,6 +19,11 @@ no paper is dropped. Without --verdicts nothing is written, unless
 --unchecked is given (the Summary sheet then carries gaps nobody checked: say so).
 
 This replaces any earlier "gaps" in lrm.json. Nothing else changes.
+
+    python3 apply_gaps.py lrm.json --synthesis synth_out/synthesis.txt
+
+copies the synthesis helper's paragraph into "synthesis" unchanged (with or
+without --gaps in the same call), so the session never re-types it.
 """
 
 import os as _os
@@ -39,10 +44,30 @@ KINDS = {"stated by authors", "across papers"}
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("lrm")
-    ap.add_argument("--gaps", required=True, help="the writing helper's reply (JSON file)")
+    ap.add_argument("--synthesis", help="the synthesis helper's paragraph (text file)")
+    ap.add_argument("--gaps", help="the writing helper's reply (JSON file)")
     ap.add_argument("--verdicts", help="the checking helper's reply (JSON file)")
     ap.add_argument("--unchecked", action="store_true", help="write the gaps without a check (not recommended)")
     a = ap.parse_args(argv)
+    if not a.gaps and not a.synthesis:
+        print("Error: give --gaps, --synthesis or both", file=sys.stderr)
+        return 1
+    if a.synthesis:
+        try:
+            data = json.load(open(a.lrm, encoding="utf-8"))
+            text = " ".join(open(a.synthesis, encoding="utf-8").read().split())
+        except (OSError, json.JSONDecodeError) as e:
+            print(f"Error: {e}", file=sys.stderr)
+            return 1
+        if not text:
+            print(f"Error: {a.synthesis} is empty", file=sys.stderr)
+            return 1
+        data["synthesis"] = scrub(text)
+        with open(a.lrm, "w", encoding="utf-8") as fh:
+            json.dump(data, fh, ensure_ascii=False, indent=2)
+        print(f"synthesis written: {len(text.split())} words")
+        if not a.gaps:
+            return 0
     if not a.verdicts and not a.unchecked:
         print("Error: no --verdicts. A gap is written only after the checker has seen it "
               "(use --unchecked to override and say so to the user).", file=sys.stderr)

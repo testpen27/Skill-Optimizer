@@ -1,0 +1,137 @@
+{
+ "verdicts": [
+  {
+   "id": "introduction.1",
+   "verdict": "keep",
+   "reason": "Variables, sample and platform are quoted.",
+   "support": "we examined levels of depression and physical activity in a real-world sample of employees with access to this digital mental health platform",
+   "attack": "Tried 'multi-modal' as an addition, but the next quote calls it 'a multi-modal digital mental health platform like this'."
+  },
+  {
+   "id": "introduction.2",
+   "verdict": "keep",
+   "reason": "The data gap is quoted.",
+   "support": "There is a paucity of data on the impact of a multi-modal digital mental health platform like this on different areas of health and well-being.",
+   "attack": "Tried 'its impact' as unclear, but it refers to the platform named in the preceding sentence."
+  },
+  {
+   "id": "methodology.1",
+   "verdict": "keep",
+   "reason": "Design, online mode and follow-up are quoted.",
+   "support": "This investigation was a prospective, observational study",
+   "attack": "Tried 'baseline' as an addition, but the quotes give 'at baseline' and 'a follow-up survey three months later'."
+  },
+  {
+   "id": "methodology.2",
+   "verdict": "keep",
+   "reason": "Age, country, registration and platform type are quoted.",
+   "support": "Eligible participants were 18 years or older, lived in the United States",
+   "attack": "Tried the omitted 'and onboarded', but the omission adds no claim."
+  },
+  {
+   "id": "methodology.3",
+   "verdict": "keep",
+   "reason": "Dates and baseline sample match.",
+   "support": "The study was conducted between September 2021 and May 2022.",
+   "attack": "Tried 755 as the wrong time point, but the quote says 'a final sample of 755 adults (79.5%) at baseline'."
+  },
+  {
+   "id": "methodology.4",
+   "verdict": "keep",
+   "reason": "Both instruments are quoted.",
+   "support": "The Patient Health Questionnaire (PHQ-9) (38) assessed the presence and severity of depression symptoms over the past two weeks.",
+   "attack": "Looked for an added instrument property; there is none, and the IPAQ Short Form is quoted."
+  },
+  {
+   "id": "methodology.5",
+   "verdict": "keep",
+   "reason": "Both analyses are quoted.",
+   "support": "we first used paired t-tests to evaluate changes in MVPA, depression symptoms, and the self-reported impact of mental health on physical activity",
+   "attack": "Tried 'correlations' as unsupported, but a Spearman rank correlation is quoted."
+  },
+  {
+   "id": "results.1",
+   "verdict": "keep",
+   "reason": "Percentage, denominator and label match.",
+   "support": "Of the 755 with valid baseline data, 47.3% ... of participants were deemed “underactive” according to U.S. guidelines",
+   "attack": "Tried the denominator, but both use the 755 at baseline."
+  },
+  {
+   "id": "results.2",
+   "verdict": "keep",
+   "reason": "Direction, coefficient and p value match.",
+   "support": "Physical activity was negatively correlated with baseline PHQ-9 scores ( _r_ = −.19, _p_ < .001).",
+   "attack": "Tried causal wording, but the sentence says only 'correlated'."
+  },
+  {
+   "id": "results.3",
+   "verdict": "keep",
+   "reason": "Group, change and percentage match.",
+   "support": "Participants with a positive depression screening at baseline ( _n_ = 178) reported an average decrease of 4.88 points on the PHQ-9, representing a statistically significant 35% reduction in depressive symptoms",
+   "attack": "Tried the omitted 'average', but a group-level change in points reads as a mean and the figure is unchanged."
+  },
+  {
+   "id": "results.4",
+   "verdict": "keep",
+   "reason": "Group, minutes and percentage match.",
+   "support": "Participants who were classified as underactive at baseline ( _n_ = 211) reported an average increase of 60.33 min/week in activity, representing a statistically significant 117% increase in MVPA",
+   "attack": "Tried causal wording, but the sentence describes a change and credits no cause."
+  },
+  {
+   "id": "results.5",
+   "verdict": "narrow",
+   "reason": "The no-change quote starts mid-sentence and never names its group, so 'Active participants' is an inference; only the 78.4% part is stated.",
+   "support": "Active participants reported no significant change",
+   "attack": ""
+  },
+  {
+   "id": "discussion.1",
+   "verdict": "keep",
+   "reason": "Matches the quote with its hedge.",
+   "support": "digital, remotely delivered interventions are scalable and may be particularly beneficial for underactive adults seeking mental health support or aiming to increase physical activity",
+   "attack": "Tried a dropped hedge, but 'may be particularly beneficial' is retained."
+  },
+  {
+   "id": "discussion.2",
+   "verdict": "keep",
+   "reason": "Matches the quote with its hedge.",
+   "support": "Employer-sponsored platforms offering integrated mental and physical health resources may create a more supportive environment for sustaining health behaviors.",
+   "attack": "Tried a dropped hedge, but 'may create' is retained."
+  },
+  {
+   "id": "limitations.1",
+   "verdict": "keep",
+   "reason": "Both parts are quoted.",
+   "support": "we were unable to determine the temporal sequence of the changes",
+   "attack": "Tried the causality part as an addition, but the quote says an experimental design 'is needed to test the directionality and causality'."
+  },
+  {
+   "id": "limitations.2",
+   "verdict": "narrow",
+   "reason": "The quote says only 'this item has yet to be validated' and never identifies the item; remove the identification.",
+   "support": "single-item impact measure",
+   "attack": ""
+  },
+  {
+   "id": "limitations.3",
+   "verdict": "keep",
+   "reason": "The unexamined sector factor is quoted.",
+   "support": "we did not examine whether outcomes varied by industry sector",
+   "attack": "Tried it as wider than the quote, but it is a short form of the same omission."
+  },
+  {
+   "id": "limitations.4",
+   "verdict": "keep",
+   "reason": "Both the completer imbalance and the access limit are quoted.",
+   "support": "we observed a higher proportion of White-identifying participants among completers of the follow-up survey, compared to non-completers",
+   "attack": "Tried 'more' as a count rather than a proportion, but it reads as a comparison of make-up; the generalizability limit is quoted."
+  },
+  {
+   "id": "limitations.5",
+   "verdict": "keep",
+   "reason": "Recommendation and time frame match.",
+   "support": "future investigations should utilize a longer-term follow-up period (perhaps 6 or 12 months)",
+   "attack": "Tried a dropped hedge, but 'perhaps' is retained."
+  }
+ ]
+}

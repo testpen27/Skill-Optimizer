@@ -1,0 +1,134 @@
+{
+ "verdicts": [
+  {
+   "id": "introduction.1",
+   "verdict": "keep",
+   "reason": "Same aim, pathway and population.",
+   "support": "the present study employs path analysis to examine whether and how physical activity reduces depressive symptoms through the enhancement of positive mental health among university students",
+   "attack": "'Reduces' is causal, but it sits inside 'whether and how' exactly as in the paper."
+  },
+  {
+   "id": "introduction.2",
+   "verdict": "reword",
+   "reason": "The quote is about physical activity's 'positive effects', not a link to depressive symptoms.",
+   "support": "exactly through what psychological mechanisms physical activity exerts its positive effects remains a key issue that current research is striving to reveal",
+   "replace": "Mechanisms linking physical activity to depressive symptoms",
+   "with": "The psychological mechanisms through which physical activity exerts its positive effects",
+   "attack": ""
+  },
+  {
+   "id": "methodology.1",
+   "verdict": "keep",
+   "reason": "Design, sample, ages and sampling all match.",
+   "support": "This cross-sectional study employed a convenience sampling method to collect data from Chinese college students ; The final analytic sample comprised 3,140 participants from 22 provinces in China ; Participants were aged 18–27 years",
+   "attack": "3,140 is the final analytic sample rather than everyone recruited, but it is the study's sample."
+  },
+  {
+   "id": "methodology.2",
+   "verdict": "keep",
+   "reason": "The questionnaire and all three measures are stated.",
+   "support": "the electronic questionnaire link ; the Physical Activity Rank Scale-3 (PARS-3) ; The current investigation assessed participants’ positive mental health using the validated Positive Mental Health Scale ; The Patient Health Questionnaire-9 (PHQ-9)",
+   "attack": "The PHQ-9 quote does not name depressive symptoms, but its context has the heading 'Depressive symptoms'."
+  },
+  {
+   "id": "methodology.3",
+   "verdict": "keep",
+   "reason": "The model is stated.",
+   "support": "examining the latent structural equation model",
+   "attack": "The context also mentions a common method bias check, but that came before the main model."
+  },
+  {
+   "id": "theory.1",
+   "verdict": "keep",
+   "reason": "The theory and each step are stated.",
+   "support": "is anchored in Self-Determination Theory (SDT) ; identifies autonomy, competence, and relatedness as three innate psychological needs ; this need satisfaction enhances positive mental health (eudaimonia and vitality)",
+   "attack": "'Frames the study' could overstate a passing mention, but 'is anchored in' marks it as the paper's own basis."
+  },
+  {
+   "id": "results.1",
+   "verdict": "keep",
+   "reason": "Same association and numbers.",
+   "support": "physical activity showed a positive association with positive mental health (the **a path**), _a_ = 0.027, _p_ < 0.001, 95% CI \\[0.018, 0.036\\]",
+   "attack": "The estimate comes from the mediation model, which the path label 'a' keeps visible."
+  },
+  {
+   "id": "results.2",
+   "verdict": "keep",
+   "reason": "Same association and numbers.",
+   "support": "Positive mental health, in turn, was negatively associated with depressive symptoms (the **b path**), _b_ = −0.250, _p_ < 0.001, 95% CI \\[−0.284, −0.216\\]",
+   "attack": "No causal wording is added, and the sign and path match."
+  },
+  {
+   "id": "results.3",
+   "verdict": "keep",
+   "reason": "Same path, result and numbers.",
+   "support": "The direct effect of physical activity on depressive symptoms (the **c’ path**) became non-significant, _c’_ = −0.008, _p_ = 0.080, 95% CI \\[−0.017, 0.001\\]",
+   "attack": "The sentence does not name the two variables, but the c’ label identifies the path and nothing is misattributed."
+  },
+  {
+   "id": "results.4",
+   "verdict": "keep",
+   "reason": "Same effect and number.",
+   "support": "The indirect effect ( _a × b_) through positive mental health was significant, _ab_ = −0.007, 95% CI \\[−0.010, −0.004\\]",
+   "attack": "The confidence interval is omitted, but significance is stated by the paper itself."
+  },
+  {
+   "id": "discussion.1",
+   "verdict": "keep",
+   "reason": "Both parts and the hedges 'primarily' and 'modest' are stated.",
+   "support": "The results of the mediation analysis indicated that physical activity was not directly associated with depressive symptoms. ; Instead, its association was primarily explained by a significant, yet modest, indirect pathway through the enhancement of positive mental health.",
+   "attack": "The total effect was significant, but the sentence denies only a direct association, as the paper does."
+  },
+  {
+   "id": "discussion.2",
+   "verdict": "keep",
+   "reason": "Same role and size.",
+   "support": "Positive mental health plays a modest mediating role in this process, although the indirect effect size is relatively small.",
+   "attack": "'Relatively' is dropped, but 'small' beside 'modest' does not strengthen the claim."
+  },
+  {
+   "id": "discussion.3",
+   "verdict": "keep",
+   "reason": "Same recommendation.",
+   "support": "Colleges should develop conducive spaces, facilities, and engaging sports programs to boost overall participation.",
+   "attack": "Dropping 'conducive' and 'engaging' removes description only."
+  },
+  {
+   "id": "limitations.1",
+   "verdict": "keep",
+   "reason": "Same limitation in the same words.",
+   "support": "the cross-sectional design introduces temporal ambiguity in the mediation pathways, as it prevents confirmation of causal sequences",
+   "attack": "The paper ties it to the mediation pathways, but those are the causal sequences studied."
+  },
+  {
+   "id": "limitations.2",
+   "verdict": "reword",
+   "reason": "The limit concerns only the positive mental health measures, in Chinese students, not all self-reported measures.",
+   "support": "self-reported positive mental health measures may not fully capture culturally distinct manifestations of well-being in Chinese students",
+   "replace": "measures may not fully capture culturally distinct well-being",
+   "with": "positive mental health measures may not fully capture culturally distinct manifestations of well-being in Chinese students",
+   "attack": ""
+  },
+  {
+   "id": "limitations.3",
+   "verdict": "keep",
+   "reason": "Same scale, statistic and value.",
+   "support": "the internal consistency of the PARS-3 scale was modest (α = 0.634)",
+   "attack": "The value could belong to another scale, but the quote names PARS-3."
+  },
+  {
+   "id": "limitations.4",
+   "verdict": "keep",
+   "reason": "Both parts are stated.",
+   "support": "the use of a convenience sampling frame limits the generalizability of the results ; as the sample consisted exclusively of Chinese university students",
+   "attack": "The paper lists these as separate points, and the sentence only joins them with 'and'."
+  },
+  {
+   "id": "limitations.5",
+   "verdict": "keep",
+   "reason": "All three directions are stated.",
+   "support": "future longitudinal studies using experience sampling methods could track weekly fluctuations ; future work should seek to replicate these findings in more diverse, probabilistically sampled populations ; Future research should therefore prioritize cross-cultural validation.",
+   "attack": "The first is only a 'could', but the sentence lists directions without saying how strongly each is urged."
+  }
+ ]
+}

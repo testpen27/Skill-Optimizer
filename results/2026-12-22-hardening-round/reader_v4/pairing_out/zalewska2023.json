@@ -1,0 +1,19 @@
+{
+ "overclaims": [
+  {
+   "abstract": "A decrease in the severity of depression was observed with increasing physical activity.",
+   "body": "because the differences in depression severity between groups with varying levels of physical activity were not statistically significant, the preceding observation should be regarded as a hypothesis for further research rather than a definitive conclusion",
+   "body_loc": "",
+   "cell_sentence_id": "discussion.2",
+   "why": "The abstract states a decrease as observed, but the body reports non-significant differences between activity-level groups and calls the observation a hypothesis rather than a definitive conclusion."
+  },
+  {
+   "abstract": "In both countries, walking more often had the strongest effect on reducing depression scores.",
+   "body": "the cross-sectional nature of the study does not provide robust and causal evidence for the observed associations",
+   "body_loc": "",
+   "cell_sentence_id": "results.4",
+   "why": "The abstract says walking had an effect on reducing depression scores, but the body says the cross-sectional design gives no causal evidence for the observed associations."
+  }
+ ],
+ "unsettled": []
+}

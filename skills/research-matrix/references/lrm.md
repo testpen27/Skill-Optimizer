@@ -55,6 +55,9 @@ record. Do not add one.
    them decide what to do with it. No notice means none was found, not a
    guarantee: Retraction Watch is most complete for retractions and less so
    for corrections.
+   It also reports a **preprint whose published version exists**, and `--check`
+   later warns when the same work is in the list twice. Ask the user which version
+   to keep; never merge or drop one yourself.
 4. **Look up the quartile.** For each journal paper:
    ```
    python3 scripts/scimago_quartile.py --issn <issn> --year <publication year> --category "<user's field>"
@@ -75,74 +78,76 @@ record. Do not add one.
    fetched: a failed lookup, never a ranking. Save a fetched page by copying the
    stored tool result with a script, never by retyping it, and check that
    `scimago_quartile.py --json` parses it.
-5. **Read each paper, quotes first.** Follow `reading-and-writing.md`: save
-   the text you read to `papers/<id>.txt`, record `source_basis`, collect
-   verbatim quotes per column into `evidence`, then write each cell only from
-   its quotes. Models per step are in `model-routing.md`: readers on `haiku`,
-   3 papers each, writing `helper_out/<id>.json` (with the exhaustive
-   `abstract_claims` and `caveats` lists and the `limitations` quotes); merge them with
-   `python3 scripts/merge_papers.py lrm.json --from helper_out/`. Then the
-   overclaim pairing (`overclaim-pairing.md`, `sonnet`) and
-   `apply_overclaims.py`. Build the pairing helper's inputs with
-   `python3 scripts/prepare_helper_inputs.py lrm.json --kind pairing --out pairing_in/`
-   (the chat never types them). `merge_papers.py` updates only the reading fields,
-   so the Crossref-checked citation and the quartile survive. With one paper, or abstracts only, the chat does all of this itself.
-6. **Check, then verify.**
+5. **Read each paper, quotes first** (`reading-and-writing.md`). Save each text to
+   `papers/<id>.txt` with `extract_text.py` and deal with its NOTE lines. Readers
+   (`haiku`, 3 papers each, `prompts/reader.md`) write `helper_out/<id>.json`:
    ```
-   python3 scripts/check_evidence.py lrm.json --papers papers
+   python3 scripts/merge_papers.py lrm.json --from helper_out/
+   python3 scripts/check_evidence.py lrm.json --papers papers --write
    ```
-   Fix every ERROR by cutting or narrowing the cell. Then a second reader
-   (`opus`, `verifier-prompt.md`: it checks every sentence against its quotes,
-   then tries to break its own keeps) returns keep / cut / narrow; build the verifier's inputs with
-   `prepare_helper_inputs.py --kind verify`, apply the verdicts with
-   `python3 scripts/apply_verdicts.py lrm.json --from verify_out/ --narrow trim`
-   (cuts remove the sentence; a narrow removes only the words the verifier named,
-   and lists each trimmed sentence to reread) and rerun the script. Only then draft the table
-   in chat for the user (same columns), so they can correct it before the
-   workbook is built.
-7. **Synthesis paragraph** after the table (`opus`): recurring theories,
-   dominant methods, quartile balance (flag a set that is mostly Q3/Q4). Write it
-   from the verified rows, not from memory, and word it as the reviewer's
-   synthesis, not as any paper's claim. Gaps are not in this paragraph.
-   **Gap list** (`gap-list.md`): a `sonnet` helper writes 3 to 8 gaps from the
-   verified limitation and methodology cells (never the papers; inputs from
-   `prepare_helper_inputs.py --kind gaps`), a separate
-   `opus` helper keeps, narrows or cuts each, and `apply_gaps.py` writes them
-   into `lrm.json`. The `Summary` sheet shows them as the reviewer's reading
-   of this set of papers.
+   The merge updates only the reading fields, so the Crossref-checked citation and
+   the quartile survive. Fix every ERROR: add the verbatim quote if the paper
+   states it, cut or narrow the cell if it does not. Results quoted from the
+   abstract go back to a reader. A WARN that a group ("in men") is missing before a
+   number usually means a real error: look at the passage and fix the cell. Then the overclaim pairing (`sonnet`,
+   `overclaim-pairing.md`):
+   ```
+   python3 scripts/prepare_helper_inputs.py lrm.json --kind pairing --out pairing_in/
+   python3 scripts/apply_overclaims.py lrm.json --from pairing_out/ --papers papers
+   ```
+   With one paper, or abstracts only, the chat reads and pairs by itself.
+6. **Verify** (`opus`, `verifier-prompt.md`): every sentence against its quotes.
+   ```
+   python3 scripts/prepare_helper_inputs.py lrm.json --kind verify --out verify_in/ --papers papers
+   python3 scripts/apply_verdicts.py lrm.json --from verify_out/ --narrow trim --papers papers
+   python3 scripts/check_evidence.py lrm.json --papers papers --write
+   ```
+   Cuts remove the sentence, a narrow removes only the words the verifier named, and
+   a rewording puts back the paper's own hedge or limit. Reread each sentence the
+   script lists, fix by hand any rewording it refused, and settle every "CHECK THE
+   GROUP" line from the paper before going on. Only then draft the table in
+   chat for the user (same columns), so they can correct it before the workbook
+   is built.
+7. **Synthesis paragraph and gap list**, both from the verified rows.
+   The paragraph (`opus`, `prompts/synthesis.md`) covers recurring theories,
+   dominant methods, quartile balance and what the findings agree or differ on; it
+   is the reviewer's synthesis, not any paper's claim, and holds no gaps:
+   ```
+   python3 scripts/prepare_helper_inputs.py lrm.json --kind synthesis --out synth_in/
+   python3 scripts/apply_gaps.py lrm.json --synthesis synth_out/synthesis.txt
+   ```
+   The gap list (`gap-list.md`): a `sonnet` helper writes 3 to 8 gaps, a separate
+   `opus` helper keeps, narrows or cuts each, and `apply_gaps.py` writes them. The
+   `Summary` sheet shows them as the reviewer's reading of this set of papers.
 8. **Build and look.**
    ```
    python3 scripts/build_lrm.py lrm.json --check
    python3 scripts/build_lrm.py lrm.json --out "<folder>/Matrix.xlsx"
    ```
    `--check` refuses a bad quartile or type label and warns about long
-   cells, first-person wording, repeated openers and retracted papers. The
+   cells, first-person wording, repeated openers, retracted papers and the same
+   work entered twice (a preprint and its published version). The
    workbook has a `Summary` sheet (field, years, counts, the Crossref status of
-   each paper, retraction notices, the synthesis paragraph and the gap list) and the `LRM`
-   sheet, with a frozen header and filters so the user can sort and filter. If
+   each paper, retraction notices, what each paper was read from, the synthesis
+   paragraph and the gap list), the `LRM` sheet, with a frozen header and filters,
+   and the `Evidence` sheet: every cell sentence with the quotes behind it and
+   their page or section, so the user can check or defend any cell. If
    the `xlsx` skill's `recalc.py` is available, run it on the file so the
    formula cells (the counts on `Summary`) carry values for previewers. Render
    or open the `LRM` sheet and look at it before sharing. If the paper list
    changes, rebuild the draft and the workbook together; the build replaces the
-   `Summary` and `LRM` sheets and keeps any other sheets.
-
-## Writing the cells
-
-`reading-and-writing.md` is the authority: what each column takes, where to
-look in the paper, and the "compress, never complete" rules. In short: every
-sentence traces to a quote; nothing is added that the quotes do not state
-(no cause, scope, population, property, number or theory); hedges are kept;
-numbers are copied, never computed; thin evidence means a shorter cell.
-Style comes second: third person with a varied subject, about 40 words for
-introduction, 50 methodology, 25 theory, 60 results and discussion.
+   `Summary`, `LRM` and `Evidence` sheets and keeps any other sheets.
 
 ## What the workbook states about itself
 
 The `Summary` sheet says how many citations were checked against Crossref and
 which were not, lists any retraction or correction notices, shows what each
-row was read from (full text, partial or abstract only), counts the papers
+row was read from (full text, partial or abstract only, and any scanned pages or
+tables that could not be read), counts the papers
 whose abstract claims more than their body (those words appear in dark-yellow
 text in the LRM, with a hover note quoting both), and says that
-quartiles are SJR quartiles for the year and subject area shown. Do not edit
+quartiles are SJR quartiles for the year and subject area shown, not Web of
+Science (JCR) quartiles. If the user's faculty asks for JCR
+quartiles, say that this skill checks SJR only. Do not edit
 the numbers by hand; fix `lrm.json` and rebuild. The DOI is shown as text in
 the Title cell (a cell hyperlink would flatten the italic journal name).

@@ -1,0 +1,121 @@
+{
+ "verdicts": [
+  {
+   "id": "introduction.1",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "the present study evaluated a 6-week multi-component digital literacy and digital wellbeing program for adolescents",
+   "attack": "Checked duration, content and population; all match."
+  },
+  {
+   "id": "introduction.2",
+   "verdict": "reword",
+   "reason": "The control group was a wait-list group, not an active control.",
+   "support": "more favorable pre-to-post changes in PIU, DSE, and DGI than adolescents in a wait-list control group.",
+   "replace": "an active control group",
+   "with": "a wait-list control group",
+   "attack": ""
+  },
+  {
+   "id": "introduction.3",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "The second aim was to examine whether the post-intervention data were statistically consistent with a theory-informed serial indirect association linking intervention condition, DSE, DGI, and PIU.",
+   "attack": "Looked for causal wording; 'statistically consistent' and 'indirect association' are retained."
+  },
+  {
+   "id": "methodology.1",
+   "verdict": "reword",
+   "reason": "The setting in the quote is a community center, not a school.",
+   "support": "delivered in person at a community center in Hubei Province, China",
+   "replace": "at a school",
+   "with": "at a community center",
+   "attack": ""
+  },
+  {
+   "id": "methodology.2",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "allocated into intervention ( n = 103) and wait-list control ( n = 103) groups using a quota-based procedure",
+   "attack": "Tested 206 against the 246 in the quotes; 246 were only screened, and 206 were participants."
+  },
+  {
+   "id": "methodology.3",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "The Internet Self-Efficacy subscale of the Adolescent Internet Adaptability Scale (AIAS; Wang et al., 2025) was employed for assessing digital self-efficacy.",
+   "attack": "'Self-report' is not in the measure quotes, but the discussion quote states 'all primary outcomes were self-reported'."
+  },
+  {
+   "id": "methodology.4",
+   "verdict": "reword",
+   "reason": "The quote gives 5,000 resamples, not 10,000.",
+   "support": "Bias-corrected bootstrap confidence intervals were used to test indirect effects based on 5,000 resamples.",
+   "replace": "10,000 bootstrap samples",
+   "with": "5,000 bootstrap resamples",
+   "attack": ""
+  },
+  {
+   "id": "theory.1",
+   "verdict": "reword",
+   "reason": "The model informed the intervention logic; no quote says it explained the effects.",
+   "support": "The Interaction of Person–Affect–Cognition–Execution (I-PACE) model was used to inform the overall intervention logic.",
+   "replace": "explain the intervention effects",
+   "with": "inform the overall intervention logic",
+   "attack": ""
+  },
+  {
+   "id": "theory.2",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "However, this sequence remains a theoretical proposition rather than an established causal mechanism.",
+   "attack": "'Theory-informed' is not in the theory quotes, but the second-aim quote uses it for this same serial association."
+  },
+  {
+   "id": "results.1",
+   "verdict": "reword",
+   "reason": "The effect sizes of DGI and DSE are swapped in the sentence.",
+   "support": "DGI, F (1, 204) = 26.53, p < 0.001, ηp 2 = 0.115; and DSE, F (1, 204) = 18.62, p < 0.001, ηp2 = 0.084.",
+   "replace": "0.084; and DSE, F(1, 204) = 18.62, p < 0.001, ηp² = 0.115",
+   "with": "0.115; and DSE, F(1, 204) = 18.62, p < 0.001, ηp² = 0.084",
+   "attack": ""
+  },
+  {
+   "id": "results.2",
+   "verdict": "keep",
+   "reason": "All three p values and their directions match the quotes; the outcome labels are not contradicted.",
+   "support": "whereas the change in the wait-list control group was not statistically significant, from 30.12 ± 2.23 to 31.58 ± 10.68, t (102) = −1.36, p = 0.176",
+   "attack": "The quotes do not name the outcomes for p = 0.176 and p = 0.655, nor the group for the PIU decrease, but nothing in them contradicts the sentence, so there are no exact words to dispute it with."
+  },
+  {
+   "id": "results.3",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "only the sequential path from intervention condition to DSEpost, then to DGIpost, and finally to PIUpost was significant, B = −2.589, 95% CI [−3.729, −1.675].",
+   "attack": "Checked B, both CI limits and the claim on single-mediator paths; the second quote says they 'showed no significance'."
+  },
+  {
+   "id": "discussion.1",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "was associated with more favorable self-reported changes in problematic Internet use, digital self-efficacy, and delay of gratification than a wait-list condition.",
+   "attack": "Looked for a causal upgrade; the sentence keeps 'associated with' and 'self-reported'."
+  },
+  {
+   "id": "discussion.2",
+   "verdict": "reword",
+   "reason": "The more consistent association with PIU belongs to DGI, not DSE.",
+   "support": "alternative specifications indicated that DGI showed the more consistent association with PIU and did not establish temporal ordering.",
+   "replace": "DSE had",
+   "with": "DGI showed",
+   "attack": ""
+  },
+  {
+   "id": "discussion.3",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "The findings are therefore preliminary and hypothesis-generating.",
+   "attack": "Checked each of the four limitations; non-random assignment, concurrent measurement, self-report and one province are all quoted."
+  }
+ ]
+}

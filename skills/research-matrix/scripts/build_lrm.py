@@ -3,8 +3,11 @@
 
     python3 build_lrm.py lrm.json --out Matrix.xlsx [--check]
 
---out is a workbook. If it exists the "Summary" and "LRM" sheets are replaced
+--out is a workbook. If it exists the "Summary", "LRM" and "Evidence" sheets are replaced
 and every other sheet (synthesis, concept ...) is kept; otherwise it is created.
+
+Sheet "Evidence" (last) lists, for every sentence of every cell, the quotes it was
+written from and where they are in the paper, so a reader can check any cell.
 
 Sheet "LRM", columns left to right: Code | Type | Authors | Title |
 Introduction | Methodology | Theory | Results | Discussion | Limitations and future
@@ -55,7 +58,9 @@ dark-yellow text with a hover note quoting both. Other words stay black.
 "source_basis" is "full text" | "partial" | "abstract only" and "evidence" holds,
 per column, the verbatim quotes the cell was written from (checked by
 check_evidence.py; see references/reading-and-writing.md). Neither is shown in
-the LRM sheet; source_basis is listed on the Summary sheet.
+the LRM sheet; source_basis is listed on the Summary sheet with "text_notes" (what
+could not be read), and the quotes are on the Evidence sheet.
+"versions" (crossref_check.py) links a preprint to its published version.
 "crossref" is "verified" | "mismatch" | "unchecked" and "notices" lists
 retractions and corrections; both are written by crossref_check.py.
 --check validates the file and prints problems and style warnings without
@@ -72,8 +77,9 @@ import json
 import re
 import sys
 
+from check_evidence import numbers, squash
 from common import (FONT, NAVY, RED, apa_authors, is_pcode, resolve_paper, clean_doi, dash, fold, fresh_sheet, open_workbook,
-                    print_setup, protect_text, save, scrub, set_widths, sort_key, style_body, style_header, xl)
+                    print_setup, protect_text, save, scrub, set_widths, sort_key, split_sentences, style_body, style_header, xl)
 
 # A note in brackets may itself hold one bracket pair: "Social Sciences (miscellaneous)".
 _NOTE = r"\((?:[^()]|\([^()]*\))*\)"
@@ -222,6 +228,7 @@ def warnings_in(data):
         level, text = status_of(p)
         if level == "red":
             out.append(f"{tag}: {text}; do not cite it as sound evidence without saying so")
+    out += same_work(papers)
     for i, g in enumerate(data.get("gaps") or [], 1):
         if isinstance(g, dict):
             t = g.get("gap") or ""
@@ -242,6 +249,99 @@ def warnings_in(data):
                 if starts.count(top) / len(starts) > 0.5:
                     out.append(f'{f}: {starts.count(top)} of {len(starts)} cells start with "{top}"; '
                                f"vary the wording (the authors, the researchers, the study, the team)")
+    return out
+
+
+def same_work(papers):
+    """Warnings for one work entered twice: two versions Crossref links, or the same title."""
+    out = []
+    dois = {clean_doi(p.get("doi")): i for i, p in enumerate(papers, 1) if p.get("doi")}
+    pairs = set()
+    for i, p in enumerate(papers, 1):
+        for v in p.get("versions") or []:
+            j = dois.get(clean_doi(v.get("doi")))
+            if j and j != i:
+                pairs.add((min(i, j), max(i, j)))
+    titles = {}
+    for i, p in enumerate(papers, 1):
+        t = re.sub(r"[^a-z0-9]+", "", fold(p.get("title") or ""))
+        if len(t) > 20:
+            if t in titles:
+                pairs.add((titles[t], i))
+            else:
+                titles[t] = i
+    for i, j in sorted(pairs):
+        out.append(f"papers {i} and {j} look like the same work (a preprint and its published version, or a duplicate); "
+                   f"ask the user which one to keep")
+    return out
+
+
+def read_from(p):
+    """The Summary sheet's "Read from" text: source_basis, what could not be read, a newer version."""
+    parts = [p.get("source_basis") or "not recorded"] + list(p.get("text_notes") or [])
+    parts += [f"a published version exists: https://doi.org/{v['doi']}" for v in p.get("versions") or []
+              if v.get("kind") == "published version"]
+    return "; ".join(parts)
+
+
+_STOP = set("the a an of and or in on to for with by as at from that this these those is are was were be been it its "
+            "their they them than which who whom into not no but have has had also authors study researchers paper team".split())
+
+
+def quotes_for(sentence, items, cited, others=()):
+    """The quotes to show for one cell sentence, at most 5: those the verifier cited, then the fewest
+    further quotes that cover the sentence's remaining content words and numbers, from the column's own
+    quotes first and from the paper's other columns only for what those leave uncovered."""
+    def text(it):
+        return it.get("q") if isinstance(it, dict) else str(it)
+
+    def words(t):
+        return {w for w in re.findall(r"[a-z0-9][a-z0-9.]*[a-z0-9]|[a-z0-9]", fold(t)) if w not in _STOP} | numbers(t)
+
+    chosen = [it for it in items if text(it) in (cited or [])]
+    left_words = words(sentence)
+    for it in chosen:
+        left_words -= words(text(it))
+    for pool, least in ((items, 2), (others, 3)):
+        pool = [it for it in pool if it not in chosen]
+        while left_words and pool and len(chosen) < 5:
+            best = max(pool, key=lambda it: len(left_words & words(text(it))))
+            got = left_words & words(text(best))
+            if len(got) < (1 if not chosen else least) and not (chosen and any(ch.isdigit() for w in got for ch in w)):
+                break
+            chosen.append(best)
+            pool.remove(best)
+            left_words -= got
+    return chosen
+
+
+def where(it):
+    """'Results, p. 7' from an evidence entry's loc and page."""
+    if not isinstance(it, dict):
+        return ""
+    loc, page = (it.get("loc") or "").strip(), (it.get("page") or "").strip()
+    if page and page not in loc:
+        loc = re.sub(r",?\s*pp?\.\s*[\d-]+$", "", loc)      # the script's page replaces a typed one
+        return f"{loc}, {page}" if loc else page
+    return loc
+
+
+EVIDENCE_COLUMNS = ["Code", "Paper", "Column", "Sentence in the matrix", "Quote from the paper", "Where"]
+
+
+def evidence_rows(rows):
+    names = dict(zip(TEXT_FIELDS, COLUMNS[4:10]))
+    out = []
+    for code, p in rows:
+        for f in TEXT_FIELDS:
+            items = (p.get("evidence") or {}).get(f) or []
+            others = [it for g in TEXT_FIELDS if g != f for it in (p.get("evidence") or {}).get(g) or []]
+            cited = {squash(b["sentence"]): b["quotes"] for b in (p.get("verified_by") or {}).get(f) or []}
+            for s in split_sentences(p.get(f) or ""):
+                qs = quotes_for(s, items, cited.get(squash(s)), others)
+                out.append([code, short_cite(p), names[f], s,
+                            "\n".join(f'"{(it.get("q") if isinstance(it, dict) else str(it)).strip()}"' for it in qs) or "no quote recorded",
+                            "\n".join(where(it) or "-" for it in qs)])
     return out
 
 
@@ -404,7 +504,8 @@ def add_sheets(wb, data):
               (6, "Order", "A-Z by first author's family name; codes assigned in that order"),
               (7, "Crossref verified", f'=COUNTIF(B{first}:B{last},"verified")&" of "&COUNTA(A{first}:A{last})'),
               (8, "Retracted or corrected", f'=COUNTIF(D{first}:D{last},"?*")'),
-              (9, "Quartiles", "SJR (Scimago) quartile for the year and subject area shown in each LRM row")]
+              (9, "Quartiles", "SJR (Scimago) quartile for the year and subject area shown in each LRM row. It is not the "
+                              "Web of Science (JCR) quartile, which can differ")]
     for r, k, v in labels:
         sm.cell(row=r, column=1, value=k).font = Font(name=FONT, size=10, bold=True)
         sm.cell(row=r, column=2, value=v).font = Font(name=FONT, size=10)
@@ -427,7 +528,7 @@ def add_sheets(wb, data):
         sm.cell(row=i, column=2, value=p.get("crossref", "unchecked"))
         sm.cell(row=i, column=3, value="Scimago (SJR)" if q.startswith("Q") else q)
         sm.cell(row=i, column=4, value=text)
-        sm.cell(row=i, column=5, value=p.get("source_basis") or "not recorded")
+        sm.cell(row=i, column=5, value=read_from(p))
         side = [f'Abstract: "{o["abstract"]}" / Body: "{o["body"]}"' for o in p.get("overclaims_unplaced") or []]
         side += [f'To check (no quote settles it): "{u}"' for u in p.get("overclaims_unsettled") or []]
         sm.cell(row=i, column=6, value="\n".join(side) or None)
@@ -479,9 +580,26 @@ def add_sheets(wb, data):
             sm.row_dimensions[k].height = max(32, 15 * (len(g["gap"]) // 55 + 1))
         style_body(sm, row + 3, row + 2 + len(gaps), 6)
     protect_text(sm, skip={(5, 2), (7, 2), (8, 2)} | gap_formula_cells)  # the count formulas
-    set_widths(sm, [24, 24, 24, 44, 16, 70])
+    set_widths(sm, [24, 24, 24, 44, 40, 70])
     print_setup(sm)
     sm.print_title_rows = None
+
+    # ---- Evidence sheet -------------------------------------------------
+    ev = evidence_rows(rows)
+    if ev:
+        es = fresh_sheet(wb, "Evidence")
+        es.append(EVIDENCE_COLUMNS)
+        for r in ev:
+            es.append(r)
+        style_header(es, 1, len(EVIDENCE_COLUMNS), height=22)
+        style_body(es, 2, len(ev) + 1, len(EVIDENCE_COLUMNS))
+        protect_text(es)
+        set_widths(es, [7, 24, 20, 52, 70, 26])
+        es.freeze_panes = "D2"
+        print_setup(es)
+        es.auto_filter.ref = f"A1:F{len(ev) + 1}"
+    elif "Evidence" in wb.sheetnames:
+        del wb["Evidence"]
     return rows
 
 

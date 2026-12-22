@@ -1,0 +1,95 @@
+{
+ "verdicts": [
+  {
+   "id": "introduction.1",
+   "verdict": "keep",
+   "reason": "The aim matches the quote.",
+   "support": "The aim of this study was to explore how psychiatric inpatients experience exercise, in particular with respect to their mental well-being.",
+   "attack": "Tried a scope shift, but population and focus are identical."
+  },
+  {
+   "id": "introduction.2",
+   "verdict": "keep",
+   "reason": "Both the limited research and the outpatient focus are quoted.",
+   "support": "There is a lack of research on how inpatients in psychiatric care experience physical exercise, as most existing studies focus on outpatients.",
+   "attack": "Tried 'research on inpatients' as wider than exercise research, but the preceding aim sentence sets the exercise topic and 'remains limited' is quoted."
+  },
+  {
+   "id": "methodology.1",
+   "verdict": "keep",
+   "reason": "Design, sample, sex split and mean age match.",
+   "support": "eight inpatients (five male, three female, mean age of 53.9) with serious mental health disorders who had participated in individualized exercise sessions led by an exercise physiologist",
+   "attack": "Tried 'purposive' as an addition, but another quote says 'a purposive sample of eight inpatients'."
+  },
+  {
+   "id": "methodology.2",
+   "verdict": "keep",
+   "reason": "Interview format, transcription, analysis and site are quoted.",
+   "support": "The study took place in the Division of Substance Use and Mental Health at the University Hospital of North Norway.",
+   "attack": "Tried 'one hospital' as an addition, but the quote names a single hospital as the study site."
+  },
+  {
+   "id": "results.1",
+   "verdict": "keep",
+   "reason": "The four themes match.",
+   "support": "We identified four key themes: follow-up support, symptom reduction, sense of mastery, and activation during hospitalization.",
+   "attack": "Checked each theme name; none differs."
+  },
+  {
+   "id": "results.2",
+   "verdict": "keep",
+   "reason": "Matches the quote and stays with participants' reports.",
+   "support": "participants reported immediate improvements in mood and perceived mental well-being following exercise",
+   "attack": "Tried causal wording, but 'reported' and 'following' are retained."
+  },
+  {
+   "id": "results.3",
+   "verdict": "keep",
+   "reason": "Same description of the exercise physiologist.",
+   "support": "The presence of an exercise physiologist was described as a crucial source of motivation and support.",
+   "attack": "Tried 'presence' being dropped, but the meaning and strength are unchanged."
+  },
+  {
+   "id": "results.4",
+   "verdict": "keep",
+   "reason": "Uncertainty about sleep or energy is quoted.",
+   "support": "Some participants were uncertain whether exercise affected specific symptoms such as sleep or energy",
+   "attack": "Tried a stretch to all participants, but 'some' is retained."
+  },
+  {
+   "id": "discussion.1",
+   "verdict": "narrow",
+   "reason": "The quotes attribute the positive role to participants' descriptions and hedge the support claim with 'Our results suggest'; the sentence turns both into flat author statements.",
+   "support": "The authors state that exercise had a positive role; support and follow-up are key",
+   "attack": ""
+  },
+  {
+   "id": "discussion.2",
+   "verdict": "keep",
+   "reason": "The hedged suggestion and the caveat are both quoted.",
+   "support": "These findings reflect participants’ subjective experiences and should not be interpreted as evidence of treatment efficacy or causal effects of exercise.",
+   "attack": "Tried a dropped hedge, but 'may suggest' is retained."
+  },
+  {
+   "id": "limitations.1",
+   "verdict": "narrow",
+   "reason": "No quote says who recruited participants; the bias quote begins with an unexplained 'This'. Remove the recruitment source.",
+   "support": "from recruitment by the exercise physiologist",
+   "attack": ""
+  },
+  {
+   "id": "limitations.2",
+   "verdict": "keep",
+   "reason": "Matches the quote.",
+   "support": "telephone-based interviews limited access to non-verbal cues",
+   "attack": "Found no added word or scope."
+  },
+  {
+   "id": "limitations.3",
+   "verdict": "keep",
+   "reason": "Both recommendations are quoted.",
+   "support": "Future studies should aim to include a broader and more diverse sample to capture a wider range of experiences.",
+   "attack": "Tried the efficacy part as an addition, but 'Further research is needed to examine efficacy' is quoted."
+  }
+ ]
+}

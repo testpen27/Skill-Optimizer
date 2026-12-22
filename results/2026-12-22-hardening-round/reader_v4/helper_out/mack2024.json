@@ -1,0 +1,221 @@
+{
+ "id": "mack2024",
+ "source_basis": "full text",
+ "type": "Theoretical/Review",
+ "introduction": "This protocol investigates how intervention and individual characteristics moderate chronic exercise effects on depression severity and its symptoms in older adults. It is unclear whether exercise affects those symptoms differentially.",
+ "methodology": "The review will include only RCTs with parallel-group or cluster designs, with a mean age of 60 years or above in each arm. Two independent reviewers will select studies, extract data and rate quality with ROB2. A random-effects model will be used for the meta-analysis.",
+ "theory": "The protocol names a working model of the role of intervention and individual characteristics in exercise intervention effects on late-life depression.",
+ "results": "The paper is a protocol and reports no results.",
+ "discussion": "The protocol expects a moderate exercise effect on depression compared to active and passive control groups, moderated by intervention and individual characteristics. Its conclusions may serve as a basis for evidence-based recommendations for individualized exercise programs that alleviate depression in older adults. Review results may also reveal research gaps for further RCTs.",
+ "limitations": "The review excludes RCTs testing pharmacological treatment and / or psychotherapy, so it draws no conclusions on add-on exercise. It anticipates heterogeneous data and varied reporting of exercise and individual characteristics. It aims to interpret results cautiously. Results may reveal gaps for further RCTs.",
+ "evidence": {
+  "introduction": [
+   {
+    "q": "Therefore, this protocol outlines a review aiming to investigate how the above-mentioned intervention characteristics and individual characteristics moderate the effects of chronic exercise on overall depression severity and the different symptoms of depression in older adults.",
+    "loc": "Introduction, Rationale and objective"
+   },
+   {
+    "q": "it is unclear whether chronic exercise differentially affects the various symptoms of depression",
+    "loc": "Introduction, Rationale and objective"
+   }
+  ],
+  "methodology": [
+   {
+    "q": "Eligible studies only include RCTs with either a parallel-group design",
+    "loc": "Method, Study design"
+   },
+   {
+    "q": "(1) age: the mean age of each arm of the RCT is 60 years or above",
+    "loc": "Method, Population"
+   },
+   {
+    "q": "Pairs of two reviewers will be involved in the study selection process.",
+    "loc": "Method, Study selection"
+   },
+   {
+    "q": "Pairs of two reviewers will be involved in the data extraction process.",
+    "loc": "Method, Data extraction and management"
+   },
+   {
+    "q": "The two reviewers will independently rate the quality of the included studies with ROB2.",
+    "loc": "Method, Assessment of evidence and study quality"
+   },
+   {
+    "q": "As it is expected that there will be considerable heterogeneity, a random-effects model will be used for the meta-analysis.",
+    "loc": "Method, Data synthesis"
+   }
+  ],
+  "theory": [
+   {
+    "q": "Working model of the role of intervention characteristics and individual characteristics in exercise interventions effects on late-life depression.",
+    "loc": "Discussion and conclusion, Fig 2 caption"
+   },
+   {
+    "q": "We further expect the results to be moderated by intervention characteristics and individual characteristics",
+    "loc": "Discussion and conclusion"
+   }
+  ],
+  "results": [
+   {
+    "q": "In this article, we have outlined a protocol for a systematic and meta-analytical review on the effects of chronic exercise on depression in older adults",
+    "loc": "Discussion and conclusion"
+   }
+  ],
+  "discussion": [
+   {
+    "q": "In line with the already published meta-analyses, we expect to find a moderate effect of exercise on depression compared to active and passive control groups with no exercise components",
+    "loc": "Discussion and conclusion"
+   },
+   {
+    "q": "We further expect the results to be moderated by intervention characteristics and individual characteristics",
+    "loc": "Discussion and conclusion"
+   },
+   {
+    "q": "the conclusions drawn from this review may serve as a basis for developing evidence-based recommendations for individualized exercise programs that can help alleviate depression in older adults",
+    "loc": "Discussion and conclusion"
+   },
+   {
+    "q": "the review results may reveal research gaps that can stimulate the formulation of research questions for further RCTs",
+    "loc": "Discussion and conclusion"
+   }
+  ],
+  "limitations": [
+   {
+    "q": "We plan to exclude RCTs with tested effects of pharmacological treatment and / or psychotherapy.",
+    "loc": "Discussion and conclusion, Limitations"
+   },
+   {
+    "q": "Therefore, no conclusions can be drawn for exercise interventions as add-on treatment.",
+    "loc": "Discussion and conclusion, Limitations"
+   },
+   {
+    "q": "We further anticipate limitations in form of heterogenous data and a wide variance in the reporting of the exercise characteristics (e.g., detailedness) and the individual characteristics.",
+    "loc": "Discussion and conclusion, Limitations"
+   },
+   {
+    "q": "We aim to deal with those limitations by being cautious in interpreting the results.",
+    "loc": "Discussion and conclusion, Limitations"
+   },
+   {
+    "q": "the review results may reveal research gaps that can stimulate the formulation of research questions for further RCTs",
+    "loc": "Discussion and conclusion"
+   }
+  ]
+ },
+ "abstract_claims": [
+  {
+   "q": "There is high evidence that chronic exercise benefits overall depression severity in older adults.",
+   "loc": "Abstract"
+  },
+  {
+   "q": "The results of the proposed review are anticipated to have a substantial impact on research and clinical practice.",
+   "loc": "Abstract"
+  },
+  {
+   "q": "On the one hand, the review’s conclusions could form the foundation for developing evidence-based recommendations for individualized exercise programs that alleviate depression in older adults.",
+   "loc": "Abstract"
+  },
+  {
+   "q": "On the other hand, by revealing research gaps, the review results could encourage the formulation of research questions for further RCTs.",
+   "loc": "Abstract"
+  }
+ ],
+ "caveats": [
+  {
+   "q": "However, the heterogeneity of the effects is high, which might be caused by variations between exercise interventions.",
+   "loc": "Introduction, Intervention characteristics"
+  },
+  {
+   "q": "These precautions might imply that the impact of exercise is insufficient for reducing depression.",
+   "loc": "Introduction, Individual characteristics"
+  },
+  {
+   "q": "Although these connections have not been investigated yet, they hold significance in the context of geriatric depression.",
+   "loc": "Introduction, Individual characteristics"
+  },
+  {
+   "q": "However, for exercise interventions with psychosocial or behavioral components, it is difficult to identify appropriate control groups",
+   "loc": "Introduction, Intervention characteristics"
+  },
+  {
+   "q": "This might lead to methodological issues in the choice of the control group that might influence the results",
+   "loc": "Introduction, Intervention characteristics"
+  },
+  {
+   "q": "Meaningful responses may be only visible when the exercises are conducted with a certain frequency and duration",
+   "loc": "Introduction, Intervention characteristics"
+  },
+  {
+   "q": "Nevertheless, one single score provides only limited information on the severity of the specific symptoms",
+   "loc": "Introduction, Individual characteristics"
+  },
+  {
+   "q": "We are aware that regular exercise might influence BMI changes and that this variable carries the potential for misinterpretation",
+   "loc": "Method, Secondary outcomes"
+  },
+  {
+   "q": "If not enough studies (less than three out of a total of approximately 100 studies) report a valid measure for a particular symptom, we will not assess that symptom as secondary outcome.",
+   "loc": "Method, Secondary outcomes"
+  },
+  {
+   "q": "However, this only applies if the cognitive behavioral therapy or pharmacotherapy component is specifically manipulated and tested in the study.",
+   "loc": "Method, Intervention"
+  },
+  {
+   "q": "Furthermore, we will only include studies in which frequency of exercise sessions, duration of exercise sessions, duration of the intervention and type of exercise are reported.",
+   "loc": "Method, Intervention"
+  },
+  {
+   "q": "Intervention arms comprising a chronic exercise component additionally to other intervention components, such as nutrition, cognitive behavioral therapy, or pharmacotherapy, are not eligible.",
+   "loc": "Method, Intervention"
+  },
+  {
+   "q": "by analyzing only the available data (i.e., ignoring the missing data)",
+   "loc": "Method, Dealing with missing data"
+  },
+  {
+   "q": "Although there are quite many RCTs examining the effects of chronic exercise on specific symptoms of depression",
+   "loc": "Introduction, State of research"
+  },
+  {
+   "q": "Most of those overview articles on the effects of exercise on late-life depression target only overall depression severity as an outcome variable of interest",
+   "loc": "Introduction, State of research"
+  },
+  {
+   "q": "a third study found no moderating effect of age",
+   "loc": "Introduction, State of research"
+  },
+  {
+   "q": "The results show, on the one hand, a high degree of heterogeneity for the exercise characteristics and, on the other hand, partly different results for the individual characteristics.",
+   "loc": "Introduction, State of research"
+  },
+  {
+   "q": "the numerous reviews that have already examined the moderating effects of intervention characteristics and individual characteristics have unfortunately found heterogeneous and partly differential results",
+   "loc": "Introduction, Rationale and objective"
+  },
+  {
+   "q": "In a recent umbrella review on the effects of chronic exercise on depression in older adults, only one of the twelve included reviews was considered to be of high methodological quality",
+   "loc": "Introduction, State of research"
+  },
+  {
+   "q": "Since publication bias is seldom calculated, further evidence is needed to strengthen the evidence.",
+   "loc": "Introduction, State of research"
+  },
+  {
+   "q": "We plan to exclude RCTs with tested effects of pharmacological treatment and / or psychotherapy.",
+   "loc": "Discussion and conclusion"
+  },
+  {
+   "q": "Therefore, no conclusions can be drawn for exercise interventions as add-on treatment.",
+   "loc": "Discussion and conclusion"
+  },
+  {
+   "q": "We are aware that by that we might miss some clinically relevant insights.",
+   "loc": "Discussion and conclusion"
+  },
+  {
+   "q": "We further anticipate limitations in form of heterogenous data and a wide variance in the reporting of the exercise characteristics (e.g., detailedness) and the individual characteristics.",
+   "loc": "Discussion and conclusion"
+  }
+ ]
+}

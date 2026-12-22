@@ -21,6 +21,8 @@ differs. Crossref is treated as the record of truth for the citation.
 It also reads the record's retraction and correction notices (Crossref's
 "updated-by" field, which includes the Retraction Watch database) and stores
 them as "notices" on the paper, so the matrix can flag a retracted paper.
+"versions" lists the preprint, published or other versions the record links to, so the matrix can
+warn when the same work is in it twice or a preprint has since been published.
 A paper with no notices gets an empty list: that is a checked "none found",
 not a guarantee, since Retraction Watch is most complete for retractions and
 less so for corrections.
@@ -128,6 +130,22 @@ def crossref_notices(msg):
     return sorted(out, key=lambda n: n["date"])
 
 
+VERSION_LINKS = {"is-preprint-of": "published version", "has-preprint": "preprint",
+                 "is-version-of": "other version", "has-version": "other version"}
+
+
+def crossref_versions(msg):
+    """Other versions of this work that the record links to: [{"kind", "doi"}]."""
+    out = []
+    for rel, kind in VERSION_LINKS.items():
+        for x in (msg.get("relation") or {}).get(rel) or []:
+            if (x.get("id-type") or "").lower() == "doi" and x.get("id"):
+                v = {"kind": kind, "doi": clean_doi(x["id"])}
+                if v not in out:
+                    out.append(v)
+    return out
+
+
 def compare(paper, msg):
     """List of (field, ours, crossref) that differ."""
     diffs = []
@@ -200,6 +218,10 @@ def main(argv=None):
             continue
         diffs = compare(p, msg)
         p["notices"] = crossref_notices(msg)
+        p["versions"] = crossref_versions(msg)
+        for v in p["versions"]:
+            if v["kind"] == "published version":
+                print(f"{tag}\n    PREPRINT: a published version exists, https://doi.org/{v['doi']}; ask the user which to use")
         for n in p["notices"]:
             print(f"{tag}\n    NOTICE: {n['type'] or 'update'} {n['date']} (source: {n['source'] or 'publisher'})")
         if a.apply:

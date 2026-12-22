@@ -1,0 +1,108 @@
+{
+ "verdicts": [
+  {
+   "id": "introduction.1",
+   "verdict": "reword",
+   "reason": "The paper's aim is to describe the experiences, not to explain them.",
+   "support": "The aim of this study is to describe lower secondary technology teachers’ experiences of teaching digital models using digital tools.",
+   "replace": "explain",
+   "with": "describe",
+   "attack": ""
+  },
+  {
+   "id": "introduction.2",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "Very little is known about this teaching conducted in compulsory schools today.",
+   "attack": "Looked for a widened scope; 'compulsory schools today' matches the quote."
+  },
+  {
+   "id": "introduction.3",
+   "verdict": "narrow",
+   "reason": "The research question asks only how teachers experience the teaching, not how they evaluate it.",
+   "support": "and evaluate",
+   "attack": ""
+  },
+  {
+   "id": "methodology.1",
+   "verdict": "narrow",
+   "reason": "No quote says where the teachers or their schools were located.",
+   "support": "from schools across the country",
+   "attack": ""
+  },
+  {
+   "id": "methodology.2",
+   "verdict": "reword",
+   "reason": "The end date in the quote is September 2019.",
+   "support": "All twelve interviews were conducted by the first author, during October 2018 and September 2019",
+   "replace": "September 2020",
+   "with": "September 2019",
+   "attack": ""
+  },
+  {
+   "id": "methodology.3",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "The interviews ran between 35 and 60 min and were recorded digitally.",
+   "attack": "Checked both durations and the recording mode; all match."
+  },
+  {
+   "id": "methodology.4",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "an inductive method without pre-existing coding frames for reporting patterns or themes is also helpful",
+   "attack": "'Also helpful' could be a general remark, but it describes the approach of the thematic analysis 'used in this study', and transcription is quoted separately."
+  },
+  {
+   "id": "theory.1",
+   "verdict": "narrow",
+   "reason": "The quoted definition lists knowledge, beliefs, purposes and intentions; it does not list emotions.",
+   "support": "emotions,",
+   "attack": ""
+  },
+  {
+   "id": "results.1",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "Technology teachers experience the teaching of digital models as the following themes:",
+   "attack": "Compared the four theme names with the four quoted names; all are identical."
+  },
+  {
+   "id": "results.2",
+   "verdict": "narrow",
+   "reason": "The quote says the themes partly overlap but does not say through what.",
+   "support": "through shared teaching aspects",
+   "attack": ""
+  },
+  {
+   "id": "results.3",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "the teachers did not experience the teaching of digital models as one single idea but as an amalgam of multiple ideas",
+   "attack": "Looked for a changed qualifier; the sentence is nearly verbatim."
+  },
+  {
+   "id": "discussion.1",
+   "verdict": "reword",
+   "reason": "The paper calls for a common knowledge base, not a common curriculum.",
+   "support": "discussions about this area need to be more nuanced and specific to provide a common knowledge base in this area.",
+   "replace": "curriculum",
+   "with": "knowledge base",
+   "attack": ""
+  },
+  {
+   "id": "discussion.2",
+   "verdict": "keep",
+   "reason": "Every part is stated in the quote.",
+   "support": "They are reflecting upon _why_ they teach digital models, as the four themes indicate, but there is a lack of reflection concerning the choice of content and method.",
+   "attack": "'Corroborate a lack of a common conceptual basis' was tested for overstatement; it repeats 'corroborate the lack of a common conceptual basis'."
+  },
+  {
+   "id": "discussion.3",
+   "verdict": "narrow",
+   "reason": "No quote mentions CAD as a topic for further research.",
+   "support": "on CAD and",
+   "attack": ""
+  }
+ ]
+}

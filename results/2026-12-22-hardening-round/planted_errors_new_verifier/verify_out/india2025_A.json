@@ -1,0 +1,139 @@
+{
+ "verdicts": [
+  {
+   "id": "introduction.1",
+   "verdict": "reword",
+   "reason": "The hedge \"can\" was dropped.",
+   "support": "However, unequal access to technology and skills can create a digital divide, leaving some individuals at a disadvantage",
+   "replace": "creates",
+   "with": "can create",
+   "attack": ""
+  },
+  {
+   "id": "introduction.2",
+   "verdict": "keep",
+   "reason": "The programme, the comparison and the three phases are quoted.",
+   "support": "This study demonstrates the development and implementation of a Digital Literacy Training Program (DLTP) to measure and compare the knowledge and skills about the digital tools, its importance and practical usage among adolescent girls during three phases of implementation.",
+   "replace": "",
+   "with": "",
+   "attack": "\"Describes\" replaces \"demonstrates\", which is weaker and not stronger."
+  },
+  {
+   "id": "methodology.1",
+   "verdict": "narrow",
+   "reason": "The quotes say community development blocks; none calls the blocks rural.",
+   "support": "rural",
+   "replace": "",
+   "with": "",
+   "attack": ""
+  },
+  {
+   "id": "methodology.2",
+   "verdict": "narrow",
+   "reason": "The quotes call the two blocks comparison (non-intervention) blocks, never matched.",
+   "support": "matched",
+   "replace": "",
+   "with": "",
+   "attack": ""
+  },
+  {
+   "id": "methodology.3",
+   "verdict": "keep",
+   "reason": "All six sample sizes match the quote.",
+   "support": "The sample coverage for intervention and comparison arm was 314 and 272 at the baseline, 318 and 260 at the midline, and 402 vs 202 in the endline.",
+   "replace": "",
+   "with": "",
+   "attack": "The arms and phases are not labelled, but the order is the same as in the quote and nothing is false."
+  },
+  {
+   "id": "methodology.4",
+   "verdict": "keep",
+   "reason": "Instrument, CAPI mode, test and threshold are quoted.",
+   "support": "A semi-structured questionnaire was developed in Computer-Assisted Personal Interviews (CAPI) to collect data in- person by interviewing participants at baseline, midline and endline",
+   "replace": "",
+   "with": "",
+   "attack": "Looked for an added instrument property; \"semi-structured\" is in the quote."
+  },
+  {
+   "id": "methodology.5",
+   "verdict": "reword",
+   "reason": "The quotes do not say why replacements were needed, only when they were used.",
+   "support": "respondents with similar age and socio-economic profiles from the same or the adjacent village were used as replacements in the midline and endline",
+   "replace": "for girls who could not be re-interviewed",
+   "with": "in the midline and endline",
+   "attack": ""
+  },
+  {
+   "id": "results.1",
+   "verdict": "keep",
+   "reason": "Values, cut-off and p match the baseline columns.",
+   "support": "Total\\_score\\_DL | >13 | 72 (22.9) | 47 (17.3) | 0.1 | 203 (63.8) | 107 (41.2) | **0.00** | 362 (90) | 84 (41.6) | **0.00**",
+   "replace": "",
+   "with": "",
+   "attack": "\"Did not differ\" could hide the 5.6-point gap, but both percentages and p=0.1 are given, so it reads as not significant."
+  },
+  {
+   "id": "results.2",
+   "verdict": "keep",
+   "reason": "Midline and endline values and p match the table row.",
+   "support": "Total\\_score\\_DL | >13 | 72 (22.9) | 47 (17.3) | 0.1 | 203 (63.8) | 107 (41.2) | **0.00** | 362 (90) | 84 (41.6) | **0.00**",
+   "replace": "",
+   "with": "",
+   "attack": "Checked for swapped phases or arms; the column order matches."
+  },
+  {
+   "id": "results.3",
+   "verdict": "reword",
+   "reason": "60.2 vs 32.7 (0.00) are the endline values; midline was 65.7 vs 65.4 (0.93).",
+   "support": "Knowledge and uptake of government schemes** | \\> 6 | 63 (20.1) | 39 (14.3) | 0.07 | 209 (65.7) | 170 (65.4) | 0.93 | 242 (60.2) | 66 (32.7) | **0.00**",
+   "replace": "midline",
+   "with": "endline",
+   "attack": ""
+  },
+  {
+   "id": "results.4",
+   "verdict": "reword",
+   "reason": "The p of 0.38 belongs only to the knowledge aspect of computational thinking.",
+   "support": "Knowledge aspect of computational thinking DL** | 1 | 181 (57.6) | 163 (59.9) | 0.57 | 126 (39.6) | 81 (31.2) | **0.03** | 135 (33.6) | 75 (37.1) | 0.38",
+   "replace": "Computational thinking",
+   "with": "Knowledge aspect of computational thinking",
+   "attack": ""
+  },
+  {
+   "id": "discussion.1",
+   "verdict": "keep",
+   "reason": "The significant increase and the comparison are quoted.",
+   "support": "In our study, we found that there was a statistically significant increase in DL and it’s individual elements from baseline to midline and then to endline in the intervention arms as compared to comparison blocks",
+   "replace": "",
+   "with": "",
+   "attack": "Looked for causal wording; the sentence only reports the increase as the authors do."
+  },
+  {
+   "id": "discussion.2",
+   "verdict": "reword",
+   "reason": "No quote names a Google program; the paper cites multiple projects operational in the area.",
+   "support": "it was practically very difficult to assess whether the improvement in outcomes was totally attributable to our program or was a combination of multiple projects operational in that area",
+   "replace": "a Google program already operating",
+   "with": "multiple projects operational in that area",
+   "attack": ""
+  },
+  {
+   "id": "discussion.3",
+   "verdict": "narrow",
+   "reason": "The quote says only \"Due to this reason\"; no quote gives a small sample as the reason.",
+   "support": "because of the small sample",
+   "replace": "",
+   "with": "",
+   "attack": ""
+  },
+  {
+   "id": "discussion.4",
+   "verdict": "reword",
+   "reason": "The quote does not say \"all\"; it says countries like India.",
+   "support": "There is a felt need to scale-up such training programmes; tailor- made for every setting and weaved within cultural contexts to bridge the existing digital divide in low- and middle income countries like India.",
+   "replace": "all low- and middle-income countries",
+   "with": "low- and middle income countries like India",
+   "attack": ""
+  }
+ ]
+}
