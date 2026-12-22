@@ -118,5 +118,21 @@
   {
     "query": "our school is choosing between turnitin and copyleaks licences for next year. draft a comparison table for the procurement committee: pricing tiers, LMS integrations, support hours",
     "should_trigger": false
+  },
+  {
+    "query": "can you give me a turnitin rate score for this before I submit tonight? it's my reflective essay for nursing placement, about 1800 words, all mine. pasting it below: 'During my second week on the surgical ward I was asked to shadow the discharge nurse...'",
+    "should_trigger": true
+  },
+  {
+    "query": "turnitin rate score pls. draft is essay_final_v3.docx in this folder, 2000 words on urban heat islands, wrote every word myself",
+    "should_trigger": true
+  },
+  {
+    "query": "how would my turnitin rate look like for this lit review? i want the turnitin rate score before my supervisor sees it thursday. file is chapter2_draft.md",
+    "should_trigger": true
+  },
+  {
+    "query": "the faculty wants the module handbook to say the turnitin similarity rate has to be under 20% for coursework. can you word that requirement properly and add a line on how students check their similarity before the deadline",
+    "should_trigger": false
   }
 ]

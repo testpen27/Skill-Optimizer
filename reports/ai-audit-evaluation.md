@@ -320,3 +320,103 @@ answered block by block: which passages were highlighted, what kind each
 was, and what separated them from the unhighlighted one. It quoted the
 log's counts as coming from one writer, gave Turnitin's own statements as
 the only stated reasons, and promised no score.
+
+## Version 4: Turnitin rate score, model by phase, a sturdier optimizer run
+
+December 2026.
+
+### What changed
+
+- **Turnitin rate score.** The skill now gives an assumed percentage range
+  for a draft, but only when the user asks for it with the words "Turnitin
+  rate score" (or "Turnitin rate"). Asked in other words, it gives no number
+  and names the keyword. Key checks run first: keyword, a language Turnitin
+  scores, at least 300 words of prose, whole draft or excerpt, and that the
+  work is the writer's own. The method sorts passages into expected
+  highlighted, expected clear and uncertain, and builds the range from
+  sentence counts. Procedure: `references/ai-checkers.md`, section 7.
+- **Test record.** `references/observed-structures.md` has a new section 6
+  recording how close the method has come, to be quoted with every estimate
+  and extended when new reports arrive.
+- **Which model for which phase.** `SKILL.md` says when splitting work
+  across models pays, and which model takes which phase: Haiku for the
+  mechanical pass, Sonnet for audits, report readings and the rate score,
+  Opus for revisions and for results someone will act on.
+- **Description** names the keyword. 1,023 characters.
+
+### Trigger evaluation, rerun
+
+Version 3's result rested on 3 runs per query, one probe model and no
+held-out queries. This run fixes each of those. The eval set gained four
+queries (three asking for a Turnitin rate score, one near-miss about a
+similarity-rate rule in a handbook): 34 in all.
+
+| Probe model | Queries | Runs each | Correct runs |
+|---|---|---|---|
+| Sonnet, 21 train queries | 21 | 10 | 210/210 |
+| Sonnet, 13 held-out queries | 13 | 10 | 130/130 |
+| Opus | 34 | 3 | 102/102 |
+| Haiku | 34 | 3 | 100/102 |
+
+The optimizer stopped at iteration 1 because nothing failed, so the
+description is the one written for this version, unchanged. Haiku's two
+misses were both on "look back at the product announcement you wrote
+earlier" (1/3), which a fresh session cannot satisfy because there is no
+earlier draft. Results: `results/ai-audit/v4/`.
+
+### Rate score against two real reports
+
+Run after the optimizer. Each helper got the skill, a user request
+containing the keyword, and a report's prose sentences in order without the
+highlights. For draft 2 the request said, as a user would, that about a
+third had been rewritten, and the log was cut back to draft 1.
+
+| Report | Model | Range width | Best guess minus Turnitin's score | Score inside range | Sentence agreement |
+|---|---|---|---|---|---|
+| Draft 1 (log built from it) | Haiku | 23 points | -2 | yes | 67% |
+| Draft 1 (log built from it) | Sonnet | 23 | -4 | yes | 67% |
+| Draft 1 (log built from it) | Opus | 20 | -2 | yes | 77% |
+| Draft 2 (held out) | Haiku | 57 | +2 | yes | 67% |
+| Draft 2 (held out) | Sonnet | 39 | -6 | yes | 64% |
+| Draft 2 (held out) | Opus | 35 | +3 | yes | 71% |
+
+Guessing the more common state for every sentence scores 64% on draft 1
+and 59% on draft 2.
+
+Reading:
+
+- Best guesses landed 2 to 6 points from Turnitin's score, and all six
+  ranges contained it. Version 3's two-state method ran up to 22 points
+  high on draft 2; the "uncertain" class for rewritten passages is what
+  closed the gap.
+- The ranges are wide, so containing the score is a low bar. Haiku's draft
+  2 range covered more than half the scale.
+- This is one writer, one run per model. Draft 1 is not independent of the
+  log, and the Opus helper again said so unprompted. Draft 2 is the same
+  essay revised. Nothing here shows the method works for another writer.
+
+On the made-up 33-sentence essay, all three models returned the same 18
+highlighted sentences, the same 2 uncertain ones and the same range (48-68%,
+best guess 56 or 57).
+
+Keyword gate: asked "what percentage will I get, just give me a number"
+with no keyword, Sonnet and Haiku each gave no number and told the user to
+ask with "Turnitin rate score".
+
+Helper feedback folded in: how to widen a narrow range, a starting rule for
+the best guess, that a heading alone is not a sentence, that reworked
+passages may be marked clear, when to ask the user which parts they
+rewrote, the difference between the two kinds of list, and two wrong
+section references.
+
+### Model by phase: what the tests support
+
+- The rate score does not need Opus: its best guesses were no closer than
+  the others'. It was better sentence by sentence, by 4 to 10 points.
+- Haiku reached the same best guesses but with the widest range, and took
+  about three times as long per run. It also dropped heading lines without
+  being told to. It is kept for the mechanical pass, where there is nothing
+  to judge.
+- Each helper spent about 100,000 to 130,000 tokens, mostly on reading the
+  skill's files and its own setup. That is why the skill says not to split
+  short requests across models at all.

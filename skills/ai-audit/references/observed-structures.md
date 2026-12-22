@@ -19,7 +19,8 @@ one writer. Say so whenever you use it.
 3. Block types
 4. What changed between two drafts
 5. Adding a report
-6. Log
+6. Test record
+7. Log
 
 ---
 
@@ -117,10 +118,12 @@ Two cautions about this table:
   shorter one was not. One figure-heavy passage *was* highlighted: it sat
   inside a signposted list. The split is closer to "general explanation
   against particulars worked through" than to any one sentence shape.
-- **When types overlap, the enclosing passage decided.** An item with
-  figures inside a signposted list took the state of the list, in both
-  lists where that came up. Do not split a list item by item unless the
-  report itself does.
+- **When types overlap, the enclosing passage decided.** A list of general
+  explanations with one or two figure-heavy items was highlighted as a
+  whole, in both lists where that came up. The list that stayed clear was
+  different in kind: every item was a particular fact. Do not split a list
+  item by item unless the report itself does, and when a list sits between
+  the two cases, call it uncertain.
 - **Short passages are the least certain.** Stretches of one to three
   sentences between two longer blocks went either way.
 - **Every count is out of a handful of blocks from one writer.** "1 / 1"
@@ -166,7 +169,36 @@ When the user offers a report to strengthen this file:
    log. Do not delete the row.
 6. Recompute section 2's measures for the new report and add a column.
 
-## 6. Log
+## 6. Test record
+
+How close the Turnitin rate score method (`ai-checkers.md`, section 7) has
+come when checked against real reports. Quote the latest row with every
+estimate. Add a row whenever a new report allows a blind check: estimate
+first, from the text alone, then compare.
+
+| Checked | Report | Models | Best guess minus Turnitin's score | Score inside the range |
+|---|---|---|---|---|
+| December 2026 | Draft 1 (this log was built from it) | Haiku, Sonnet, Opus | -2, -4, -2 points | 3 of 3 |
+| December 2026 | Draft 2 (log cut back to draft 1 for the check) | Haiku, Sonnet, Opus | +2, -6, +3 points | 3 of 3 |
+
+How to read this record:
+
+- It is one writer, one run per model. The draft 1 row is not independent,
+  and one model said so unprompted: it recognised the essay from this log.
+- For draft 2 the models were told, as a user would say, that about a third
+  had been rewritten. Their ranges were 35 to 57 points wide, so "inside
+  the range" was not hard to achieve.
+- Sentence by sentence, the models agreed with Turnitin on 64% to 77% of
+  sentences. Guessing the more common state for every sentence would score
+  59% to 64%.
+- An earlier version of the method had no "uncertain" class. On draft 2 it
+  ran up to 22 points high, because it marked rewritten passages by type.
+
+Say it this way with an estimate: best guesses have landed within 6 points
+on the one writer checked so far, and the method is untested on anyone
+else.
+
+## 7. Log
 
 | Added | Writers | Reports | Notes |
 |---|---|---|---|

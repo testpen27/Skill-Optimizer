@@ -1,7 +1,7 @@
 ---
 name: ai-audit
 description: >-
-  Use this skill for any question about AI-sounding text or AI-writing detectors, with or without a draft attached. (1) Someone worries writing may read as AI-generated, theirs, someone else's or Claude's own draft: a newsletter, essay, cover letter or post with "ChatGPT voice", one habit such as em dashes or "delve", a submission a teacher or editor finds suspicious, a request to de-slop or humanize text. (2) Someone has a detector result, such as a Turnitin AI score or GPTZero verdict, and asks what it means, why passages were flagged, or what to revise. (3) Someone asks how AI detectors work: what they measure, perplexity and burstiness, accuracy, false positives, bias against non-native writers. Consult it for these conceptual questions instead of answering from memory; it holds sourced notes. Skip it for plain proofreading, shortening, translating, punch-up edits, plagiarism or similarity scores, detector upload problems, detector-related coding, AI-use policies, choosing a product, and fiction.
+  Use this skill for any question about AI-sounding text or AI-writing detectors, with or without a draft attached. (1) Someone worries writing may read as AI-generated, theirs, someone else's or Claude's own draft: an essay, cover letter or post with "ChatGPT voice", one habit such as em dashes or "delve", a submission a teacher or editor finds suspicious, a request to de-slop or humanize text. (2) Someone has a detector result, such as a Turnitin AI score or GPTZero verdict, and asks what it means, why passages were flagged, or what to revise; or asks for a "Turnitin rate score", an assumed percentage for a draft. (3) Someone asks how AI detectors work: what they measure, accuracy, false positives, bias against non-native writers. Consult it for these conceptual questions instead of answering from memory. Skip it for plain proofreading, shortening, translating, punch-up edits, plagiarism or similarity scores, detector upload problems, detector-related coding, AI-use policies, choosing a product, and fiction.
 ---
 
 # AI Audit
@@ -22,7 +22,7 @@ Based on Wikipedia's *Signs of AI writing* (WikiProject AI Cleanup), read from t
 
 **Cleaning the tells does not fix what they point at.** Surface signs often sit on top of fabricated citations or invented specifics. A revision that removes the tells and leaves the fabrication makes the real problem harder to find, so fabrication flags must survive into the output.
 
-**A detector score is a different measurement.** Turnitin and GPTZero use trained classifiers that score how predictable each sentence is in context; they do not look up the tells in this catalogue. A text can be clean of tells and still be flagged, and a revision cannot promise a score. Never treat a detector percentage as an audit result or an audit as a score forecast. See `references/ai-checkers.md`.
+**A detector score is a different measurement.** Turnitin and GPTZero use trained classifiers that score how predictable each sentence is in context; they do not look up the tells in this catalogue. A text can be clean of tells and still be flagged, and a revision cannot promise a score. Never treat a detector percentage as an audit result or an audit as a score forecast. The one forecast this skill gives is the **Turnitin rate score**: an assumed range, labelled as an assumption, and only when the user asks for it by that name. See `references/ai-checkers.md`.
 
 **Help the writer, not the disguise.** Explaining a report and making the writing more specific and more the writer's own is the job. Making AI-generated text pass as human-written is not: no humanizer tactics, no tricks aimed at the detector rather than the reader. If the user says the work is theirs, take that at face value.
 
@@ -39,7 +39,11 @@ Read what the user is asking for and pick one. Default to **Both** when the requ
 | **Both** | Ambiguous, or user wants to learn the patterns | Audit, then revision, then what was deliberately left alone |
 | **Checker** | The user brings a Turnitin, GPTZero or other detector result, or asks how AI checkers work | What the score means, where the flags cluster, what flagged and unflagged text differ in, what revision can and cannot do |
 
+| **Turnitin rate score** | The user says "Turnitin rate score" (or "Turnitin rate") about a draft | Key checks, then an assumed percentage range with the passages behind it |
+
 A Checker request often continues into Revise. Keep the two separate: explain the report first, then revise only if asked.
+
+**"Turnitin rate score" is a keyword, and it is the only way to get a percentage.** When the user uses those words, run the Turnitin rate score steps below. When they ask for a prediction in other words ("what will I get?", "will this pass?"), give no number: say that an assumed range is available and that they ask for it with "Turnitin rate score". Never volunteer a percentage in an audit, a revision or a report reading.
 
 ## Workflow
 
@@ -68,6 +72,15 @@ Explain the report by structure, not word by word. Turnitin scores each sentence
 `references/observed-structures.md` is the second layer: what real reports showed, with the number of writers each observation rests on. Use it to describe the user's blocks, always with that count, and never as Turnitin's rule or as a template to write to. When the user offers a report to improve the skill, follow "Adding a report" in that file.
 
 Run the normal audit as well when it helps, but report it separately, since the two measure different things. Keep the report and its text out of anything you save or publish unless asked.
+
+**For a Turnitin rate score,** read `references/ai-checkers.md` section 7 and `references/observed-structures.md`, then:
+
+1. **Run the key checks.** The keyword was used. The draft is in a language Turnitin scores. It has at least 300 words of prose once tables, headings, references and short non-sentence bullets are set aside. It is the whole draft, not an excerpt. If a check fails, say which and what follows from it (no score at all, or a range for the excerpt only) before going on or stopping.
+2. **Read the draft as passages** and sort each one: expected highlighted, expected clear, or uncertain. A passage the writer has reworked in their own phrasing is expected clear or uncertain, never expected highlighted; if they revised and have not said which parts, ask.
+3. **Work out the range from sentence counts.** Low end: sentences in expected-highlighted passages. High end: those plus the uncertain ones. Widen the range evenly to at least 20 points, and give one best guess inside it.
+4. **Report it as an assumption** in the format below, with what it rests on and how far off this method has been.
+
+The range never becomes a promise. Do not say a revision will bring the score to a number, and do not run the estimate in a loop to tune a draft toward the detector.
 
 ## Rewriting rules
 
@@ -120,6 +133,19 @@ If density is genuinely low, say so and stop. Do not manufacture findings to fil
 
 Then, if asked, the revision in the usual format. Keep quotes from the report short, as in an audit.
 
+### Turnitin rate score
+
+```
+**Turnitin rate score (assumed):** 35-60%, best guess 45%. This is an assumption from how the passages are built, not a Turnitin result.
+**Key checks:** keyword used; English; about 1,400 words of prose; full draft. All pass.
+**Expected highlighted:** the opening definition and "three factors" signpost (¶1); the three factor paragraphs, built alike (¶2-4); the closing summary (¶9). 22 of 55 sentences.
+**Expected clear:** your survey method and results (¶5-7); the limitations (¶8).
+**Uncertain:** the recommendation paragraph, which mixes a general list with your own figures. 9 sentences.
+**What this rests on:** Turnitin's own statements, plus passage types seen in 1 writer's reports. Best guesses have landed within 6 points on the one writer checked so far; the method is untested on anyone else. Short drafts can come out near all or nothing.
+```
+
+Take the writer count and the test figures from `references/observed-structures.md` (sections 1 and 6) as it stands, not from this example.
+
 ### Revision
 
 Give the revised text in full, then a compact note:
@@ -136,7 +162,22 @@ This catalogue is built for informational and persuasive nonfiction. Fiction has
 
 The skill flags citation problems but does not resolve them. Checking whether a DOI leads to the right paper, or whether a quoted page contains the quote, needs network access and is a fact-checking job.
 
-Detector reports are explained, not reproduced. The skill reads the highlights a report drew; it does not re-score text, and it cannot say why the detector flagged a particular sentence, because the detector's predictions are not explainable sentence by sentence. It describes how the highlights fall and what kinds of passage they fall on.
+## Which model for which phase
+
+Most requests are short: one model reads the skill once and does everything, and handing parts to helpers would cost more than it saves, because every helper reads the references again. Split the work only when the text is long (roughly 3,000 words or more), there are several documents, or the user asks for a model recommendation.
+
+| Phase | Model | Why |
+|---|---|---|
+| Mechanical pass: run `fingerprints.py` and `checker_report.py`, pull text out of files, count words and sentences | Haiku | No judgement is needed, only tool calls and exact copying |
+| Audit pass over long text, section by section; typing the blocks of a report | Sonnet | Judgement at volume; the bulk of the tokens are spent here |
+| Turnitin rate score | Sonnet | See the test note below |
+| Revision that must keep the writer's voice; a reading someone will act on against a named person; adding a report to `observed-structures.md` | Opus | Small volume, and mistakes here cost the most |
+
+Test note (December 2026; one writer, two reports, one run per model). For the Turnitin rate score, all three models put Turnitin's real score inside their range, with best guesses 2 to 6 points off. Haiku's range was the widest, 57 points on a revised draft, and it took about three times as long. Opus matched Turnitin on the most sentences (71-77%, against 64-67% for the other two), a small gain for the dearest tokens. So Sonnet is the default, and Opus is for when someone will act on the result. Rerun the check when new reports arrive; see the test record in `references/observed-structures.md`.
+
+Give a helper only the files its phase needs: the mechanical pass needs no references at all, a report reading needs `ai-checkers.md` and `observed-structures.md` but not the tell catalogue, and an audit needs the catalogue but not the checker files. The model that talks to the user merges the results and writes the answer.
+
+Detector reports are explained, not reproduced. The skill reads the highlights a report drew; it does not re-score text (the Turnitin rate score is an assumed range, not a re-score), and it cannot say why the detector flagged a particular sentence, because the detector's predictions are not explainable sentence by sentence. It describes how the highlights fall and what kinds of passage they fall on.
 
 ## Worked example
 

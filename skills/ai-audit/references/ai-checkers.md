@@ -26,6 +26,7 @@ kept apart, in `observed-structures.md`.
 4. Other checkers
 5. Why a passage gets flagged: what Turnitin says
 6. What the user can do, and what not to do
+7. Turnitin rate score: an assumed range for a draft
 
 ---
 
@@ -256,3 +257,59 @@ evidence that helps is process evidence: drafts, version history (Word or
 Google Docs), notes, the sources they read, and being able to explain their
 own choices in a conversation. Turnitin and most institutions treat the
 score as a reason for that conversation, not as a verdict.
+
+## 7. Turnitin rate score: an assumed range for a draft
+
+A user may ask what Turnitin would say about a draft that has no report
+yet. The skill answers only when asked with the words "Turnitin rate score"
+(or "Turnitin rate"). That keyword is deliberate: a percentage from this
+skill is an assumption, and the user should have to ask for one knowingly.
+Asked in any other words, give no number and tell them the keyword.
+
+**Key checks, before any number:**
+
+| Check | If it fails |
+|---|---|
+| The user used the keyword | No number. Offer the passage reading instead, and name the keyword |
+| The draft is in a language Turnitin scores (section 2) | Turnitin would give no AI score at all. Say so and stop |
+| At least 300 words of prose, after setting aside tables, headings, references, code and short non-sentence bullets | Turnitin would not process it. Say so and stop |
+| It is the whole draft | Give the range for the excerpt only, and say the full document may differ |
+| The work is the writer's own, as far as they say | If they say it is AI-generated, the estimate is beside the point: section 6 applies |
+
+**Method.** Turnitin's percentage is the share of evaluated prose sentences
+it predicts as AI-generated, so estimate in sentences:
+
+1. List the prose sentences Turnitin would evaluate. Count them. A heading
+   standing alone is not a sentence; a bullet written as a full sentence is.
+2. Read the draft as passages. For each, decide what kind of passage it is,
+   using Turnitin's statements in section 5 first and the block types in
+   `observed-structures.md` second.
+3. Sort each passage: expected highlighted, expected clear, or uncertain.
+   Uncertain covers short passages between two longer ones, types the log
+   has seen go both ways, and anything the log has not seen.
+4. A passage the writer has reworked in their own phrasing is expected
+   clear or uncertain, never expected highlighted. In testing, passage type
+   alone over-predicted highlights on rewritten text by a wide margin. If
+   the user has revised the draft and has not said which parts, ask; if
+   they cannot say, judge from the phrasing and mark doubtful cases
+   uncertain.
+5. Low end = expected-highlighted sentences / all sentences. High end = low
+   end plus the uncertain sentences. If the range is narrower than 20
+   points, widen it evenly on both sides to 20. For the best guess, start
+   from the low end plus about a third of the uncertain sentences; this is
+   a starting rule, not a measured one.
+6. If the whole range sits under 20%, add that Turnitin shows `*%` there
+   and no number.
+
+**What to say with it, every time:**
+
+- It is an assumption, not a Turnitin result, and Turnitin's model changes.
+- What it rests on: the number of writers in `observed-structures.md`.
+- How far off the method has been: see "Test record" in that file.
+- A short draft can come out near all or nothing (section 2).
+- It says nothing about who wrote the text.
+
+**What not to do with it:** do not promise that a revision reaches a
+number, do not re-estimate after every small edit to steer the draft toward
+the detector, and do not give the estimate to someone judging another
+person's work as if it were evidence.
