@@ -5,10 +5,13 @@ The report marks the sentences its detector scored as likely AI by drawing a
 coloured box behind them. Reading those boxes by eye across ten pages is slow
 and easy to get wrong, and the useful question is comparative: what do the
 flagged sentences have in common that the unflagged ones lack? This script
-recovers the two sets so that comparison can be made on the actual text.
+recovers the two sets, in document order, so that comparison can be made on
+the actual text. Order matters: Turnitin scores each sentence in the context
+of its neighbours, and highlights tend to fall in blocks of several sentences.
+A block is one run of consecutive sentences that share a state.
 
 Usage:
-    python checker_report.py REPORT.pdf            # readable summary
+    python checker_report.py REPORT.pdf            # blocks in document order
     python checker_report.py REPORT.pdf --json     # machine-readable
     python checker_report.py --self-test
 
@@ -134,57 +137,131 @@ def extract(path):
         text = " ".join(w for w, _ in s)
         if len(s) < 6:  # headings and fragments that slipped through
             continue
-        out.append({"text": text, "words": len(s), "flagged": flagged,
+        out.append({"n": len(out) + 1, "text": text, "words": len(s),
+                    "flagged": flagged,
                     "colour": _colour_name(colour) if colour else None})
-    return {"score": score, "sentences": out, "table_words_excluded": table_words}
+    blocks = find_blocks(out)
+    return {"score": score, "sentences": out, "blocks": blocks,
+            "structure": structure(out, blocks),
+            "table_words_excluded": table_words}
+
+
+def find_blocks(sentences):
+    """Runs of consecutive sentences that share a highlight state."""
+    blocks = []
+    for x in sentences:
+        if blocks and blocks[-1]["flagged"] == x["flagged"]:
+            blocks[-1]["end"] = x["n"]
+        else:
+            blocks.append({"flagged": x["flagged"], "start": x["n"], "end": x["n"]})
+    for b in blocks:
+        b["sentences"] = b["end"] - b["start"] + 1
+    return blocks
+
+
+def structure(sentences, blocks):
+    """How the highlights fall: in blocks, or scattered sentence by sentence."""
+    sizes = sorted(b["sentences"] for b in blocks if b["flagged"])
+    flagged = sum(sizes)
+    return {
+        "highlighted_sentences": flagged,
+        "highlighted_blocks": len(sizes),
+        "longest_block": sizes[-1] if sizes else 0,
+        "median_block": sizes[len(sizes) // 2] if sizes else 0,
+        "isolated_highlighted": sizes.count(1),
+        "share_in_blocks_of_3_plus":
+            round(100 * sum(n for n in sizes if n >= 3) / flagged) if flagged else 0,
+    }
 
 
 def summarise(result):
     s = result["sentences"]
-    flagged = [x for x in s if x["flagged"]]
-    clean = [x for x in s if not x["flagged"]]
+    st = result["structure"]
     lines = [f"Reported score: {result['score'] or 'not found'}",
              f"Prose sentences recovered: {len(s)} "
-             f"({len(flagged)} highlighted, {len(clean)} not)",
+             f"({st['highlighted_sentences']} highlighted, "
+             f"{len(s) - st['highlighted_sentences']} not)",
              f"Words in tables, excluded: {result['table_words_excluded']}"]
-    by_colour = {}
-    for x in flagged:
-        by_colour.setdefault(x["colour"], []).append(x)
-    for colour, xs in by_colour.items():
-        lines.append(f"\n## Highlighted: {colour} ({len(xs)})")
-        lines += ["- " + x["text"] for x in xs]
-    lines.append(f"\n## Not highlighted ({len(clean)})")
-    lines += ["- " + x["text"] for x in clean]
+    if st["highlighted_blocks"]:
+        lines.append(
+            f"Highlighted blocks: {st['highlighted_blocks']} "
+            f"(median {st['median_block']} sentences, longest {st['longest_block']}); "
+            f"{st['share_in_blocks_of_3_plus']}% of highlighted sentences sit in "
+            f"blocks of 3 or more; standing alone: {st['isolated_highlighted']}")
+    by_n = {x["n"]: x for x in s}
+    for i, b in enumerate(result["blocks"], 1):
+        first = by_n[b["start"]]
+        state = (f"HIGHLIGHTED, {first['colour']}" if b["flagged"]
+                 else "not highlighted")
+        span = (f"sentence {b['start']}" if b["start"] == b["end"]
+                else f"sentences {b['start']}-{b['end']}")
+        lines.append(f"\n## Block {i}: {state} ({span})")
+        lines += [f"{n}. {by_n[n]['text']}" for n in range(b["start"], b["end"] + 1)]
     lines.append(
-        "\nThis is a reading of the report's highlights, not a re-score. Compare "
-        "the two lists for what the flagged sentences share; see "
-        "references/ai-checkers.md for how to read the result.")
+        "\nThis is a reading of the report's highlights, not a re-score. Read the "
+        "blocks first: what kind of passage each one is, and where a block "
+        "starts and stops. See references/ai-checkers.md and "
+        "references/observed-structures.md for how to read the result.")
     return "\n".join(lines)
 
 
-def self_test():
+def _test_report(path, score, sentences):
+    """Draw a two-page stand-in for a report. sentences: [(text, flagged)]."""
     import pymupdf
 
     doc = pymupdf.open()
-    p = doc.new_page()
-    p.insert_text((72, 60), "45% detected as AI")
+    doc.new_page().insert_text((72, 60), f"{score} detected as AI")
     p = doc.new_page()
     p.insert_text((72, 40), "Page 2 of 2 - AI Writing Submission")
-    flagged = "Innovation drives success in every modern market today."
-    plain = "Our churn rose from 1.9% to 2.4% in Q3, which I did not expect."
-    p.draw_rect(pymupdf.Rect(70, 92, 400, 104), color=None, fill=CYAN)
-    p.insert_text((72, 102), flagged, fontsize=9)
-    p.insert_text((72, 130), plain, fontsize=9)
-    p.draw_rect(pymupdf.Rect(70, 150, 400, 151), color=None, fill=(0.02, 0.39, 0.76))
-    path = "/tmp/_checker_report_selftest.pdf" if sys.platform != "win32" else "_selftest.pdf"
+    y = 102
+    for text, flagged in sentences:
+        if flagged:
+            p.draw_rect(pymupdf.Rect(70, y - 10, 500, y + 2), color=None, fill=CYAN)
+        p.insert_text((72, y), text, fontsize=9)
+        y += 28
+    # A hyperlink underline: saturated, but too thin to be a highlight.
+    p.draw_rect(pymupdf.Rect(70, y, 400, y + 1), color=None, fill=(0.02, 0.39, 0.76))
     doc.save(path)
-    r = extract(path)
+
+
+def self_test():
+    import os
+    import tempfile
+
+    sentences = [
+        ("Innovation drives success in every modern market today.", True),
+        ("A rota is a schedule that assigns staff to each working shift.", True),
+        ("Several further measures could be considered by managers later.", True),
+        ("Our churn rose from 1.9% to 2.4% in Q3, which I did not expect.", False),
+        ("Only four of the nine clinics replied, so treat this as a hint.", False),
+        ("Overall, these points show that planning matters a great deal.", True),
+        ("Parking near the clinic was the complaint we heard most often.", False),
+    ]
+    with tempfile.TemporaryDirectory() as tmp:
+        path = os.path.join(tmp, "report.pdf")
+        _test_report(path, "45%", sentences)
+        r = extract(path)
+    st = r["structure"]
+    report = summarise(r)
     checks = [
         ("score read", r["score"] == "45%"),
-        ("two sentences", len(r["sentences"]) == 2),
+        ("all sentences recovered", len(r["sentences"]) == 7),
         ("cyan sentence flagged", r["sentences"][0]["flagged"]
          and r["sentences"][0]["colour"].startswith("cyan")),
-        ("plain sentence not flagged", not r["sentences"][1]["flagged"]),
+        ("plain sentence not flagged", not r["sentences"][3]["flagged"]),
+        ("sentences numbered in order", [x["n"] for x in r["sentences"]] == list(range(1, 8))),
+        ("blocks alternate in document order",
+         [(b["flagged"], b["start"], b["end"]) for b in r["blocks"]]
+         == [(True, 1, 3), (False, 4, 5), (True, 6, 6), (False, 7, 7)]),
+        ("two highlighted blocks, longest 3", st["highlighted_blocks"] == 2
+         and st["longest_block"] == 3),
+        ("one isolated highlighted sentence", st["isolated_highlighted"] == 1),
+        ("three of four highlighted sentences in blocks of 3+",
+         st["share_in_blocks_of_3_plus"] == 75),
+        ("single-sentence block named as one sentence",
+         "(sentence 6)" in report and "6-6" not in report),
+        ("summary lists blocks in order", report.index("Block 1: HIGHLIGHTED")
+         < report.index("Block 2: not highlighted") < report.index("Block 3: HIGHLIGHTED")),
     ]
     failed = 0
     for name, ok in checks:

@@ -92,9 +92,9 @@ only whether their prose sounds machine-made. Added:
 
 ### Grounding: one real report
 
-Built from a Turnitin AI Writing Report a user shared (67% on a 3,500-word
-postgraduate assignment). The PDF is not in this repo; an anonymised summary
-is the worked case in `ai-checkers.md`. Findings that shaped the skill:
+Built from a Turnitin AI Writing Report a user shared. The PDF is not in
+this repo. Version 3 below replaced the worked case with counts only, in
+`references/observed-structures.md`. Findings that shaped the skill:
 
 - Tables carried no highlights; full-sentence bullets were scored and
   mostly flagged.
@@ -130,7 +130,7 @@ Old and new descriptions on those six queries
 
 | Query | New | Old |
 |---|---|---|
-| Turnitin report PDF, "what does 67% mean" | 5/5 | 2/5 |
+| Turnitin report PDF, "what does my score mean" | 5/5 | 2/5 |
 | GPTZero "mixed" on a personal statement | 5/5 | 5/5 |
 | 45% on Turnitin after Grammarly, what to revise | 5/5 | 5/5 |
 | How do GPTZero and Turnitin work (should trigger) | 0/5 | 0/5 |
@@ -156,3 +156,167 @@ Four earlier attempts at larger runs stopped on the account's session
 limit (and one on a session restart); the probe aborted each cleanly rather
 than recording zeros, and none of those partial runs are reported here.
 Results: `results/ai-audit/checker-v2/`.
+
+## Version 3: two layers, and reading a report by structure
+
+December 2026.
+
+### What changed
+
+- **Two layers for Checker mode.** `references/ai-checkers.md` is now the
+  base: only what Turnitin itself says (its four statements about text, and
+  that each sentence is scored in the context of its neighbours), with links
+  and read dates. A new file, `references/observed-structures.md`, is the
+  second layer: what real reports showed, as counts and passage shapes, with
+  the number of writers behind each observation and rules for adding
+  further reports. It currently rests on one writer and two reports.
+- **Structure first.** Checker mode now explains a report passage by
+  passage: how the highlights fall, what kind of passage each block is, and
+  where blocks start and stop. Single sentences come last.
+- **`scripts/checker_report.py`** prints sentences in document order,
+  grouped into blocks, and counts how the highlights fall (blocks, median
+  and longest block, share of highlighted sentences in blocks of three or
+  more). Self-test: 11 checks on a generated report.
+- **Wording from a real document removed.** Version 2's worked case and its
+  example sentences are gone from the skill. The Checker output example is
+  invented.
+- **Turnitin facts refreshed** from the report guide and FAQ (read 22
+  December 2026): the supported languages, and that other languages get no
+  AI score at all. Upload limits and file requirements were left out as
+  unrelated to auditing.
+- **Wikipedia's page re-read** at its 21 December 2026 revision; see the
+  Wikipedia section below.
+
+### What the reports showed about how Turnitin highlights
+
+Measured on two reports from one writer (text not in this repo):
+
+- 93% and 91% of highlighted sentences sat in blocks of three or more;
+  median block 5 and 4 sentences; longest 21 and 8.
+- Sentence features did not protect a sentence inside a highlighted
+  passage. Sentences with a citation were highlighted at about the overall
+  rate (16 of 25). Figures inside a highlighted list were highlighted.
+- Between drafts, 10 of about 90 unedited sentences were cleared and 1
+  became highlighted, most of them next to rewritten text.
+
+These are in `references/observed-structures.md`, sections 2 to 4.
+
+### Can the skill reproduce Turnitin's result?
+
+Blind test. A helper model was given a report's prose sentences in order,
+without the highlights, and asked to predict which sentences Turnitin
+highlighted and the overall percentage. Scored against the real highlights.
+"Agreement" is the share of sentences called correctly; guessing the more
+common state for every sentence scores 64% on report A and 59% on report B.
+
+| Run | Helper | Report | Estimate minus Turnitin's score | Agreement |
+|---|---|---|---|---|
+| No skill | Opus | A | -10 points | 63% |
+| No skill | Sonnet | A | -11 | 63% |
+| With skill (log built from this report) | Opus | A | 0 | 82% |
+| With skill (log built from this report) | Sonnet | A | -7 | 58% |
+| No skill | Opus | B | +11 | 59% |
+| No skill | Sonnet | B | -5 | 66% |
+| With skill (log built from report A only) | Opus | B | +20, +22 | 67%, 67% |
+| With skill (log built from report A only) | Sonnet | B | +2, +6 | 75%, 63% |
+
+Turnitin's own scores are left out of this file; only the gaps are shown.
+
+Reading:
+
+- **Report A with the skill is not a fair test.** The log was built from
+  that report, and the Opus helper said so unprompted: it recognised the
+  essay and used the log's own figures. Its exact match is a fit, not a
+  prediction.
+- **Report B is the fairer test**: the log was cut back to report A only,
+  and report B is a later draft with about a third of it rewritten. Sentence
+  agreement rose a little over no skill (63-75% against 59-66%), and the
+  percentage estimates landed 2 to 22 points from Turnitin's.
+- **The skill did not predict what a rewrite clears.** On the 38 rewritten
+  or new sentences, Turnitin highlighted about a third; the helpers with the
+  skill predicted half to four-fifths. Passage type alone over-predicts once the writer has
+  reworked a passage in their own phrasing.
+- **Models disagree with each other.** Opus with the skill ran about 20
+  points high on report B; Sonnet was close. One run each, two for report B
+  with the skill, so differences of a few points mean nothing.
+
+Conclusion: the skill gets the ballpark and the passage-level picture, not
+the same result as Turnitin. "Never promise a score" stays. The test also
+shows what more reports from other writers would buy: every row in the log
+is currently one writer's essay.
+
+A made-up 33-sentence essay with no Turnitin result was then given to both
+helpers with the skill. Both marked the same 18 sentences (the definition
+and signpost, the matched list, the recommendation sequence and the closing
+summary) and left the writer's own measurements, survey and limitations
+unmarked. Their assumed ranges were 35-70% (best guess 55%) and 30-65%
+(52%). Both said, from the skill's own wording, that the range is an
+assumption resting on one writer and that a short essay can come out near
+all or nothing.
+
+Helper feedback that changed the log: there was no rule for a figure-heavy
+item inside a signposted list, so a note on overlapping types and on short
+passages was added to section 3.
+
+### Wikipedia update
+
+The four Wikipedia-based references were rebuilt from the page's 21
+December 2026 revision (1392723742; previously 1374292905 of 11 September)
+and its new Style and Markup subpages. What moved:
+
+- **Now historical on the page:** heavy em dash use (2022 to September
+  2026), blatant promotional language (2023-2025) and knowledge-cutoff
+  statements (2022-2023).
+- **New or newly prominent:** hedging disclaimers about sources, dated by
+  era, with a mid-2026 "corrective framing" form; facts narrated as what a
+  source "identifies" or "lists"; claims that a topic "shaped the
+  discussion"; drafting notes left in comments; new placeholder and markup
+  forms.
+- **Corrected:** the expert-reader study is 90% of AI text caught and 3.3%
+  of human text wrongly called AI, not "one false accusation in ten". The
+  human-marker "hedges" is now "qualifiers and intensifiers", since hedging
+  disclaimers about sources are a top AI sign.
+- **Marked provisional:** the page's mid-2026 vocabulary list, which it
+  tags as unreliably sourced.
+- **Not copied:** a section hidden from readers in the page's markup, which
+  looks like a trap for automated copies.
+
+`scripts/fingerprints.py` gained patterns for five of the new machine
+markers (self-test: 16 cases). `SKILL.md`'s principles were corrected to
+match.
+
+### Trigger evaluation
+
+Probe model Sonnet, rewrites by Fable, competitors as before. The eval set
+gained five queries: three about why Turnitin highlighted some kinds of
+passage and not others, and two near-misses (an upload size error, a
+product comparison for procurement). 30 queries in all.
+
+| Step | Queries | Runs each | Correct runs |
+|---|---|---|---|
+| Version 2 description | 11 detector queries | 5 | 50/55 |
+| Optimizer's rewrite (1,062 characters, over the limit) | 11 detector queries | 5 | 55/55 |
+| Rewrite trimmed to 1,013 characters, applied | all 30 | 3 | 90/90 |
+
+The version 2 description already fired 5/5 on the three new structure
+queries. Its one failure was the long-standing "how do GPTZero and
+Turnitin work" question (0/5), which the rewrite fixed by naming conceptual
+questions about detectors as a third situation. The trimmed text differs
+from the optimizer's by a few phrases and two added exclusions (punch-up edits and AI-use
+policies); it was
+tested as applied. The "look back at the announcement you wrote earlier"
+query, which had failed under every earlier description, now fires 3/3.
+Three runs per query is enough to rule out a broad regression, not to
+measure small differences.
+
+Results: `results/ai-audit/v3/`.
+
+### End-to-end check
+
+A Sonnet helper was given only the skill folder, a made-up two-page report
+PDF and a plain request to explain how Turnitin treated the essay. It read
+`ai-checkers.md` and `observed-structures.md`, ran `checker_report.py`, and
+answered block by block: which passages were highlighted, what kind each
+was, and what separated them from the unhighlighted one. It quoted the
+log's counts as coming from one writer, gave Turnitin's own statements as
+the only stated reasons, and promised no score.

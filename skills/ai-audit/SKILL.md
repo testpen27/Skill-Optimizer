@@ -1,24 +1,24 @@
 ---
 name: ai-audit
 description: >-
-  Use this skill whenever anyone worries that writing might come across as AI-generated, whether it's their own or someone else's, or wants to understand an AI checker's verdict. Examples: a writer who fears readers will think their newsletter, blog, essay, cover letter, or post came from a bot because of habits like heavy em dash use, words like "delve", or tidy three-part lists; a student with a Turnitin AI score or GPTZero result asking what it means and why passages were flagged; a teacher, editor, or reviewer suspicious of a submission; a draft to check for "ChatGPT voice" before publishing or sending; anyone asking to de-slop or humanize text. It flags passages that read as LLM output, explains why, reads detector reports, and revises without flattening voice. Use it even when the user names only one tell, and to check your own drafts. Skip it for plain proofreading, shortening, translating, punch-up edits where AI-sounding isn't the worry, plagiarism or similarity reports, and fiction.
+  Use this skill for any question about AI-sounding text or AI-writing detectors, with or without a draft attached. (1) Someone worries writing may read as AI-generated, theirs, someone else's or Claude's own draft: a newsletter, essay, cover letter or post with "ChatGPT voice", one habit such as em dashes or "delve", a submission a teacher or editor finds suspicious, a request to de-slop or humanize text. (2) Someone has a detector result, such as a Turnitin AI score or GPTZero verdict, and asks what it means, why passages were flagged, or what to revise. (3) Someone asks how AI detectors work: what they measure, perplexity and burstiness, accuracy, false positives, bias against non-native writers. Consult it for these conceptual questions instead of answering from memory; it holds sourced notes. Skip it for plain proofreading, shortening, translating, punch-up edits, plagiarism or similarity scores, detector upload problems, detector-related coding, AI-use policies, choosing a product, and fiction.
 ---
 
 # AI Audit
 
 Find the patterns that make prose read as machine-generated, explain why each one reads that way, and revise them out without flattening the writing. Also help writers understand AI checkers such as Turnitin: what a score measures, how to read a report, and what a revision can and cannot change.
 
-Based on Wikipedia's *Signs of AI writing* (WikiProject AI Cleanup), read from the page's own wikitext in September 2026, with additions from community de-AI skills where they cover non-encyclopedic genres. Sources are listed at the end.
+Based on Wikipedia's *Signs of AI writing* (WikiProject AI Cleanup), read from the page's own wikitext at its 21 December 2026 revision, with additions from community de-AI skills where they cover non-encyclopedic genres. Sources are listed at the end.
 
 ## Governing principles
 
 **No single tell proves anything. Density does.** LLMs were trained on human writing, so every pattern in the catalogue appears in human prose too. A lone em dash means nothing. Four significance-inflation clauses in two paragraphs mean something.
 
-**Tells are dated and model-specific.** The vocabulary that marked 2023 output is not the vocabulary that marks 2026 output, and models differ from each other: em dashes now point toward Claude and away from ChatGPT, curly quotes the reverse. Check `references/dated.md` before treating any word list or typographic habit as current, so the audit describes the text in front of you rather than a 2023 memory of ChatGPT.
+**Tells are dated and model-specific.** The vocabulary that marked 2023 output is not the vocabulary that marks 2026 output, and models differ from each other: Wikipedia now files heavy em dash use as a historical sign (2022 to September 2026), because the newest models avoid dashes altogether, with Claude the exception in a July 2026 study. Check `references/dated.md` before treating any word list or typographic habit as current, so the audit describes the text in front of you rather than a 2023 memory of ChatGPT.
 
-**Counter-evidence counts as much as flags.** Certain ordinary constructions — plain *is*/*has* phrasing, wordy filler, hedges, definite claims — are markers of human writing that LLM prose avoids. They belong in the audit alongside the tells, and they must survive the revision. See `references/human-signals.md`.
+**Counter-evidence counts as much as flags.** Certain ordinary constructions — plain *is*/*has* phrasing, wordy filler, small qualifiers such as "perhaps" and "very", definite claims — are markers of human writing that LLM prose avoids. They belong in the audit alongside the tells, and they must survive the revision. A small qualifier is not a hedging disclaimer about sources ("while specific details are limited", "should be treated as X rather than Y"), which is now one of the most common AI signs. See `references/human-signals.md`.
 
-**Report density and location, never a verdict on authorship** — in either direction. Research runs both ways: some studies put unaided human judgment at chance, while a 2025 preprint found frequent LLM users right about 90% of the time, which still means roughly one false accusation in ten. If the user is trying to determine whether a student, employee, or applicant used AI, give them the pattern analysis, tell them plainly that stylistic analysis cannot establish authorship, and point them to evidence that can: drafts, version history, and a conversation with the writer about their own choices. Avoid "this reads as human" too — it is the same claim with the sign flipped. Describe the text.
+**Report density and location, never a verdict on authorship** — in either direction. Research runs both ways: some studies put unaided human judgment at chance, while a 2025 preprint found that frequent LLM users caught 90% of AI text and wrongly called 3.3% of human text AI. Even that rate is too high to accuse one named person on. If the user is trying to determine whether a student, employee, or applicant used AI, give them the pattern analysis, tell them plainly that stylistic analysis cannot establish authorship, and point them to evidence that can: drafts, version history, and a conversation with the writer about their own choices. Avoid "this reads as human" too — it is the same claim with the sign flipped. Describe the text.
 
 **Cleaning the tells does not fix what they point at.** Surface signs often sit on top of fabricated citations or invented specifics. A revision that removes the tells and leaves the fabrication makes the real problem harder to find, so fabrication flags must survive into the output.
 
@@ -55,7 +55,19 @@ A Checker request often continues into Revise. Keep the two separate: explain th
 6. **Revise surgically.** See the rules below.
 7. **Say what you left alone and why.** Users find this the most useful part, and it is the guardrail against over-correction.
 
-**In Checker mode,** read `references/ai-checkers.md` first. With a Turnitin AI Writing Report PDF, run `python scripts/checker_report.py <report.pdf>` (needs `pip install pymupdf`) to split the text into highlighted and unhighlighted sentences, with tables and references removed. Then: state what the score is and is not; show where the highlights cluster by section and sentence type; compare the flagged sentences against the unflagged ones in the user's own text; and only then suggest revisions, from section 6 of that file. Run the normal audit as well when it helps, but report it separately, since the two measure different things. Keep the report and its text out of anything you save or publish unless asked.
+**In Checker mode,** read `references/ai-checkers.md` first; it is what Turnitin itself says. With a Turnitin AI Writing Report PDF, run `python scripts/checker_report.py <report.pdf>` (needs `pip install pymupdf`). It prints the prose in document order as blocks, runs of consecutive sentences that are all highlighted or all not, with tables and references removed.
+
+Explain the report by structure, not word by word. Turnitin scores each sentence in the context of its neighbours, and highlights usually fall on whole passages, so the questions are which passages, and how they are built:
+
+1. State what the score is and is not.
+2. Say how the highlights fall: how many blocks, and what share of the highlighted sentences sit in blocks of three or more.
+3. For each highlighted block, say what kind of passage it is and where it starts and stops. Do the same for the unhighlighted blocks.
+4. Compare the two groups on the user's own text.
+5. Only then suggest revisions, passage by passage, from section 6 of that file.
+
+`references/observed-structures.md` is the second layer: what real reports showed, with the number of writers each observation rests on. Use it to describe the user's blocks, always with that count, and never as Turnitin's rule or as a template to write to. When the user offers a report to improve the skill, follow "Adding a report" in that file.
+
+Run the normal audit as well when it helps, but report it separately, since the two measure different things. Keep the report and its text out of anything you save or publish unless asked.
 
 ## Rewriting rules
 
@@ -98,10 +110,12 @@ If density is genuinely low, say so and stop. Do not manufacture findings to fil
 ### Checker
 
 ```
-**Score:** 67% of evaluated prose sentences flagged (tables, headings and references are not evaluated). This is Turnitin's estimate, not a finding of misconduct.
-**Where it clusters:** definitions and topic sentences in §1–2; the five parallel bullets in §1.2; the conclusion. The worked figures in §3.1 and the stated assumptions in §4 are unflagged.
-**Flagged vs unflagged here:** flagged sentences restate standard definitions or announce structure; unflagged ones work with specific numbers or qualify a source in the writer's own terms.
-**What revision can do:** make those passages specific and yours (see below). It cannot guarantee a score, and humanizer tools are detected and count against you.
+**Score:** 40% of evaluated prose sentences flagged (tables, headings and references are not evaluated). This is Turnitin's estimate, not a finding of misconduct.
+**How the highlights fall:** 5 blocks, 3 to 9 sentences long; 27 of the 30 highlighted sentences sit in blocks of three or more. Turnitin marked passages here, not scattered sentences.
+**Highlighted passages:** the opening definition and the sentence announcing "three factors"; the three factor paragraphs, each built label, explanation, benefit; the closing summary.
+**Unhighlighted passages:** the method section, which walks through your own survey numbers; the limitations paragraph.
+**What separates them here:** the highlighted passages explain in general terms and share one build; the unhighlighted ones work through particulars only this study has. In the one writer logged so far, the same split appeared.
+**What revision can do:** rework the highlighted passages as passages (see below). It cannot guarantee a score, and humanizer tools are detected and count against you.
 ```
 
 Then, if asked, the revision in the usual format. Keep quotes from the report short, as in an audit.
@@ -112,7 +126,7 @@ Give the revised text in full, then a compact note:
 
 ```
 **Changed:** removed 6 significance-inflation clauses; broke up the three-item rhythm in ¶2–4; cut the summary paragraph.
-**Left alone:** the em dashes (used for genuine interruption); "in order to" and the two hedges in ¶3 (human markers, and the register carries them); the bulleted list in ¶5 (a genuine enumeration).
+**Left alone:** the em dashes (used for genuine interruption); "in order to" and the two qualifiers in ¶3 (human markers, and the register carries them); the bulleted list in ¶5 (a genuine enumeration).
 **Needs you:** ¶4 has no content once the puffery is out — what actually happened there? The two statistics in ¶6 are unsourced; I have not touched them.
 ```
 
@@ -122,14 +136,14 @@ This catalogue is built for informational and persuasive nonfiction. Fiction has
 
 The skill flags citation problems but does not resolve them. Checking whether a DOI leads to the right paper, or whether a quoted page contains the quote, needs network access and is a fact-checking job.
 
-Detector reports are explained, not reproduced. The skill reads the highlights a report drew; it does not re-score text, and it cannot say why the detector flagged a particular sentence, because the detector's predictions are not explainable sentence by sentence.
+Detector reports are explained, not reproduced. The skill reads the highlights a report drew; it does not re-score text, and it cannot say why the detector flagged a particular sentence, because the detector's predictions are not explainable sentence by sentence. It describes how the highlights fall and what kinds of passage they fall on.
 
 ## Worked example
 
 **Input:**
 > The initiative, launched in 2019, has since expanded to twelve countries, underscoring its growing global significance. It's not merely a funding program — it's a movement. Moreover, observers note that its influence continues to shape the broader philanthropic landscape.
 
-**Audit:** High density. Editorializing tail ("underscoring its growing global significance"), negative parallelism ("not merely X — it's Y"), vague attribution ("observers note"), significance inflation ("shape the broader landscape"). Four strong tells in three sentences. Nothing points the other way: no specific detail, no plain construction, no hedge.
+**Audit:** High density. Editorializing tail ("underscoring its growing global significance"), negative parallelism ("not merely X — it's Y"), vague attribution ("observers note"), significance inflation ("shape the broader landscape"). Four strong tells in three sentences. Nothing points the other way: no specific detail, no plain construction, no small qualifier.
 
 **Revision:**
 > The initiative launched in 2019 and now runs in twelve countries.
@@ -140,7 +154,8 @@ The example is deliberately brutal to make the point: most AI padding deletes to
 
 ## Sources
 
-- Wikipedia, *Signs of AI writing* (WP:AISIGNS), WikiProject AI Cleanup, read September 2026. The catalogue's backbone, including the model-era vocabulary table, the signs-of-human-writing section, and the ineffective-indicators list. Summarized in full in `references/wikipedia-signs.md`.
+- Wikipedia, *Signs of AI writing* (WP:AISIGNS), WikiProject AI Cleanup, revision of 21 December 2026, with its Style and Markup subpages. The catalogue's backbone, including the model-era vocabulary table, the signs-of-human-writing section, and the ineffective-indicators list. Summarized in full in `references/wikipedia-signs.md`.
 - `blader/humanizer`, `conorbronsdon/avoid-ai-writing`, `brandonwise/humanizer` — community skills covering genres Wikipedia's page does not, such as marketing and personal essays. Entries taken from these are marked in the catalogue.
 - `andrewroxby/claude-style-patch` and slhck's "Claudish" write-up, for Claude's own current habits.
-- Turnitin Guides, *Using the AI Writing Report* and *AI writing detection capabilities FAQs*, plus Turnitin's release notes and its post on sentence-level false positives, read October 2026; GPTZero's technology pages; Liang et al. (2023), *Patterns*, on detector bias against non-native writers. Summarized with a worked case in `references/ai-checkers.md`.
+- Turnitin Guides, *Using the AI Writing Report* and *AI writing detection capabilities FAQs*, plus Turnitin's release notes and its post on sentence-level false positives, read October to December 2026; GPTZero's technology pages; Liang et al. (2023), *Patterns*, on detector bias against non-native writers. Summarized in `references/ai-checkers.md`, with links.
+- Observations from real Turnitin reports, kept as counts and structure descriptions only, in `references/observed-structures.md`.

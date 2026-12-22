@@ -4,11 +4,19 @@ Read this whenever the user brings a detector result (a Turnitin AI Writing
 Report, a GPTZero scan, a percentage someone quoted at them), or asks how
 AI checkers work, why their text was flagged, or what a score means.
 
-Facts about Turnitin below come from Turnitin's own guides, read in October
-2026: *Using the AI Writing Report*, *AI writing detection capabilities FAQs*,
-the release notes, and the blog post on sentence-level false positives.
+Facts about Turnitin below come from Turnitin's own pages:
+
+- [Using the AI Writing Report](https://guides.turnitin.com/hc/en-us/articles/22774058814093-Using-the-AI-Writing-Report)
+  and [AI writing detection capabilities FAQs](https://guides.turnitin.com/hc/en-us/articles/28477544839821-Turnitin-s-AI-writing-detection-capabilities-FAQs),
+  last read 22 December 2026
+- the release notes and the blog post on sentence-level false positives,
+  read October 2026
+
 Detectors change often; when a detail matters to a decision, say what date
 it is from.
+
+This file is the base layer: what Turnitin says. What real reports showed is
+kept apart, in `observed-structures.md`.
 
 ## Contents
 
@@ -16,9 +24,8 @@ it is from.
 2. How Turnitin's AI detection works
 3. Reading a Turnitin AI Writing Report
 4. Other checkers
-5. Why a passage gets flagged: what can and cannot be said
+5. Why a passage gets flagged: what Turnitin says
 6. What the user can do, and what not to do
-7. Worked case: a flagged postgraduate assignment
 
 ---
 
@@ -39,9 +46,9 @@ Consequences to tell the user plainly:
 - **Removing the tells does not reliably lower a detector score.** A text
   can be free of every pattern in `tells.md` and still be flagged, because
   fluent, generic, evenly built prose is predictable whether or not it
-  contains "delve". In the worked case below, a sentence with a textbook
-  negative parallelism went unflagged while plain definitional sentences
-  with no tells at all were flagged.
+  contains "delve". In the reports logged in `observed-structures.md`, a
+  sentence with a negative parallelism went unflagged while definitions with
+  no tells at all were flagged.
 - **A clean audit is not a forecast of a detector score**, and a high score
   is not a list of tells to fix. Never promise a score.
 - The two do overlap: generic significance claims, summary conclusions and
@@ -60,9 +67,13 @@ Consequences to tell the user plainly:
   share of all words in the file.
 - **What is evaluated ("qualifying text")**: prose sentences in long-form
   writing. Removed before scoring: lists of short non-sentence items,
-  headers, references, data tables, formulas and code. A bullet point that
-  is a full sentence *is* evaluated. This is why the percentage and the
-  amount of highlighted text can disagree.
+  headers, references, data tables, formulas and code. Turnitin describes
+  the excluded bullets as "short non-sentence structures", so a bullet
+  written as a full sentence can be evaluated. This is why the percentage
+  and the amount of highlighted text can disagree.
+- **Languages**: English, Spanish, Japanese, Arabic, German, Dutch, Turkish,
+  French and Greek. An essay in any other language, Malay and Indonesian
+  included, gets no AI score at all, which is not the same as 0%.
 - **Minimum length**: at least 300 words of qualifying prose, or no score.
   In documents of only a few hundred words the result is close to all or
   nothing, because there is one scoring segment and no overlap.
@@ -111,9 +122,12 @@ With the PDF, run:
 python scripts/checker_report.py REPORT.pdf
 ```
 
-It prints the score and every prose sentence, split into highlighted and
-not highlighted, with tables, headings and references removed. It reads the
-report's own highlights; it does not re-score anything. Its sentence count
+It prints the score and every prose sentence in document order, grouped into
+blocks: runs of consecutive sentences that are all highlighted or all not.
+Tables, headings and references are removed. It also counts how the
+highlights fall: how many blocks, how long, and how many highlighted
+sentences stand alone. It reads the report's own highlights; it does not
+re-score anything. Its sentence count
 will differ slightly from Turnitin's, so quote Turnitin's percentage, not a
 recount. If the user pasted text or a screenshot instead, work from what
 they marked.
@@ -122,14 +136,21 @@ Then read it in this order:
 
 1. **The state.** `--` (not processed: too short, wrong format, unsupported
    language), `*%` (1-19%, deliberately unreported), 0%, or 20-100%.
-2. **Where the highlights cluster.** By section and by sentence function:
-   definitions, topic sentences, list items, examples with data, the
-   writer's own evaluation, the conclusion. Clusters say more than the
-   number.
-3. **What the unflagged sentences have that the flagged ones lack.** This
-   comparison, on the user's own text, is the most useful thing to show
-   them. See section 5 for what tends to separate the two.
-4. **What the score can and cannot establish** (section 2). Say it once,
+2. **How the highlights fall.** Blocks or scattered sentences? Turnitin
+   scores each sentence in the context of its neighbours, so start from the
+   passage. Give the block count and the share of highlighted sentences
+   that sit in blocks of three or more.
+3. **What kind of passage each block is.** Say what the writer is doing in
+   each highlighted block and how its sentences are built: a definition and
+   a signpost, a list of matched items, a recommendation, a summary. Then do
+   the same for the unhighlighted blocks. `observed-structures.md` has the
+   block types seen so far and how to use them. Where a block starts and
+   stops is itself information: note what changes at each boundary.
+4. **What the unhighlighted blocks have that the highlighted ones lack.**
+   This comparison, on the user's own text, is the most useful thing to show
+   them. Read single sentences last, and only where one stands apart from
+   its block.
+5. **What the score can and cannot establish** (section 2). Say it once,
    plainly, then move on to the text.
 
 ## 4. Other checkers
@@ -145,46 +166,46 @@ Then read it in this order:
   Turnitin. Running a text through several of them and "fixing" until all
   say human is chasing noise, and some of those sites keep the text.
 
-## 5. Why a passage gets flagged: what can and cannot be said
+## 5. Why a passage gets flagged: what Turnitin says
 
 The detector does not explain itself, and Turnitin says individual
 predictions "may not always be explainable in simple feature-by-feature
-terms." So never tell a user *the* reason a sentence was flagged. What can
-be said is what the flagged sentences in *their* report have in common, and
-what the documented false-positive risks are.
+terms." So never tell a user *the* reason a sentence was flagged.
 
-Sentence types that are predictable in academic prose, and that recur in
-flagged passages (Turnitin's stated risks plus observation; not a rule):
+Turnitin does say four things about the text itself. They are the base to
+reason from:
 
-- **Textbook definitions** restated in standard form ("An X is a market in
-  which..."). Thousands of essays define the term the same way.
-- **Signposting and topic sentences** that announce structure ("The answer
-  is no, for five reasons", "Applying this test to four areas shows...").
-- **Even, parallel structures**: a run of bullets each opening with a bold
-  label and a full explanatory sentence; "First... Second... Third..." with
-  matched lengths.
-- **Generic conclusions** that restate the whole piece at a high level
-  ("the same theme emerges: success comes from innovation and adapting").
-- **Recommendation boilerplate** ("The author recommends X, structured in
-  two parts").
+1. **Probable wording.** AI text picks the next word "in a consistent and
+   highly probable fashion", while human writing "tends to be inconsistent
+   and idiosyncratic". The classifier is trained on that difference.
+2. **Little structural variation.** False positives can come from "content
+   without a lot of structural variation".
+3. **Repetition.** They can also come from "text that literally repeats
+   itself".
+4. **Paraphrase without new ideas.** And from text "that has been
+   paraphrased without developing new ideas".
 
-Sentences that tend to stay unflagged:
+And one thing about how it scores: each sentence is scored "in context with
+the surrounding text". A highlight is a judgement about a sentence where it
+sits, so the same sentence can be highlighted in one draft and clear in the
+next.
 
-- **Specific figures used in the writer's own working**: numbers combined,
-  compared or qualified ("this growth may have happened even without the
-  merger").
-- **The writer's own qualifications of a source**, assumptions stated for
-  this assignment, and judgements tied to the case.
-- **Idiosyncratic phrasing**, including the writer's own grammar. Fixing
-  real errors is fine, and Turnitin says grammar-only fixes are generally
-  not flagged, but rewriting a clumsy-but-genuine sentence into smooth,
-  generic prose moves it toward what detectors flag.
+These five points are all Turnitin offers. It publishes no list of sentence
+types or passage types that get flagged, so anything more specific is
+observation. That second layer is `observed-structures.md`: how highlights
+fell in real reports, the block types seen, and how many writers each rests
+on. Use the two layers in order:
+
+- Explain a report from this section first. It applies to every report.
+- Then bring in the observations, with their evidence count, as things to
+  look for in the user's own report.
+- Never present an observation as Turnitin's rule.
 
 Two caveats to state when it matters:
 
-- **Highlights work at segment level.** A sentence with an obvious human
-  error can still be highlighted when the sentences around it are flagged;
-  context feeds each score.
+- **Highlights work at passage level.** A sentence with an obvious human
+  error can still be highlighted when the sentences around it are, and a
+  sentence with a specific figure gets no exemption.
 - **One report is one sample.** Patterns from a single document are
   hypotheses about that document, not laws of the detector.
 
@@ -200,6 +221,8 @@ own, believe them and help on that basis.
 
 Revisions that improve the writing *and* address what the detector keys on:
 
+- Work passage by passage, not sentence by sentence. Swapping words inside a
+  highlighted block leaves the block as it was.
 - Replace a restated textbook definition with the definition applied to the
   case, in the writer's words, or cut it if the marker knows the term.
 - Turn generic topic sentences into the claim itself.
@@ -233,44 +256,3 @@ evidence that helps is process evidence: drafts, version history (Word or
 Google Docs), notes, the sources they read, and being able to explain their
 own choices in a conversation. Turnitin and most institutions treat the
 score as a reason for that conversation, not as a verdict.
-
-## 7. Worked case: a flagged postgraduate assignment
-
-Anonymised summary of a real report shared during development. No text,
-names or identifiers from it are reproduced here.
-
-A 3,500-word postgraduate business assignment scored **67%**. Five sections
-answered five set questions with prose, bulleted reasoning and five tables.
-
-- **Tables (about 600 words) carried no highlights**, consistent with
-  Turnitin excluding them from scoring.
-- **Bullets written as full sentences were scored and mostly flagged**: a
-  "five reasons" list in which every item opened with a bold label and a
-  two-to-three-sentence explanation of even length.
-- **Flagged prose clustered in**: the definition of the central concept
-  restated in textbook form, the topic sentences opening each answer, a
-  recommendation opening "The author recommends...", a survey of four
-  options in parallel sentences, and a conclusion summarising all five
-  answers in generic terms.
-- **Unflagged prose clustered in**: a long paragraph working through the
-  financial figures of a merger (several estimates compared, one qualified
-  as possibly not caused by the merger at all), the writer's stated
-  assumptions for a hypothetical case, and an opening paragraph with
-  non-native phrasing and a comma splice.
-- **Tells versus flags**: `fingerprints.py` found no tool markup. An
-  unflagged sentence used a "not separate from X, it is Y" contrast, a
-  catalogue tell; flagged sentences included plain definitions with none.
-  One flagged sentence contained an obvious grammatical slip, flagged with
-  its neighbours.
-- **Counted with `checker_report.py`** (tables and references excluded):
-  83 highlighted and 48 unhighlighted prose sentences, both averaging about
-  20 words, so sentence length did not separate them. 27% of highlighted
-  sentences contained a figure other than a citation year, against 42% of
-  unhighlighted ones. A modest difference in one document: a description of
-  this report, not a law.
-
-What to tell such a writer: the report points to the generic, structural
-parts of the essay, not to the parts where they handled evidence. The
-revisions most likely to help (and to earn marks) are the ones in section 6.
-Whether the flagged passages came from an AI tool is something only the
-writer knows; the report cannot settle it, and neither can this skill.

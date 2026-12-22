@@ -1,0 +1,403 @@
+{
+  "exit_reason": "all_passed (iteration 2)",
+  "original_description": "Use this skill whenever anyone worries that writing might come across as AI-generated, whether it's their own or someone else's, or wants to understand an AI checker's verdict. Examples: a writer who fears readers will think their newsletter, blog, essay, cover letter, or post came from a bot because of habits like heavy em dash use, words like \"delve\", or tidy three-part lists; a student with a Turnitin AI score or GPTZero result asking what it means and why passages were flagged; a teacher, editor, or reviewer suspicious of a submission; a draft to check for \"ChatGPT voice\" before publishing or sending; anyone asking to de-slop or humanize text. It flags passages that read as LLM output, explains why, reads detector reports, and revises without flattening voice. Use it even when the user names only one tell, and to check your own drafts. Skip it for plain proofreading, shortening, translating, punch-up edits where AI-sounding isn't the worry, plagiarism or similarity reports, and fiction.",
+  "best_description": "Use this skill for any question about AI-written text or AI-writing detectors, with or without a draft attached. Three situations: (1) Someone worries writing may come across as AI-generated, their own or someone else's: a newsletter, essay, cover letter or post that might read as \"ChatGPT voice\", one habit such as em dashes or \"delve\", a submission a teacher or editor finds suspicious, a request to de-slop or humanize text. (2) Someone has a detector result, such as a Turnitin AI score or GPTZero verdict, and asks what it means, why passages were flagged, or what to revise. (3) Someone asks how AI detectors work in general: what they measure, perplexity and burstiness, accuracy, false positives, bias against non-native English writers. Consult it for these conceptual questions instead of answering from memory; it holds sourced, current notes on the detectors. Skip it for plain proofreading, shortening, translating, plagiarism or similarity scores, detector upload problems, coding against detector APIs, choosing which product to buy, and fiction.",
+  "best_score": "11/11",
+  "best_train_score": "11/11",
+  "best_test_score": null,
+  "final_description": "Use this skill for any question about AI-written text or AI-writing detectors, with or without a draft attached. Three situations: (1) Someone worries writing may come across as AI-generated, their own or someone else's: a newsletter, essay, cover letter or post that might read as \"ChatGPT voice\", one habit such as em dashes or \"delve\", a submission a teacher or editor finds suspicious, a request to de-slop or humanize text. (2) Someone has a detector result, such as a Turnitin AI score or GPTZero verdict, and asks what it means, why passages were flagged, or what to revise. (3) Someone asks how AI detectors work in general: what they measure, perplexity and burstiness, accuracy, false positives, bias against non-native English writers. Consult it for these conceptual questions instead of answering from memory; it holds sourced, current notes on the detectors. Skip it for plain proofreading, shortening, translating, plagiarism or similarity scores, detector upload problems, coding against detector APIs, choosing which product to buy, and fiction.",
+  "iterations_run": 2,
+  "holdout": 0.0,
+  "train_size": 11,
+  "test_size": 0,
+  "history": [
+    {
+      "iteration": 1,
+      "description": "Use this skill whenever anyone worries that writing might come across as AI-generated, whether it's their own or someone else's, or wants to understand an AI checker's verdict. Examples: a writer who fears readers will think their newsletter, blog, essay, cover letter, or post came from a bot because of habits like heavy em dash use, words like \"delve\", or tidy three-part lists; a student with a Turnitin AI score or GPTZero result asking what it means and why passages were flagged; a teacher, editor, or reviewer suspicious of a submission; a draft to check for \"ChatGPT voice\" before publishing or sending; anyone asking to de-slop or humanize text. It flags passages that read as LLM output, explains why, reads detector reports, and revises without flattening voice. Use it even when the user names only one tell, and to check your own drafts. Skip it for plain proofreading, shortening, translating, punch-up edits where AI-sounding isn't the worry, plagiarism or similarity reports, and fiction.",
+      "train_passed": 10,
+      "train_failed": 1,
+      "train_total": 11,
+      "train_results": [
+        {
+          "query": "how do tools like GPTZero and Turnitin's AI detector actually work under the hood? what is burstiness and why do they have false positives on non-native english speakers",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": false
+        },
+        {
+          "query": "my lecturer shared my turnitin AI writing report and it says 58% detected as AI. the tables arent highlighted but almost all my bullet points are. what does that number actually mean and what is it reacting to? pdf is in Downloads/week3_ai_report.pdf",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "GPTZero says my personal statement is 'mixed' and highlighted the whole intro paragraph. I wrote it myself last week in google docs. what is it picking up on and is there anything wrong with the writing itself?",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "got 45% AI on turnitin for my marketing report but I only used grammarly to fix grammar. which parts should I actually look at revising, and what should I definitely not do? my viva is next week",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "my turnitin similarity score is 38%, most of the matches are my reference list and direct quotes from the textbook. should I be worried and how do I bring it down?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "write me a python script that uses the turnitin LTI API to bulk download the AI writing reports for my 120 students into one spreadsheet with name, score and submission date",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "turnitin highlighted basically all my definitions and my whole conclusion but left the part where i go through my survey numbers alone. why does it pick those bits?? i want to understand how it decides, not just reword stuff until the number drops",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "my supervisor sent back the turnitin AI writing report (report.pdf in this folder). can you go through it and tell me what kind of paragraphs got highlighted vs the ones that didnt? I wrote the thing myself and want to see the pattern before I touch it",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "resubmitted my essay after rewriting two sections and the turnitin AI score went from 52 to 31. weird thing is a few sentences I never touched arent highlighted anymore. how does that even work",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "turnitin wont take my upload, it says the file has to be under 100mb and my thesis pdf is 140mb because of all the figures. how do i shrink it without wrecking the image quality",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "our school is choosing between turnitin and copyleaks licences for next year. draft a comparison table for the procurement committee: pricing tiers, LMS integrations, support hours",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": true
+        }
+      ],
+      "test_passed": null,
+      "test_failed": null,
+      "test_total": null,
+      "test_results": null,
+      "passed": 10,
+      "failed": 1,
+      "total": 11,
+      "results": [
+        {
+          "query": "how do tools like GPTZero and Turnitin's AI detector actually work under the hood? what is burstiness and why do they have false positives on non-native english speakers",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": false
+        },
+        {
+          "query": "my lecturer shared my turnitin AI writing report and it says 58% detected as AI. the tables arent highlighted but almost all my bullet points are. what does that number actually mean and what is it reacting to? pdf is in Downloads/week3_ai_report.pdf",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "GPTZero says my personal statement is 'mixed' and highlighted the whole intro paragraph. I wrote it myself last week in google docs. what is it picking up on and is there anything wrong with the writing itself?",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "got 45% AI on turnitin for my marketing report but I only used grammarly to fix grammar. which parts should I actually look at revising, and what should I definitely not do? my viva is next week",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "my turnitin similarity score is 38%, most of the matches are my reference list and direct quotes from the textbook. should I be worried and how do I bring it down?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "write me a python script that uses the turnitin LTI API to bulk download the AI writing reports for my 120 students into one spreadsheet with name, score and submission date",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "turnitin highlighted basically all my definitions and my whole conclusion but left the part where i go through my survey numbers alone. why does it pick those bits?? i want to understand how it decides, not just reword stuff until the number drops",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "my supervisor sent back the turnitin AI writing report (report.pdf in this folder). can you go through it and tell me what kind of paragraphs got highlighted vs the ones that didnt? I wrote the thing myself and want to see the pattern before I touch it",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "resubmitted my essay after rewriting two sections and the turnitin AI score went from 52 to 31. weird thing is a few sentences I never touched arent highlighted anymore. how does that even work",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "turnitin wont take my upload, it says the file has to be under 100mb and my thesis pdf is 140mb because of all the figures. how do i shrink it without wrecking the image quality",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "our school is choosing between turnitin and copyleaks licences for next year. draft a comparison table for the procurement committee: pricing tiers, LMS integrations, support hours",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "iteration": 2,
+      "description": "Use this skill for any question about AI-written text or AI-writing detectors, with or without a draft attached. Three situations: (1) Someone worries writing may come across as AI-generated, their own or someone else's: a newsletter, essay, cover letter or post that might read as \"ChatGPT voice\", one habit such as em dashes or \"delve\", a submission a teacher or editor finds suspicious, a request to de-slop or humanize text. (2) Someone has a detector result, such as a Turnitin AI score or GPTZero verdict, and asks what it means, why passages were flagged, or what to revise. (3) Someone asks how AI detectors work in general: what they measure, perplexity and burstiness, accuracy, false positives, bias against non-native English writers. Consult it for these conceptual questions instead of answering from memory; it holds sourced, current notes on the detectors. Skip it for plain proofreading, shortening, translating, plagiarism or similarity scores, detector upload problems, coding against detector APIs, choosing which product to buy, and fiction.",
+      "train_passed": 11,
+      "train_failed": 0,
+      "train_total": 11,
+      "train_results": [
+        {
+          "query": "how do tools like GPTZero and Turnitin's AI detector actually work under the hood? what is burstiness and why do they have false positives on non-native english speakers",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "my lecturer shared my turnitin AI writing report and it says 58% detected as AI. the tables arent highlighted but almost all my bullet points are. what does that number actually mean and what is it reacting to? pdf is in Downloads/week3_ai_report.pdf",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "GPTZero says my personal statement is 'mixed' and highlighted the whole intro paragraph. I wrote it myself last week in google docs. what is it picking up on and is there anything wrong with the writing itself?",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "got 45% AI on turnitin for my marketing report but I only used grammarly to fix grammar. which parts should I actually look at revising, and what should I definitely not do? my viva is next week",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "my turnitin similarity score is 38%, most of the matches are my reference list and direct quotes from the textbook. should I be worried and how do I bring it down?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "write me a python script that uses the turnitin LTI API to bulk download the AI writing reports for my 120 students into one spreadsheet with name, score and submission date",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "turnitin highlighted basically all my definitions and my whole conclusion but left the part where i go through my survey numbers alone. why does it pick those bits?? i want to understand how it decides, not just reword stuff until the number drops",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "my supervisor sent back the turnitin AI writing report (report.pdf in this folder). can you go through it and tell me what kind of paragraphs got highlighted vs the ones that didnt? I wrote the thing myself and want to see the pattern before I touch it",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "resubmitted my essay after rewriting two sections and the turnitin AI score went from 52 to 31. weird thing is a few sentences I never touched arent highlighted anymore. how does that even work",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "turnitin wont take my upload, it says the file has to be under 100mb and my thesis pdf is 140mb because of all the figures. how do i shrink it without wrecking the image quality",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "our school is choosing between turnitin and copyleaks licences for next year. draft a comparison table for the procurement committee: pricing tiers, LMS integrations, support hours",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": true
+        }
+      ],
+      "test_passed": null,
+      "test_failed": null,
+      "test_total": null,
+      "test_results": null,
+      "passed": 11,
+      "failed": 0,
+      "total": 11,
+      "results": [
+        {
+          "query": "how do tools like GPTZero and Turnitin's AI detector actually work under the hood? what is burstiness and why do they have false positives on non-native english speakers",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "my lecturer shared my turnitin AI writing report and it says 58% detected as AI. the tables arent highlighted but almost all my bullet points are. what does that number actually mean and what is it reacting to? pdf is in Downloads/week3_ai_report.pdf",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "GPTZero says my personal statement is 'mixed' and highlighted the whole intro paragraph. I wrote it myself last week in google docs. what is it picking up on and is there anything wrong with the writing itself?",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "got 45% AI on turnitin for my marketing report but I only used grammarly to fix grammar. which parts should I actually look at revising, and what should I definitely not do? my viva is next week",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "my turnitin similarity score is 38%, most of the matches are my reference list and direct quotes from the textbook. should I be worried and how do I bring it down?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "write me a python script that uses the turnitin LTI API to bulk download the AI writing reports for my 120 students into one spreadsheet with name, score and submission date",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "turnitin highlighted basically all my definitions and my whole conclusion but left the part where i go through my survey numbers alone. why does it pick those bits?? i want to understand how it decides, not just reword stuff until the number drops",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "my supervisor sent back the turnitin AI writing report (report.pdf in this folder). can you go through it and tell me what kind of paragraphs got highlighted vs the ones that didnt? I wrote the thing myself and want to see the pattern before I touch it",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "resubmitted my essay after rewriting two sections and the turnitin AI score went from 52 to 31. weird thing is a few sentences I never touched arent highlighted anymore. how does that even work",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 5,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "turnitin wont take my upload, it says the file has to be under 100mb and my thesis pdf is 140mb because of all the figures. how do i shrink it without wrecking the image quality",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": true
+        },
+        {
+          "query": "our school is choosing between turnitin and copyleaks licences for next year. draft a comparison table for the procurement committee: pricing tiers, LMS integrations, support hours",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 5,
+          "pass": true
+        }
+      ]
+    }
+  ]
+}
