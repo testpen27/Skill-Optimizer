@@ -92,9 +92,9 @@ only whether their prose sounds machine-made. Added:
 
 ### Grounding: one real report
 
-Built from a Turnitin AI Writing Report a user shared. The PDF is not in
-this repo; section 7 of `ai-checkers.md` records what it showed, by sentence
-structure only. Findings that shaped the skill:
+Built from a Turnitin AI Writing Report a user shared (67% on a 3,500-word
+postgraduate assignment). The PDF is not in this repo; an anonymised summary
+is the worked case in `ai-checkers.md`. Findings that shaped the skill:
 
 - Tables carried no highlights; full-sentence bullets were scored and
   mostly flagged.
@@ -156,34 +156,3 @@ Four earlier attempts at larger runs stopped on the account's session
 limit (and one on a session restart); the probe aborted each cleanly rather
 than recording zeros, and none of those partial runs are reported here.
 Results: `results/ai-audit/checker-v2/`.
-
-## Version 3: structures, limits and draft comparison (December 2026)
-
-- **Examples are now structures, not sentences.** Seven example phrases in
-  `ai-checkers.md` had been taken or adapted from the report studied for
-  version 2. They are replaced by bracketed sentence shapes, each matched to
-  a risk Turnitin itself states (low structural variation, repetition,
-  paraphrase without new ideas, probable wording). The worked case is cut to
-  a table of structures. The matching is this skill's reading and is
-  labelled that way.
-- **Turnitin facts re-read on 22 December 2026** from its report guide, FAQ
-  and file requirements page. Added: size, length and file-type limits; the
-  nine supported languages, noting that the report guide's own list omits
-  French and Greek; what each report state means; that the AI check does not
-  store the paper; and that drafts should be compared in one file format.
-- **Draft comparison.** `checker_report.py OLD.pdf --compare NEW.pdf` sorts
-  sentences into rewritten, untouched, removed and added. It lists removed
-  sentences that were never flagged first, because deleting those costs
-  content and clears nothing. When a report shows `*%` its highlights are
-  hidden, so the script reports wording changes only.
-- **New guidance** against deleting one's own analysis to lower a score.
-
-Checks: `checker_report.py --self-test` passes 13 cases, nine of them new for
-`--compare`; `fingerprints.py --self-test` still passes 10. One fresh
-`claude -p` session with only this skill, given two made-up reports and a
-question about an unscored Malay essay, ran the comparison, told the user to
-restore the unflagged sentence they had cut, promised no score and gave the
-unsupported language as the likely reason. That is one run, not a benchmark.
-
-The description is unchanged, so the version 2 trigger results still apply
-and were not rerun.

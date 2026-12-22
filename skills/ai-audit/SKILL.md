@@ -55,9 +55,7 @@ A Checker request often continues into Revise. Keep the two separate: explain th
 6. **Revise surgically.** See the rules below.
 7. **Say what you left alone and why.** Users find this the most useful part, and it is the guardrail against over-correction.
 
-**In Checker mode,** read `references/ai-checkers.md` first. With a Turnitin AI Writing Report PDF, run `python scripts/checker_report.py <report.pdf>` (needs `pip install pymupdf`) to split the text into highlighted and unhighlighted sentences, with tables and references removed. Then: state what the score is and is not; show where the highlights cluster by section and sentence type; compare how the flagged sentences are built against the unflagged ones in the user's own text, using the structures in section 5 of that file; and only then suggest revisions, from section 6. If there is no score, use the state table in section 3 and the file and language limits in section 2 to say why. Run the normal audit as well when it helps, but report it separately, since the two measure different things. Keep the report and its text out of anything you save or publish unless asked.
-
-With reports for two drafts, run `python scripts/checker_report.py OLD.pdf --compare NEW.pdf` and lead with what was removed, not with the score. A score that fell because the writer deleted their own evidence or conclusion is a worse draft, so say that before saying what worked.
+**In Checker mode,** read `references/ai-checkers.md` first. With a Turnitin AI Writing Report PDF, run `python scripts/checker_report.py <report.pdf>` (needs `pip install pymupdf`) to split the text into highlighted and unhighlighted sentences, with tables and references removed. Then: state what the score is and is not; show where the highlights cluster by section and sentence type; compare the flagged sentences against the unflagged ones in the user's own text; and only then suggest revisions, from section 6 of that file. Run the normal audit as well when it helps, but report it separately, since the two measure different things. Keep the report and its text out of anything you save or publish unless asked.
 
 ## Rewriting rules
 
@@ -100,9 +98,9 @@ If density is genuinely low, say so and stop. Do not manufacture findings to fil
 ### Checker
 
 ```
-**Score:** 40% of evaluated prose sentences flagged (tables, headings and references are not evaluated). This is Turnitin's estimate, not a finding of misconduct.
-**Where it clusters:** the standard definitions in the introduction, the matched run of bullets in the methods section, and the close. The paragraph that works through the survey figures is unflagged.
-**Flagged vs unflagged here:** flagged sentences are standard definitions, signposts and same-length bullets; unflagged ones limit a figure or qualify a source. Turnitin itself names low structural variation, repetition and paraphrase without new ideas as risks. It does not say why any one sentence was flagged.
+**Score:** 67% of evaluated prose sentences flagged (tables, headings and references are not evaluated). This is Turnitin's estimate, not a finding of misconduct.
+**Where it clusters:** definitions and topic sentences in §1–2; the five parallel bullets in §1.2; the conclusion. The worked figures in §3.1 and the stated assumptions in §4 are unflagged.
+**Flagged vs unflagged here:** flagged sentences restate standard definitions or announce structure; unflagged ones work with specific numbers or qualify a source in the writer's own terms.
 **What revision can do:** make those passages specific and yours (see below). It cannot guarantee a score, and humanizer tools are detected and count against you.
 ```
 
@@ -145,4 +143,4 @@ The example is deliberately brutal to make the point: most AI padding deletes to
 - Wikipedia, *Signs of AI writing* (WP:AISIGNS), WikiProject AI Cleanup, read September 2026. The catalogue's backbone, including the model-era vocabulary table, the signs-of-human-writing section, and the ineffective-indicators list. Summarized in full in `references/wikipedia-signs.md`.
 - `blader/humanizer`, `conorbronsdon/avoid-ai-writing`, `brandonwise/humanizer` — community skills covering genres Wikipedia's page does not, such as marketing and personal essays. Entries taken from these are marked in the catalogue.
 - `andrewroxby/claude-style-patch` and slhck's "Claudish" write-up, for Claude's own current habits.
-- Turnitin Guides, *Using the AI Writing Report*, *AI writing detection capabilities FAQs* and *File requirements for an AI Writing Report*, read December 2026, plus Turnitin's release notes and its post on sentence-level false positives, read October 2026; GPTZero's technology pages; Liang et al. (2023), *Patterns*, on detector bias against non-native writers. Summarized in `references/ai-checkers.md`.
+- Turnitin Guides, *Using the AI Writing Report* and *AI writing detection capabilities FAQs*, plus Turnitin's release notes and its post on sentence-level false positives, read October 2026; GPTZero's technology pages; Liang et al. (2023), *Patterns*, on detector bias against non-native writers. Summarized with a worked case in `references/ai-checkers.md`.
