@@ -420,3 +420,11 @@ section references.
 - Each helper spent about 100,000 to 130,000 tokens, mostly on reading the
   skill's files and its own setup. That is why the skill says not to split
   short requests across models at all.
+
+### Later change: model table removed
+
+The "Which model for which phase" section was taken out of `SKILL.md` at
+the user's request. The skill now runs on whichever model the chat is set
+to and names no model for any phase. The evidence behind the table was one
+writer, two reports and one run per model, which was too thin to tell the
+models apart. The three-model results above stay as a test record only.

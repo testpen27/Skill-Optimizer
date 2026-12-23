@@ -162,21 +162,6 @@ This catalogue is built for informational and persuasive nonfiction. Fiction has
 
 The skill flags citation problems but does not resolve them. Checking whether a DOI leads to the right paper, or whether a quoted page contains the quote, needs network access and is a fact-checking job.
 
-## Which model for which phase
-
-Most requests are short: one model reads the skill once and does everything, and handing parts to helpers would cost more than it saves, because every helper reads the references again. Split the work only when the text is long (roughly 3,000 words or more), there are several documents, or the user asks for a model recommendation.
-
-| Phase | Model | Why |
-|---|---|---|
-| Mechanical pass: run `fingerprints.py` and `checker_report.py`, pull text out of files, count words and sentences | Haiku | No judgement is needed, only tool calls and exact copying |
-| Audit pass over long text, section by section; typing the blocks of a report | Sonnet | Judgement at volume; the bulk of the tokens are spent here |
-| Turnitin rate score | Sonnet | See the test note below |
-| Revision that must keep the writer's voice; a reading someone will act on against a named person; adding a report to `observed-structures.md` | Opus | Small volume, and mistakes here cost the most |
-
-Test note (December 2026; one writer, two reports, one run per model). For the Turnitin rate score, all three models put Turnitin's real score inside their range, with best guesses 2 to 6 points off. Haiku's range was the widest, 57 points on a revised draft, and it took about three times as long. Opus matched Turnitin on the most sentences (71-77%, against 64-67% for the other two), a small gain for the dearest tokens. So Sonnet is the default, and Opus is for when someone will act on the result. Rerun the check when new reports arrive; see the test record in `references/observed-structures.md`.
-
-Give a helper only the files its phase needs: the mechanical pass needs no references at all, a report reading needs `ai-checkers.md` and `observed-structures.md` but not the tell catalogue, and an audit needs the catalogue but not the checker files. The model that talks to the user merges the results and writes the answer.
-
 Detector reports are explained, not reproduced. The skill reads the highlights a report drew; it does not re-score text (the Turnitin rate score is an assumed range, not a re-score), and it cannot say why the detector flagged a particular sentence, because the detector's predictions are not explainable sentence by sentence. It describes how the highlights fall and what kinds of passage they fall on.
 
 ## Worked example
