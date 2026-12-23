@@ -1,0 +1,15 @@
+{
+ "overclaims": [
+  {
+   "abstract": "Nearly complete agreement was observed for bottom-line attributed veracity",
+   "body": "we only evaluated false statements when comparing PolitiFact and The Washington Post",
+   "body_loc": "",
+   "cell_sentence_id": "discussion.2",
+   "why": "The near-complete agreement was assessed only on false statements in the PolitiFact and Washington Post comparison, a restriction the claim does not state."
+  }
+ ],
+ "unsettled": [
+  "were inconsistent with potential ideology effects",
+  "selection and scaling account for apparent discrepancies among fact-checkers"
+ ]
+}

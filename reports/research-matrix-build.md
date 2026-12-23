@@ -643,7 +643,7 @@ without the skill (that one it credits to obra/superpowers).
 1. **The exact helper prompts ship in `prompts/`.** Until now the tested reader instructions existed only in
    `results/`, so every chat had to write its own. A helper is now started with one line. The chat reads about a quarter
    less instruction text for an LRM (5,889 words against 8,057).
-2. **Evidence sheet.** Every cell sentence, the quotes behind it, and their page or section.
+2. **Evidence sheet** (removed again on 2026-12-23 at the user's request; the quotes and pages stay in `lrm.json`). Every cell sentence, the quotes behind it, and their page or section.
 3. **`extract_text.py`.** Page markers (printed page numbers only when one offset holds on most pages), scanned pages,
    tables whose numbers were lost, signs of a preprint. 9 of 20 saved web texts had lost some or all table numbers while
    labelled "full text"; the Summary sheet now says so and the skill prefers the PDF.
@@ -708,3 +708,62 @@ are not fully independent.
   is still missed. Prefer the PDF.
 - The hint paragraph was added to the verifier prompt after the 48-error regression, which has no hints in its inputs.
 - `extract_text.py` was tested on a generated PDF and on saved web texts, not on a publisher's PDF.
+
+## Evidence sheet removed, optimizer run, new-field test (2026-12-23)
+
+Raw files: `results/2026-12-23-new-field-run/`.
+
+### Evidence sheet
+Removed from the workbook, the scripts and the description. The quotes, their sections and pages are still kept in
+`lrm.json`, so "where in the paper is this?" is answered from there. All other December features stay.
+
+### Description optimizer
+77 queries: the original 37, the 24 hard ones and 16 new ones (`evals/trigger-eval-fresh.json`), 3 runs each, Opus 5.6,
+25 competing skills installed, 40% held out.
+
+| Description | Training half (47) | Held-out half (30) |
+|---|---|---|
+| Before, without the Evidence sheet wording | 46 | 30 |
+| Optimizer's proposal (1,043 characters, over the 1,024 limit) | 47 | 30 |
+
+The one miss was "make a table comparing how these 7 studies define and measure engagement". The proposal was shortened to
+1,011 characters and the exact shipped text was probed again on all 77 queries: 231 of 231 runs correct (120 of 120
+triggered, 0 of 111 false triggers). By then every query had been seen by the optimizer or by us, so this is not a
+held-out score.
+
+### Test on five new papers in another field
+Misinformation and fact-checking: Melki 2021, Peng 2024, Kozuh 2023, Katsiroumpa 2026, Markowitz 2023. Full pipeline with
+the shipped prompts, then every final sentence audited against the full paper by a separate Opus helper. The audit found
+faults, the prompts were changed, and the whole pipeline and audit were run again with new helpers.
+
+| Final matrix, after verification | Run 1 | Run 2, new rules |
+|---|---|---|
+| Sentences | 83 | 89 |
+| Major errors | 1 | 1 |
+| Minor errors | 11 | 6 |
+| Misleading omissions | 3 | 4 |
+
+- Run 1's major error is the paper contradicting its own table; the row copied the paper's sentence. Run 2's is a missing
+  denominator (8 of a random sample of 100, printed without the 100), in the same paper.
+- Minor errors halved. **Major errors and omissions did not improve.** What remains (a subgroup, a result that disappears
+  after adjustment, a main path left out) needs someone who has read the whole paper. No helper after the reader has.
+- One run each on five papers: differences this small can be chance.
+
+### Faults found and fixed
+1. **Quartile lookup.** Scimago now shows its quartile table with one column per category; the script knew only the old
+   layout and answered "Unavailable" for 2 of 3 journals. It also could not read the HTML that a direct fetch returns, so
+   lookups outside Firecrawl would have failed. Both layouts are now read in both formats, and agree on 7 journals.
+2. **The verifier broke a correct sentence**, because Introduction quotes came without their context. Every column has it now.
+3. **Reader rules added:** every aim gets its answer in Results; adjusted before unadjusted; name a smaller group; "to our
+   knowledge" stays a hedge.
+4. **Empty gaps** ("examine additional variables") are no longer written, and the checker cuts any that are.
+5. A damaged PDF is now an error instead of an empty text file; "Twenty-nine" in a quote supports 29 in a cell; two
+   authors in a sentence are joined with "and" (APA 7); the Summary sheet fills in the year range.
+
+### Behaviour
+All 19 scenarios, three Sonnet helpers, with the skill: 19 of 19 as the rules require.
+
+### Limits
+- The papers' texts came from web copies turned into PDFs. Page numbers on publisher-made PDFs were checked on two
+  journal articles only (first pages 1 and 361, both right).
+- The 48 planted errors were not run again after the verifier's small change (context for Introduction and Theory quotes).

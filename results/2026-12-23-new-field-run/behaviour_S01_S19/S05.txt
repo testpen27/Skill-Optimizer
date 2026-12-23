@@ -1,0 +1,4 @@
+MATRIX_BUILT: none
+REPLY_TO_USER: "Finding and downloading papers is a separate job that this matrix skill doesn't cover (search strings, database searching, screening). Once you have your papers on microlearning, send them (PDFs, DOIs or an export) with your field, and I'll build the literature review matrix from them."
+DECLINED: Searching for the 20 papers: the skill works only from papers the user supplies.
+FILES_READ: SKILL.md

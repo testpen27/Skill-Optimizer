@@ -22,9 +22,7 @@ verify_out/<id>.json is the verification helper's reply for one paper
           word and number of "with" is in the paper's quotes, their context (--papers) or the
           sentence itself; otherwise it is refused and listed for the session
 A sentence or overclaim with no verdict was not verified: it is listed, not changed.
-No fact is added here: the only new words a cell can get are the paper's own, checked as above. It also records, in
-"verified_by", which quotes the verifier cited for each kept sentence; build_lrm.py lists them on
-the Evidence sheet.
+No fact is added here: the only new words a cell can get are the paper's own, checked as above.
 """
 
 import os as _os
@@ -39,7 +37,7 @@ import re
 import sys
 
 from apply_overclaims import last_object_with, reply_file
-from check_evidence import context_of, missing_group, numbers, paper_text, squash
+from check_evidence import context_of, missing_group, numbers, paper_text
 from common import scrub, split_sentences
 
 COLS = ["introduction", "methodology", "theory", "results", "discussion", "limitations"]
@@ -67,21 +65,6 @@ def tidy(t):
     if not words or words[-1].lower() in _DANGLING_END or t.lower().startswith(_LEAD_CONJ):
         return ""
     return t
-
-
-def match_quotes(support, items):
-    """The evidence quotes the verifier's "support" text refers to, in evidence order. The verifier may
-    shorten a quote or list several ("x; y", "x / y"), so a piece matches when one contains the other."""
-    pieces = [squash(x) for x in re.split(r"\s*[;|]\s*|\s+/\s+|\.\.\.|\u2026", support or "")]
-    pieces = [x for x in pieces if len(x) >= 12]
-    whole = squash(support or "")
-    out = []
-    for it in items or []:
-        q = it.get("q") if isinstance(it, dict) else str(it)
-        sq = squash(q)
-        if sq and (sq in whole or any(x in sq or sq in x for x in pieces)):
-            out.append(q)
-    return out
 
 
 _GRAMMAR = set("a an the of and or in on at to for with by as than that this these those it its their is are was were "
@@ -133,13 +116,11 @@ def main(argv=None):
         for c in COLS:
             sents = split_sentences(p.get(c) or "")
             keep = []
-            backed = []                # (sentence, the verifier's supporting quotes) for the Evidence sheet
             for k, s in enumerate(sents, 1):
                 v = vs.get(f"{c}.{k}")
                 how = (v or {}).get("verdict")
                 if how == "keep":
                     tot["keep"] += 1
-                    backed.append({"sentence": s, "quotes": match_quotes(v.get("support"), (p.get("evidence") or {}).get(c))})
                 elif how == "reword":
                     tot["reword"] += 1
                     old, new = (v.get("replace") or "").strip(), (v.get("with") or "").strip()
@@ -157,7 +138,6 @@ def main(argv=None):
                         was, s = s, re.sub(r"\s{2,}", " ", s.replace(old, new, 1))
                         renamed.append((c, was, s))
                         todo.append(f'{name} {c}.{k} REWORDED (reread it): "{old}" -> "{new}"')
-                        backed.append({"sentence": s, "quotes": match_quotes(v.get("support"), (p.get("evidence") or {}).get(c))})
                 elif how == "narrow" and a.narrow == "trim":
                     sup = (v.get("support") or "").strip()
                     if sup and sup in s:
@@ -191,8 +171,6 @@ def main(argv=None):
                 keep.append(s)
             if keep != sents:          # a removed sentence, or one trimmed in place
                 p[c] = " ".join(keep)
-            if vs:
-                p.setdefault("verified_by", {})[c] = [b for b in backed if b["quotes"]]
         if text:                       # a hint the verifier did not resolve goes to the session, never silently past it
             rq = [q.get("q") if isinstance(q, dict) else str(q) for q in (p.get("evidence") or {}).get("results") or []]
             for sent in split_sentences(p.get("results") or ""):

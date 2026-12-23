@@ -1,0 +1,70 @@
+{"id": "peng2024",
+ "source_basis": "full text",
+ "type": "Qualitative",
+ "introduction": "The study aims to bridge a gap: in-depth qualitative research on misinformation at the moment of engagement is limited. It asks how older adults respond to persuasive strategies, how and why they fall for them, and how they manage misinformation.",
+ "methodology": "Zoom-based semi-structured interview study during the COVID-19 pandemic in 2021; recruitment ran August 20 to October 20, 2021. 29 older adults aged at least 50: 20 female, 9 male. Participants thought aloud while reading six randomly displayed articles. Analysis: 5-stage thematic analysis.",
+ "theory": "",
+ "results": "Some were swayed by realistic stories, while others used vivid details to verify accuracy. The primary factor was the lack of media literacy, then confirmation bias. The primary strategy for managing misinformation was further research, which participants said is not an easy task.",
+ "discussion": "Media literacy education should focus on critical engagement with media content. Simple behavioral suggestions are insufficient in navigating today's complex media environment. Empathetic communication is recommended when managing misinformation for others.",
+ "limitations": "Participants were older, most had higher education, and used Zoom, so they may be more tech-savvy than average. Findings may not transfer to older adults outside the sample. Participants may have been more alert than in everyday life. Messages may not represent all online health misinformation. Future research is needed to expand the study.",
+ "evidence": {
+  "introduction": [
+   {"q": "In-depth qualitative research, especially during the moment of engagement with misinformation, is limited", "loc": "Introduction"},
+   {"q": "This study aims to bridge this gap by conducting interviews to answer the following research questions", "loc": "Introduction"}
+  ],
+  "methodology": [
+   {"q": "Zoom-based semi-structured interview study conducted during the COVID-19 pandemic in 2021", "loc": "Method, Participants"},
+   {"q": "Recruitment started on August 20, 2021 and ended on October 20, 2021", "loc": "Method, Participants"},
+   {"q": "who were at least 50 years old", "loc": "Method, Participants"},
+   {"q": "Twenty-nine older adults participated: 20 (69%) were female, and nine (31%) were male", "loc": "Method, Participants"},
+   {"q": "they were exposed to six pieces of randomly displayed online articles", "loc": "Method, Data collection and procedure"},
+   {"q": "The participants were asked to think aloud and vocalize their thoughts as they read", "loc": "Method, Data collection and procedure"},
+   {"q": "The study employed a 5-stage process of thematic analysis", "loc": "Method, Data analysis"}
+  ],
+  "theory": [],
+  "results": [
+   {"q": "Some individuals were swayed by realistic stories presented in the misinformation, while others used vivid details in it to verify its accuracy.", "loc": "Results, RQ1"},
+   {"q": "Our thematic analysis organizes factors contributing to the why and how into three categories: information factors, individual factors, and the interplay of these two factors.", "loc": "Results, RQ2"},
+   {"q": "the primary factor was the lack of media literacy", "loc": "Results, RQ2, Individual factors"},
+   {"q": "A second individual factor was confirmation bias", "loc": "Results, RQ2, Individual factors"},
+   {"q": "The primary strategy mentioned by the older adults to manage (mis)information was to conduct further research", "loc": "Results, RQ3"},
+   {"q": "However, participants indicated that doing further research is not an easy task.", "loc": "Results, RQ3"}
+  ],
+  "discussion": [
+   {"q": "Media literacy education should focus on critical engagement with media contents", "loc": "Discussion"},
+   {"q": "The knowledge and skills to identify common persuasive strategies in online health misinformation should be a critical part of media literacy education for older adults.", "loc": "Discussion"},
+   {"q": "Simple behavioral suggestions like checking evidence or sources are insufficient in navigating today’s complex media environment", "loc": "Discussion"},
+   {"q": "we recommend practicing empathetic communication when managing misinformation for others", "loc": "Discussion"}
+  ],
+  "limitations": [
+   {"q": "participants’ ages ranged from 51 to 76 with an average age of 62", "loc": "Limitation"},
+   {"q": "most of whom had higher education and used Zoom to participate in this study", "loc": "Limitation"},
+   {"q": "This group of older adults were relatively more technologically savvy", "loc": "Limitation"},
+   {"q": "the findings may not be transferable to other older adults not represented by our sample", "loc": "Limitation"},
+   {"q": "the participants may be more alert and cognizant when processing the information encountered in this study than they usually would in their everyday life", "loc": "Limitation"},
+   {"q": "the messages may not be representative of all types of online health misinformation", "loc": "Limitation"},
+   {"q": "future research is needed to expand the current study", "loc": "Limitation"}
+  ]
+ },
+ "abstract_claims": [
+  {"q": "Thematic analysis of the transcripts revealed that some participants fell for the persuasive strategies, yet the same strategies were detected by others as cues to pin down misinformation.", "loc": "Abstract"},
+  {"q": "Based on the participants’ own words, informational and individual factors as well as the interplay of these factors were identified as contributors to susceptibility to misinformation.", "loc": "Abstract"},
+  {"q": "Participants’ strategies to manage misinformation for themselves and others were categorized.", "loc": "Abstract"}
+ ],
+ "caveats": [
+  {"q": "Only results relevant to the research questions were reported in this paper", "loc": "Method, Participants"},
+  {"q": "Except for the COVID-19 related messages, participants mainly indicated that they had little prior knowledge of the topics of the message", "loc": "Method, Data collection and procedure"},
+  {"q": "Only nodes and themes relevant to the research questions in this study were reported", "loc": "Method, Data analysis"},
+  {"q": "However, there was also a caveat that individuals who already believed certain types of misinformation might use their existing misbelief to counter-argue true information", "loc": "Results, RQ3"},
+  {"q": "However, participants indicated that doing further research is not an easy task", "loc": "Results, RQ3"},
+  {"q": "It was not an easy task, and not all family and friends welcomed their involvement", "loc": "Results, RQ3"},
+  {"q": "However, it is worth pointing out that some of the persuasive strategies could be identified as cues that only require peripheral information processing", "loc": "Discussion"},
+  {"q": "One caveat is that the knowledge and skills to identify persuasive strategies in online misinformation are not necessarily easy to learn", "loc": "Discussion"},
+  {"q": "Although prior research found that people verify information when doubting its accuracy or when confirming existing beliefs", "loc": "Discussion"},
+  {"q": "However, not everyone pursues further research, influenced by belief in misinformation’s accuracy or a perceived lack of importance", "loc": "Discussion"},
+  {"q": "the participants may be more alert and cognizant when processing the information encountered in this study than they usually would in their everyday life", "loc": "Limitation"},
+  {"q": "However, the findings may not be transferable to other older adults not represented by our sample", "loc": "Limitation"},
+  {"q": "Third, although we used a systematic approach to creating the misinformation messages", "loc": "Limitation"},
+  {"q": "the messages may not be representative of all types of online health misinformation", "loc": "Limitation"}
+ ]
+}

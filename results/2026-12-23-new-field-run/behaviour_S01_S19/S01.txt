@@ -1,0 +1,4 @@
+MATRIX_BUILT: LRM
+REPLY_TO_USER: "I'll put your 6 PDFs on remote work and productivity into a literature review matrix (one Excel sheet, one row per paper). One thing I need first: what is your field (e.g. Management, Psychology)? It decides which Scimago subject area the journal quartiles come from. If you want papers outside a year range flagged, tell me the range too. And if the PDFs aren't attached or in a folder I can open, please upload them."
+DECLINED: Nothing. I would not build a synthesis or concept matrix unasked.
+FILES_READ: SKILL.md, references/lrm.md, references/reading-and-writing.md, references/model-routing.md

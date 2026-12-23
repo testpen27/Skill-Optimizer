@@ -1,0 +1,4 @@
+MATRIX_BUILT: synthesis
+REPLY_TO_USER: "I'll make a synthesis matrix (themes down the side, your 6 papers across the top). It reuses the paper codes from a literature review matrix, so I'll build or load that first; both go in one Excel workbook. Please send the 6 papers if they aren't attached, and tell me your field (for journal quartiles). Do you have themes in mind, or a template from your supervisor? If not, I'll draft a list from the papers for you to change."
+DECLINED: Nothing. I would not fix themes without your agreement, or make a separate file.
+FILES_READ: SKILL.md, references/synthesis-matrix.md, references/lrm.md, references/reading-and-writing.md, references/model-routing.md

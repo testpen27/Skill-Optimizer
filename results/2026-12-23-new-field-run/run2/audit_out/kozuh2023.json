@@ -1,0 +1,11 @@
+{
+ "id": "kozuh2023",
+ "sentences_checked": 20,
+ "problems": [],
+ "misleading_omissions": [
+  {
+   "what": "The results cell omits the two paths among the fact-checking intents (seeking opinions -> seeking sources -> using online tools). They are the strongest positive paths into 'FCIdetect' and one of the three explanations in the abstract. Without them, the 25% explained variance reads as if news literacy and news trust alone produced it.",
+   "paper_quote": "we found a moderate positive statistically significant effect between the variables 'FCIseekopinion' and 'FCIseeksource' as well as between 'FCIseeksource' and 'FCIDetect'"
+  }
+ ]
+}

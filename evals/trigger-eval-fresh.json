@@ -1,0 +1,82 @@
+[
+ {
+  "query": "Boleh susun 9 kajian lepas ni dalam bentuk jadual? Nak tengok teori, metodologi dan dapatan setiap satu",
+  "should_trigger": true,
+  "part": "FRESH_YES"
+ },
+ {
+  "query": "put my readings into a spreadsheet, one line per study, with what they did and what they found",
+  "should_trigger": true,
+  "part": "FRESH_YES"
+ },
+ {
+  "query": "I have 20 PDFs on teacher burnout. Which ones are quantitative, which are qualitative, and what did each find? Excel please",
+  "should_trigger": true,
+  "part": "FRESH_YES"
+ },
+ {
+  "query": "make a table comparing how these 7 studies define and measure engagement, with their results",
+  "should_trigger": true,
+  "part": "FRESH_YES"
+ },
+ {
+  "query": "check whether any of the papers in my reference folder were retracted and list them with their Scimago quartile",
+  "should_trigger": true,
+  "part": "FRESH_YES"
+ },
+ {
+  "query": "supervisor nak tengok matrix table untuk chapter 2, 15 journal, siap dengan limitation setiap paper",
+  "should_trigger": true,
+  "part": "FRESH_YES"
+ },
+ {
+  "query": "fill in this literature table for me from the attached articles",
+  "should_trigger": true,
+  "part": "FRESH_YES"
+ },
+ {
+  "query": "organise these articles by theme so I can see which author supports which point, as a synthesis matrix",
+  "should_trigger": true,
+  "part": "FRESH_YES"
+ },
+ {
+  "query": "translate this journal article into Bahasa Melayu",
+  "should_trigger": false,
+  "part": "FRESH_NO"
+ },
+ {
+  "query": "make a table of contents for my thesis",
+  "should_trigger": false,
+  "part": "FRESH_NO"
+ },
+ {
+  "query": "critique the methodology of this paper for my journal club",
+  "should_trigger": false,
+  "part": "FRESH_NO"
+ },
+ {
+  "query": "build a rubric matrix for grading student essays",
+  "should_trigger": false,
+  "part": "FRESH_NO"
+ },
+ {
+  "query": "what's the difference between a systematic review and a scoping review?",
+  "should_trigger": false,
+  "part": "FRESH_NO"
+ },
+ {
+  "query": "make a Gantt chart for my PhD timeline",
+  "should_trigger": false,
+  "part": "FRESH_NO"
+ },
+ {
+  "query": "convert these references from Harvard to APA 7",
+  "should_trigger": false,
+  "part": "FRESH_NO"
+ },
+ {
+  "query": "design a questionnaire from the constructs in my framework",
+  "should_trigger": false,
+  "part": "FRESH_NO"
+ }
+]

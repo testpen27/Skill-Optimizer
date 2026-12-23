@@ -1,0 +1,8 @@
+MATRIX_BUILT: none
+REPLY_TO_USER: I understand: an LRM, a synthesis matrix and a concept matrix for your 10 papers, all in one Excel workbook. I build one at a time, starting with the LRM, because the other two reuse its paper codes. After that, we agree the themes and add the synthesis sheet, then agree the concepts and add the concept sheet.
+Please send:
+- the 10 papers (PDFs, or DOIs);
+- your field (for Scimago quartiles);
+- a year range, if you want papers outside it flagged.
+DECLINED: Building all three in one go. The skill builds one matrix per request, and themes and concepts need your agreement first.
+FILES_READ: SKILL.md, references/lrm.md, references/reading-and-writing.md, references/model-routing.md, references/synthesis-matrix.md, references/concept-matrix.md

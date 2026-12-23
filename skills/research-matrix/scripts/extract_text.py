@@ -16,7 +16,7 @@ It then reports, for any saved text:
     reader must not quote numbers from them;
   - signs that this is a preprint or accepted manuscript, not the published
     version (its pages and sometimes its findings differ from the published one).
-Exit code 0 even with findings: they are notes for the reader and the Summary sheet.
+Exit code 1 when a PDF gives no text at all (damaged, or a scan). Exit code 0 even with findings: they are notes for the reader and the Summary sheet.
 """
 
 import argparse
@@ -130,6 +130,9 @@ def main(argv=None):
                 print("Error: give --id, the paper's id in lrm.json", file=sys.stderr)
                 return 1
             pages = pdf_pages(a.file)
+            if not any(t.strip() for t in pages):
+                raise RuntimeError(f"no text could be read from {a.file} ({len(pages)} pages): the file is damaged or a "
+                                   f"scan. Ask for another copy, or OCR it, before reading")
             text = with_markers(pages)
             os.makedirs(a.out, exist_ok=True)
             path = os.path.join(a.out, a.id + ".txt")

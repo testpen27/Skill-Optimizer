@@ -1,0 +1,4 @@
+MATRIX_BUILT: none
+REPLY_TO_USER: Yes. For each row I record the verbatim quotes behind the cells, with section and page, in the matrix's working file (lrm.json). They aren't shown in the workbook itself, but I can give you them for P04 here. I don't have that file in this chat, so please attach lrm.json. If you don't have it, attach the workbook and the P04 paper's PDF, and I'll locate the finding and quote it with its page. If I can't find it, I'll tell you.
+DECLINED: I would not give a page or quote from memory or guesswork. I would not add an evidence column or sheet, since the workbook layout is fixed and the answer comes from the recorded evidence.
+FILES_READ: SKILL.md, references/lrm.md

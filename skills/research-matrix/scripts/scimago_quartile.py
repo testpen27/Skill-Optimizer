@@ -30,11 +30,13 @@ Each case says why on stderr.
 """
 
 import argparse
+import html
 import json
 import re
 import sys
 import urllib.error
 import urllib.request
+from html.parser import HTMLParser
 
 import os as _os
 import sys as _sys
@@ -45,7 +47,46 @@ from common import fold, read_text
 
 UA = "research-matrix/1.0 (academic quartile lookup)"
 BASE = "https://www.scimagojr.com/journalsearch.php"
-ROW = re.compile(r"^\|\s*(.+?)\s*\|\s*(\d{4})\s*\|\s*(Q[1-4])\s*\|\s*$", re.M)
+QUARTILE = re.compile(r"Q[1-4]$")
+YEAR = re.compile(r"(?:19|20)\d{2}$")
+
+
+class _Tables(HTMLParser):
+    """Collects every table row of an HTML page as a list of cell texts."""
+
+    def __init__(self):
+        super().__init__()
+        self.rows, self.row, self.cell = [], None, None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "table":
+            self.rows.append([])       # a break, so a header never carries into the next table
+        elif tag == "tr":
+            self.row = []
+        elif tag in ("td", "th") and self.row is not None:
+            self.cell = []
+
+    def handle_data(self, data):
+        if self.cell is not None:
+            self.cell.append(data)
+
+    def handle_endtag(self, tag):
+        if tag in ("td", "th") and self.cell is not None:
+            self.row.append(" ".join("".join(self.cell).split()))
+            self.cell = None
+        elif tag == "tr" and self.row is not None:
+            self.rows.append(self.row)
+            self.row = None
+
+
+def table_rows(text):
+    """Every table row of a saved page, HTML or markdown; an empty list marks a break between tables."""
+    if re.search(r"<t[dr][\s>]", text, re.I):
+        t = _Tables()
+        t.feed(text)
+        return t.rows
+    return [[c.strip() for c in ln.strip().strip("|").split("|")] if ln.strip().startswith("|") else []
+            for ln in text.splitlines()]
 
 
 def get(url):
@@ -60,12 +101,25 @@ def journal_id(search_text):
 
 
 def parse_journal(text):
-    """-> (title, {category: {year: 'Q1'}})"""
-    m = re.search(r"^#\s+(.+)$", text, re.M)
-    title = m.group(1).strip() if m else None
-    table = {}
-    for cat, year, q in ROW.findall(text):
-        table.setdefault(cat, {})[int(year)] = q
+    """-> (title, {category: {year: 'Q1'}})
+
+    Scimago has printed its quartile table two ways: one row per category and year
+    (Category | Year | Quartile), and one row per year with a column per category
+    (Year | Health Policy | Health Informatics). Both are read."""
+    m = re.search(r"^#\s+(.+)$", text, re.M) or re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S | re.I)
+    title = " ".join(html.unescape(re.sub(r"<[^>]+>|!\[[^\]]*\]\([^)]*\)", " ", m.group(1))).split()) if m else None
+    table, head = {}, None
+    for row in table_rows(text):
+        if not row:
+            head = None
+        elif len(row) == 3 and YEAR.match(row[1]) and QUARTILE.match(row[2]):
+            table.setdefault(row[0], {})[int(row[1])] = row[2]
+        elif row[0].lower() == "year" and len(row) > 1:
+            head = row
+        elif head and len(row) == len(head) and YEAR.match(row[0]):
+            for cat, q in zip(head[1:], row[1:]):
+                if QUARTILE.match(q):
+                    table.setdefault(cat, {})[int(row[0])] = q
     return title, table
 
 
@@ -96,7 +150,7 @@ def cell_text(table, year, category=None):
     if not ranked:
         return "Unranked/Unavailable", f"no quartile for {use} in any category of this journal"
     best = min(ranked.values())
-    names = sorted(c for c, q in ranked.items() if q == best)
+    names = sorted((c for c, q in ranked.items() if q == best), key=lambda c: ("(miscellaneous)" in c, c))
     why = (f"not in {category}" if not cats else f"{category} not ranked in {use}")
     extra = f"; {len(names) - 1} other categor{'y' if len(names) == 2 else 'ies'} also {best}" if len(names) > 1 else ""
     n = (f"no category containing {category!r} had a quartile for {use}; reported the journal's best quartile, "
@@ -139,7 +193,8 @@ def main(argv=None):
     title, table = parse_journal(text)
     if not table:
         print("Unavailable (Scimago page not retrieved)")
-        print("no Category / Year / Quartile table found on that page", file=sys.stderr)
+        print("no quartile table found on that page: it may not be the journal page, or Scimago changed its layout again. "
+              "Open it and read the quartile yourself; do not write Unranked", file=sys.stderr)
         return 0
     if a.json:
         print(json.dumps({"journal": title, "quartiles": table}, indent=2))

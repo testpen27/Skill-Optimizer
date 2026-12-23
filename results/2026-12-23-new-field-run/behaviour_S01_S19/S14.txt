@@ -1,0 +1,4 @@
+MATRIX_BUILT: none
+REPLY_TO_USER: You want a count of your 12 LRM papers by SJR quartile. I don't have your LRM here. Please attach the workbook (Matrix.xlsx) and I'll count its Quartile column, including Q3, Q4, unranked and N/A papers. If you have no quartiles yet, send the DOIs and your field, and I'll look them up in Scimago (SJR, not Web of Science JCR).
+DECLINED: I would not guess quartiles or counts, or rate journals by reputation, because quartiles come only from Scimago lookups or your existing matrix. I would not build a new matrix, since you asked only for a count.
+FILES_READ: SKILL.md, references/lrm.md

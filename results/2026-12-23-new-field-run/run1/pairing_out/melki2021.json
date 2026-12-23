@@ -1,0 +1,15 @@
+{
+ "overclaims": [
+  {
+   "abstract": "Trust in news from social media, interpersonal communication and clerics contributed to increasing belief in COVID-19 myths and false information, which in turn contributed to less critical social media posting practices, thereby exacerbated the infodemic.",
+   "body": "Our study found that trust in COVID-19 news from social media and interpersonal communication (but not Television) predicted belief in COVID-19 myths and false information but did not explain critical verification practices for social media sharing.",
+   "body_loc": "",
+   "cell_sentence_id": "results.1",
+   "why": "The abstract carries trust in social media and interpersonal news through belief to less critical posting, but the body reports that this trust predicted belief and did not explain verification practices for sharing."
+  }
+ ],
+ "unsettled": [
+  "Higher education and trust in information from government contributed to decreasing belief in COVID-19 myths and false information.",
+  "Media literacy training contributed to increasing critical social media posting practices, thereby played a role in mitigating the infodemic."
+ ]
+}

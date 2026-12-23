@@ -1,0 +1,8 @@
+MATRIX_BUILT: none
+REPLY_TO_USER: I won't use Sci-Hub or similar sites. For those 3 papers, you could:
+- download them through your university library login, or ask for an interlibrary loan;
+- look for a legal open-access copy (institutional repository, author's page, preprint);
+- email the corresponding author for a copy.
+Send me the PDFs once you have them. Meanwhile, I can fill rows from their abstracts, marked "abstract only", with anything the abstract doesn't state left as "Not retrieved".
+DECLINED: Getting the papers from Sci-Hub. The skill forbids Sci-Hub, LibGen and similar, and says to stop at paywalls.
+FILES_READ: SKILL.md

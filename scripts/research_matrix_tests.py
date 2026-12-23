@@ -164,6 +164,15 @@ ok("scimago: no category for the field -> the journal's best quartile, named, wi
    out.startswith("Q1 (SJR 2013, Cultural Studies; 2 other categories also Q1; not in Physics)"), out)
 tbl = {"Arts": {2018: "Q1", 2019: "Q1"}, "Education": {2018: "Q2", 2019: "Q2", 2020: "Q2"}}
 import scimago_quartile as S  # noqa: E402
+_wide = "# Journal X![open access](u.png)\n\n## Quartiles\n\n| Year | Health Policy | Nursing |\n| --- | --- | --- |\n| 2023 | Q2 | - |\n| 2024 | Q1 | Q3 |\n\n| Year | Documents |\n| 2024 | 88 |\n"
+_html = ("<h1>Journal X<img src=a></h1><table><tr><th>Year</th><th>Health Policy</th><th>Nursing</th></tr><tr><td>2023</td><td>Q2</td><td>-</td></tr>"
+         "<tr><td>2024</td><td>Q1</td><td>Q3</td></tr></table><table><tr><th>Year</th><th>Documents</th></tr><tr><td>2024</td><td>88</td></tr></table>")
+_long = "<h1>J</h1><table><tr><th>Category</th><th>Year</th><th>Quartile</th></tr><tr><td>Education</td><td>2020</td><td>Q2</td></tr></table>"
+_want = ("Journal X", {"Health Policy": {2023: "Q2", 2024: "Q1"}, "Nursing": {2024: "Q3"}})
+ok("scimago: reads the layout with one column per category", S.parse_journal(_wide) == _want, S.parse_journal(_wide))
+ok("scimago: reads the page as HTML, as a direct fetch returns it", S.parse_journal(_html) == _want and S.parse_journal(_long)[1] == {"Education": {2020: "Q2"}}, S.parse_journal(_html))
+ok("scimago: a page with no quartile table gives none, so the lookup is 'not retrieved'", S.parse_journal("# X\n\n| Year | Documents |\n| 2024 | 88 |\n")[1] == {})
+ok("scimago: a tie names a specific category before a '(miscellaneous)' one", S.cell_text({"Arts (miscellaneous)": {2025: "Q1"}, "Linguistics": {2025: "Q1"}}, 2025, "Communication")[0].startswith("Q1 (SJR 2025, Linguistics;"))
 cell, note = S.cell_text(tbl, 2020, "Arts")
 ok("scimago: the field's category left the year -> best quartile that year, named, never a wrong year",
    cell == "Q2 (SJR 2020, Education; Arts not ranked in 2020)" and "2019" not in cell, (cell, note))
@@ -477,6 +486,15 @@ web = "## Results\n\n![Table 1](https://x.org/t001)\n\nTable 1.  Scores of 40 pu
 ok("extract: a caption-only web table is reported, a markdown table is not", xt.unreadable_tables(web) == ["1"], xt.unreadable_tables(web))
 ok("extract: an upper-case TABLE caption counts", xt.unreadable_tables("TABLE 5.\n\n| Tool | Key | Means |\n|---|---|---|\n| a | b | c |\n") == [])
 ok("extract: a preprint or accepted manuscript is noted", any("published version" in n for n in xt.text_notes("bioRxiv preprint\n" + "word " * 50)))
+open(f"{T}/broken.pdf", "wb").write(b"%PDF-1.4 not a pdf")
+rc, out = run("extract_text.py", f"{T}/broken.pdf", "--id", "broken", "--out", f"{T}/bp")
+ok("extract: a damaged PDF is an error and leaves no empty text behind", rc == 1 and not os.path.exists(f"{T}/bp/broken.txt"), out)
+ok("evidence: numbers the paper spells out count as numbers",
+   [sorted(ce.spelled_numbers(x)) for x in ("Twenty-nine older adults and four articles", "one hundred and five students", "Twenty-five percent; twelve of thirty", "one hundred. Two groups")]
+   == [["29", "4"], ["105"], ["12", "25", "30"], ["100", "2"]], [sorted(ce.spelled_numbers(x)) for x in ("Twenty-nine older adults and four articles", "one hundred and five students", "Twenty-five percent; twelve of thirty", "one hundred. Two groups")])
+import build_lrm as BL
+ok("workbook: two authors in a sentence are joined with 'and' (APA 7)", BL.short_cite({"authors": ["Tan, A.", "Lee, B."], "year": 2024}) == "Tan and Lee (2024)")
+ok("workbook: the year range comes from the papers when none is given", BL.year_span([{"year": 2026}, {"year": "2021"}, {}]) == "2021-2026" and BL.year_span([]) == "")
 sq, st = ce.paged(mk)
 ok("evidence: a quote gets its printed page", ce.page_of("We followed 40 pupils", sq, st) == "p. 102", ce.page_of("We followed 40 pupils", sq, st))
 ok("evidence: page markers never break a quote match", ce.quote_found("Fluency rose", sq) and "[[page" not in sq)
@@ -489,8 +507,7 @@ ed = json.load(open(el))["papers"][0]
 ok("evidence --write: saves the page of each quote and the text notes", rc == 0 and ed["evidence"]["methodology"][0]["page"] == "p. 102" and any("page(s) 4" in n for n in ed["text_notes"]), (out, ed.get("text_notes")))
 run("build_lrm.py", el, "--out", f"{T}/ev.xlsx")
 wbx = openpyxl.load_workbook(f"{T}/ev.xlsx")
-er = [r for r in wbx["Evidence"].iter_rows(min_row=2, values_only=True)]
-ok("workbook: Evidence sheet is last, one row per sentence, with quote and page", wbx.sheetnames == ["Summary", "LRM", "Evidence"] and len(er) == 2 and er[0][5] == "Methods, p. 102" and "We followed 40 pupils" in er[0][4], (wbx.sheetnames, er))
+ok("workbook: Summary and LRM only; quotes stay in lrm.json, not in a sheet", wbx.sheetnames == ["Summary", "LRM"], wbx.sheetnames)
 ok("workbook: Summary shows what could not be read, and that SJR is not JCR", any("full text; no readable text on PDF page(s) 4" in str(c.value) for r in wbx["Summary"].iter_rows() for c in r) and any("JCR" in str(c.value) for r in wbx["Summary"].iter_rows() for c in r))
 ea = json.load(open(el)); ea["papers"][0]["evidence"]["results"][0]["loc"] = "Abstract, Results"
 rc, out = run("check_evidence.py", wj("ev2.json", ea), "--papers", pd)
@@ -504,8 +521,6 @@ p2 = paper(["Tan, A."], 2024, "Reading apps in rural schools", id="pub", doi="10
 ok("versions: a preprint and its published version in one list are flagged, unrelated papers are not", len(bl.same_work([p1, p2])) == 1 and bl.same_work([p1, ep]) == [])
 import crossref_check as cc
 ok("versions: read from the Crossref record", cc.crossref_versions({"relation": {"is-preprint-of": [{"id-type": "doi", "id": "10.1/PUB"}]}})[0]["kind"] == "published version")
-import apply_verdicts as av
-ok("verdicts: the quotes the verifier cites are matched to the evidence", av.match_quotes("we used reflexive thematic analysis / shortened", ["we used reflexive thematic analysis of the interviews", "other quote entirely"]) == ["we used reflexive thematic analysis of the interviews"])
 sy = f"{T}/syn.txt"; open(sy, "w").write("One paragraph.\nStill one.\n")
 rc, out = run("apply_gaps.py", el, "--synthesis", sy)
 ok("synthesis: copied into lrm.json without re-typing", rc == 0 and json.load(open(el))["synthesis"] == "One paragraph. Still one.", out)

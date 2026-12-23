@@ -9,7 +9,7 @@ PASS 1, verify. For each sentence decide:
 2. Does it add anything the quotes do not state (a cause, scope, population, setting, instrument property such as "validated" or "random", number, theory, recommendation or implication)?
 3. Is it stronger than the quotes (a dropped hedge, association worded as cause, wider scope)?
 4. Are all numbers identical to the quotes, with the same statistic, outcome, group and time point?
-5. Is the scope the same (sample, setting, time)? Read the context for this. If it limits the quote (the numbers are for men only, for one country, for a sub-analysis; the method was a preliminary check and not the main analysis) and the sentence drops that limit, the sentence is not supported as written, even though it matches the quote.
+5. Is the scope the same (sample, setting, time)? Read the context for this. If it limits the quote (the numbers are for men only, for one country, for a sub-analysis or before adjustment; the method was a preliminary check and not the main analysis) and the sentence drops that limit, the sentence is not supported as written, even though it matches the quote.
 
 PASS 2, argue against yourself. Take every sentence you marked "keep" and attack it as a hostile reviewer would: find the word, number, qualifier or scope that no quote contains, a quote about one sub-result stretched to the whole, a statistic that belongs to a different outcome, group or time point, a hedge that was dropped. A "keep" stands only if the attack fails. Also re-read every "cut", "narrow" or "reword": if the quotes do fully support the sentence, change it back to "keep".
 

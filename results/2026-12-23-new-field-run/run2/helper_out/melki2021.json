@@ -1,0 +1,77 @@
+{"id": "melki2021",
+ "source_basis": "full text",
+ "type": "Quantitative",
+ "introduction": "The authors say that, to their knowledge, prior media-and-trust studies mainly examined legacy media. This study examines the role of legacy media, social media and interpersonal communication in mitigating infodemics.",
+ "methodology": "Cross-sectional phone survey of adults in Lebanon, March 27 to April 23, 2020. Proportional random sample of mobile numbers; 792 responses, 51.6% response rate. Media trust and exposure for television, social media and interpersonal communication, rated on a 4-point scale. Analysis: forward stepwise logistic regression.",
+ "theory": "The study uses selective exposure, media trust and media literacy as its theoretical constructs.",
+ "results": "Trust in social media (OR = 1.25), interpersonal communication (OR = 1.51) and clerics (OR = 1.28) was linked to more belief in myths. Government trust (OR = 0.76) and university graduates (OR = 0.36) to less belief. Myth belief linked to less critical verification (OR = 0.41). Only media literacy training was linked to more verification (OR = 2.85).",
+ "discussion": "The study shows that trust in social media, interpersonal communication and clerics relates to more belief in myths, while higher education and trust in government relate to less. The authors say only media literacy training predicts critical verification. They believe integrating media literacy courses with health literacy modules will help counter infodemics.",
+ "limitations": "A phone survey may have missed a select demographic that does not own phones. Survey methodology captured self-reported behavior, not actual behavior. 27.2% (418) refused to participate. Three governorates were slightly underrepresented and Beirut somewhat overrepresented. The authors say the media literacy finding requires further examination with more sophisticated measures.",
+ "evidence": {
+  "introduction": [
+   {"q": "To our knowledge, studies that have explored media and trust have primarily examined legacy media", "loc": "Introduction"},
+   {"q": "This study, therefore, examines the role of legacy media and social media, as well as interpersonal communication, in mitigating infodemics", "loc": "Introduction"}
+  ],
+  "methodology": [
+   {"q": "A cross-sectional phone survey was administered to adults residing in Lebanon between March 27 and April 23, 2020.", "loc": "Methods, Study design"},
+   {"q": "developed a proportional random sample based on all possible mobile number ranges in Lebanon", "loc": "Methods, Participants and sample size calculation"},
+   {"q": "The final tally of 792 responses generated a 51.6% response rate.", "loc": "Methods, Participants and sample size calculation"},
+   {"q": "To assess media trust for television, social media, and interpersonal communication", "loc": "Methods, Measurements"},
+   {"q": "responded to a 4-point scale (never, rarely, sometimes, and often)", "loc": "Methods, Measurements"},
+   {"q": "The forward stepwise logistic regression analysis assessed the association between the two outcomes", "loc": "Methods, Statistical analysis"}
+  ],
+  "theory": [
+   {"q": "uses robust theoretical constructs from communication, including selective exposure, media trust, and media literacy", "loc": "Introduction"}
+  ],
+  "results": [
+   {"q": "who trust COVID-19 news from social media [OR = 1.25, 95%CI:(1.05–1.52), p = 0.02] and interpersonal communication sources", "loc": "Results"},
+   {"q": "and those who trust information from clerics [OR = 1.28, 95%CI:(1.11–1.49), p = 0.001] were more likely to believe in COVID-19 myths and false information", "loc": "Results"},
+   {"q": "University graduates [OR = 0.36, 95%CI: (0.25–0.51), p<0.0001]", "loc": "Results"},
+   {"q": "those who trust information from the government [OR = 0.76, 95%CI:(0.65–0.89, p<0.0001] were less likely to believe in COVID-19 myths and false information", "loc": "Results"},
+   {"q": "Those who believe in COVID-19 myths and false information are less likely to engage in critical verification practices for social media sharing [OR = 0.41, 95%CI:(0.25–0.70), p = 0.001]", "loc": "Results"},
+   {"q": "Only those who underwent media literacy training were more likely to engage in critical verification practices for social media sharing [OR = 2.85, 95%CI:(1.24–6.55), p = 0.01]", "loc": "Results"},
+   {"q": "Stepwise logistic regression of the predictors of the first", "loc": "Results, Table 4"}
+  ],
+  "discussion": [
+   {"q": "This study shows that those who trust news from social media, interpersonal communication, and clerics are more likely to believe in COVID-19 myths and false information", "loc": "Discussion"},
+   {"q": "while those with higher education and those who trust government information sources are less likely to believe", "loc": "Discussion"},
+   {"q": "only media literacy training predicts higher likelihood of engaging in critical verification practices for social media sharing", "loc": "Discussion"},
+   {"q": "we believe that integrating media literacy courses in school and university curricula with strong health literacy modules will significantly help counter infodemics", "loc": "Discussion"}
+  ],
+  "limitations": [
+   {"q": "Use of a phone surveys may have missed a select demographic that does not own phones", "loc": "Limitations"},
+   {"q": "Another limitation is that survey methodology captured self-reported behavior not actual behavior.", "loc": "Limitations"},
+   {"q": "27.2% (418) refused to participate", "loc": "Limitations"},
+   {"q": "three governorates were slightly underrepresented, whereas the capital Beirut was somewhat overrepresented", "loc": "Limitations"},
+   {"q": "This finding requires further examination using more sophisticated media literacy measures", "loc": "Discussion"}
+  ]
+ },
+ "abstract_claims": [
+  {"q": "Those who trust COVID-19 news from social media [95%CI:(1.05–1.52)] and interpersonal communication [95%CI:(1.25–1.82)], and those who trust information from clerics [95%CI:(1.25–1.82)] were more likely to believe in COVID-19 myths and false information.", "loc": "Abstract"},
+  {"q": "University graduates [95%CI:(0.25–0.51)] and those who trust information from government [95%CI:(0.65–0.89] were less likely to believe in myths and false information.", "loc": "Abstract"},
+  {"q": "Those who believe in COVID-19 myths and false information [95%CI:(0.25–0.70)] were less likely to engage in critical social media posting practices.", "loc": "Abstract"},
+  {"q": "Only those who underwent media literacy training [95%CI:(1.24–6.55)] were more likely to engage in critical social media posting practices.", "loc": "Abstract"},
+  {"q": "Higher education and trust in information from government contributed to decreasing belief in COVID-19 myths and false information.", "loc": "Abstract"},
+  {"q": "Trust in news from social media, interpersonal communication and clerics contributed to increasing belief in COVID-19 myths and false information, which in turn contributed to less critical social media posting practices, thereby exacerbated the infodemic.", "loc": "Abstract"},
+  {"q": "Media literacy training contributed to increasing critical social media posting practices, thereby played a role in mitigating the infodemic.", "loc": "Abstract"}
+ ],
+ "caveats": [
+  {"q": "However, other scholars believe that these effects are exaggerated.", "loc": "Introduction"},
+  {"q": "We excluded questionnaires less than 85% complete and did not replace refused responses.", "loc": "Methods, Participants and sample size calculation"},
+  {"q": "and those who trust information from clerics [OR = 1.28, 95%CI:(1.11–1.49), p = 0.001]", "loc": "Results"},
+  {"q": "Only those who underwent media literacy training were more likely to engage in critical verification practices for social media sharing", "loc": "Results"},
+  {"q": "Our study found that trust in COVID-19 news from social media and interpersonal communication (but not Television) predicted belief in COVID-19 myths and false information but did not explain critical verification practices for social media sharing.", "loc": "Discussion"},
+  {"q": "did not predict believing in COVID-19 myths and false information", "loc": "Discussion"},
+  {"q": "Women were also slightly more likely than men", "loc": "Discussion"},
+  {"q": "However, this may be explained through the strong health communication strategy followed at the time", "loc": "Discussion"},
+  {"q": "While media literacy training did not relate to belief in COVID-19 myths and false information, it was the only predictor of critical verification practices for social media sharing.", "loc": "Discussion"},
+  {"q": "media literacy curricula do not always cover health issues", "loc": "Discussion"},
+  {"q": "although sometimes the outcomes lead to cynicism and distrust", "loc": "Discussion"},
+  {"q": "Use of a phone surveys may have missed a select demographic that does not own phones.", "loc": "Limitations"},
+  {"q": "However, phone ownership in Lebanon is high with 88% of Lebanese owning a mobile device", "loc": "Limitations"},
+  {"q": "Another limitation is that survey methodology captured self-reported behavior not actual behavior.", "loc": "Limitations"},
+  {"q": "27.2% (418) refused to participate", "loc": "Limitations"},
+  {"q": "although participants’ geographical distribution was largely proportional to the actual population distribution, three governorates were slightly underrepresented, whereas the capital Beirut was somewhat overrepresented.", "loc": "Limitations"},
+  {"q": "This however mirrors the fact that most Lebanese residing in these governorates work and live in Beirut during the week.", "loc": "Limitations"}
+ ]
+}

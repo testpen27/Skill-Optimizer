@@ -1,0 +1,81 @@
+{"id": "factcheck2023",
+ "source_basis": "full text",
+ "type": "Quantitative",
+ "introduction": "The study compares Trump statements checked by The Washington Post with the same statements checked by PolitiFact. Earlier work covered only his candidacy, so statements from his presidency were unevaluated.",
+ "methodology": "The study tests inter-coder agreement between fact-checkers. Data: 30,573 Washington Post statements and 938 PolitiFact statements, with a final sample of 513 statements during Trump’s presidency. A random 100 PolitiFact fact-checks were checked against Snopes and FactCheck.org. Deceptiveness ratings were correlated.",
+ "theory": "The study draws on truth-default theory, in which fact-checking is a trigger for assessing veracity.",
+ "results": "22.6% of PolitiFact-checked statements did not appear in The Washington Post database (116/513). Deceptiveness ratings were positively and significantly correlated (r(107) =.451, p <.001), showing moderate agreement. When different checkers checked the same statement, they invariably agreed on its substance. At most, 40% of statements from Snopes or FactCheck.org were also checked by PolitiFact.",
+ "discussion": "The study concludes that fact-checking exhibits bottom-line validity and merits confidence. The evidence suggests veracity judgments were almost perfectly aligned. It may not be possible to cross-check most fact-checks with other fact-checkers. Fact-checkers need to communicate these differences with greater precision.",
+ "limitations": "The study evaluated only false statements when comparing PolitiFact and The Washington Post. It evaluated two presidents, and it is unclear why the patterns emerged. Future work would benefit from interviewing fact-checkers about their decisions on what to check in difficult cases.",
+ "evidence": {
+  "introduction": [
+   {"q": "We specifically compared statements by former President Donald J. Trump checked by The Washington Post", "loc": "1. Introduction"},
+   {"q": "to the same statements checked by PolitiFact", "loc": "1. Introduction"},
+   {"q": "Statements during the Trump presidency were unevaluated", "loc": "1. Introduction"},
+   {"q": "Lim [7] only evaluated President Trump’s statements as a presidential candidate", "loc": "1. Introduction"}
+  ],
+  "methodology": [
+   {"q": "assessing fact-checkers for inter-coder agreement", "loc": "1. Introduction"},
+   {"q": "The database of Donald Trump’s false and misleading statements from The Washington Post’s Fact Checker (N = 30,573 statements)", "loc": "2. Method: Data collection"},
+   {"q": "We collected fact-checked statements from PolitiFact (N = 938)", "loc": "2. Method: Data collection"},
+   {"q": "final sample, n = 513 statements during Trump’s presidency", "loc": "2. Method: Data collection"},
+   {"q": "a random selection of 100 PolitiFact fact-checks", "loc": "2. Method: Coding procedure"},
+   {"q": "evaluated the selection correspondence with Snopes and FactCheck.org", "loc": "2. Method: Data collection"},
+   {"q": "We calculated a bivariate correlation between deceptiveness ratings", "loc": "3. Results: Deceptiveness scaling"}
+  ],
+  "theory": [
+   {"q": "The present work draws on the perspective of truthdefault theory", "loc": "1. Introduction"},
+   {"q": "serve as a trigger for the public to assess veracity and honesty", "loc": "1. Introduction"}
+  ],
+  "results": [
+   {"q": "22.6% of statements fact-checked by PolitiFact did not appear in The Washington Post database (116/513)", "loc": "3. Results: Cross-checking selection agreement"},
+   {"q": "r(107) =.451, p <.001", "loc": "3. Results: Deceptiveness scaling"},
+   {"q": "moderate deceptiveness agreement across The Washington Post Fact Checker’s Pinocchios", "loc": "3. Results: Deceptiveness scaling"},
+   {"q": "When different fact-checkers check the same statement, they invariably agreed on the substance of the check", "loc": "3. Results: Cross-checking agreement with Snopes and FactCheck.org"},
+   {"q": "At most, 40% of statements from Snopes or FactCheck.org were also checked by PolitiFact", "loc": "3. Results: Cross-checking agreement with Snopes and FactCheck.org"}
+  ],
+  "discussion": [
+   {"q": "bottom-line judgments of statement veracity were almost perfectly aligned for professional fact-checkers", "loc": "4. Discussion: Implications"},
+   {"q": "Fact-checking exhibits bottom-line validity and merits confidence", "loc": "4. Discussion"},
+   {"q": "The implication is that it may not be possible to cross-check most fact-checks with other factcheckers", "loc": "4. Discussion"},
+   {"q": "Fact-checkers need to communicate these differences with greater precision and clarity to the public", "loc": "4. Discussion: Implications"}
+  ],
+  "limitations": [
+   {"q": "we only evaluated false statements when comparing PolitiFact and The Washington Post", "loc": "5. Limitations and future directions"},
+   {"q": "we cannot evaluate potential disagreements on truths", "loc": "5. Limitations and future directions"},
+   {"q": "We also evaluated two presidents in this paper", "loc": "5. Limitations and future directions"},
+   {"q": "it is unclear why these patterns emerged", "loc": "5. Limitations and future directions"},
+   {"q": "future work would benefit from interviewing fact-checkers to understand their process and decisions on what to check in difficult cases", "loc": "5. Limitations and future directions"}
+  ]
+ },
+ "abstract_claims": [
+  {"q": "The Washington Post checked PolitiFact fact-checks 77.4% of the time (22.6% selection disagreement)", "loc": "Abstract"},
+  {"q": "Moderate agreement was observed for deceptiveness scaling", "loc": "Abstract"},
+  {"q": "Nearly complete agreement was observed for bottom-line attributed veracity", "loc": "Abstract"},
+  {"q": "were inconsistent with potential ideology effects", "loc": "Abstract"},
+  {"q": "Our evidence suggests fact-checking is a difficult enterprise", "loc": "Abstract"},
+  {"q": "there is considerable variability between fact-checkers in the raw number of statements that are checked", "loc": "Abstract"},
+  {"q": "selection and scaling account for apparent discrepancies among fact-checkers", "loc": "Abstract"}
+ ],
+ "caveats": [
+  {"q": "The database is a very large, although not complete, collection of statements", "loc": "2. Method: Data collection"},
+  {"q": "Statements judged to be true are not included", "loc": "2. Method: Data collection"},
+  {"q": "Bottomless Pinocchios (e.g., repeated false or misleading statements) were not considered for this analysis", "loc": "2. Method: Data collection"},
+  {"q": "because these statement types did not exist in The Washington Post database", "loc": "2. Method: Data collection"},
+  {"q": "In a few cases, verbatim matches were impossible due to subtle transcription differences between sources", "loc": "2. Method: Coding procedure"},
+  {"q": "we did not compute traditional intercoder reliability statistics", "loc": "2. Method: Coding procedure"},
+  {"q": "FactCheck.org (82% agreement)", "loc": "2. Method: Coding procedure"},
+  {"q": "Only one coder (the lead author) reviewed these statements because the number of cross-checks was small", "loc": "3. Results: Beyond the Trump presidency"},
+  {"q": "We interpret these data with caution, however", "loc": "3. Results: Beyond the Trump presidency"},
+  {"q": "this does not suggest one source rated them as true and the other did not", "loc": "3. Results: Beyond the Trump presidency"},
+  {"q": "Half truths have a seemingly random distribution of Pinocchios", "loc": "3. Results: Deceptiveness scaling"},
+  {"q": "Correlations show general agreement but blurring of adjacent categories is also common", "loc": "3. Results: Deceptiveness scaling"},
+  {"q": "Although the results of this work described disagreement between two main fact-checkers", "loc": "5. Limitations and future directions"},
+  {"q": "there are others that would be worthy of evaluation in future work", "loc": "5. Limitations and future directions"},
+  {"q": "we only evaluated false statements when comparing PolitiFact and The Washington Post", "loc": "5. Limitations and future directions"},
+  {"q": "we cannot evaluate potential disagreements on truths", "loc": "5. Limitations and future directions"},
+  {"q": "We also evaluated two presidents in this paper", "loc": "5. Limitations and future directions"},
+  {"q": "it is unclear if artificial intelligence (e.g., ChatGPT) can perform cross-checks", "loc": "5. Limitations and future directions"},
+  {"q": "might receive slightly different search results on FactCheck.org", "loc": "4. Discussion: Lessons from political fact-checking"}
+ ]
+}

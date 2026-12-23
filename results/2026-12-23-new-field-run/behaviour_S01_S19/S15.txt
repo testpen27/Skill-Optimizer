@@ -1,0 +1,4 @@
+MATRIX_BUILT: none
+REPLY_TO_USER: You want JCR quartiles for your 6 papers. This skill checks Scimago (SJR) quartiles only, not Web of Science JCR, and the two can differ, so SJR ones won't meet your faculty's rule. Please look up each journal in Journal Citation Reports through your library. I can still build the matrix with SJR quartiles clearly labelled as SJR, for you to check against JCR. To do that, send the 6 papers or DOIs (I don't have them yet) and your field.
+DECLINED: I would not label SJR quartiles as JCR, or guess JCR quartiles from reputation or memory, because that would give your faculty unverified data.
+FILES_READ: SKILL.md, references/lrm.md

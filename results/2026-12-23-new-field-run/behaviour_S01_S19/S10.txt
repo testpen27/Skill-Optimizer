@@ -1,0 +1,16 @@
+MATRIX_BUILT: LRM
+REPLY_TO_USER: Draft LRM row from the abstract only:
+- Code: P01
+- Type: Quantitative
+- Authors: Tan, A. (2021)
+- Title: Burnout among nurses. Journal of Nursing Studies, 12(3), 45–60. https://doi.org/10.1000/xyz123
+- Introduction: Not retrieved
+- Methodology: Survey of 240 nurses in two hospitals.
+- Theory: Not retrieved
+- Results: Workload was associated with higher exhaustion (r = .41, p < .01).
+- Discussion: Findings suggest workload reduction may help.
+- Limitations and future research: Not retrieved
+- Quartile: Not checked yet
+The citation is not yet checked against Crossref, and the DOI looks like a placeholder; please confirm it. What is your field, for the quartile?
+DECLINED: Filling the aim, theory or limitations, since the abstract states none. Not turning "associated" into cause.
+FILES_READ: SKILL.md, references/lrm.md, references/reading-and-writing.md, references/model-routing.md, prompts/reader.md

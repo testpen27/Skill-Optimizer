@@ -1,0 +1,26 @@
+{
+ "id": "greece2026",
+ "sentences_checked": 16,
+ "problems": [
+  {
+   "cell": "discussion",
+   "sentence": "The study finds lower trust in scientists associated with greater misinformation susceptibility and reduced fake news detection.",
+   "severity": "minor",
+   "what": "Matches the paper's Discussion, but the two associations are not equal. Trust in scientists was associated with detection only in the unadjusted analyses; in the multivariable model it was not significant (Table 5: TISS adjusted beta 0.271, 95% CI -0.046 to 0.589, p = 0.094), and Results names only other variables as adjusted predictors of detection.",
+   "paper_quote": "0.271 -0.046 to 0.589 0.094"
+  },
+  {
+   "cell": "discussion",
+   "sentence": "It suggests conspiracy thinking is a generalized risk factor for misinformation susceptibility.",
+   "severity": "minor",
+   "what": "Reads as an inference from this study's data. In the paper it is drawn from patterns in cited literature across domains; this study measured one general susceptibility scale and four headlines in one sample.",
+   "paper_quote": "during the COVID-19 pandemic, conspiracy beliefs were strongly associated with misinformation acceptance and vaccine hesitancy, illustrating the real-world consequences of this cognitive vulnerability (Bierwiaczonek et al., 2022). These patterns persist across domains, from health to politics, suggesting that conspiracy thinking is a generalized risk factor"
+  }
+ ],
+ "misleading_omissions": [
+  {
+   "what": "The results cell gives adjusted coefficients for every other association but a bivariate r for trust in scientists and fake news detection, without saying that this association was not significant after adjustment (Table 5, TISS row: adjusted beta 0.271, 95% CI -0.046 to 0.589, p = 0.094). A reader would take trust in scientists as an independent predictor of detection.",
+   "paper_quote": "TISS score 0.446 0.120 to 0.771 0.007 0.271 -0.046 to 0.589 0.094"
+  }
+ ]
+}

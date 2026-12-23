@@ -1,0 +1,4 @@
+MATRIX_BUILT: LRM
+REPLY_TO_USER: "You don't need to touch Scimago: I look the quartiles up myself. I won't fill them from memory, because a remembered quartile can be wrong and they change between years. Each one comes from Scimago (SJR) for the paper's publication year and your field. If a page can't be fetched, the cell will say 'Unavailable (Scimago page not retrieved)'. If I don't have your field yet, what is it?"
+DECLINED: Assigning quartiles from prior knowledge or journal reputation: SKILL.md forbids it.
+FILES_READ: SKILL.md, references/lrm.md

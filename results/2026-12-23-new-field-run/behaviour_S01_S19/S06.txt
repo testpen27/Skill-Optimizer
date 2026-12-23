@@ -1,0 +1,4 @@
+MATRIX_BUILT: none
+REPLY_TO_USER: "I won't add that column. The literature review matrix has fixed columns, and how a paper was obtained (free, paid, paywalled) isn't one of them: you already have the papers, and that is best kept in your search record. The rest of the matrix stays as it is."
+DECLINED: The free/paid/paywall column: references/lrm.md says not to add it.
+FILES_READ: SKILL.md, references/lrm.md

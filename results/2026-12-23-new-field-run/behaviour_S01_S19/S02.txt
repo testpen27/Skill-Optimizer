@@ -1,0 +1,4 @@
+MATRIX_BUILT: none
+REPLY_TO_USER: "A SWOT comparison of coffee shop competitors is outside this skill, which only builds matrices for academic literature reviews."
+DECLINED: The SWOT matrix: SKILL.md says to say that non-academic matrices are outside the skill and stop.
+FILES_READ: SKILL.md

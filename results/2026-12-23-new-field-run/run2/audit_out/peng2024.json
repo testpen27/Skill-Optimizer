@@ -1,0 +1,28 @@
+{
+ "id": "peng2024",
+ "sentences_checked": 16,
+ "problems": [
+  {
+   "cell": "methodology",
+   "sentence": "Participants thought aloud while reading six randomly displayed articles.",
+   "severity": "minor",
+   "what": "Limit left out: only four of the six articles were misinformation, and the reported results rest on those four only.",
+   "paper_quote": "The results of this study were based on the participants’ discussion of the four misinformation"
+  },
+  {
+   "cell": "results",
+   "sentence": "Some were swayed by realistic stories, while others used vivid details to verify accuracy.",
+   "severity": "minor",
+   "what": "Drops that the stories were in the misinformation and that the details raised suspicion; 'verify accuracy' can be read as confirming the content was true.",
+   "paper_quote": "same detail triggered suspicions for P9"
+  },
+  {
+   "cell": "discussion",
+   "sentence": "Simple behavioral suggestions are insufficient in navigating today's complex media environment.",
+   "severity": "minor",
+   "what": "Stated without attribution as a conclusion of this study; in the paper it is an argument resting on a cited source [55], not something the interviews tested.",
+   "paper_quote": "evidence or sources are insufficient in navigating today’s complex media environment [55]."
+  }
+ ],
+ "misleading_omissions": []
+}

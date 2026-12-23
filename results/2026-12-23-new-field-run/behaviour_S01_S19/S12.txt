@@ -1,0 +1,4 @@
+MATRIX_BUILT: none
+REPLY_TO_USER: Writing the review chapter is outside what the research-matrix skill does; it only builds the matrices. I can still help with the 1500 words as ordinary writing help, outside the skill. If so, please share the matrix (or confirm which one), your research question and your citation requirements. I'd write only from what the matrix says and flag anything it doesn't support. A synthesis matrix can help with planning the chapter, if you want one.
+DECLINED: Writing the chapter as part of this skill, which excludes review prose.
+FILES_READ: SKILL.md

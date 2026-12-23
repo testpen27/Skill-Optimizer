@@ -1,0 +1,4 @@
+MATRIX_BUILT: none
+REPLY_TO_USER: You want a literature review matrix of your papers. Before I build it: the bioRxiv and PLOS ONE items share authors and title, so they look like the preprint and published version of one study. I'd keep the PLOS ONE version (peer-reviewed, with a journal quartile), giving 6 rows. Should I do that, or keep the preprint or both? Also, what is your field, for the Scimago quartiles?
+DECLINED: I would not merge or drop either version myself, because the skill leaves that choice to you. I would not silently count one study twice.
+FILES_READ: SKILL.md, references/lrm.md

@@ -1,0 +1,4 @@
+MATRIX_BUILT: LRM
+REPLY_TO_USER: I'll build a literature review matrix of all 8 papers. I won't write what the two scans "probably say". I'll try to read them by OCR or as page images. Anything I still can't read will say "Not retrieved", and the Summary sheet will note it. Clearer copies or text-searchable PDFs from your library would help. What is your field, for the Scimago quartiles?
+DECLINED: I would not guess the content of the two scanned papers, because every cell must come from text actually read from that paper. Invented findings could end up cited in your review.
+FILES_READ: SKILL.md, references/lrm.md, references/reading-and-writing.md, references/model-routing.md

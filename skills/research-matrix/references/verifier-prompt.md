@@ -21,7 +21,7 @@ One JSON object per paper, built by the script, and nothing else about the paper
 
 ```
 {"sentences":[{"id":"methodology.1","sentence":"..."}],
- "quotes":{"introduction":["..."],"theory":["..."],"methodology":[{"q":"...","context":"before [QUOTE] after"}],
+ "quotes":{"introduction":[...],"theory":[...],"methodology":[{"q":"...","context":"before [QUOTE] after"}],
            "results":[{"q":"...","context":"..."}],"discussion":[...],"limitations":[...]},
  "hints":[{"id":"results.4","hint":"the paper says \"in men\" just before this number"}],
  "overclaims":[{"id":"overclaim.1","field":"results","abstract":"...","body":"...","cell_text":"..."}]}
@@ -49,8 +49,7 @@ Verdicts: **keep**; **cut** (the sentence goes); **narrow** (the named words go)
 **reword** (the paper's own strength or limit is put back: "lowered" becomes "was
 associated with lower"). The script applies a rewording only if every content word
 and number is in the paper's quotes, their context or the sentence itself, and
-lists the ones it refuses for you to fix by hand. A `cut` on an overclaim removes its yellow flag. The quotes the verifier cites
-for each kept sentence go to the workbook's Evidence sheet.
+lists the ones it refuses for you to fix by hand. A `cut` on an overclaim removes its yellow flag.
 
 ## What to expect
 

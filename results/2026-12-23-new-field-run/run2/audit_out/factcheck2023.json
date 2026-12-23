@@ -1,0 +1,19 @@
+{
+ "id": "factcheck2023",
+ "sentences_checked": 18,
+ "problems": [
+  {
+   "cell": "results",
+   "sentence": "Only eight PolitiFact statements were also checked by Snopes, with no veracity disagreements.",
+   "severity": "major",
+   "what": "The denominator is missing: the eight come from a random sample of 100 PolitiFact statements, not from the 513 or 938 given in the matrix. The sample of 100 appears nowhere in the matrix, so a reader would take the overlap to be under 2% instead of 8%.",
+   "paper_quote": "We collected a random sample of 100 statements fact-checked by PolitiFact and identified if they were also checked by Snopes and FactCheck.org."
+  }
+ ],
+ "misleading_omissions": [
+  {
+   "what": "The results cell gives only 'moderate agreement' for PolitiFact versus The Washington Post and omits the headline result that the two agreed almost completely on true/false veracity. The discussion cell partly makes up for this ('agree on substance'), but the results cell alone understates agreement.",
+   "paper_quote": "Nearly complete agreement was observed for bottom-line attributed veracity."
+  }
+ ]
+}

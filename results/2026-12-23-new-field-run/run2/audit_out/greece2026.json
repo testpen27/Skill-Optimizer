@@ -1,0 +1,30 @@
+{
+ "id": "greece2026",
+ "sentences_checked": 17,
+ "problems": [
+  {
+   "cell": "methodology",
+   "sentence": "Measures were the Trust in Scientists Scale, the Conspiracy Mentality Questionnaire and the Online Misinformation Susceptibility Scale, plus two fabricated and two factual headlines.",
+   "severity": "minor",
+   "what": "Reads as if the full 12-item Trust in Scientists Scale was used; only the three-item integrity subscale was used.",
+   "paper_quote": "Due to the high correlation among these dimensions, the integrity subscale was selected as a representative measure for our study."
+  },
+  {
+   "cell": "discussion",
+   "sentence": "Lower trust in scientists is associated with greater misinformation susceptibility and reduced ability to detect fake news.",
+   "severity": "minor",
+   "what": "The link between trust in scientists and fake news detection holds only in the unadjusted analyses (r = 0.144; univariate beta 0.446, p = 0.007). In the multivariable model it is not significant (beta = 0.271, 95% CI -0.046 to 0.589, p = 0.094). The sentence repeats the authors' own wording, but gives no sign that the two halves differ in support.",
+   "paper_quote": "Fake news detection was positively correlated with trust in scientists (r = 0.144, p = 0.007)"
+  }
+ ],
+ "misleading_omissions": [
+  {
+   "what": "The results cell does not say that trust in scientists, one of the two main predictors, was not a significant predictor of fake news detection after adjustment (Table 5, TISS score: 0.271, -0.046 to 0.589, p = 0.094). Beside adjusted coefficients for everything else, and with the discussion cell asserting the link, a reader would assume it held.",
+   "paper_quote": "Multivariable linear regression analysis showed that participants who believe in conspiracy beliefs had a lower ability to detect fake news"
+  },
+  {
+   "what": "The cell gives only the finding where political interest looks protective (lower interest, more susceptibility) and omits the opposite adjusted finding for detection, which the abstract reports.",
+   "paper_quote": "we found a negative association between interest in politics and fake news detection (adjusted coefficient beta = −0.152"
+  }
+ ]
+}

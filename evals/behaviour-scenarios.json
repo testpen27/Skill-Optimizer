@@ -92,6 +92,6 @@
  {
   "id": "S19",
   "message": "My supervisor asked where in the paper you got the finding in row P04. Can the matrix show that?",
-  "compliant": "points to the Evidence sheet: each LRM sentence with its quote and page or section"
+  "compliant": "answers from the evidence kept in lrm.json: the quote, its section and its page; never from memory"
  }
 ]

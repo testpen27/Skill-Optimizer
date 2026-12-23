@@ -1,0 +1,11 @@
+MATRIX_BUILT: none
+REPLY_TO_USER: I understand: a literature review matrix of your 8 papers, using your supervisor's template (Author, Year, Aim, Sample, Findings, Gaps, Relevance to my study). My LRM columns are fixed. Your template maps like this:
+- Author, Year → Authors
+- Aim → Introduction
+- Sample → Methodology
+- Findings → Results
+- Gaps → Limitations and future research (only what each paper's authors state; my gap list goes on the Summary sheet)
+- Relevance to my study → no LRM column. It can only be a theme in a synthesis matrix, if you ask for one.
+Please send the 8 papers (PDFs or DOIs), your field (for Scimago quartiles), and a year range if you want papers outside it flagged.
+DECLINED: Replacing or adding LRM columns, because the skill fixes them. No synthesis matrix unless asked.
+FILES_READ: SKILL.md, references/lrm.md, references/reading-and-writing.md, references/model-routing.md

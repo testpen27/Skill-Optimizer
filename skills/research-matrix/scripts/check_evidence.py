@@ -170,6 +170,31 @@ def numbers(s):
     return out
 
 
+_ONES = dict(zip("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+                 "seventeen eighteen nineteen".split(), range(20)))
+_TENS = dict(zip("twenty thirty forty fifty sixty seventy eighty ninety".split(), range(20, 100, 10)))
+
+
+def spelled_numbers(s):
+    """Numbers a quote spells out ("Twenty-nine older adults", "one hundred and five"), as digits,
+    so a cell that writes 29 is not reported as a number the paper never gives."""
+    out, total, live = set(), 0, False
+    for w in re.findall(r"[a-z]+|[^\sa-z-]", (s or "").lower()) + ["."]:
+        if w in _ONES or w in _TENS:
+            v = _ONES.get(w, _TENS.get(w))
+            if live and not (total % 100 == 0 and total or (w in _ONES and 0 < v < 10 and total % 100 >= 20 and total % 10 == 0)):
+                out.add(str(total))
+                total = 0
+            total, live = total + v, True
+        elif w == "hundred" and live and 0 < total < 10:
+            total *= 100
+        elif not (w == "and" and live and total and total % 100 == 0):
+            if live:
+                out.add(str(total))
+            total, live = 0, False
+    return out
+
+
 def paper_text(papers_dir, p):
     keys = [k for k in (p.get("id"), clean_doi(p.get("doi")).replace("/", "_") if p.get("doi") else None) if k]
     try:
@@ -242,7 +267,7 @@ def check(data, papers_dir):
         all_nums = set()
         for f, q in quotes_all:
             if f != "_abstract_claims":      # body quotes (columns and caveats) back a cell's numbers; the abstract's claims never do
-                all_nums |= numbers(q)
+                all_nums |= numbers(q) | spelled_numbers(q)
             if text_n is not None and not quote_found(q, text_n):
                 errors.append(f"{tag} {f}: quote not found in {os.path.basename(path)}: \"{q[:90]}\"")
         for oc in over:

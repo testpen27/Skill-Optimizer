@@ -1,0 +1,35 @@
+{
+ "id": "melki2021",
+ "sentences_checked": 17,
+ "problems": [
+  {
+   "cell": "introduction",
+   "sentence": "No earlier study explored the effectiveness of interpersonal communication in the context of a pandemic.",
+   "severity": "minor",
+   "what": "The authors' literature claim, introduced with 'To our knowledge', is stated as flat fact with no hedge or attribution.",
+   "paper_quote": "To our knowledge, studies that have explored media and trust have primarily examined legacy media ... no study has explored the effectiveness of interpersonal communication in the context of a pandemic"
+  },
+  {
+   "cell": "methodology",
+   "sentence": "Measures: media trust, media exposure, myths and false information.",
+   "severity": "minor",
+   "what": "The list reads as complete but leaves out the study's second outcome, critical social media posting practices, and the media literacy training item, both of which the results cell relies on.",
+   "paper_quote": "Critical social media posting practices. Social media posting was first filtered through the question ... we asked participants if they received any media literacy training in their lives"
+  },
+  {
+   "cell": "results",
+   "sentence": "Belief in myths was associated with less critical verification (OR = 0.41).",
+   "severity": "minor",
+   "what": "Subgroup left out: verification was asked only of respondents who post COVID-19 news on social media (155 + 119 = 274), not the 792 given in the methodology cell.",
+   "paper_quote": "Those who selected at least “rarely” were asked ... score≤ 3 N = 155 ... score> 3 N = 119"
+  },
+  {
+   "cell": "results",
+   "sentence": "Only media literacy training was associated with more critical verification (OR = 2.85).",
+   "severity": "minor",
+   "what": "'Only' holds for the adjusted stepwise regression, not for association in general: university education was also associated with more verification in the bivariate test. The subgroup of 274 social media posters is also left out.",
+   "paper_quote": "Those with a university education (60.5% vs 45.8, p = 0.02) and those who have undergone media literacy training (19.5% vs 6.5%, p = 0.001) are more likely to engage in critical verification practices for social media sharing"
+  }
+ ],
+ "misleading_omissions": []
+}

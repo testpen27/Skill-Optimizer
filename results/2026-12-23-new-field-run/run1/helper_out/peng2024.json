@@ -1,0 +1,71 @@
+{"id": "peng2024",
+ "source_basis": "full text",
+ "type": "Qualitative",
+ "introduction": "The study explores how and why older adults fall for persuasive online health misinformation and how they manage it. Existing research mostly uses content analysis or experiments, and in-depth qualitative research at the moment of engagement is limited.",
+ "methodology": "Zoom-based semi-structured interview study of 29 older adults aged at least 50, recruited August to October 2021. Participants thought aloud while reading six articles, four of them misinformation. Transcripts were analyzed in NVivo 12 using a five-stage thematic analysis.",
+ "theory": "",
+ "results": "Responses to the same persuasive strategies varied: some participants were tricked, others spotted them. Susceptibility factors were grouped as information factors, individual factors and their interplay. The primary individual factor was lack of media literacy, followed by confirmation bias and risk aversion.",
+ "discussion": "The study argues that older adults should learn common persuasive strategies as part of media literacy education. It recommends empathetic communication when correcting misinformation for others. Media literacy education should focus on reflecting on emotions and separating them from credibility judgments.",
+ "limitations": "The sample was more technologically savvy and possibly more media literate than average, so findings may not transfer. Participants may have been more alert than in daily life. Messages may not represent all online health misinformation. Future research is needed to expand the study.",
+ "evidence": {
+  "introduction": [
+   {"q": "This study aims to address the research gap by exploring how and why older adults fall into the persuasive trap of online health misinformation and how they manage their encounters of online health misinformation.", "loc": "Abstract"},
+   {"q": "Existing research on persuasive strategies in online misinformation primarily uses content analysis", "loc": "Introduction"},
+   {"q": "In-depth qualitative research, especially during the moment of engagement with misinformation, is limited", "loc": "Introduction"}
+  ],
+  "methodology": [
+   {"q": "The results reported here were part of a Zoom-based semi-structured interview study conducted during the COVID-19 pandemic in 2021.", "loc": "Method: Participants"},
+   {"q": "Recruitment started on August 20, 2021 and ended on October 20, 2021.", "loc": "Method: Participants"},
+   {"q": "at least 50 years old", "loc": "Method: Participants"},
+   {"q": "Twenty-nine older adults participated", "loc": "Method: Participants"},
+   {"q": "Then, they were exposed to six pieces of randomly displayed online articles.", "loc": "Method: Data collection and procedure"},
+   {"q": "four were misinformation", "loc": "Method: Data collection and procedure"},
+   {"q": "The participants were asked to think aloud and vocalize their thoughts as they read", "loc": "Method: Data collection and procedure"},
+   {"q": "Transcripts were inductively analyzed using the NVivo 12 software.", "loc": "Method: Data analysis"},
+   {"q": "The study employed a 5-stage process of thematic analysis", "loc": "Method: Data analysis"}
+  ],
+  "theory": [],
+  "results": [
+   {"q": "The previous section demonstrated that responses to the same persuasive strategies in misinformation varied. Some participants were tricked by them, and some were able to spot these strategies", "loc": "Results (RQ2)"},
+   {"q": "Three characteristics of misinformation make it hard for people to discern.", "loc": "Results (RQ2): Information factors"},
+   {"q": "the primary factor was the lack of media literacy", "loc": "Results (RQ2): Individual factors"},
+   {"q": "A second individual factor was confirmation bias", "loc": "Results (RQ2): Individual factors"},
+   {"q": "The third trait contributing to vulnerability to misinformation was risk aversion and shortterm orientation.", "loc": "Results (RQ2): Individual factors"}
+  ],
+  "discussion": [
+   {"q": "older adults should be equipped with the knowledge of what they are", "loc": "Discussion: Improving media literacy"},
+   {"q": "Media literacy education should focus on critical engagement with media contents", "loc": "Discussion: Improving media literacy"},
+   {"q": "we recommend practicing empathetic communication when managing misinformation for others", "loc": "Discussion: Managing misinformation for others"}
+  ],
+  "limitations": [
+   {"q": "This group of older adults were relatively more technologically savvy and may have high media and digital literacy compared to the average older adults.", "loc": "Limitation"},
+   {"q": "However, the findings may not be transferable to other older adults not represented by our sample.", "loc": "Limitation"},
+   {"q": "the participants may be more alert and cognizant when processing the information encountered in this study than they usually would in their everyday life.", "loc": "Limitation"},
+   {"q": "the messages may not be representative of all types of online health misinformation and future research is needed to expand the current study.", "loc": "Limitation"}
+  ]
+ },
+ "abstract_claims": [
+  {"q": "Thematic analysis of the transcripts revealed that some participants fell for the persuasive strategies, yet the same strategies were detected by others as cues to pin down misinformation.", "loc": "Abstract"},
+  {"q": "Based on the participants’ own words, informational and individual factors as well as the interplay of these factors were identified as contributors to susceptibility to misinformation.", "loc": "Abstract"},
+  {"q": "strategies to manage misinformation for themselves and others were categorized.", "loc": "Abstract"}
+ ],
+ "caveats": [
+  {"q": "The participants were asked to think aloud", "loc": "Method"},
+  {"q": "participants mainly indicated that they had little prior knowledge of the topics of the message", "loc": "Method"},
+  {"q": "We intentionally oversampled the participants in the racial minority group and lower education levels", "loc": "Method"},
+  {"q": "without realizing that people over the age of 50 are the most vulnerable yet not included in the data", "loc": "Results (RQ2)"},
+  {"q": "So many of them could not make a definite conclusion that they disagreed with the article because it was misinformation.", "loc": "Results (RQ3)"},
+  {"q": "However, participants indicated that doing further research is not an easy task.", "loc": "Results (RQ3)"},
+  {"q": "However, there was also a caveat that individuals who already believed certain types of misinformation might use their existing misbelief to counter-argue true information.", "loc": "Results (RQ3)"},
+  {"q": "It was not an easy task, and not all family and friends welcomed their involvement.", "loc": "Results (RQ3): Managing misinformation for others"},
+  {"q": "So, you know, so I can only do so much.", "loc": "Results (RQ3): Managing misinformation for others"},
+  {"q": "However, not everyone pursues further research, influenced by belief in misinformation’s accuracy or a perceived lack of importance.", "loc": "Discussion"},
+  {"q": "further information search is not always easy and does not guarantee an accurate assessment of misinformation", "loc": "Discussion"},
+  {"q": "One caveat is that the knowledge and skills to identify persuasive strategies in online misinformation are not necessarily easy to learn", "loc": "Discussion"},
+  {"q": "However, it is worth pointing out that some of the persuasive strategies could be identified as cues that only require peripheral information processing.", "loc": "Discussion"},
+  {"q": "However, the findings may not be transferable to other older adults not represented by our sample.", "loc": "Limitation"},
+  {"q": "the participants may be more alert and cognizant when processing the information encountered in this study than they usually would in their everyday life.", "loc": "Limitation"},
+  {"q": "Third, although we used a systematic approach to creating the misinformation messages", "loc": "Limitation"},
+  {"q": "This group of older adults were relatively more technologically savvy and may have high media and digital literacy compared to the average older adults.", "loc": "Limitation"}
+ ]
+}

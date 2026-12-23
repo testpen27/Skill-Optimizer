@@ -1,6 +1,6 @@
 ---
 name: research-matrix
-description: Build an academic literature review matrix (LRM, review matrix, literature matrix, table of previous studies, RRL, IMRAD, evidence or data extraction table) in Excel from scholarly papers the user already has, with one row per paper and an APA 7 citation checked against Crossref (retractions flagged), introduction, methodology, theory, results, discussion, limitations and Scimago (SJR) journal quartile, sorted A-Z, plus a research-gap list across those papers and the quote behind every cell. Also tabulates the user's papers by quartile, retraction status or method. Builds a synthesis matrix (themes by sources) or a Webster and Watson concept matrix only when the user asks for that exact matrix. Not for finding papers (search strings, PRISMA, database searches, downloads), writing the review chapter, summarising one paper or formatting references; never for SWOT, competitor, risk, decision or other non-academic matrices.
+description: Use when the user wants several academic papers, studies or articles they already have laid out in a table, matrix or spreadsheet, whatever they call it and whichever columns they name (how each study defines, measures or theorises something, methods, results, limitations, journal quartile, retraction status), even for a few studies. Covers the literature review matrix (LRM), table of previous studies, RRL or IMRAD table, evidence or data extraction table, adding papers to an existing matrix, and research gaps across those papers. Builds an Excel workbook, one row per paper, with APA 7 citations checked against Crossref and Scimago (SJR) quartiles. Builds a synthesis matrix (themes by sources) or Webster and Watson concept matrix only when the user asks for that exact matrix. Not for finding or downloading papers, PRISMA searches, writing review prose, annotated bibliographies, critiquing or summarising one paper, formatting references, or non-academic matrices (SWOT, competitor, risk, decision).
 ---
 
 # research-matrix
@@ -73,8 +73,7 @@ if the user asks for one.
 - **Stop at bot checks and paywalls.** Never use Sci-Hub, LibGen or similar.
 - Show disagreements between sources (two quartiles, two numbers) in the cell.
 - Every matrix goes into one Excel workbook for the project (`Summary`, `LRM`,
-  then `Synthesis matrix` or `Concept matrix` if asked for, and `Evidence`: the
-  quotes and pages behind every LRM sentence). There is no PDF
+  then `Synthesis matrix` or `Concept matrix` if asked for). There is no PDF
   output. Open or render the workbook and look at it before sharing.
 
 ## Files

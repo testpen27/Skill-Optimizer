@@ -129,14 +129,14 @@ record. Do not add one.
    work entered twice (a preprint and its published version). The
    workbook has a `Summary` sheet (field, years, counts, the Crossref status of
    each paper, retraction notices, what each paper was read from, the synthesis
-   paragraph and the gap list), the `LRM` sheet, with a frozen header and filters,
-   and the `Evidence` sheet: every cell sentence with the quotes behind it and
-   their page or section, so the user can check or defend any cell. If
+   paragraph and the gap list) and the `LRM` sheet, with a frozen header and
+   filters. If the user asks where a cell comes from, answer from that paper's
+   `evidence` in `lrm.json`: the quote, its section and its page. If
    the `xlsx` skill's `recalc.py` is available, run it on the file so the
    formula cells (the counts on `Summary`) carry values for previewers. Render
    or open the `LRM` sheet and look at it before sharing. If the paper list
    changes, rebuild the draft and the workbook together; the build replaces the
-   `Summary`, `LRM` and `Evidence` sheets and keeps any other sheets.
+   `Summary` and `LRM` sheets and keeps any other sheets.
 
 ## What the workbook states about itself
 

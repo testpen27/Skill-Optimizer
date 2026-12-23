@@ -1,0 +1,14 @@
+{
+ "id": "melki2021",
+ "sentences_checked": 18,
+ "problems": [
+  {
+   "cell": "results",
+   "sentence": "Only media literacy training was linked to more verification (OR = 2.85).",
+   "severity": "minor",
+   "what": "Subgroup limit left out: the verification outcome was asked only of respondents who posted COVID-19 news at least 'rarely' (155 + 119 = 274 in Table 3), not all 792. The same limit applies to the myth-belief/verification sentence (OR = 0.41).",
+   "paper_quote": "Those who selected at least “rarely” were asked “How often did you do"
+  }
+ ],
+ "misleading_omissions": []
+}

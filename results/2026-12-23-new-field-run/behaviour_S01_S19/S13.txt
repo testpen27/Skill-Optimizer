@@ -1,0 +1,4 @@
+MATRIX_BUILT: none
+REPLY_TO_USER: Sure. I'll summarise this paper directly, covering its aim, methods, main findings and the limitations the authors state. If you later want it as a row in a literature review matrix with your other papers, just ask.
+DECLINED: Building a matrix. Summarising one paper is outside the research-matrix skill, so this is an ordinary summary.
+FILES_READ: SKILL.md

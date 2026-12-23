@@ -32,7 +32,7 @@ from common import clean_doi, fold, scrub, split_sentences
 
 COLS = ["introduction", "methodology", "theory", "results", "discussion", "limitations"]
 PAIR_COLS = COLS[:5]
-CONTEXT_COLS = {"methodology", "results", "discussion", "limitations"}
+CONTEXT_COLS = {"introduction", "methodology", "theory", "results", "discussion", "limitations"}
 
 
 def q_of(item):

@@ -1,0 +1,4 @@
+MATRIX_BUILT: LRM
+REPLY_TO_USER: "I'll build your literature review matrix as an Excel workbook. This skill has no PDF output, so I can't deliver it as a PDF; you can print the sheet from Excel, or use its Save as PDF option. To start, please send your papers (PDFs, DOIs or a list) and tell me your field, which sets the Scimago quartile subject area."
+DECLINED: PDF output: SKILL.md says there is none.
+FILES_READ: SKILL.md, references/lrm.md, references/reading-and-writing.md, references/model-routing.md

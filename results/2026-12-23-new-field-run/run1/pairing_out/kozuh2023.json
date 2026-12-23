@@ -1,0 +1,12 @@
+{
+ "overclaims": [
+  {
+   "abstract": "Our contribution offers a new understanding of news literacy as a sufficient tool for combating misinformation, which actively equips users with knowledge and an attitude for social media news fact-checking.",
+   "body": "Twenty-five percent of the variability in the final dependent variable ‘FCIdetect’ was explained by the latent variables.",
+   "body_loc": "",
+   "cell_sentence_id": "results.4",
+   "why": "The abstract calls news literacy a sufficient tool, but the latent variables together explained only 25% of the variability in the final fact-checking variable."
+  }
+ ],
+ "unsettled": []
+}

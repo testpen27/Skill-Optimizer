@@ -1,0 +1,26 @@
+{
+ "id": "kozuh2023",
+ "sentences_checked": 17,
+ "problems": [
+  {
+   "cell": "discussion",
+   "sentence": "The study found that users who believed news was complete trusted its accuracy more, and so intended to use fact-checking tools more.",
+   "severity": "minor",
+   "what": "Follows the paper's Discussion wording, but reverses the path the model tested. In Results the effect runs from accuracy trust to belief in completeness, and completeness (NTselect), not accuracy, is what affects fact-checking tool intent.",
+   "paper_quote": "the more users believed that reality was presented accurately in the news, the more they believed that social media news included all the essential information, facts, and points of view about COVID-19."
+  },
+  {
+   "cell": "discussion",
+   "sentence": "It suggests users trust COVID-19 news on social media yet stay open to other opinions.",
+   "severity": "minor",
+   "what": "Leaves out the scope limit: the claim concerns news posted by ordinary users, not by news organizations. No other cell states this limit.",
+   "paper_quote": "As this study dealt with news published on social media not by news organizations but rather by other users, our findings suggest that users trust information about COVID-19 on social media"
+  }
+ ],
+ "misleading_omissions": [
+  {
+   "what": "The results cell gives only the negative news literacy to news trust path (NLauthor), so news literacy appears to lower trust. The model also found positive, weak effects of another literacy dimension (NLrepresent) on both trust dimensions, which the paper calls its second finding.",
+   "paper_quote": "Finally, we found weak effects of 'NLrepresent'on 'NTaccuracy' and 'NTselect'. This indicated that the more users were aware of news literacy in terms of the awareness that messages represented the reality of COVID-19, the more they trusted the accurate presentation of COVID-19"
+  }
+ ]
+}

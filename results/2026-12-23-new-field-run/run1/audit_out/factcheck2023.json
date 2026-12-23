@@ -1,0 +1,28 @@
+{
+ "id": "factcheck2023",
+ "sentences_checked": 18,
+ "problems": [
+  {
+   "cell": "results",
+   "sentence": "At most, 40% of statements from Snopes or FactCheck.org were also checked by PolitiFact.",
+   "severity": "major",
+   "what": "Copies a sentence in the paper whose direction is contradicted by the paper's own Table 1. The denominator is PolitiFact statements, not Snopes or FactCheck.org statements, and 40% is the highest single rating category (half true, 2 of 5). Overall only 8 of the 100 sampled PolitiFact statements were also on Snopes and 21 on FactCheck.org. A reader would believe a false statement about how much of Snopes' and FactCheck.org's output PolitiFact covers.",
+   "paper_quote": "The cross-check agreement calculation in the bottom panel represents the percent of overlap with PolitiFact by at least one of the two sources (Snopes or FactCheck.org). Here, Snopes and FactCheck.org results were summed in the numerator and PolitiFact results were the denominator."
+  },
+  {
+   "cell": "results",
+   "sentence": "When different checkers checked the same statement, they invariably agreed on its substance.",
+   "severity": "minor",
+   "what": "The wording is the paper's, but stated without limit it overstates: across all comparisons the paper reports one true/false discrepancy and calls the agreement near consensus.",
+   "paper_quote": "there was near consensus about whether the statement was true or false. While the data do not allow for a complete veracity match, across all of our comparisons, we found only one instance (out of 64 statements) where one checker assessed a statement as true and another assessed the same statement as potentially false."
+  },
+  {
+   "cell": "discussion",
+   "sentence": "Fact-checkers need to communicate these differences with greater precision.",
+   "severity": "minor",
+   "what": "'These differences' has no referent in the cell. In the paper it means differences in which statements are selected for checking; next to the sentences on veracity it can be read as differences in verdicts.",
+   "paper_quote": "while selection variation may be clear to researchers, the implications may not be so clear to those using these fact-checking resources. Fact-checkers need to communicate these differences with greater precision and clarity to the public."
+  }
+ ],
+ "misleading_omissions": []
+}

@@ -1,0 +1,19 @@
+{
+ "id": "peng2024",
+ "sentences_checked": 15,
+ "problems": [
+  {
+   "cell": "introduction",
+   "sentence": "Existing research on persuasive strategies in online misinformation primarily uses content analysis, and in-depth qualitative research at the moment of engagement is limited.",
+   "severity": "minor",
+   "what": "Truncated: the paper says existing research primarily uses content analysis or experiments; experiments are dropped.",
+   "paper_quote": "Existing research on persuasive strategies in online misinformation primarily uses content analysis [13–16], or experiments to examine the effects of these persuasive strategies"
+  }
+ ],
+ "misleading_omissions": [
+  {
+   "what": "Nothing is reported for RQ3, how older adults manage misinformation, although the introduction cell gives it as an aim. A reader would conclude that the study had no result on it. The paper reports further research as the primary strategy, plus critical thinking, actions such as ignoring, blocking or reporting, and ways of helping family and friends.",
+   "paper_quote": "The primary strategy mentioned by the older adults to manage (mis)information was to conduct further research ... Our analysis identified the following three sub-themes"
+  }
+ ]
+}

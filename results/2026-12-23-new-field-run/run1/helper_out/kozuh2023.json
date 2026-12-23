@@ -1,0 +1,68 @@
+{"id": "kozuh2023",
+ "source_basis": "full text",
+ "type": "Quantitative",
+ "introduction": "The study examines how news literacy and news trust explain users' intent to fact-check COVID-19 news on social media. Much research on fake news focuses on technology, while users' perception of news is little examined.",
+ "methodology": "Online self-administered survey of 433 adult social media users in Slovenia, collected 4 January to 28 February 2021 through Facebook invitations (a convenience sample). Measured news literacy, news trust and fact-checking intent on 5-point Likert scales. Analyzed with structural equation modeling.",
+ "theory": "The study proposes a model in which news trust sits at the core of the relationship between news literacy and fact-checking intent.",
+ "results": "The model fit was acceptable, with GFI the only marginal value. NLauthor had a negative moderate effect on NTaccuracy. NTselect had a moderate effect on FCIdetect. Twenty-five percent of the variability in FCIdetect was explained by the latent variables. NLmessage had only a weak positive effect on FCIdetect.",
+ "discussion": "The study found that users who believed news was complete trusted its accuracy more, and so intended to use fact-checking tools more. It suggests users trust COVID-19 news on social media yet stay open to other opinions. It calls for more research on users' habits.",
+ "limitations": "The convenience sample is the study's main drawback, and advertising policies limited data collection. The sample was not statistically representative and was biased toward women. Future work could add variables, cover other platforms, and clarify which sources users rely on.",
+ "evidence": {
+  "introduction": [
+   {"q": "Our study provides a model of how fact-checking intent is explained by news literacy and news trust to examine how users behave in the misinformation-prone social media environment", "loc": "Abstract"},
+   {"q": "With many studies focusing primarily on technological solutions for fake news in health crises, much is still to be examined at the level of users and their perception of news", "loc": "Introduction"},
+   {"q": "RQ1: How does news literacy explain fact-checking intent?", "loc": "Section 2: Research Questions"}
+  ],
+  "methodology": [
+   {"q": "An online self-administered questionnaire was developed to collect the data.", "loc": "Section 3.1: Study Design and Procedure"},
+   {"q": "The data were collected during the second wave of the COVID-19 pandemic in Slovenia.", "loc": "Section 3.1: Study Design and Procedure"},
+   {"q": "we started collecting data on 4 January 2021 and finished on 28 February 2021", "loc": "Section 3.1: Study Design and Procedure"},
+   {"q": "we published an invitation to take part in the study on the authors’ profile on Facebook and in open and closed social media groups", "loc": "Section 3.1: Study Design and Procedure"},
+   {"q": "The participants were 433 adult social media users", "loc": "Section 3.2: Participants"},
+   {"q": "The convenience sample is the primary drawback of the current study.", "loc": "Section 5: Discussion"},
+   {"q": "Each was assessed using questions with response categories that had a 5-point Likert scale", "loc": "Section 3.3: Measuring Instrument"},
+   {"q": "Structural equation modeling was used to examine survey data gathered from social media users.", "loc": "Abstract"}
+  ],
+  "theory": [
+   {"q": "by providing a new theoretical model that positions news trust [64–66] at the core of the relationship between antecedent news literacy [54,56] and users’ fact-checking intent [57]", "loc": "Introduction"}
+  ],
+  "results": [
+   {"q": "The only marginal value was the GFI value, which indicated that the overall model fit was acceptable", "loc": "Section 3.5: Structural Equation Modeling"},
+   {"q": "The model suggested a negative moderate statistically significant effect of 'NL author' on 'NTaccuracy'.", "loc": "Section 4: Results"},
+   {"q": "we found that there was a moderate statistically significant effect of 'NTselect' on 'FCIdetect'.", "loc": "Section 4: Results"},
+   {"q": "Twenty-five percent of the variability in the final dependent variable ‘FCIdetect’ was explained by the latent variables.", "loc": "Section 4: Results"},
+   {"q": "we found a weak positive statistically significant effect of 'NLmessage' on 'FCIseekopinion' and 'FCIDetect'.", "loc": "Section 4: Results"}
+  ],
+  "discussion": [
+   {"q": "Additionally, we found that when users believed that all essential information, facts, and viewpoints about COVID-19 were presented, they had greater trust that the news delivered an accurate picture.", "loc": "Section 5: Discussion"},
+   {"q": "As a result, surprisingly, they intended to use online fact-checking tools to a greater extent to verify the information in the posts on COVID-19.", "loc": "Section 5: Discussion"},
+   {"q": "our findings suggest that users trust information about COVID-19 on social media but are still ready to hear a different opinion when it exists", "loc": "Section 5: Discussion"},
+   {"q": "more research is needed to explore these social media users’ habits fully", "loc": "Section 5: Discussion"}
+  ],
+  "limitations": [
+   {"q": "The convenience sample is the primary drawback of the current study.", "loc": "Section 5: Discussion"},
+   {"q": "as advertising policies did not allow the survey about COVID-19 to be publicized", "loc": "Section 5: Discussion"},
+   {"q": "which was biased by not representing the population statistically, as well as the gender imbalance in favor of women", "loc": "Section 5: Discussion"},
+   {"q": "Future studies may include more variables within the concepts of news literacy, news trust, or verification actions relevant to various situations.", "loc": "Section 6: Conclusions"},
+   {"q": "Another opportunity is to spread the research across other social media platforms", "loc": "Section 6: Conclusions"},
+   {"q": "An additional study would be needed to clarify who users retrieve information about COVID-19 from on social media.", "loc": "Section 5: Discussion"}
+  ]
+ },
+ "abstract_claims": [
+  {"q": "The findings revealed that users’ intent to fact-check information in social media news is explained by (1) news literacy, such as the awareness of various techniques used by creators to depict situations about COVID-19; (2) news trust, in terms of the conviction that the news contains all the essential facts; and (3) intent, such as an aim to check information in multiple pieces of news.", "loc": "Abstract"},
+  {"q": "The presented findings may aid policymakers and practitioners in developing efficient communication strategies for addressing users less prone to fact-checking.", "loc": "Abstract"},
+  {"q": "Our contribution offers a new understanding of news literacy as a sufficient tool for combating misinformation, which actively equips users with knowledge and an attitude for social media news fact-checking.", "loc": "Abstract"}
+ ],
+ "caveats": [
+  {"q": "The only marginal value was the GFI value, which could still be deemed acceptable.", "loc": "Section 3.4"},
+  {"q": "news trust turned out to be a two-dimensional instead of three-dimensional construct", "loc": "Section 3.4"},
+  {"q": "we dropped the items with factor loadings lower than 0.5", "loc": "Section 3.4"},
+  {"q": "There were some minor discrepancies for the constructs ‘NLrepresent’ (CR = 0.595, AVE = 0.329), ‘NLmessage’ (CR = 0.534, AVE = 0.287), and ‘NLauthor’ (CR = 0.581, AVE = 0.428).", "loc": "Section 3.5"},
+  {"q": "our findings indicate that caution towards information on social media does not necessarily depend on a particular level of news literacy", "loc": "Section 5: Discussion"},
+  {"q": "It is plausible that some other factors exist, such as the perception of the risk", "loc": "Section 5: Discussion"},
+  {"q": "However, we were interested primarily in social media users rather than the general population in Slovenia.", "loc": "Section 5: Discussion"},
+  {"q": "The convenience sample is the primary drawback of the current study.", "loc": "Section 5: Discussion"},
+  {"q": "as advertising policies did not allow the survey about COVID-19 to be publicized", "loc": "Section 5: Discussion"},
+  {"q": "An additional study would be needed to clarify who users retrieve information about COVID-19 from on social media.", "loc": "Section 5: Discussion"}
+ ]
+}

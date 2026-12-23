@@ -11,6 +11,10 @@ For each gap, in order (ids gap.1, gap.2, ...), decide:
 4. Is "kind" right? "stated by authors" needs a cell where the authors themselves
    say it; otherwise it is "across papers".
 5. Does it add a cause, remedy, study design or relevance the cells do not show?
+6. Does it name a specific thing that is missing (a measure, group, place, period,
+   design or question)? A gap that would fit any set of papers ("future work should
+   add variables", "more research is needed") is cut. If its cited cells do name the
+   thing and all of them name the same one, narrow the gap to it instead.
 
 Verdict per gap: "keep", "narrow" (give the rewritten gap in "narrowed", closer
 to what the cells show, with kind and papers unchanged) or "cut". You never add

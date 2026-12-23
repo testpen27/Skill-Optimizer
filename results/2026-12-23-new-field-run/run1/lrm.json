@@ -1,0 +1,1363 @@
+{
+ "field": "Communication",
+ "papers": [
+  {
+   "id": "melki2021",
+   "doi": "10.1371/journal.pone.0252830",
+   "title": "Mitigating infodemics: The relationship between news exposure and trust and belief in COVID-19 fake news and social media spreading",
+   "notices": [],
+   "versions": [],
+   "authors": [
+    "Melki, J.",
+    "Tamim, H.",
+    "Hadid, D.",
+    "Makki, M.",
+    "El Amine, J.",
+    "Hitti, E."
+   ],
+   "year": 2021,
+   "journal": "PLOS ONE",
+   "volume": "16",
+   "issue": "6",
+   "pages": "e0252830",
+   "issn": "1932-6203",
+   "crossref": "verified",
+   "quartile": "Q1 (SJR 2021, Multidisciplinary; not in Communication)",
+   "source_basis": "full text",
+   "type": "Quantitative",
+   "introduction": "The study examines exposure to and trust in COVID-19 news from television, social media and interpersonal communication, and their link to belief in myths. No earlier study explored the effectiveness of interpersonal communication in the context of a pandemic.",
+   "methodology": "A cross-sectional, researcher-administered phone survey of adults living in Lebanon, March 27 to April 23, 2020. Proportional random sample of mobile number ranges; 792 responses. Measures: media trust, media exposure, myths and false information. Analysis: forward stepwise logistic regression.",
+   "theory": "The study uses selective exposure, media trust and media literacy as its theoretical constructs.",
+   "results": "Trust in social media (OR = 1.25) and interpersonal communication (OR = 1.51) was associated with more belief in myths. Trust in government (OR = 0.76) and university degree (OR = 0.36) with less belief. Belief in myths was associated with less critical verification (OR = 0.41). Only media literacy training was associated with more critical verification (OR = 2.85).",
+   "discussion": "The study links trust in social media news, interpersonal communication and clerics to more belief in myths. It raises a cautionary note about relying on interpersonal discussions and campaigns that exclude healthcare professionals. It proposes media literacy courses with health literacy modules, which it believes will help counter infodemics.",
+   "limitations": "The phone survey may have missed people without phones, and it captured self-reported, not actual, behaviour. Three governorates were slightly underrepresented. Suggested future work: government trust, religious institutions, and media literacy measures.",
+   "evidence": {
+    "introduction": [
+     {
+      "q": "exposure to and trust in COVID-19 news (from Television, social media, interpersonal communication)",
+      "loc": "Abstract",
+      "page": "PDF p. 1"
+     },
+     {
+      "q": "no study has explored the effectiveness of interpersonal communication in the context of a pandemic",
+      "loc": "Introduction",
+      "page": "PDF p. 3"
+     }
+    ],
+    "methodology": [
+     {
+      "q": "We use a cross-sectional researcher-administered phone survey of adults living in Lebanon between March 27 and April 23, 2020.",
+      "loc": "Methods",
+      "page": "PDF p. 2"
+     },
+     {
+      "q": "developed a proportional random sample based on all possible mobile number ranges in Lebanon",
+      "loc": "Methods: Participants and sample size calculation",
+      "page": "PDF p. 4"
+     },
+     {
+      "q": "The final tally of 792 responses generated a 51.6% response rate.",
+      "loc": "Methods: Participants and sample size calculation",
+      "page": "PDF p. 4"
+     },
+     {
+      "q": "To assess media trust for television, social media, and interpersonal communication",
+      "loc": "Methods: Measurements",
+      "page": "PDF p. 4"
+     },
+     {
+      "q": "To assess media uses of television, social media, and interpersonal communication",
+      "loc": "Methods: Measurements",
+      "page": "PDF p. 4"
+     },
+     {
+      "q": "Myths and false information. To assess belief in COVID-19-related myths, conspiracies, and false information",
+      "loc": "Methods: Measurements",
+      "page": "PDF p. 4"
+     },
+     {
+      "q": "The forward stepwise logistic regression analysis assessed the association between the two outcomes",
+      "loc": "Methods: Statistical analysis",
+      "page": "PDF p. 5"
+     }
+    ],
+    "theory": [
+     {
+      "q": "uses robust theoretical constructs from communication, including selective exposure, media trust, and media literacy",
+      "loc": "Introduction",
+      "page": "PDF p. 3"
+     },
+     {
+      "q": "media trust and selective exposure theory here explain",
+      "loc": "Discussion",
+      "page": "PDF p. 11"
+     }
+    ],
+    "results": [
+     {
+      "q": "who trust COVID-19 news from social media [OR = 1.25, 95%CI:(1.05–1.52), p = 0.02]",
+      "loc": "Results (Table 4 text)",
+      "page": "PDF p. 10"
+     },
+     {
+      "q": "interpersonal communication sources [OR = 1.51, 95%CI: (1.25–1.82), <0.0001]",
+      "loc": "Results (Table 4 text)",
+      "page": "PDF p. 10"
+     },
+     {
+      "q": "University graduates [OR = 0.36, 95%CI: (0.25–0.51), p<0.0001]",
+      "loc": "Results (Table 4 text)",
+      "page": "PDF p. 10"
+     },
+     {
+      "q": "those who trust information from the government [OR = 0.76, 95%CI:(0.65–0.89, p<0.0001]",
+      "loc": "Results (Table 4 text)",
+      "page": "PDF p. 10"
+     },
+     {
+      "q": "Those who believe in COVID-19 myths and false information are less likely to engage in critical verification practices for social media sharing [OR = 0.41, 95%CI:(0.25–0.70), p = 0.001]",
+      "loc": "Results (Table 4 text)",
+      "page": "PDF p. 10"
+     },
+     {
+      "q": "Only those who underwent media literacy training were more likely to engage in critical verification practices for social media sharing [OR = 2.85, 95%CI:(1.24–6.55), p = 0.01]",
+      "loc": "Results (Table 4 text)",
+      "page": "PDF p. 10"
+     }
+    ],
+    "discussion": [
+     {
+      "q": "This study shows that those who trust news from social media, interpersonal communication, and clerics are more likely to believe in COVID-19 myths and false information",
+      "loc": "Discussion",
+      "page": "PDF p. 11"
+     },
+     {
+      "q": "our findings raise a cautionary note about relying on interpersonal discussions and campaigns that exclude healthcare professionals",
+      "loc": "Discussion",
+      "page": "PDF p. 11"
+     },
+     {
+      "q": "we believe that integrating media literacy courses in school and university curricula with strong health literacy modules will significantly help counter infodemics",
+      "loc": "Discussion",
+      "page": "PDF p. 12"
+     }
+    ],
+    "limitations": [
+     {
+      "q": "Use of a phone surveys may have missed a select demographic that does not own phones.",
+      "loc": "Limitations",
+      "page": "PDF p. 12"
+     },
+     {
+      "q": "survey methodology captured self-reported behavior not actual behavior.",
+      "loc": "Limitations",
+      "page": "PDF p. 12"
+     },
+     {
+      "q": "three governorates were slightly underrepresented, whereas the capital Beirut was somewhat overrepresented.",
+      "loc": "Limitations",
+      "page": "PDF p. 12"
+     },
+     {
+      "q": "it is pertinent to further explore the influence of different religious institutions",
+      "loc": "Discussion",
+      "page": "PDF p. 11"
+     },
+     {
+      "q": "The point is worth future exploration",
+      "loc": "Discussion",
+      "page": "PDF p. 11"
+     },
+     {
+      "q": "This finding requires further examination using more sophisticated media literacy measures",
+      "loc": "Discussion",
+      "page": "PDF p. 12"
+     }
+    ]
+   },
+   "abstract_claims": [
+    {
+     "q": "Those who trust COVID-19 news from social media [95%CI:(1.05–1.52)] and interpersonal communication [95%CI:(1.25–1.82)], and those who trust information from clerics [95%CI:(1.25–1.82)] were more likely to believe in COVID-19 myths and false information.",
+     "loc": "Abstract"
+    },
+    {
+     "q": "University graduates [95%CI:(0.25–0.51)] and those who trust information from government [95%CI:(0.65–0.89] were less likely to believe in myths and false information.",
+     "loc": "Abstract"
+    },
+    {
+     "q": "Those who believe in COVID-19 myths and false information [95%CI:(0.25–0.70)] were less likely to engage in critical social media posting practices.",
+     "loc": "Abstract"
+    },
+    {
+     "q": "Only those who underwent media literacy training [95%CI:(1.24–6.55)] were more likely to engage in critical social media posting practices.",
+     "loc": "Abstract"
+    },
+    {
+     "q": "Higher education and trust in information from government contributed to decreasing belief in COVID-19 myths and false information.",
+     "loc": "Abstract"
+    },
+    {
+     "q": "Trust in news from social media, interpersonal communication and clerics contributed to increasing belief in COVID-19 myths and false information, which in turn contributed to less critical social media posting practices, thereby exacerbated the infodemic.",
+     "loc": "Abstract"
+    },
+    {
+     "q": "Media literacy training contributed to increasing critical social media posting practices, thereby played a role in mitigating the infodemic.",
+     "loc": "Abstract"
+    }
+   ],
+   "caveats": [
+    {
+     "q": "However, other scholars believe that these effects are exaggerated.",
+     "loc": "Introduction"
+    },
+    {
+     "q": "We excluded questionnaires less than 85% complete and did not replace refused responses.",
+     "loc": "Methods: Participants and sample size calculation"
+    },
+    {
+     "q": "Only those who underwent media literacy training were more likely to engage in critical verification practices for social media sharing",
+     "loc": "Results"
+    },
+    {
+     "q": "Our study found that trust in COVID-19 news from social media and interpersonal communication (but not Television) predicted belief in COVID-19 myths and false information but did not explain critical verification practices for social media sharing.",
+     "loc": "Discussion"
+    },
+    {
+     "q": "did not predict believing in COVID-19 myths and false information",
+     "loc": "Discussion"
+    },
+    {
+     "q": "While media literacy training did not relate to belief in COVID-19 myths and false information, it was the only predictor of critical verification practices for social media sharing.",
+     "loc": "Discussion"
+    },
+    {
+     "q": "although sometimes the outcomes lead to cynicism and distrust",
+     "loc": "Discussion"
+    },
+    {
+     "q": "This finding requires further examination using more sophisticated media literacy measures",
+     "loc": "Discussion"
+    },
+    {
+     "q": "Use of a phone surveys may have missed a select demographic that does not own phones.",
+     "loc": "Limitations"
+    },
+    {
+     "q": "survey methodology captured self-reported behavior not actual behavior.",
+     "loc": "Limitations"
+    },
+    {
+     "q": "We also note the following limitations: 27.2% (418) refused to participate, 18.2% (279) of phone numbers were not valid or did not answer, and 3% (47) did not sufficiently complete the questionnaire.",
+     "loc": "Limitations"
+    },
+    {
+     "q": "although participants’ geographical distribution was largely proportional to the actual population distribution, three governorates were slightly underrepresented, whereas the capital Beirut was somewhat overrepresented.",
+     "loc": "Limitations"
+    }
+   ],
+   "text_notes": [],
+   "overclaims": [
+    {
+     "field": "results",
+     "text": "Trust in social media (OR = 1.25) and interpersonal communication (OR = 1.51) was associated with more belief in myths.",
+     "abstract": "Trust in news from social media, interpersonal communication and clerics contributed to increasing belief in COVID-19 myths and false information, which in turn contributed to less critical social media posting practices, thereby exacerbated the infodemic.",
+     "body": "Our study found that trust in COVID-19 news from social media and interpersonal communication (but not Television) predicted belief in COVID-19 myths and false information but did not explain critical verification practices for social media sharing.",
+     "body_loc": ""
+    }
+   ],
+   "overclaims_unplaced": [],
+   "overclaims_unsettled": [
+    "Higher education and trust in information from government contributed to decreasing belief in COVID-19 myths and false information.",
+    "Media literacy training contributed to increasing critical social media posting practices, thereby played a role in mitigating the infodemic."
+   ]
+  },
+  {
+   "id": "peng2024",
+   "doi": "10.1371/journal.pone.0307771",
+   "title": "Navigating persuasive strategies in online health misinformation: An interview study with older adults on misinformation management",
+   "notices": [],
+   "versions": [],
+   "authors": [
+    "Peng, W.",
+    "Meng, J.",
+    "Issaka, B."
+   ],
+   "year": 2024,
+   "journal": "PLOS ONE",
+   "volume": "19",
+   "issue": "7",
+   "pages": "e0307771",
+   "issn": "1932-6203",
+   "crossref": "verified",
+   "quartile": "Q1 (SJR 2024, Multidisciplinary; not in Communication)",
+   "source_basis": "full text",
+   "type": "Qualitative",
+   "introduction": "The study explores how and why older adults fall for persuasive online health misinformation and how they manage it. Existing research on persuasive strategies in online misinformation primarily uses content analysis, and in-depth qualitative research at the moment of engagement is limited.",
+   "methodology": "Zoom-based semi-structured interview study of 29 older adults aged at least 50, recruited August to October 2021. Participants thought aloud while reading six articles, four of them misinformation. Transcripts were analyzed in NVivo 12 using a five-stage thematic analysis.",
+   "theory": "",
+   "results": "Responses to the same persuasive strategies varied: some participants were tricked, others spotted them. Susceptibility factors were grouped as information factors, individual factors and their interplay. The primary individual factor was lack of media literacy, followed by confirmation bias and risk aversion.",
+   "discussion": "The study argues that older adults should learn common persuasive strategies as part of improving media literacy. It recommends empathetic communication when correcting misinformation for others. Media literacy education should focus on reflecting on emotions and separating them from credibility judgments.",
+   "limitations": "The sample was more technologically savvy and possibly more media literate than average, so findings may not transfer. Participants may have been more alert than in daily life. Messages may not represent all online health misinformation. Future research is needed to expand the study.",
+   "evidence": {
+    "introduction": [
+     {
+      "q": "This study aims to address the research gap by exploring how and why older adults fall into the persuasive trap of online health misinformation and how they manage their encounters of online health misinformation.",
+      "loc": "Abstract",
+      "page": "PDF p. 1"
+     },
+     {
+      "q": "Existing research on persuasive strategies in online misinformation primarily uses content analysis",
+      "loc": "Introduction",
+      "page": "PDF p. 2"
+     },
+     {
+      "q": "In-depth qualitative research, especially during the moment of engagement with misinformation, is limited",
+      "loc": "Introduction",
+      "page": "PDF p. 2"
+     }
+    ],
+    "methodology": [
+     {
+      "q": "The results reported here were part of a Zoom-based semi-structured interview study conducted during the COVID-19 pandemic in 2021.",
+      "loc": "Method: Participants",
+      "page": "PDF p. 4"
+     },
+     {
+      "q": "Recruitment started on August 20, 2021 and ended on October 20, 2021.",
+      "loc": "Method: Participants",
+      "page": "PDF p. 4"
+     },
+     {
+      "q": "at least 50 years old",
+      "loc": "Method: Participants",
+      "page": "PDF p. 4"
+     },
+     {
+      "q": "Twenty-nine older adults participated",
+      "loc": "Method: Participants",
+      "page": "PDF p. 4"
+     },
+     {
+      "q": "Then, they were exposed to six pieces of randomly displayed online articles.",
+      "loc": "Method: Data collection and procedure",
+      "page": "PDF p. 6"
+     },
+     {
+      "q": "four were misinformation",
+      "loc": "Method: Data collection and procedure",
+      "page": "PDF p. 6"
+     },
+     {
+      "q": "The participants were asked to think aloud and vocalize their thoughts as they read",
+      "loc": "Method: Data collection and procedure",
+      "page": "PDF p. 7"
+     },
+     {
+      "q": "Transcripts were inductively analyzed using the NVivo 12 software.",
+      "loc": "Method: Data analysis",
+      "page": "PDF p. 7"
+     },
+     {
+      "q": "The study employed a 5-stage process of thematic analysis",
+      "loc": "Method: Data analysis",
+      "page": "PDF p. 7"
+     }
+    ],
+    "theory": [],
+    "results": [
+     {
+      "q": "The previous section demonstrated that responses to the same persuasive strategies in misinformation varied. Some participants were tricked by them, and some were able to spot these strategies",
+      "loc": "Results (RQ2)",
+      "page": "PDF p. 9"
+     },
+     {
+      "q": "Three characteristics of misinformation make it hard for people to discern.",
+      "loc": "Results (RQ2): Information factors",
+      "page": "PDF p. 10"
+     },
+     {
+      "q": "the primary factor was the lack of media literacy",
+      "loc": "Results (RQ2): Individual factors",
+      "page": "PDF p. 10"
+     },
+     {
+      "q": "A second individual factor was confirmation bias",
+      "loc": "Results (RQ2): Individual factors",
+      "page": "PDF p. 10"
+     },
+     {
+      "q": "The third trait contributing to vulnerability to misinformation was risk aversion and shortterm orientation.",
+      "loc": "Results (RQ2): Individual factors",
+      "page": "PDF p. 10"
+     }
+    ],
+    "discussion": [
+     {
+      "q": "older adults should be equipped with the knowledge of what they are",
+      "loc": "Discussion: Improving media literacy",
+      "page": "PDF p. 13"
+     },
+     {
+      "q": "Media literacy education should focus on critical engagement with media contents",
+      "loc": "Discussion: Improving media literacy",
+      "page": "PDF p. 14"
+     },
+     {
+      "q": "we recommend practicing empathetic communication when managing misinformation for others",
+      "loc": "Discussion: Managing misinformation for others",
+      "page": "PDF p. 15"
+     }
+    ],
+    "limitations": [
+     {
+      "q": "This group of older adults were relatively more technologically savvy and may have high media and digital literacy compared to the average older adults.",
+      "loc": "Limitation",
+      "page": "PDF p. 15"
+     },
+     {
+      "q": "However, the findings may not be transferable to other older adults not represented by our sample.",
+      "loc": "Limitation",
+      "page": "PDF p. 16"
+     },
+     {
+      "q": "the participants may be more alert and cognizant when processing the information encountered in this study than they usually would in their everyday life.",
+      "loc": "Limitation",
+      "page": "PDF p. 16"
+     },
+     {
+      "q": "the messages may not be representative of all types of online health misinformation and future research is needed to expand the current study.",
+      "loc": "Limitation",
+      "page": "PDF p. 16"
+     }
+    ]
+   },
+   "abstract_claims": [
+    {
+     "q": "Thematic analysis of the transcripts revealed that some participants fell for the persuasive strategies, yet the same strategies were detected by others as cues to pin down misinformation.",
+     "loc": "Abstract"
+    },
+    {
+     "q": "Based on the participants’ own words, informational and individual factors as well as the interplay of these factors were identified as contributors to susceptibility to misinformation.",
+     "loc": "Abstract"
+    },
+    {
+     "q": "strategies to manage misinformation for themselves and others were categorized.",
+     "loc": "Abstract"
+    }
+   ],
+   "caveats": [
+    {
+     "q": "The participants were asked to think aloud",
+     "loc": "Method"
+    },
+    {
+     "q": "participants mainly indicated that they had little prior knowledge of the topics of the message",
+     "loc": "Method"
+    },
+    {
+     "q": "We intentionally oversampled the participants in the racial minority group and lower education levels",
+     "loc": "Method"
+    },
+    {
+     "q": "without realizing that people over the age of 50 are the most vulnerable yet not included in the data",
+     "loc": "Results (RQ2)"
+    },
+    {
+     "q": "So many of them could not make a definite conclusion that they disagreed with the article because it was misinformation.",
+     "loc": "Results (RQ3)"
+    },
+    {
+     "q": "However, participants indicated that doing further research is not an easy task.",
+     "loc": "Results (RQ3)"
+    },
+    {
+     "q": "However, there was also a caveat that individuals who already believed certain types of misinformation might use their existing misbelief to counter-argue true information.",
+     "loc": "Results (RQ3)"
+    },
+    {
+     "q": "It was not an easy task, and not all family and friends welcomed their involvement.",
+     "loc": "Results (RQ3): Managing misinformation for others"
+    },
+    {
+     "q": "So, you know, so I can only do so much.",
+     "loc": "Results (RQ3): Managing misinformation for others"
+    },
+    {
+     "q": "However, not everyone pursues further research, influenced by belief in misinformation’s accuracy or a perceived lack of importance.",
+     "loc": "Discussion"
+    },
+    {
+     "q": "further information search is not always easy and does not guarantee an accurate assessment of misinformation",
+     "loc": "Discussion"
+    },
+    {
+     "q": "One caveat is that the knowledge and skills to identify persuasive strategies in online misinformation are not necessarily easy to learn",
+     "loc": "Discussion"
+    },
+    {
+     "q": "However, it is worth pointing out that some of the persuasive strategies could be identified as cues that only require peripheral information processing.",
+     "loc": "Discussion"
+    },
+    {
+     "q": "However, the findings may not be transferable to other older adults not represented by our sample.",
+     "loc": "Limitation"
+    },
+    {
+     "q": "the participants may be more alert and cognizant when processing the information encountered in this study than they usually would in their everyday life.",
+     "loc": "Limitation"
+    },
+    {
+     "q": "Third, although we used a systematic approach to creating the misinformation messages",
+     "loc": "Limitation"
+    },
+    {
+     "q": "This group of older adults were relatively more technologically savvy and may have high media and digital literacy compared to the average older adults.",
+     "loc": "Limitation"
+    }
+   ],
+   "text_notes": [],
+   "overclaims": [],
+   "overclaims_unplaced": [],
+   "overclaims_unsettled": []
+  },
+  {
+   "id": "kozuh2023",
+   "doi": "10.3390/healthcare11202796",
+   "title": "Social media fact-checking: The effects of news literacy and news trust on the intent to verify health-related information",
+   "notices": [],
+   "versions": [],
+   "authors": [
+    "Kožuh, I.",
+    "Čakš, P."
+   ],
+   "year": 2023,
+   "journal": "Healthcare",
+   "volume": "11",
+   "issue": "20",
+   "pages": "2796",
+   "issn": "2227-9032",
+   "crossref": "verified",
+   "quartile": "Q2 (SJR 2023, Health Policy; 1 other category also Q2; not in Communication)",
+   "source_basis": "full text",
+   "type": "Quantitative",
+   "introduction": "The study examines how news literacy and news trust explain users' intent to fact-check COVID-19 news on social media. Much research on fake news in health crises focuses primarily on technological solutions, while much is still to be examined at the level of users and their perception of news.",
+   "methodology": "Online self-administered survey of 433 adult social media users in Slovenia, collected 4 January to 28 February 2021 through Facebook invitations (a convenience sample). Measured news literacy, news trust and fact-checking intent on 5-point Likert scales. Analyzed with structural equation modeling.",
+   "theory": "The study proposes a model in which news trust sits at the core of the relationship between news literacy and fact-checking intent.",
+   "results": "The model fit was acceptable, with GFI the only marginal value. NLauthor had a negative moderate effect on NTaccuracy. NTselect had a moderate effect on FCIdetect. Twenty-five percent of the variability in FCIdetect was explained by the latent variables. NLmessage had a weak positive effect on FCIdetect.",
+   "discussion": "The study found that users who believed news was complete trusted its accuracy more, and so intended to use fact-checking tools more. It suggests users trust COVID-19 news on social media yet stay open to other opinions. It calls for more research on users' habits.",
+   "limitations": "The convenience sample is the study's main drawback, and advertising policies limited data collection. The sample was not statistically representative and was biased toward women. Future work could add variables, cover other platforms, and clarify which sources users rely on.",
+   "evidence": {
+    "introduction": [
+     {
+      "q": "Our study provides a model of how fact-checking intent is explained by news literacy and news trust to examine how users behave in the misinformation-prone social media environment",
+      "loc": "Abstract",
+      "page": "PDF p. 1"
+     },
+     {
+      "q": "With many studies focusing primarily on technological solutions for fake news in health crises, much is still to be examined at the level of users and their perception of news",
+      "loc": "Introduction",
+      "page": "PDF p. 3"
+     },
+     {
+      "q": "RQ1: How does news literacy explain fact-checking intent?",
+      "loc": "Section 2: Research Questions",
+      "page": "PDF p. 3"
+     }
+    ],
+    "methodology": [
+     {
+      "q": "An online self-administered questionnaire was developed to collect the data.",
+      "loc": "Section 3.1: Study Design and Procedure",
+      "page": "PDF p. 6"
+     },
+     {
+      "q": "The data were collected during the second wave of the COVID-19 pandemic in Slovenia.",
+      "loc": "Section 3.1: Study Design and Procedure",
+      "page": "PDF p. 6"
+     },
+     {
+      "q": "we started collecting data on 4 January 2021 and finished on 28 February 2021",
+      "loc": "Section 3.1: Study Design and Procedure",
+      "page": "PDF p. 6"
+     },
+     {
+      "q": "we published an invitation to take part in the study on the authors’ profile on Facebook and in open and closed social media groups",
+      "loc": "Section 3.1: Study Design and Procedure",
+      "page": "PDF p. 6"
+     },
+     {
+      "q": "The participants were 433 adult social media users",
+      "loc": "Section 3.2: Participants",
+      "page": "PDF p. 6"
+     },
+     {
+      "q": "The convenience sample is the primary drawback of the current study.",
+      "loc": "Section 5: Discussion",
+      "page": "PDF p. 12"
+     },
+     {
+      "q": "Each was assessed using questions with response categories that had a 5-point Likert scale",
+      "loc": "Section 3.3: Measuring Instrument",
+      "page": "PDF p. 7"
+     },
+     {
+      "q": "Structural equation modeling was used to examine survey data gathered from social media users.",
+      "loc": "Abstract",
+      "page": "PDF p. 1"
+     }
+    ],
+    "theory": [
+     {
+      "q": "by providing a new theoretical model that positions news trust [64–66] at the core of the relationship between antecedent news literacy [54,56] and users’ fact-checking intent [57]",
+      "loc": "Introduction",
+      "page": "PDF p. 3"
+     }
+    ],
+    "results": [
+     {
+      "q": "The only marginal value was the GFI value, which indicated that the overall model fit was acceptable",
+      "loc": "Section 3.5: Structural Equation Modeling",
+      "page": "PDF p. 10"
+     },
+     {
+      "q": "The model suggested a negative moderate statistically significant effect of 'NL author' on 'NTaccuracy'.",
+      "loc": "Section 4: Results",
+      "page": "PDF p. 11"
+     },
+     {
+      "q": "we found that there was a moderate statistically significant effect of 'NTselect' on 'FCIdetect'.",
+      "loc": "Section 4: Results",
+      "page": "PDF p. 11"
+     },
+     {
+      "q": "Twenty-five percent of the variability in the final dependent variable ‘FCIdetect’ was explained by the latent variables.",
+      "loc": "Section 4: Results",
+      "page": "PDF p. 10"
+     },
+     {
+      "q": "we found a weak positive statistically significant effect of 'NLmessage' on 'FCIseekopinion' and 'FCIDetect'.",
+      "loc": "Section 4: Results",
+      "page": "PDF p. 11"
+     }
+    ],
+    "discussion": [
+     {
+      "q": "Additionally, we found that when users believed that all essential information, facts, and viewpoints about COVID-19 were presented, they had greater trust that the news delivered an accurate picture.",
+      "loc": "Section 5: Discussion",
+      "page": "PDF p. 11"
+     },
+     {
+      "q": "As a result, surprisingly, they intended to use online fact-checking tools to a greater extent to verify the information in the posts on COVID-19.",
+      "loc": "Section 5: Discussion",
+      "page": "PDF p. 11"
+     },
+     {
+      "q": "our findings suggest that users trust information about COVID-19 on social media but are still ready to hear a different opinion when it exists",
+      "loc": "Section 5: Discussion",
+      "page": "PDF p. 12"
+     },
+     {
+      "q": "more research is needed to explore these social media users’ habits fully",
+      "loc": "Section 5: Discussion",
+      "page": "PDF p. 11"
+     }
+    ],
+    "limitations": [
+     {
+      "q": "The convenience sample is the primary drawback of the current study.",
+      "loc": "Section 5: Discussion",
+      "page": "PDF p. 12"
+     },
+     {
+      "q": "as advertising policies did not allow the survey about COVID-19 to be publicized",
+      "loc": "Section 5: Discussion",
+      "page": "PDF p. 12"
+     },
+     {
+      "q": "which was biased by not representing the population statistically, as well as the gender imbalance in favor of women",
+      "loc": "Section 5: Discussion",
+      "page": "PDF p. 12"
+     },
+     {
+      "q": "Future studies may include more variables within the concepts of news literacy, news trust, or verification actions relevant to various situations.",
+      "loc": "Section 6: Conclusions",
+      "page": "PDF p. 13"
+     },
+     {
+      "q": "Another opportunity is to spread the research across other social media platforms",
+      "loc": "Section 6: Conclusions",
+      "page": "PDF p. 13"
+     },
+     {
+      "q": "An additional study would be needed to clarify who users retrieve information about COVID-19 from on social media.",
+      "loc": "Section 5: Discussion",
+      "page": "PDF p. 12"
+     }
+    ]
+   },
+   "abstract_claims": [
+    {
+     "q": "The findings revealed that users’ intent to fact-check information in social media news is explained by (1) news literacy, such as the awareness of various techniques used by creators to depict situations about COVID-19; (2) news trust, in terms of the conviction that the news contains all the essential facts; and (3) intent, such as an aim to check information in multiple pieces of news.",
+     "loc": "Abstract"
+    },
+    {
+     "q": "The presented findings may aid policymakers and practitioners in developing efficient communication strategies for addressing users less prone to fact-checking.",
+     "loc": "Abstract"
+    },
+    {
+     "q": "Our contribution offers a new understanding of news literacy as a sufficient tool for combating misinformation, which actively equips users with knowledge and an attitude for social media news fact-checking.",
+     "loc": "Abstract"
+    }
+   ],
+   "caveats": [
+    {
+     "q": "The only marginal value was the GFI value, which could still be deemed acceptable.",
+     "loc": "Section 3.4"
+    },
+    {
+     "q": "news trust turned out to be a two-dimensional instead of three-dimensional construct",
+     "loc": "Section 3.4"
+    },
+    {
+     "q": "we dropped the items with factor loadings lower than 0.5",
+     "loc": "Section 3.4"
+    },
+    {
+     "q": "There were some minor discrepancies for the constructs ‘NLrepresent’ (CR = 0.595, AVE = 0.329), ‘NLmessage’ (CR = 0.534, AVE = 0.287), and ‘NLauthor’ (CR = 0.581, AVE = 0.428).",
+     "loc": "Section 3.5"
+    },
+    {
+     "q": "our findings indicate that caution towards information on social media does not necessarily depend on a particular level of news literacy",
+     "loc": "Section 5: Discussion"
+    },
+    {
+     "q": "It is plausible that some other factors exist, such as the perception of the risk",
+     "loc": "Section 5: Discussion"
+    },
+    {
+     "q": "However, we were interested primarily in social media users rather than the general population in Slovenia.",
+     "loc": "Section 5: Discussion"
+    },
+    {
+     "q": "The convenience sample is the primary drawback of the current study.",
+     "loc": "Section 5: Discussion"
+    },
+    {
+     "q": "as advertising policies did not allow the survey about COVID-19 to be publicized",
+     "loc": "Section 5: Discussion"
+    },
+    {
+     "q": "An additional study would be needed to clarify who users retrieve information about COVID-19 from on social media.",
+     "loc": "Section 5: Discussion"
+    }
+   ],
+   "text_notes": [],
+   "overclaims": [
+    {
+     "field": "results",
+     "text": "Twenty-five percent of the variability in FCIdetect was explained by the latent variables.",
+     "abstract": "Our contribution offers a new understanding of news literacy as a sufficient tool for combating misinformation, which actively equips users with knowledge and an attitude for social media news fact-checking.",
+     "body": "Twenty-five percent of the variability in the final dependent variable ‘FCIdetect’ was explained by the latent variables.",
+     "body_loc": ""
+    }
+   ],
+   "overclaims_unplaced": [],
+   "overclaims_unsettled": []
+  },
+  {
+   "id": "greece2026",
+   "doi": "10.3390/journalmedia7010061",
+   "title": "Trust in scientists and conspiracy beliefs predict online misinformation susceptibility and fake news detection: A cross-sectional study in Greece",
+   "notices": [],
+   "versions": [],
+   "authors": [
+    "Katsiroumpa, A.",
+    "Moisoglou, I.",
+    "Konstantakopoulou, O.",
+    "Galani, O.",
+    "Tsiachri, M.",
+    "Galanis, P."
+   ],
+   "year": 2026,
+   "journal": "Journalism and Media",
+   "volume": "7",
+   "issue": "1",
+   "pages": "61",
+   "issn": "2673-5172",
+   "crossref": "verified",
+   "quartile": "Q1 (SJR 2025, Linguistics and Language; 2 other categories also Q1; not in Communication)",
+   "source_basis": "full text",
+   "type": "Quantitative",
+   "introduction": "The study examined trust in scientists and conspiracy beliefs as potential predictors of online misinformation susceptibility and fake news detection. To the best of the authors' knowledge, no earlier studies investigated this impact.",
+   "methodology": "A cross-sectional online survey in Greece, August 2025, with a convenience sample of 342 adults, 71.3% female. Measures: Trust in Scientists Scale (integrity subscale), Conspiracy Mentality Questionnaire and Online Misinformation Susceptibility Scale. Fake news detection used two fabricated and two factual headlines. Linear regression analysis.",
+   "theory": "",
+   "results": "Lower trust in scientists was associated with higher misinformation susceptibility (adjusted coefficient beta = −4.477, p < 0.001). Conspiracy beliefs showed higher susceptibility (adjusted coefficient beta = 0.106, p = 0.023) and a lower ability to detect fake news (adjusted coefficient beta = −0.051, p < 0.001). Fake news detection was positively correlated with trust in scientists (r = 0.144, p = 0.007).",
+   "discussion": "The study finds lower trust in scientists associated with greater misinformation susceptibility and reduced fake news detection. It suggests conspiracy thinking is a generalized risk factor for misinformation susceptibility. Strengthening trust in scientists should be a priority for combating misinformation.",
+   "limitations": "The cross-sectional design limits causal inference, and reverse causality is plausible. The convenience sample of one country cannot be generalized, and women were overrepresented (71.3%). The study relied on selfreported measures that may be subject to social desirability bias. Future research should employ longitudinal designs and studies in different countries.",
+   "evidence": {
+    "introduction": [
+     {
+      "q": "to the best of our knowledge, there are no studies that investigate the impact of trust in scientists and conspiracy beliefs on online misinformation susceptibility and fake news detection",
+      "loc": "1. Introduction",
+      "page": "PDF p. 4"
+     },
+     {
+      "q": "our study examined trust in scientists and conspiracy beliefs as potential predictors of susceptibility to online misinformation and the ability to detect fake news",
+      "loc": "1. Introduction",
+      "page": "PDF p. 4"
+     }
+    ],
+    "methodology": [
+     {
+      "q": "A cross-sectional study was carried out in Greece, with data collected through an online survey in August 2025",
+      "loc": "2.1. Study Design",
+      "page": "PDF p. 4"
+     },
+     {
+      "q": "resulting in a convenience sample",
+      "loc": "2.1. Study Design",
+      "page": "PDF p. 4"
+     },
+     {
+      "q": "The sample comprised 342 individuals, with 71.3% being female",
+      "loc": "3.1. Demographic Characteristics",
+      "page": "PDF p. 6"
+     },
+     {
+      "q": "Participants were eligible if they met the following criteria: (1) were adults",
+      "loc": "2.1. Study Design",
+      "page": "PDF p. 4"
+     },
+     {
+      "q": "we utilized the Trust in Scientists Scale (TISS)",
+      "loc": "2.2. Measurements",
+      "page": "PDF p. 4"
+     },
+     {
+      "q": "the integrity subscale was selected as a representative measure for our study",
+      "loc": "2.2. Measurements",
+      "page": "PDF p. 4"
+     },
+     {
+      "q": "we administered the Conspiracy Mentality Questionnaire (CMQ)",
+      "loc": "2.2. Measurements",
+      "page": "PDF p. 4"
+     },
+     {
+      "q": "We used the Online Misinformation Susceptibility Scale (OMISS)",
+      "loc": "2.2. Measurements",
+      "page": "PDF p. 5"
+     },
+     {
+      "q": "participants were shown two fabricated and two factual headlines",
+      "loc": "2.2. Measurements",
+      "page": "PDF p. 5"
+     },
+     {
+      "q": "we employed linear regression analysis",
+      "loc": "2.4. Statistical Analysis",
+      "page": "PDF p. 5"
+     }
+    ],
+    "theory": [],
+    "results": [
+     {
+      "q": "lower trust in scientists is associated with higher misinformation susceptibility",
+      "loc": "3.3. Dependent Variable: Online Misinformation Susceptibility",
+      "page": "PDF p. 7"
+     },
+     {
+      "q": "adjusted coefficient beta = −4.477, 95% CI = −5.752 to −3.203, p < 0.001",
+      "loc": "3.3. Dependent Variable: Online Misinformation Susceptibility",
+      "page": "PDF p. 7"
+     },
+     {
+      "q": "Participants who believed in conspiracy behaviors showed also higher levels of misinformation susceptibility",
+      "loc": "3.3. Dependent Variable: Online Misinformation Susceptibility",
+      "page": "PDF p. 1"
+     },
+     {
+      "q": "adjusted coefficient beta = 0.106, 95% CI = 0.015 to 0.196, p = 0.023",
+      "loc": "3.3. Dependent Variable: Online Misinformation Susceptibility",
+      "page": "PDF p. 7"
+     },
+     {
+      "q": "participants who believe in conspiracy beliefs had a lower ability to detect fake news",
+      "loc": "3.4. Dependent Variable: Fake News Detection",
+      "page": "PDF p. 1"
+     },
+     {
+      "q": "adjusted coefficient beta = −0.051, 95% CI = −0.074 to −0.028, p < 0.001",
+      "loc": "3.4. Dependent Variable: Fake News Detection",
+      "page": "PDF p. 8"
+     },
+     {
+      "q": "Fake news detection was positively correlated with trust in scientists (r = 0.144, p = 0.007)",
+      "loc": "3.2. Study Scales",
+      "page": "PDF p. 7"
+     }
+    ],
+    "discussion": [
+     {
+      "q": "lower trust in scientists is associated with greater misinformation susceptibility and reduced ability to detect fake news",
+      "loc": "4. Discussion",
+      "page": "PDF p. 9"
+     },
+     {
+      "q": "suggesting that conspiracy thinking is a generalized risk factor for misinformation susceptibility",
+      "loc": "4. Discussion",
+      "page": "PDF p. 10"
+     },
+     {
+      "q": "Strengthening trust in scientists should be a priority for combating misinformation",
+      "loc": "5. Conclusions",
+      "page": "PDF p. 12"
+     }
+    ],
+    "limitations": [
+     {
+      "q": "the cross-sectional design limits causal inference",
+      "loc": "4. Discussion (limitations)",
+      "page": "PDF p. 11"
+     },
+     {
+      "q": "reverse causality is plausible",
+      "loc": "4. Discussion (limitations)",
+      "page": "PDF p. 11"
+     },
+     {
+      "q": "we employed a convenience sample of the population of a specific country",
+      "loc": "4. Discussion (limitations)",
+      "page": "PDF p. 11"
+     },
+     {
+      "q": "our findings cannot be generalized even to the broader population of this country",
+      "loc": "4. Discussion (limitations)",
+      "page": "PDF p. 11"
+     },
+     {
+      "q": "substantial overrepresentation of women in our sample (71.3%)",
+      "loc": "4. Discussion (limitations)",
+      "page": "PDF p. 11"
+     },
+     {
+      "q": "the study relied on selfreported measures",
+      "loc": "4. Discussion (limitations)",
+      "page": "PDF p. 11"
+     },
+     {
+      "q": "may be subject to social desirability bias",
+      "loc": "4. Discussion (limitations)",
+      "page": "PDF p. 11"
+     },
+     {
+      "q": "Future research should employ longitudinal designs to clarify causal pathways between trust in science, conspiracy beliefs, misinformation susceptibility and fake news detection",
+      "loc": "5. Conclusions",
+      "page": "PDF p. 12"
+     },
+     {
+      "q": "scholars should conduct further studies in different countries with different cultural contexts",
+      "loc": "4. Discussion (limitations)",
+      "page": "PDF p. 11"
+     }
+    ]
+   },
+   "abstract_claims": [
+    {
+     "q": "lower trust in scientists is associated with higher online misinformation susceptibility",
+     "loc": "Abstract"
+    },
+    {
+     "q": "Participants who believed in conspiracy behaviors showed also higher levels of misinformation susceptibility",
+     "loc": "Abstract"
+    },
+    {
+     "q": "participants who believe in conspiracy beliefs had a lower ability to detect fake news",
+     "loc": "Abstract"
+    },
+    {
+     "q": "We found a positive association between trust in sciences and fake news detection",
+     "loc": "Abstract"
+    },
+    {
+     "q": "We identified a negative association between interest in politics and fake news detection",
+     "loc": "Abstract"
+    },
+    {
+     "q": "Our findings showed associations between trust in scientists, conspiracy beliefs, online misinformation susceptibility and fake news detection",
+     "loc": "Abstract"
+    },
+    {
+     "q": "Identification of predictors of these outcomes is crucial to define high-risk groups and develop appropriate interventions to confront these issues",
+     "loc": "Abstract"
+    }
+   ],
+   "caveats": [
+    {
+     "q": "Our study had several limitations warrant consideration",
+     "loc": "4. Discussion (limitations)"
+    },
+    {
+     "q": "the cross-sectional design limits causal inference",
+     "loc": "4. Discussion (limitations)"
+    },
+    {
+     "q": "reverse causality is plausible",
+     "loc": "4. Discussion (limitations)"
+    },
+    {
+     "q": "could be in the other way around",
+     "loc": "4. Discussion"
+    },
+    {
+     "q": "Although we used valid scales to measure our study variables, information bias is still probable",
+     "loc": "4. Discussion (limitations)"
+    },
+    {
+     "q": "may be subject to social desirability bias",
+     "loc": "4. Discussion (limitations)"
+    },
+    {
+     "q": "we employed a convenience sample of the population of a specific country",
+     "loc": "4. Discussion (limitations)"
+    },
+    {
+     "q": "our findings cannot be generalized even to the broader population of this country",
+     "loc": "4. Discussion (limitations)"
+    },
+    {
+     "q": "limits the extent to which the study’s findings can be generalized",
+     "loc": "4. Discussion (limitations)"
+    },
+    {
+     "q": "a gender-skewed sample may disproportionately reflect the attitudes or cognitive patterns of females",
+     "loc": "4. Discussion (limitations)"
+    },
+    {
+     "q": "findings may be context-specific",
+     "loc": "4. Discussion (limitations)"
+    },
+    {
+     "q": "we investigated the influence of several demographic variables on misinformation susceptibility and fake news detection",
+     "loc": "4. Discussion (limitations)"
+    },
+    {
+     "q": "several other factors could be investigated as potential predictors",
+     "loc": "4. Discussion (limitations)"
+    },
+    {
+     "q": "that could be measured in future studies to infer more valid results",
+     "loc": "4. Discussion (limitations)"
+    },
+    {
+     "q": "we chose to include one dimension (i.e., integrity) in our multivariable models to avoid multicollinearity issues",
+     "loc": "4. Discussion (limitations)"
+    },
+    {
+     "q": "stimuli used in the study might become outdated a few months later",
+     "loc": "4. Discussion (limitations)"
+    }
+   ],
+   "text_notes": [],
+   "overclaims": [],
+   "overclaims_unplaced": [],
+   "overclaims_unsettled": [
+    "lower trust in scientists is associated with higher online misinformation susceptibility"
+   ]
+  },
+  {
+   "id": "factcheck2023",
+   "doi": "10.1371/journal.pone.0289004",
+   "title": "Cross-checking journalistic fact-checkers: The role of sampling and scaling in interpreting false and misleading statements",
+   "notices": [],
+   "versions": [],
+   "authors": [
+    "Markowitz, D. M.",
+    "Levine, T. R.",
+    "Serota, K. B.",
+    "Moore, A. D."
+   ],
+   "year": 2023,
+   "journal": "PLOS ONE",
+   "volume": "18",
+   "issue": "7",
+   "pages": "e0289004",
+   "issn": "1932-6203",
+   "crossref": "verified",
+   "quartile": "Q1 (SJR 2023, Multidisciplinary; not in Communication)",
+   "source_basis": "full text",
+   "type": "Quantitative",
+   "introduction": "The study compares Trump statements checked by The Washington Post with the same statements checked by PolitiFact. Lim only evaluated his statements as a presidential candidate, so statements from his presidency were unevaluated.",
+   "methodology": "The study tests inter-coder agreement between fact-checkers. Data: 30,573 Washington Post statements and 938 PolitiFact statements, with a final sample of 513 statements during Trump’s presidency. A random 100 PolitiFact fact-checks were checked against Snopes and FactCheck.org. Deceptiveness ratings were correlated.",
+   "theory": "The study draws on truth-default theory.",
+   "results": "22.6% of PolitiFact-checked statements did not appear in The Washington Post database (116/513). Deceptiveness ratings were positively and significantly correlated (r(107) =.451, p <.001), showing moderate agreement. When different checkers checked the same statement, they invariably agreed on its substance. At most, 40% of statements from Snopes or FactCheck.org were also checked by PolitiFact.",
+   "discussion": "The study concludes that fact-checking exhibits bottom-line validity and merits confidence. The evidence suggests bottom-line judgments of statement veracity were almost perfectly aligned. It may not be possible to cross-check most fact-checks with other fact-checkers. Fact-checkers need to communicate these differences with greater precision.",
+   "limitations": "The study evaluated only false statements when comparing PolitiFact and The Washington Post. It evaluated two presidents, and it is unclear why the patterns emerged. Future work would benefit from interviewing fact-checkers about their decisions on what to check in difficult cases.",
+   "evidence": {
+    "introduction": [
+     {
+      "q": "We specifically compared statements by former President Donald J. Trump checked by The Washington Post",
+      "loc": "1. Introduction",
+      "page": "PDF p. 2"
+     },
+     {
+      "q": "to the same statements checked by PolitiFact",
+      "loc": "1. Introduction",
+      "page": "PDF p. 2"
+     },
+     {
+      "q": "Statements during the Trump presidency were unevaluated",
+      "loc": "1. Introduction",
+      "page": "PDF p. 3"
+     },
+     {
+      "q": "Lim [7] only evaluated President Trump’s statements as a presidential candidate",
+      "loc": "1. Introduction",
+      "page": "PDF p. 3"
+     }
+    ],
+    "methodology": [
+     {
+      "q": "assessing fact-checkers for inter-coder agreement",
+      "loc": "1. Introduction",
+      "page": "PDF p. 2"
+     },
+     {
+      "q": "The database of Donald Trump’s false and misleading statements from The Washington Post’s Fact Checker (N = 30,573 statements)",
+      "loc": "2. Method: Data collection",
+      "page": "PDF p. 5"
+     },
+     {
+      "q": "We collected fact-checked statements from PolitiFact (N = 938)",
+      "loc": "2. Method: Data collection",
+      "page": "PDF p. 5"
+     },
+     {
+      "q": "final sample, n = 513 statements during Trump’s presidency",
+      "loc": "2. Method: Data collection",
+      "page": "PDF p. 5"
+     },
+     {
+      "q": "a random selection of 100 PolitiFact fact-checks",
+      "loc": "2. Method: Coding procedure",
+      "page": "PDF p. 6"
+     },
+     {
+      "q": "evaluated the selection correspondence with Snopes and FactCheck.org",
+      "loc": "2. Method: Data collection",
+      "page": "PDF p. 6"
+     },
+     {
+      "q": "We calculated a bivariate correlation between deceptiveness ratings",
+      "loc": "3. Results: Deceptiveness scaling",
+      "page": "PDF p. 8"
+     }
+    ],
+    "theory": [
+     {
+      "q": "The present work draws on the perspective of truthdefault theory",
+      "loc": "1. Introduction",
+      "page": "PDF p. 5"
+     },
+     {
+      "q": "serve as a trigger for the public to assess veracity and honesty",
+      "loc": "1. Introduction",
+      "page": "PDF p. 4"
+     }
+    ],
+    "results": [
+     {
+      "q": "22.6% of statements fact-checked by PolitiFact did not appear in The Washington Post database (116/513)",
+      "loc": "3. Results: Cross-checking selection agreement",
+      "page": "PDF p. 7"
+     },
+     {
+      "q": "r(107) =.451, p <.001",
+      "loc": "3. Results: Deceptiveness scaling",
+      "page": "PDF p. 9"
+     },
+     {
+      "q": "moderate deceptiveness agreement across The Washington Post Fact Checker’s Pinocchios",
+      "loc": "3. Results: Deceptiveness scaling",
+      "page": "PDF p. 9"
+     },
+     {
+      "q": "When different fact-checkers check the same statement, they invariably agreed on the substance of the check",
+      "loc": "3. Results: Cross-checking agreement with Snopes and FactCheck.org",
+      "page": "PDF p. 8"
+     },
+     {
+      "q": "At most, 40% of statements from Snopes or FactCheck.org were also checked by PolitiFact",
+      "loc": "3. Results: Cross-checking agreement with Snopes and FactCheck.org",
+      "page": "PDF p. 8"
+     }
+    ],
+    "discussion": [
+     {
+      "q": "bottom-line judgments of statement veracity were almost perfectly aligned for professional fact-checkers",
+      "loc": "4. Discussion: Implications",
+      "page": "PDF p. 11"
+     },
+     {
+      "q": "Fact-checking exhibits bottom-line validity and merits confidence",
+      "loc": "4. Discussion",
+      "page": "PDF p. 10"
+     },
+     {
+      "q": "The implication is that it may not be possible to cross-check most fact-checks with other factcheckers",
+      "loc": "4. Discussion",
+      "page": "PDF p. 10"
+     },
+     {
+      "q": "Fact-checkers need to communicate these differences with greater precision and clarity to the public",
+      "loc": "4. Discussion: Implications",
+      "page": "PDF p. 11"
+     }
+    ],
+    "limitations": [
+     {
+      "q": "we only evaluated false statements when comparing PolitiFact and The Washington Post",
+      "loc": "5. Limitations and future directions",
+      "page": "PDF p. 12"
+     },
+     {
+      "q": "we cannot evaluate potential disagreements on truths",
+      "loc": "5. Limitations and future directions",
+      "page": "PDF p. 12"
+     },
+     {
+      "q": "We also evaluated two presidents in this paper",
+      "loc": "5. Limitations and future directions",
+      "page": "PDF p. 12"
+     },
+     {
+      "q": "it is unclear why these patterns emerged",
+      "loc": "5. Limitations and future directions",
+      "page": "PDF p. 12"
+     },
+     {
+      "q": "future work would benefit from interviewing fact-checkers to understand their process and decisions on what to check in difficult cases",
+      "loc": "5. Limitations and future directions",
+      "page": "PDF p. 12"
+     }
+    ]
+   },
+   "abstract_claims": [
+    {
+     "q": "The Washington Post checked PolitiFact fact-checks 77.4% of the time (22.6% selection disagreement)",
+     "loc": "Abstract"
+    },
+    {
+     "q": "Moderate agreement was observed for deceptiveness scaling",
+     "loc": "Abstract"
+    },
+    {
+     "q": "Nearly complete agreement was observed for bottom-line attributed veracity",
+     "loc": "Abstract"
+    },
+    {
+     "q": "were inconsistent with potential ideology effects",
+     "loc": "Abstract"
+    },
+    {
+     "q": "Our evidence suggests fact-checking is a difficult enterprise",
+     "loc": "Abstract"
+    },
+    {
+     "q": "there is considerable variability between fact-checkers in the raw number of statements that are checked",
+     "loc": "Abstract"
+    },
+    {
+     "q": "selection and scaling account for apparent discrepancies among fact-checkers",
+     "loc": "Abstract"
+    }
+   ],
+   "caveats": [
+    {
+     "q": "The database is a very large, although not complete, collection of statements",
+     "loc": "2. Method: Data collection"
+    },
+    {
+     "q": "Statements judged to be true are not included",
+     "loc": "2. Method: Data collection"
+    },
+    {
+     "q": "Bottomless Pinocchios (e.g., repeated false or misleading statements) were not considered for this analysis",
+     "loc": "2. Method: Data collection"
+    },
+    {
+     "q": "because these statement types did not exist in The Washington Post database",
+     "loc": "2. Method: Data collection"
+    },
+    {
+     "q": "In a few cases, verbatim matches were impossible due to subtle transcription differences between sources",
+     "loc": "2. Method: Coding procedure"
+    },
+    {
+     "q": "we did not compute traditional intercoder reliability statistics",
+     "loc": "2. Method: Coding procedure"
+    },
+    {
+     "q": "FactCheck.org (82% agreement)",
+     "loc": "2. Method: Coding procedure"
+    },
+    {
+     "q": "Only one coder (the lead author) reviewed these statements because the number of cross-checks was small",
+     "loc": "3. Results: Beyond the Trump presidency"
+    },
+    {
+     "q": "We interpret these data with caution, however",
+     "loc": "3. Results: Beyond the Trump presidency"
+    },
+    {
+     "q": "this does not suggest one source rated them as true and the other did not",
+     "loc": "3. Results: Beyond the Trump presidency"
+    },
+    {
+     "q": "Half truths have a seemingly random distribution of Pinocchios",
+     "loc": "3. Results: Deceptiveness scaling"
+    },
+    {
+     "q": "Correlations show general agreement but blurring of adjacent categories is also common",
+     "loc": "3. Results: Deceptiveness scaling"
+    },
+    {
+     "q": "Although the results of this work described disagreement between two main fact-checkers",
+     "loc": "5. Limitations and future directions"
+    },
+    {
+     "q": "there are others that would be worthy of evaluation in future work",
+     "loc": "5. Limitations and future directions"
+    },
+    {
+     "q": "we only evaluated false statements when comparing PolitiFact and The Washington Post",
+     "loc": "5. Limitations and future directions"
+    },
+    {
+     "q": "we cannot evaluate potential disagreements on truths",
+     "loc": "5. Limitations and future directions"
+    },
+    {
+     "q": "We also evaluated two presidents in this paper",
+     "loc": "5. Limitations and future directions"
+    },
+    {
+     "q": "it is unclear if artificial intelligence (e.g., ChatGPT) can perform cross-checks",
+     "loc": "5. Limitations and future directions"
+    },
+    {
+     "q": "might receive slightly different search results on FactCheck.org",
+     "loc": "4. Discussion: Lessons from political fact-checking"
+    }
+   ],
+   "text_notes": [],
+   "overclaims": [],
+   "overclaims_unplaced": [],
+   "overclaims_unsettled": [
+    "were inconsistent with potential ideology effects",
+    "selection and scaling account for apparent discrepancies among fact-checkers"
+   ]
+  }
+ ],
+ "title": "Misinformation, trust and fact-checking"
+}

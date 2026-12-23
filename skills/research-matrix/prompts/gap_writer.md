@@ -35,6 +35,11 @@ Rules:
    consequence ("because", "since", "which", "so").
 9. "Call for" needs a call in the cell ("future studies should", "is needed").
    A limitation alone is not a call for anything.
+10. Name the specific thing that is missing: the measure, group, place, period,
+   design or question, in the cells' own words. Papers that only share "future
+   work is needed" do not share a gap. "Examine additional variables" or "extend
+   the present studies" tells the reader nothing: write the specific call, on one
+   paper if only one makes it (rule 4), or leave it out.
 
 Reply with ONE JSON object only, no fence:
 {"gaps":[{"gap":"","kind":"stated by authors|across papers","papers":["id"],"basis":""}]}

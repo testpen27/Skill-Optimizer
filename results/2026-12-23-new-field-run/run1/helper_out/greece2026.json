@@ -1,0 +1,81 @@
+{"id": "greece2026",
+ "source_basis": "full text",
+ "type": "Quantitative",
+ "introduction": "The study examined trust in scientists and conspiracy beliefs as potential predictors of online misinformation susceptibility and fake news detection. To the best of the authors' knowledge, no earlier studies investigated this impact.",
+ "methodology": "A cross-sectional online survey in Greece, August 2025, with a convenience sample of 342 adults, 71.3% female. Measures: Trust in Scientists Scale (integrity subscale), Conspiracy Mentality Questionnaire and Online Misinformation Susceptibility Scale. Fake news detection used two fabricated and two factual headlines. Linear regression analysis.",
+ "theory": "",
+ "results": "Lower trust in scientists was associated with higher susceptibility (adjusted coefficient beta = −4.477, p < 0.001). Conspiracy beliefs showed higher susceptibility (adjusted coefficient beta = 0.106, p = 0.023) and lower fake news detection (adjusted coefficient beta = −0.051, p < 0.001). Fake news detection correlated positively with trust in scientists (r = 0.144, p = 0.007).",
+ "discussion": "The study finds lower trust in scientists associated with greater misinformation susceptibility and reduced fake news detection. It suggests conspiracy thinking is a generalized risk factor for misinformation susceptibility. Strengthening trust in scientists should be a priority for combating misinformation.",
+ "limitations": "The cross-sectional design limits causal inference, and reverse causality is plausible. The convenience sample of one country cannot be generalized, and women were overrepresented (71.3%). The study relied on selfreported measures that may be subject to social desirability bias. Future research should employ longitudinal designs and studies in different countries.",
+ "evidence": {
+  "introduction": [
+   {"q": "to the best of our knowledge, there are no studies that investigate the impact of trust in scientists and conspiracy beliefs on online misinformation susceptibility and fake news detection", "loc": "1. Introduction"},
+   {"q": "our study examined trust in scientists and conspiracy beliefs as potential predictors of susceptibility to online misinformation and the ability to detect fake news", "loc": "1. Introduction"}
+  ],
+  "methodology": [
+   {"q": "A cross-sectional study was carried out in Greece, with data collected through an online survey in August 2025", "loc": "2.1. Study Design"},
+   {"q": "resulting in a convenience sample", "loc": "2.1. Study Design"},
+   {"q": "The sample comprised 342 individuals, with 71.3% being female", "loc": "3.1. Demographic Characteristics"},
+   {"q": "Participants were eligible if they met the following criteria: (1) were adults", "loc": "2.1. Study Design"},
+   {"q": "we utilized the Trust in Scientists Scale (TISS)", "loc": "2.2. Measurements"},
+   {"q": "the integrity subscale was selected as a representative measure for our study", "loc": "2.2. Measurements"},
+   {"q": "we administered the Conspiracy Mentality Questionnaire (CMQ)", "loc": "2.2. Measurements"},
+   {"q": "We used the Online Misinformation Susceptibility Scale (OMISS)", "loc": "2.2. Measurements"},
+   {"q": "participants were shown two fabricated and two factual headlines", "loc": "2.2. Measurements"},
+   {"q": "we employed linear regression analysis", "loc": "2.4. Statistical Analysis"}
+  ],
+  "theory": [],
+  "results": [
+   {"q": "lower trust in scientists is associated with higher misinformation susceptibility", "loc": "3.3. Dependent Variable: Online Misinformation Susceptibility"},
+   {"q": "adjusted coefficient beta = −4.477, 95% CI = −5.752 to −3.203, p < 0.001", "loc": "3.3. Dependent Variable: Online Misinformation Susceptibility"},
+   {"q": "Participants who believed in conspiracy behaviors showed also higher levels of misinformation susceptibility", "loc": "3.3. Dependent Variable: Online Misinformation Susceptibility"},
+   {"q": "adjusted coefficient beta = 0.106, 95% CI = 0.015 to 0.196, p = 0.023", "loc": "3.3. Dependent Variable: Online Misinformation Susceptibility"},
+   {"q": "participants who believe in conspiracy beliefs had a lower ability to detect fake news", "loc": "3.4. Dependent Variable: Fake News Detection"},
+   {"q": "adjusted coefficient beta = −0.051, 95% CI = −0.074 to −0.028, p < 0.001", "loc": "3.4. Dependent Variable: Fake News Detection"},
+   {"q": "Fake news detection was positively correlated with trust in scientists (r = 0.144, p = 0.007)", "loc": "3.2. Study Scales"}
+  ],
+  "discussion": [
+   {"q": "lower trust in scientists is associated with greater misinformation susceptibility and reduced ability to detect fake news", "loc": "4. Discussion"},
+   {"q": "suggesting that conspiracy thinking is a generalized risk factor for misinformation susceptibility", "loc": "4. Discussion"},
+   {"q": "Strengthening trust in scientists should be a priority for combating misinformation", "loc": "5. Conclusions"}
+  ],
+  "limitations": [
+   {"q": "the cross-sectional design limits causal inference", "loc": "4. Discussion (limitations)"},
+   {"q": "reverse causality is plausible", "loc": "4. Discussion (limitations)"},
+   {"q": "we employed a convenience sample of the population of a specific country", "loc": "4. Discussion (limitations)"},
+   {"q": "our findings cannot be generalized even to the broader population of this country", "loc": "4. Discussion (limitations)"},
+   {"q": "substantial overrepresentation of women in our sample (71.3%)", "loc": "4. Discussion (limitations)"},
+   {"q": "the study relied on selfreported measures", "loc": "4. Discussion (limitations)"},
+   {"q": "may be subject to social desirability bias", "loc": "4. Discussion (limitations)"},
+   {"q": "Future research should employ longitudinal designs to clarify causal pathways between trust in science, conspiracy beliefs, misinformation susceptibility and fake news detection", "loc": "5. Conclusions"},
+   {"q": "scholars should conduct further studies in different countries with different cultural contexts", "loc": "4. Discussion (limitations)"}
+  ]
+ },
+ "abstract_claims": [
+  {"q": "lower trust in scientists is associated with higher online misinformation susceptibility", "loc": "Abstract"},
+  {"q": "Participants who believed in conspiracy behaviors showed also higher levels of misinformation susceptibility", "loc": "Abstract"},
+  {"q": "participants who believe in conspiracy beliefs had a lower ability to detect fake news", "loc": "Abstract"},
+  {"q": "We found a positive association between trust in sciences and fake news detection", "loc": "Abstract"},
+  {"q": "We identified a negative association between interest in politics and fake news detection", "loc": "Abstract"},
+  {"q": "Our findings showed associations between trust in scientists, conspiracy beliefs, online misinformation susceptibility and fake news detection", "loc": "Abstract"},
+  {"q": "Identification of predictors of these outcomes is crucial to define high-risk groups and develop appropriate interventions to confront these issues", "loc": "Abstract"}
+ ],
+ "caveats": [
+  {"q": "Our study had several limitations warrant consideration", "loc": "4. Discussion (limitations)"},
+  {"q": "the cross-sectional design limits causal inference", "loc": "4. Discussion (limitations)"},
+  {"q": "reverse causality is plausible", "loc": "4. Discussion (limitations)"},
+  {"q": "could be in the other way around", "loc": "4. Discussion"},
+  {"q": "Although we used valid scales to measure our study variables, information bias is still probable", "loc": "4. Discussion (limitations)"},
+  {"q": "may be subject to social desirability bias", "loc": "4. Discussion (limitations)"},
+  {"q": "we employed a convenience sample of the population of a specific country", "loc": "4. Discussion (limitations)"},
+  {"q": "our findings cannot be generalized even to the broader population of this country", "loc": "4. Discussion (limitations)"},
+  {"q": "limits the extent to which the study’s findings can be generalized", "loc": "4. Discussion (limitations)"},
+  {"q": "a gender-skewed sample may disproportionately reflect the attitudes or cognitive patterns of females", "loc": "4. Discussion (limitations)"},
+  {"q": "findings may be context-specific", "loc": "4. Discussion (limitations)"},
+  {"q": "we investigated the influence of several demographic variables on misinformation susceptibility and fake news detection", "loc": "4. Discussion (limitations)"},
+  {"q": "several other factors could be investigated as potential predictors", "loc": "4. Discussion (limitations)"},
+  {"q": "that could be measured in future studies to infer more valid results", "loc": "4. Discussion (limitations)"},
+  {"q": "we chose to include one dimension (i.e., integrity) in our multivariable models to avoid multicollinearity issues", "loc": "4. Discussion (limitations)"},
+  {"q": "stimuli used in the study might become outdated a few months later", "loc": "4. Discussion (limitations)"}
+ ]
+}
