@@ -73,11 +73,11 @@ Explain the report by structure, not word by word. Turnitin scores each sentence
 
 Run the normal audit as well when it helps, but report it separately, since the two measure different things. Keep the report and its text out of anything you save or publish unless asked.
 
-**For a Turnitin rate score,** read `references/ai-checkers.md` section 7 and `references/observed-structures.md`, then:
+**For a Turnitin rate score,** read `references/ai-checkers.md` section 7 and `references/observed-structures.md`, then follow the steps below. The general workflow above, the pattern script and the tell references are not part of this estimate; use them only if the user also asks for an audit.
 
 1. **Run the key checks.** The keyword was used. The draft is in a language Turnitin scores. It has at least 300 words of prose once tables, headings, references and short non-sentence bullets are set aside. It is the whole draft, not an excerpt. If a check fails, say which and what follows from it (no score at all, or a range for the excerpt only) before going on or stopping.
-2. **Read the draft as passages** and sort each one: expected highlighted, expected clear, or uncertain. A passage the writer has reworked in their own phrasing is expected clear or uncertain, never expected highlighted; if they revised and have not said which parts, ask.
-3. **Work out the range from sentence counts.** Low end: sentences in expected-highlighted passages. High end: those plus the uncertain ones. Widen the range evenly to at least 20 points, and give one best guess inside it.
+2. **Read the draft as passages** and sort each one: expected highlighted, expected clear, or uncertain. A list is one passage and is sorted whole. A passage the writer has reworked in their own phrasing is expected clear or uncertain, never expected highlighted; if they revised and have not said which parts, ask.
+3. **Work out the range from sentence counts.** Count only prose sentences; a heading standing alone is not one. Low end: sentences in expected-highlighted passages. High end: those plus the uncertain ones. Best guess: the highlighted sentences plus a third of the uncertain ones. Then widen the range evenly to at least 20 points; the best guess stays where it was.
 4. **Report it as an assumption** in the format below, with what it rests on and how far off this method has been.
 
 The range never becomes a promise. Do not say a revision will bring the score to a number, and do not run the estimate in a loop to tune a draft toward the detector.

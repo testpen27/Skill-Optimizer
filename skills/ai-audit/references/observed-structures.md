@@ -122,8 +122,8 @@ Two cautions about this table:
   explanations with one or two figure-heavy items was highlighted as a
   whole, in both lists where that came up. The list that stayed clear was
   different in kind: every item was a particular fact. Do not split a list
-  item by item unless the report itself does, and when a list sits between
-  the two cases, call it uncertain.
+  item by item unless the report itself does. The rule for sorting a list
+  in an estimate is in `ai-checkers.md`, section 7, step 3.
 - **Short passages are the least certain.** Stretches of one to three
   sentences between two longer blocks went either way.
 - **Every count is out of a handful of blocks from one writer.** "1 / 1"

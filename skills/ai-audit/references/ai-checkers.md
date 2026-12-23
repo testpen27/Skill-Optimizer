@@ -276,28 +276,62 @@ Asked in any other words, give no number and tell them the keyword.
 | It is the whole draft | Give the range for the excerpt only, and say the full document may differ |
 | The work is the writer's own, as far as they say | If they say it is AI-generated, the estimate is beside the point: section 6 applies |
 
+**What the estimate uses.** This section, section 5 and
+`observed-structures.md`, and nothing else. The pattern script
+(`fingerprints.py`) and the tell catalogue belong to the audit, which
+answers a different question. Run them only if the user also asks for an
+audit.
+
 **Method.** Turnitin's percentage is the share of evaluated prose sentences
 it predicts as AI-generated, so estimate in sentences:
 
-1. List the prose sentences Turnitin would evaluate. Count them. A heading
-   standing alone is not a sentence; a bullet written as a full sentence is.
+1. List the prose sentences Turnitin would evaluate and count them. Call
+   the count N.
+   - A heading, table caption or bullet label standing alone is not a
+     sentence. Leave it out of every count.
+   - Where a heading or label runs straight into a sentence, as pasted text
+     often does ("Risks. The first risk is..."), count the sentence once
+     and ignore the heading words.
+   - A bullet written as a full sentence counts. So does a sentence that
+     the paste has cut short.
 2. Read the draft as passages. For each, decide what kind of passage it is,
    using Turnitin's statements in section 5 first and the block types in
    `observed-structures.md` second.
 3. Sort each passage: expected highlighted, expected clear, or uncertain.
-   Uncertain covers short passages between two longer ones, types the log
-   has seen go both ways, and anything the log has not seen.
+   Uncertain covers short passages (one to three sentences) between two
+   longer ones, types the log has seen go both ways, and anything the log
+   has not seen.
+
+   A list is one passage, from the sentence that announces it to its last
+   item. Sort it whole, by what most of its items are:
+   - About two-thirds or more of the items are general explanation: the
+     whole list is expected highlighted, including the items that carry
+     figures.
+   - About two-thirds or more of the items are particular facts (a name, a
+     figure, a date or a source belonging to this case): the whole list is
+     expected clear.
+   - Anything in between: the whole list is uncertain.
+
+   Do not sort a list item by item. The two-thirds line is a working rule
+   from one writer's reports, not a measured threshold.
 4. A passage the writer has reworked in their own phrasing is expected
    clear or uncertain, never expected highlighted. In testing, passage type
    alone over-predicted highlights on rewritten text by a wide margin. If
    the user has revised the draft and has not said which parts, ask; if
    they cannot say, judge from the phrasing and mark doubtful cases
    uncertain.
-5. Low end = expected-highlighted sentences / all sentences. High end = low
-   end plus the uncertain sentences. If the range is narrower than 20
-   points, widen it evenly on both sides to 20. For the best guess, start
-   from the low end plus about a third of the uncertain sentences; this is
-   a starting rule, not a measured one.
+5. Work out three figures from the counts, where H is the number of
+   expected-highlighted sentences and U the number of uncertain ones:
+   - low end = H / N
+   - high end = (H + U) / N
+   - best guess = (H + U / 3) / N
+
+   Round each to a whole percentage. Then, if the range is narrower than 20
+   points, widen it evenly on both sides to 20, staying between 0 and 100.
+   The best guess is worked out before the widening and does not move.
+   Example: N = 50, H = 20, U = 6 gives 40% to 52%, best guess 44%; the
+   range is 12 points wide, so it becomes 36% to 56%. The third of the
+   uncertain sentences is a starting rule, not a measured one.
 6. If the whole range sits under 20%, add that Turnitin shows `*%` there
    and no number.
 
