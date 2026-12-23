@@ -130,7 +130,10 @@ highlights fall: how many blocks, how long, and how many highlighted
 sentences stand alone. It reads the report's own highlights; it does not
 re-score anything. Its sentence count
 will differ slightly from Turnitin's, so quote Turnitin's percentage, not a
-recount. If the user pasted text or a screenshot instead, work from what
+recount. It can also join a heading or caption to the sentence after it,
+and split a sentence at an abbreviation such as "p.m." or before a
+citation. Read those lines as the sentence they belong to, and tell the
+user the sentence numbers are the script's, not Turnitin's. If the user pasted text or a screenshot instead, work from what
 they marked.
 
 Then read it in this order:
@@ -141,12 +144,15 @@ Then read it in this order:
    scores each sentence in the context of its neighbours, so start from the
    passage. Give the block count and the share of highlighted sentences
    that sit in blocks of three or more.
-3. **What kind of passage each block is.** Say what the writer is doing in
-   each highlighted block and how its sentences are built: a definition and
-   a signpost, a list of matched items, a recommendation, a summary. Then do
-   the same for the unhighlighted blocks. `observed-structures.md` has the
-   block types seen so far and how to use them. Where a block starts and
-   stops is itself information: note what changes at each boundary.
+3. **What kind of passage each block is.** Ask two things of each
+   highlighted block. How is it built: a definition and a signpost, a list
+   of matched items, a recommendation, a summary? And how does the wording
+   read: even and polished throughout, or uneven and plainly the writer's
+   own? Then ask the same of the unhighlighted blocks.
+   `observed-structures.md` has the block types seen so far, a table
+   setting Turnitin's statements beside what reports showed, and how to
+   use both. Where a block starts and stops is itself information: note
+   what changes at each boundary.
 4. **What the unhighlighted blocks have that the highlighted ones lack.**
    This comparison, on the user's own text, is the most useful thing to show
    them. Read single sentences last, and only where one stands apart from
@@ -224,6 +230,11 @@ Revisions that improve the writing *and* address what the detector keys on:
 
 - Work passage by passage, not sentence by sentence. Swapping words inside a
   highlighted block leaves the block as it was.
+- Expect the neighbours to move. A sentence is scored in the context of the
+  text around it, so reworking one passage can change the state of nearby
+  sentences that were not touched, in either direction. It happened in
+  every draft comparison in `observed-structures.md`. Do not chase single
+  sentences from one report to the next; judge a revision by the passage.
 - Replace a restated textbook definition with the definition applied to the
   case, in the writer's words, or cut it if the marker knows the term.
 - Turn generic topic sentences into the claim itself.
@@ -234,6 +245,10 @@ Revisions that improve the writing *and* address what the detector keys on:
   this piece.
 - Keep the writer's voice, including the plain constructions in
   `human-signals.md`. Do not polish everything into uniform academic prose.
+  In the one writer logged, a version with smoother wording had more
+  highlights than a rougher version built the same way. That is a reason
+  to leave the writer's own phrasing alone. It is not a reason to add
+  slips, which the list below rules out.
 
 Every rule in SKILL.md's rewriting section still applies: subtract and
 sharpen, never inject, never invent specifics.
@@ -294,9 +309,12 @@ it predicts as AI-generated, so estimate in sentences:
      and ignore the heading words.
    - A bullet written as a full sentence counts. So does a sentence that
      the paste has cut short.
-2. Read the draft as passages. For each, decide what kind of passage it is,
-   using Turnitin's statements in section 5 first and the block types in
-   `observed-structures.md` second.
+   - Where the paste has split one sentence over two lines, or left a
+     citation on a line of its own, count the sentence once.
+2. Read the draft as passages: whole units, as section 1 of
+   `observed-structures.md` defines them. For each, decide what kind of
+   passage it is, using Turnitin's statements in section 5 first and the
+   block types in `observed-structures.md` second.
 3. Sort each passage: expected highlighted, expected clear, or uncertain.
    Uncertain covers short passages (one to three sentences) between two
    longer ones, types the log has seen go both ways, and anything the log
@@ -315,6 +333,7 @@ it predicts as AI-generated, so estimate in sentences:
 
    Round each to a whole percentage. Then, if the range is narrower than 20
    points, widen it evenly on both sides to 20, staying between 0 and 100.
+   If that leaves half points, round the low end down and the high end up.
    The best guess is worked out before the widening and does not move.
    Example: N = 50, H = 20, U = 6 gives 40% to 52%, best guess 44%; the
    range is 12 points wide, so it becomes 36% to 56%. The third of the

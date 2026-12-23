@@ -41,20 +41,66 @@ Read a report in blocks before you read it in sentences. A block is a run of
 consecutive sentences that share a state, highlighted or not;
 `checker_report.py` prints them in document order.
 
-1. For each block, say what kind of passage it is: what the writer is doing
-   there and how the sentences are built. Use the types in section 3 where
-   they fit. Where none fits, describe the block in plain words and do not
-   force a match.
+1. For each block, answer two questions.
+   - **How is it built?** What the writer is doing there and how the
+     sentences are put together. Use the types in section 3 where they
+     fit. Where none fits, describe the block in plain words and do not
+     force a match.
+   - **How does the wording read?** Even and polished from start to
+     finish, or uneven and plainly the writer's own: sentences of
+     irregular build, unusual word choices, the odd slip. Section 4 shows
+     why this is a separate question: two versions built the same way
+     differed in highlights when only the wording differed.
 2. Compare the user's blocks with the observations here, and state the
    evidence count every time: "in the one writer studied so far".
 3. Where the user's report disagrees with this file, the user's report wins
    for their document. Tell them it disagrees; that is useful to know.
-4. Never give a block type as *the* reason Turnitin highlighted a passage.
-   Turnitin does not explain individual predictions. A type describes the
-   passage; the link to Turnitin's stated risks is this skill's reading.
+4. Never give a block type, or the wording, as *the* reason Turnitin
+   highlighted a passage. Turnitin does not explain individual
+   predictions. The two questions describe the passage; the link to
+   Turnitin's stated risks is this skill's reading.
 
 A pattern may be called *consistent* only when three or more writers agree
 on it. Until then it is "seen in N of M writers".
+
+**What a passage is.** One whole unit of the argument: a paragraph, one
+item of a list, or one step of a recommendation. Describe and sort by
+whole units, and do not go sentence by sentence inside one. In the reports
+studied, most block boundaries fell between units, and every split of a
+list fell between whole items. Some blocks did begin or end mid-paragraph,
+more often in the polished and reworded versions of essay 2. When a
+user's report does that, say so and describe the block as it stands.
+Pasted text often loses its paragraph breaks. Then take the unit
+boundaries from the content: headings, list labels, signposts such as
+"First" and "Second", and changes of topic.
+
+**When the report is already in this log.** If a user's report matches a
+column of the table in section 2 (same share in blocks, median, longest
+block), it is probably one of the reports logged here. Describe the
+report as usual. Then tell the user, in plain words, that the notes you
+compare against probably include this same report, so they add nothing to
+what the report itself shows. The same holds for a draft that plainly
+matches an essay described here: an estimate for it is not a blind one.
+
+### Turnitin's statements, and what they looked like
+
+Turnitin gives five statements about the text and no examples
+(`ai-checkers.md`, section 5). This table sets each statement beside what
+the five reports showed. The left column is Turnitin's. The other two are
+observation from one writer, and the pairing is this skill's reading.
+
+| Turnitin says | What it looked like in the reports | Count |
+|---|---|---|
+| Each sentence is scored "in context with the surrounding text" | Highlights came as blocks, not as single sentences | 91% to 99% of highlighted sentences sat in blocks of 3 or more, in 5 of 5 reports |
+| The same | Sentences nobody touched changed state when text near them changed | 40 sentences across 3 comparisons, in both directions |
+| AI wording is "consistent and highly probable"; human writing is "inconsistent and idiosyncratic" | Two versions built the same way: the one with smoother wording had more highlights | 23 more highlighted sentences, 16 of them word-for-word the same in both |
+| "Content without a lot of structural variation" | Lists whose items are built alike and run to similar length | 6 of 7 such lists highlighted |
+| "Text that literally repeats itself" | A table restated in prose; a closing summary that restates each part | 2 of 2 |
+| "Paraphrased without developing new ideas" | A standard definition followed by a signpost; general consequences with no case attached | 4 of 4, and 2 of 2 |
+
+Use it to show a user what to look for in their own report. It is not a
+list of what Turnitin flags: every row had exceptions or rests on a
+handful of passages, and sections 2 to 4 give them.
 
 ## 2. How the highlights fall
 
@@ -172,19 +218,24 @@ Cautions about this table:
   shorter one was not. One figure-heavy passage *was* highlighted: it sat
   inside a signposted list. The split is closer to "general explanation
   against particulars worked through" than to any one sentence shape.
-- **When types overlap, the enclosing passage decided.** A list of general
-  explanations with one or two figure-heavy items was highlighted as a
-  whole, in both lists where that came up in essay 1. The list that stayed
-  clear was different in kind: every item was a particular fact. Do not
-  split a list item by item unless the report itself does, and when a list
-  sits between the two cases, call it uncertain.
-- **It decided in the other direction too.** In essay 2, general sentences
-  inside a passage built around named cases stayed clear with the passage
-  (section 2). Do not mark a sentence highlighted because it is general
-  when the passage around it works through particulars.
-- **Essay 2's reports did split some passages** (above). Each split fell
-  between whole items or whole steps, never inside one, and followed the
-  same line: tied to a named source, or general.
+- **Inside one unit, the unit decided.** A unit is a paragraph, one list
+  item or one step (section 1). A figure-heavy sentence inside a general
+  item was highlighted with the item (essay 1). A general sentence inside
+  an item built around a named case stayed clear with the item (essay 2).
+  So never mark one sentence against the unit it sits in.
+- **Passages that alternate general sentences with named cases were mostly
+  clear.** Essay 2's opening section moved back and forth between a named
+  case with its figures and a general statement about it. Of its first 30
+  sentences, 0, 3 and 8 were highlighted in the three versions.
+- **A list whose items are all alike went as a whole**: all general,
+  highlighted; all particular facts, clear.
+- **A list whose items differ went both ways.** In essay 1, two lists of
+  general items with one or two figure-heavy items were highlighted
+  whole. In essay 2, four lists or sequences were split between items,
+  with the named-source items clear. So when one or two items differ in
+  kind from the rest, sort the rest by their type and call the odd items
+  uncertain. A split of a list, where a report drew one, fell between
+  whole items.
 - **Phrasing mattered as well as type.** In essay 2, passages changed
   state between versions when only their wording was polished (section 4).
   A type describes how a passage is built. It does not capture how
@@ -281,6 +332,8 @@ When the user offers a report to strengthen this file:
 5. When a report contradicts a row, change the counts and say so in the
    log. Do not delete the row.
 6. Recompute section 2's measures for the new report and add a column.
+7. Update the counts in section 1's table of Turnitin's statements, and for
+   each block note how the wording reads as well as how it is built.
 
 ## 6. Test record
 
@@ -305,6 +358,11 @@ first, from the text alone, then compare.
 | December 2026, after essay 2 was added, not blind | Essay 2, rough version | Haiku, Sonnet, Opus | +23, +11, +5 points | 1 of 3 |
 | December 2026, after essay 2 was added, not blind | Essay 2, polished version | Haiku, Sonnet, Opus | -4, -9, -4 points | 3 of 3 |
 | December 2026, after essay 2 was added, not blind | Essay 2, reworded version | Haiku, Sonnet, Opus | +17, +14, +3 points | 1 of 3 |
+| December 2026, three rounds after the wording question was added | Essay 1, draft 1 | Haiku, Sonnet, Opus, three runs each | Haiku +8, -6, +4; Sonnet +6, -9, -1; Opus -7, -2, +6 | 9 of 9 |
+| December 2026, three rounds after the wording question was added | Essay 1, draft 2 (log without that draft) | Haiku, Sonnet, Opus, three runs each | Haiku -8, -10, -9; Sonnet -9, -1, -8; Opus +1, +6, -1 | 9 of 9 |
+| December 2026, three rounds after the wording question was added, not blind | Essay 2, rough version | Haiku, Sonnet, Opus, three runs each | Haiku +27, +17, +19; Sonnet +5, +13, +13; Opus -1, +3, +3 | 4 of 9 |
+| December 2026, three rounds after the wording question was added, not blind | Essay 2, polished version | Haiku, Sonnet, Opus, three runs each | Haiku +7, +16, +2; Sonnet -3, -4, -5; Opus -13, -14, -14 | 6 of 9 |
+| December 2026, three rounds after the wording question was added, not blind | Essay 2, reworded version | Haiku, Sonnet, Opus, three runs each | Haiku +11, +4, +27; Sonnet +2, 0, -5; Opus -3, 0, -4 | 8 of 9 |
 
 How to read this record:
 
@@ -327,6 +385,24 @@ How to read this record:
   cases with that in mind.
 - **Essay 1 did not get worse** when essay 2 was added: six runs, all
   inside the range, best guesses 1 to 8 points off.
+- **The wording question, the statements table and the whole-unit
+  definition did not change the estimates.** They were added for reading
+  a report, and 45 runs over three rounds checked that they did no harm
+  to the estimate: best guesses averaged 7.5 points off, against 7.7 in
+  the 15 runs before, and the range held Turnitin's score in 36 of 45
+  runs, against 11 of 15. On essay 1 all 18 ranges held the score and
+  best guesses were up to 10 points off. On essay 2 the same pattern as
+  before showed: one model ran 2 to 27 points high, and another ran 13 to
+  14 points low on the polished version every time.
+- **A stricter whole-unit rule for the estimate was tried in the second
+  of those rounds, and rejected.** It replaced the sorting step with
+  three fixed definitions: a unit general throughout is highlighted, a
+  unit built around particulars is clear, and a general unit with one
+  named source is uncertain. Best guesses fell below Turnitin's score in
+  14 of 15 runs, by 13 points on average and up to 27, and essay 1 went
+  from about 6 points off to 16. Ranges grew from about 22 points to
+  about 35. The guidance on units in sections 1 and 3 stays as it is. Do
+  not harden it into fixed definitions like these.
 - **Sentence by sentence on essay 2**, the models agreed with Turnitin on
   51% to 71% of sentences when blind and 53% to 82% afterwards. Guessing
   the more common state throughout would score 51% to 63%.
@@ -354,7 +430,7 @@ How to read this record:
   ran up to 22 points high, because it marked rewritten passages by type.
 
 Say it this way with an estimate: on the essay this log was first built
-from, best guesses landed within 8 points. On a second essay by the same
+from, best guesses landed within 10 points. On a second essay by the same
 writer, checked before it was added here, they ran high by up to 21
 points and the range missed Turnitin's score in 5 of 9 runs. The method
 is untested on any other writer.

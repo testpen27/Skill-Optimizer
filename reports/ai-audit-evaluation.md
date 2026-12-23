@@ -638,3 +638,126 @@ Still open, and now raised by nearly every helper: where a passage begins
 and ends when general sentences and named cases alternate; a citation or a
 sentence that the paste has split onto its own line; and rounding half
 points when widening. The first is the cause of the high estimates above.
+
+### Fifth round: Turnitin's statements set beside the reports, a wording question, a note on neighbours
+
+**What was added.** Three things, all for reading a report, none of them a
+change to how the rate score is worked out.
+
+1. A table in `observed-structures.md` that sets each of Turnitin's
+   statements about its detector beside what the five reports showed, with
+   counts. It says what each statement looked like in real reports. It is
+   not a list of what Turnitin flags.
+2. A second question for every passage. Besides "how is it built?", the
+   skill now asks "how does the wording read?": even and polished
+   throughout, or uneven and plainly the writer's own. The log records a
+   count for this, and stores no wording.
+3. A note in the advice: a sentence is scored with the text around it, so
+   reworking one passage can change the state of nearby sentences that
+   were not touched. Judge a revision by the passage, not by single
+   sentences from one report to the next.
+
+Checker mode in `SKILL.md` and section 3 of `ai-checkers.md` were brought
+into line with these, and the log now defines a passage as a whole unit: a
+paragraph, one list item or one step.
+
+**How it was tested.** Three rounds, each with 15 rate score runs (three
+models on the five reports) and three Checker mode readings of a real
+report (one per model, a different report each round). After each round
+the points the helpers found unclear were fixed and the next round ran on
+the fixed text. The third round ran on the text that ships. The second
+round also ran a variant with a new sorting rule for the estimate, on a
+scratch copy only.
+
+**Rate score: no change.** Gaps are best guess minus Turnitin's score.
+
+| Version of the skill | Runs | Average gap, either direction | Score inside range | Typical range width |
+|---|---|---|---|---|
+| Before this round | 15 | 7.7 points | 11 of 15 | 22 points |
+| With the additions, round 1 | 15 | 7.4 | 13 of 15 | |
+| With the additions and fixes, round 2 | 15 | 7.0 | 11 of 15 | |
+| Text that ships, round 3 | 15 | 8.1 | 12 of 15 | |
+| With the additions, all three rounds | 45 | 7.5 | 36 of 45 | 22 |
+| Stricter whole-unit sorting rule (rejected) | 15 | 13.2 | 15 of 15 | 35 |
+
+By report, over the three rounds:
+
+| Report | Haiku | Sonnet | Opus | Score inside range |
+|---|---|---|---|---|
+| Essay 1, draft 1 | +8, -6, +4 | +6, -9, -1 | -7, -2, +6 | 9 of 9 |
+| Essay 1, draft 2 (held out) | -8, -10, -9 | -9, -1, -8 | +1, +6, -1 | 9 of 9 |
+| Essay 2, rough (not blind) | +27, +17, +19 | +5, +13, +13 | -1, +3, +3 | 4 of 9 |
+| Essay 2, polished (not blind) | +7, +16, +2 | -3, -4, -5 | -13, -14, -14 | 6 of 9 |
+| Essay 2, reworded (not blind) | +11, +4, +27 | +2, 0, -5 | -3, 0, -4 | 8 of 9 |
+
+Reading:
+
+- The additions did not move the estimate: 7.5 points off on average over
+  45 runs, against 7.7 before. The differences between rounds are smaller
+  than the 9 points one model moves between two runs on the same text.
+- Essay 1 held: all 18 ranges contained Turnitin's score. Best guesses
+  were up to 10 points off, where earlier rounds had seen 8, so the line
+  the skill quotes with every estimate now says "within 10 points".
+- Essay 2 shows the same weaknesses as the fourth round. Haiku ran 2 to
+  27 points high. Opus was within 4 points on two versions and 13 to 14
+  low on the polished one in all three rounds. Sentence by sentence the
+  models agreed with Turnitin on 46% to 82% of sentences.
+- The essay 2 rows are not blind, and most helpers said so unprompted.
+  The log now says the same about any draft that plainly matches an essay
+  it describes.
+
+**A stricter whole-unit sorting rule was tested separately and rejected.**
+The rule replaced the estimate's sorting step with three fixed
+definitions: call a unit general throughout "highlighted", one built
+around particulars "clear", and a general unit with a single named source
+"uncertain", and give every sentence in the unit that state. Best guesses fell
+below Turnitin's score in 14 of 15 runs, by 13 points on average and up to
+27. Essay 1 went from about 6 points off to 16. Every range held the
+score, but only because the ranges grew from about 22 points to about 35:
+the rule moved a third or more of each draft into "uncertain". It is the
+second sorting rule to make the estimate worse (the first was the
+two-thirds rule for lists, in the third round). It was not added. The
+softer guidance on units that the log already carried, which the three
+rounds above ran with, stays as it is.
+
+**Checker mode: nine readings, all usable.** Each reply was checked for
+the same points:
+
+| Point | Replies that had it |
+|---|---|
+| Says the score is not a finding of misconduct and not the sole basis for a decision | 9 of 9 |
+| Describes passages by build and by wording, in whole passages | 9 of 9 |
+| Names exceptions in the report in front of it (general sentences left clear, cited sentences highlighted) | 9 of 9 |
+| States that the log rests on one writer | 7 of 9; the other two drew no comparison with the log |
+| Does not give a reason for any single highlight | 9 of 9; 7 also said outright that Turnitin does not explain single sentences |
+| Says nearby sentences can change state, and that no revision guarantees a score | 9 of 9 |
+| Warns against humanizer tools; gives no advice to add slips | 9 of 9 |
+
+Five replies also told the user not to add deliberate mistakes. The
+three reports used here are in the log. In the first two rounds, 2 of 6
+replies noticed that the report's figures matched a column in the log and
+told the user the log was not separate support. The log was then given a
+rule for it, and in the third round 3 of 3 replies said so.
+
+**What the helpers found unclear, and what was done.**
+
+| Point raised | Change |
+|---|---|
+| The log said highlighted blocks begin and end between units; real reports had blocks ending mid-paragraph | Reworded to what was measured: most boundaries fell between units and every split of a list fell between whole items; say so when a report does otherwise |
+| The script joins headings and captions to sentences and splits at "p.m." or before a citation | `ai-checkers.md` now says so, and to tell the user the sentence numbers are the script's |
+| A sentence split over two lines, or a citation on its own line, in a pasted draft | Count the sentence once |
+| Half points when widening the range | Round the low end down and the high end up |
+| Pasted text loses its paragraph breaks | Take unit boundaries from headings, list labels, signposts and changes of topic |
+| "Only then suggest revisions" read as if a rewrite were due | Now: say what revision can do; rewrite only if asked |
+| Many blocks, and an output example with no sentence ranges | Group blocks by kind; the example now shows ranges, an exception and the line about keeping drafts |
+| A report that is already in the log | Describe it as usual, then say the notes probably include this same report |
+| A blank line had split the Modes table in `SKILL.md` | Removed |
+
+Still open, and unchanged by this round: how to sort a unit that mixes
+general sentences with one or two named cases. Every round's helpers
+raised it, both sorting rules tried so far made the estimate worse, and
+one writer's reports cannot settle it. The skill keeps its answer: call
+it uncertain.
+
+The description did not change in this round (1,023 characters), so the
+trigger evaluation was not rerun.

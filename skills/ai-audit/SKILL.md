@@ -38,7 +38,6 @@ Read what the user is asking for and pick one. Default to **Both** when the requ
 | **Revise** | "make this sound human", "clean this up" | Rewritten text plus a short note on what changed |
 | **Both** | Ambiguous, or user wants to learn the patterns | Audit, then revision, then what was deliberately left alone |
 | **Checker** | The user brings a Turnitin, GPTZero or other detector result, or asks how AI checkers work | What the score means, where the flags cluster, what flagged and unflagged text differ in, what revision can and cannot do |
-
 | **Turnitin rate score** | The user says "Turnitin rate score" (or "Turnitin rate") about a draft | Key checks, then an assumed percentage range with the passages behind it |
 
 A Checker request often continues into Revise. Keep the two separate: explain the report first, then revise only if asked.
@@ -61,13 +60,13 @@ A Checker request often continues into Revise. Keep the two separate: explain th
 
 **In Checker mode,** read `references/ai-checkers.md` first; it is what Turnitin itself says. With a Turnitin AI Writing Report PDF, run `python scripts/checker_report.py <report.pdf>` (needs `pip install pymupdf`). It prints the prose in document order as blocks, runs of consecutive sentences that are all highlighted or all not, with tables and references removed.
 
-Explain the report by structure, not word by word. Turnitin scores each sentence in the context of its neighbours, and highlights usually fall on whole passages, so the questions are which passages, and how they are built:
+Explain the report by structure, not word by word. Turnitin scores each sentence in the context of its neighbours, and highlights usually fall on whole passages, so the questions are which passages, how they are built, and how their wording reads:
 
 1. State what the score is and is not.
 2. Say how the highlights fall: how many blocks, and what share of the highlighted sentences sit in blocks of three or more.
-3. For each highlighted block, say what kind of passage it is and where it starts and stops. Do the same for the unhighlighted blocks.
-4. Compare the two groups on the user's own text.
-5. Only then suggest revisions, passage by passage, from section 6 of that file.
+3. For each highlighted block, answer two questions: how is it built, and does the wording read even and polished or uneven and the writer's own? Say where the block starts and stops. Do the same for the unhighlighted blocks. A passage is a whole unit (a paragraph, a list item, a step); do not go sentence by sentence inside one. When a report has many blocks, group them by kind and give the sentence ranges, as in the example below.
+4. Compare the two groups on the user's own text, on both questions.
+5. Only then say what revision can do, passage by passage, from section 6 of that file, and that sentences near a revised passage can change state too. Rewrite text only if the user asks for it.
 
 `references/observed-structures.md` is the second layer: what real reports showed, with the number of writers each observation rests on. Use it to describe the user's blocks, always with that count, and never as Turnitin's rule or as a template to write to. When the user offers a report to improve the skill, follow "Adding a report" in that file.
 
@@ -125,10 +124,10 @@ If density is genuinely low, say so and stop. Do not manufacture findings to fil
 ```
 **Score:** 40% of evaluated prose sentences flagged (tables, headings and references are not evaluated). This is Turnitin's estimate, not a finding of misconduct.
 **How the highlights fall:** 5 blocks, 3 to 9 sentences long; 27 of the 30 highlighted sentences sit in blocks of three or more. Turnitin marked passages here, not scattered sentences.
-**Highlighted passages:** the opening definition and the sentence announcing "three factors"; the three factor paragraphs, each built label, explanation, benefit; the closing summary.
-**Unhighlighted passages:** the method section, which walks through your own survey numbers; the limitations paragraph.
-**What separates them here:** the highlighted passages explain in general terms and share one build; the unhighlighted ones work through particulars only this study has. In the one writer logged so far, the same split appeared.
-**What revision can do:** rework the highlighted passages as passages (see below). It cannot guarantee a score, and humanizer tools are detected and count against you.
+**Highlighted passages:** the opening definition and the sentence announcing "three factors" (sentences 1-4); the three factor paragraphs, each built label, explanation, benefit (12-33); the closing summary (58-63).
+**Unhighlighted passages:** the method section, which walks through your own survey numbers (34-52); the limitations paragraph (53-57).
+**What separates them here:** in build, the highlighted passages explain in general terms and share one shape, while the unhighlighted ones work through particulars only this study has. In wording, the highlighted passages read evenly polished; the method section keeps your own plainer phrasing. In the one writer logged so far, the same split appeared. Exceptions here: sentence 41 is general and stayed clear.
+**What revision can do:** rework the highlighted passages as passages (see below), and expect sentences next to them to change state as well. It cannot guarantee a score, and humanizer tools are detected and count against you. If the work is your own, keep your drafts and version history.
 ```
 
 Then, if asked, the revision in the usual format. Keep quotes from the report short, as in an audit.
@@ -141,7 +140,7 @@ Then, if asked, the revision in the usual format. Keep quotes from the report sh
 **Expected highlighted:** the opening definition and "three factors" signpost (¶1); the three factor paragraphs, built alike (¶2-4); the closing summary (¶9). 22 of 55 sentences.
 **Expected clear:** your survey method and results (¶5-7); the limitations (¶8).
 **Uncertain:** the recommendation paragraph, which mixes a general list with your own figures. 9 sentences.
-**What this rests on:** Turnitin's own statements, plus passage types seen in 1 writer's reports. On the essay the log was first built from, best guesses landed within 8 points. On a second essay by the same writer, checked blind, they ran high by up to 21 points and the range missed Turnitin's score in 5 of 9 runs. The method is untested on any other writer. Short drafts can come out near all or nothing.
+**What this rests on:** Turnitin's own statements, plus passage types seen in 1 writer's reports. On the essay the log was first built from, best guesses landed within 10 points. On a second essay by the same writer, checked blind, they ran high by up to 21 points and the range missed Turnitin's score in 5 of 9 runs. The method is untested on any other writer. Short drafts can come out near all or nothing.
 ```
 
 Take the writer count and the test figures from `references/observed-structures.md` (sections 1 and 6) as it stands, not from this example.
