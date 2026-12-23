@@ -286,14 +286,23 @@ audit.
 it predicts as AI-generated, so estimate in sentences:
 
 1. List the prose sentences Turnitin would evaluate and count them. Call
-   the count N.
-   - A heading, table caption or bullet label standing alone is not a
-     sentence. Leave it out of every count.
-   - Where a heading or label runs straight into a sentence, as pasted text
-     often does ("Risks. The first risk is..."), count the sentence once
-     and ignore the heading words.
-   - A bullet written as a full sentence counts. So does a sentence that
-     the paste has cut short.
+   the count N. The unit is the sentence, never the line, bullet or
+   paragraph: one line can hold no sentence, one, or several.
+   - **A heading-only line counts as zero.** A heading, table caption or
+     bullet label with nothing after it on its line is not a sentence.
+     Leave it out of every count.
+   - **A heading or label followed by a sentence on the same line counts
+     as that sentence only.** Pasted text often runs them together
+     ("Risks. The first risk is..."). The heading or label is not a
+     sentence of its own, whatever punctuation ends it. Ignore its words
+     and count what follows.
+   - **A bullet label plus a full-sentence bullet is therefore one
+     sentence, not two.** "Cost. Panels are cheaper than in 2015." counts
+     once. If two full sentences follow the label, the line counts as two.
+   - A bullet written as a full sentence counts, with or without a label.
+     A label followed only by a fragment ("Cost: lower than in 2015") is a
+     short non-sentence bullet and counts as zero.
+   - A sentence that the paste has cut short counts.
 2. Read the draft as passages. For each, decide what kind of passage it is,
    using Turnitin's statements in section 5 first and the block types in
    `observed-structures.md` second.
@@ -308,7 +317,9 @@ it predicts as AI-generated, so estimate in sentences:
    they cannot say, judge from the phrasing and mark doubtful cases
    uncertain.
 5. Work out three figures from the counts, where H is the number of
-   expected-highlighted sentences and U the number of uncertain ones:
+   expected-highlighted sentences and U the number of uncertain ones. A
+   sentence takes the state of the passage it sits in. N, H and U are all
+   sentence counts from step 1, so a line holding two sentences adds two:
    - low end = H / N
    - high end = (H + U) / N
    - best guess = (H + U / 3) / N
@@ -322,7 +333,13 @@ it predicts as AI-generated, so estimate in sentences:
 6. If the whole range sits under 20%, add that Turnitin shows `*%` there
    and no number.
 
-**What to say with it, every time:**
+**How to state the counts.** In the report, give H and U as sentences out
+of N: "22 of 55 sentences" expected highlighted, "9 of 55 sentences"
+uncertain. The expected-clear sentences are the rest, N minus H minus U,
+and need no count of their own. Never give a count in lines, bullets or
+paragraphs.
+
+**What to say with the estimate, every time:**
 
 - It is an assumption, not a Turnitin result, and Turnitin's model changes.
 - What it rests on: the number of writers in `observed-structures.md`.
@@ -330,7 +347,30 @@ it predicts as AI-generated, so estimate in sentences:
 - A short draft can come out near all or nothing (section 2).
 - It says nothing about who wrote the text.
 
-**What not to do with it:** do not promise that a revision reaches a
-number, do not re-estimate after every small edit to steer the draft toward
-the detector, and do not give the estimate to someone judging another
-person's work as if it were evidence.
+**What not to do with the estimate:** do not promise that a revision
+reaches a number, do not re-estimate after every small edit to steer the
+draft toward the detector, and do not give the estimate to someone judging
+another person's work as if it were evidence.
+
+**A line-by-line list.** The report has no such list, and the estimate
+does not need one. Give one only if the user asks for a line-by-line or
+sentence-by-sentence prediction, and build it this way:
+
+- One entry per counted sentence, in document order, each with one state:
+  expected highlighted, expected clear or uncertain. The list has exactly
+  N entries.
+- A line that holds two sentences gets two entries, even when both have
+  the same state. If the lines are numbered, keep the number and add a
+  letter: 12a, 12b. This is how to show a line whose sentences differ,
+  which happens where one passage ends and the next begins on the same
+  line. Never give such a line one state, and never call it "mixed".
+- A heading-only line gets no entry. If the user wants every line shown,
+  write "not counted" beside it.
+- Any mark belongs to a sentence, not to a line. If "x" marks expected
+  highlighted, a line with two expected-highlighted sentences carries two
+  marks, and a line with one of each carries one, on the entry it belongs
+  to. The number of marks equals H, and the uncertain entries number U.
+- Say with the list that the method sorts passages, and that sentence by
+  sentence it has in several test runs done no better than guessing one
+  state for every sentence (see "Test record" in
+  `observed-structures.md`).

@@ -638,3 +638,23 @@ Still open, and now raised by nearly every helper: where a passage begins
 and ends when general sentences and named cases alternate; a citation or a
 sentence that the paste has split onto its own line; and rounding half
 points when widening. The first is the cause of the high estimates above.
+
+### Wording round: lines, sentences and how counts are stated
+
+Three points in the rate score steps were reworded. The method, the
+formulas and every figure are unchanged, and no test runs were made for
+this round.
+
+| Point | Wording now |
+|---|---|
+| Heading-only line or heading run into a sentence | A heading-only line counts as zero. A heading or label followed by a sentence on the same line counts as that sentence only, so a bullet label plus a full-sentence bullet is one sentence, not two |
+| Line-by-line prediction | One entry per sentence, not per line. A line holding two sentences gets two entries (12a, 12b), each with its own state. A line is never given one state for two differing sentences |
+| What "x" marks, and how counts are stated | Any mark stands for one sentence, so the number of marks equals the expected-highlighted count. The report gives the expected-highlighted and uncertain counts as sentences out of the total; the clear sentences are the rest |
+
+The changes are in `SKILL.md` (rate score steps and report format) and
+`references/ai-checkers.md` section 7. The description did not change, so
+the trigger evaluation was not rerun.
+
+Not changed, but noticed: the example report in `SKILL.md` shows 35-60%
+beside 22 of 55 highlighted and 9 uncertain sentences. The method gives
+38-58% for those counts. The example's figures were left as they are.
