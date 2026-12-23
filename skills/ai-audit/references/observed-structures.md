@@ -412,16 +412,17 @@ How to read this record:
   Every range held the score, but only because ranges doubled, from
   about 21 points to about 44. The class took about two-fifths of each
   draft that had not been reworked, and 57% of its sentences were
-  highlighted: close to a coin flip,
-  so naming it added width and no accuracy. No other weight for the class
-  did better than the method as it stands. Do not add a mixed class
-  unless reports from more writers show which way such units go.
+  highlighted: close to a coin flip, so naming it added width and no
+  accuracy. No other weight for the class did better than the method as
+  it stands. Do not add a mixed class unless reports from more writers
+  show which way such units go.
 - **What the firm calls are worth.** In the 45 runs on the method as it
   stands, sentences Opus called "expected highlighted" were highlighted
   about 80% of the time, and those it called "expected clear" about 22%.
   Across all three models the figures were 71% and 27%.
-- **The polished version of essay 2 came out 10 to 14 points low in every
-  Opus run, with and without the mixed class.** The method sorts by how a
+- **The polished version of essay 2 came out 10 to 14 points low in all
+  six Opus runs of these two rounds, three with the mixed class and three
+  without.** An earlier round had it 4 points low. The method sorts by how a
   passage is built, and that version differs from the rough one mainly in
   wording (section 4). The error that remains looks like wording, which
   the estimate does not use.
