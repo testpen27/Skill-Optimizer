@@ -761,3 +761,74 @@ it uncertain.
 
 The description did not change in this round (1,023 characters), so the
 trigger evaluation was not rerun.
+
+### Sixth round: a separate "mixed" class, tested and rejected
+
+**The question.** Every round's helpers asked how to sort a unit that
+mixes general sentences with one or two named cases. Two sorting rules had
+already made the estimate worse. The idea tested here: stop guessing, give
+such units a class of their own, and count them at their measured rate.
+
+**What the earlier runs said.** In the 45 runs of the fifth round,
+checked sentence by sentence against the reports:
+
+| The model called the sentence | Turnitin highlighted it |
+|---|---|
+| Expected highlighted | 71% of the time |
+| Expected clear | 27% |
+| Uncertain | 51% |
+
+The method counts an uncertain sentence as a third. Recounting the fifth
+round's rejected whole-unit runs with a higher weight looked better (5.8
+points off against 7.5), but that weight was chosen on the runs it was
+scored on, and most of the gain came from the smallest model.
+
+**The test.** A scratch copy of the skill with four classes: expected
+highlighted, expected clear, mixed (a general unit with one or two named
+sources, cases or figures, and the odd item in a list), and uncertain.
+Best guess = highlighted + half of mixed + a third of uncertain; the
+half was fixed before the runs. Fifteen runs with Opus only, three on each
+of the five reports. Compared with the 15 Opus runs of the
+fifth round on the text that ships.
+
+| | Method as it stands | With a mixed class |
+|---|---|---|
+| Average gap, either direction | 5.2 points | 6.3 points |
+| Largest gap | 14 | 12 |
+| Essay 1 | 3.8 | 6.5 |
+| Essay 2 | 6.1 | 6.2 |
+| Score inside range | 13 of 15 | 15 of 15 |
+| Typical range width | 21 points | 44 points |
+
+| Report | Method as it stands | With a mixed class |
+|---|---|---|
+| Essay 1, draft 1 | -7, -2, +6 | -9, -9, -12 |
+| Essay 1, draft 2 (held out) | +1, +6, -1 | -3, -4, -2 |
+| Essay 2, rough (not blind) | -1, +3, +3 | +4, +4, +7 |
+| Essay 2, polished (not blind) | -13, -14, -14 | -10, -10, -12 |
+| Essay 2, reworded (not blind) | -3, 0, -4 | +1, +5, +3 |
+
+Reading:
+
+- The mixed class did not improve the best guess. It was a point worse
+  overall and clearly worse on essay 1.
+- All 15 ranges held Turnitin's score, but the ranges doubled in width. A
+  range of 44 points says little.
+- The class is real and too large to help. It took about two-fifths of
+  each draft that had not been reworked, and 57% of its sentences were
+  highlighted. Naming a coin flip adds width, not accuracy.
+- Recounting these runs with other weights for the class gave 6.0 points
+  at best, still behind 5.2.
+- The firm calls were sound: with this model, "expected highlighted" was
+  right for 82% of sentences and "expected clear" for 78%.
+- The polished version of essay 2 came out 10 to 14 points low in all six
+  runs, under both methods. Both sort by how a passage is built, and that
+  version differs from the rough one mainly in wording. The error that
+  remains looks like wording, which the estimate does not use. Letting the
+  wording question inform the estimate is the next thing worth testing; it
+  has not been tried.
+
+**Decision.** The estimate steps stay as they are. The log's test record
+now carries this result, so the mixed class is not tried again without
+reports from more writers. The description did not change, so the trigger
+evaluation was not rerun.
