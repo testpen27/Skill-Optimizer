@@ -141,7 +141,7 @@ Then, if asked, the revision in the usual format. Keep quotes from the report sh
 **Expected highlighted:** the opening definition and "three factors" signpost (¶1); the three factor paragraphs, built alike (¶2-4); the closing summary (¶9). 22 of 55 sentences.
 **Expected clear:** your survey method and results (¶5-7); the limitations (¶8).
 **Uncertain:** the recommendation paragraph, which mixes a general list with your own figures. 9 sentences.
-**What this rests on:** Turnitin's own statements, plus passage types seen in 1 writer's reports. Best guesses have landed within 7 points on the one writer checked so far, and a repeat of the same check moved by up to 9 points; the method is untested on anyone else. Short drafts can come out near all or nothing.
+**What this rests on:** Turnitin's own statements, plus passage types seen in 1 writer's reports. On the essay the log was first built from, best guesses landed within 8 points. On a second essay by the same writer, checked blind, they ran high by up to 21 points and the range missed Turnitin's score in 5 of 9 runs. The method is untested on any other writer. Short drafts can come out near all or nothing.
 ```
 
 Take the writer count and the test figures from `references/observed-structures.md` (sections 1 and 6) as it stands, not from this example.

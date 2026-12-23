@@ -539,3 +539,102 @@ lines with figures (the earlier wording stays, with no threshold); what to
 do when the writer has revised and cannot say which parts; how to round
 when widening leaves half points; and a short closing passage, which is
 neither "between two longer ones" nor clearly its own type.
+
+### Fourth round: a second essay added to the log
+
+The writer supplied three more Turnitin reports. They are three versions of
+one new essay, a different piece from the one the log was built on. That
+made a real blind check possible for the first time: the log held nothing
+from this essay.
+
+**Step 1: blind estimate, before anything was added.** Nine runs on the
+skill as shipped after the third round.
+
+| Version | Model | Range width | Best guess minus Turnitin's score | Score inside range | Sentence agreement |
+|---|---|---|---|---|---|
+| Rough | Haiku | 20 points | +21 | no | 61% |
+| Rough | Sonnet | 24 | +12 | no | 61% |
+| Rough | Opus | 26 | +12 | no | 71% |
+| Polished | Haiku | 26 | +13 | no | 63% |
+| Polished | Sonnet | 27 | -1 | yes | 51% |
+| Polished | Opus | 31 | 0 | yes | 65% |
+| Reworded | Haiku | 20 | +11 | no | 52% |
+| Reworded | Sonnet | 27 | +3 | yes | 54% |
+| Reworded | Opus | 25 | +6 | yes | 60% |
+
+Seven of nine best guesses were above Turnitin's score and five of nine
+ranges missed it. Guessing the more common state for every sentence would
+have scored 51% to 63%, and six of the nine runs were at or within a few
+points of that. The earlier record, every range right and best guesses
+within 7 points, came from the essay the log was built on and did not carry
+over.
+
+The misses had one main source. The models marked general sentences as
+highlighted one at a time. Turnitin had left whole passages clear when they
+were built around named cases, general sentences included.
+
+**Step 2: what the three reports added to the log.**
+
+- Highlights came as passages again: 93% to 99% of highlighted sentences
+  sat in blocks of three or more, as in essay 1.
+- The opening section of the rough version, 32 sentences built around
+  named cases, was clear from end to end. The closing part sat in one
+  highlighted block of 32 sentences.
+- Citations disagreed with essay 1. Here, sentences with a citation were
+  highlighted less often than average, because of where they sat.
+- The reports split four passages, each between whole items: the items
+  tied to a named source stayed clear and the general ones were
+  highlighted.
+- Two versions differed only by small wording changes. The polished one
+  had 23 more highlighted sentences, 16 of them in sentences that were
+  word-for-word the same in both.
+- Heavy sentence-by-sentence rewording left about three in four of the
+  reworded sentences highlighted.
+- Two new block types: a table restated in prose, and a case for one
+  position.
+
+The order of the three versions was read from the text and has not been
+confirmed by the writer. The log words the comparisons so they hold either
+way.
+
+**Step 3: retest with the essay in the log.** Fifteen runs. The essay 2
+rows are no longer blind.
+
+| Report | Model | Range width | Best guess minus Turnitin's score | Score inside range | Sentence agreement |
+|---|---|---|---|---|---|
+| Essay 2, rough | Haiku | 20 points | +23 | no | 56% |
+| Essay 2, rough | Sonnet | 28 | +11 | no | 59% |
+| Essay 2, rough | Opus | 20 | +5 | yes | 82% |
+| Essay 2, polished | Haiku | 28 | -4 | yes | 57% |
+| Essay 2, polished | Sonnet | 33 | -9 | yes | 57% |
+| Essay 2, polished | Opus | 20 | -4 | yes | 75% |
+| Essay 2, reworded | Haiku | 20 | +17 | no | 56% |
+| Essay 2, reworded | Sonnet | 20 | +14 | no | 53% |
+| Essay 2, reworded | Opus | 21 | +3 | yes | 63% |
+| Essay 1, draft 1 | Haiku | 22 | -3 | yes | 67% |
+| Essay 1, draft 1 | Sonnet | 27 | -7 | yes | 56% |
+| Essay 1, draft 1 | Opus | 20 | +4 | yes | 83% |
+| Essay 1, draft 2 (held out) | Haiku | 65 | -8 | yes | 70% |
+| Essay 1, draft 2 (held out) | Sonnet | 31 | +3 | yes | 67% |
+| Essay 1, draft 2 (held out) | Opus | 40 | +1 | yes | 73% |
+
+Reading:
+
+- Essay 1 did not get worse. All six ranges held Turnitin's score and best
+  guesses were 1 to 8 points off, inside the 9 points a repeat moves by.
+- On essay 2, one model used the new observations well: within 5 points on
+  all three versions. The other two did not improve and still ran 11 to 23
+  points high on two versions, with the essay described in the log in front
+  of them.
+- So the new entries strengthen what the skill can say about how Turnitin
+  marks a report. They do not make the percentage estimate reliable. The
+  line the skill quotes with every estimate now says so: within 8 points on
+  the first essay, up to 21 points high and 5 of 9 ranges missed on the
+  second when blind, untested on any other writer.
+- Nothing in the method's steps was changed in this round. The description
+  did not change either, so the trigger evaluation was not rerun.
+
+Still open, and now raised by nearly every helper: where a passage begins
+and ends when general sentences and named cases alternate; a citation or a
+sentence that the paste has split onto its own line; and rounding half
+points when widening. The first is the cause of the high estimates above.

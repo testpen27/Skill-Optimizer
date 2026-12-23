@@ -6,18 +6,29 @@ Turnitin changes its pages. This file holds what was *observed* in real
 reports: how the highlights fell, and on what kinds of passage. It is
 evidence, not Turnitin's rules, and it is meant to grow.
 
-**Evidence so far: 1 writer, 2 reports.** Both reports are drafts of one
-long-form academic essay in English, checked in October 2026, each about 125
-prose sentences. Roughly two-thirds of the sentences were highlighted in the
-first draft and two-fifths in the second. Everything below describes that
-one writer. Say so whenever you use it.
+**Evidence so far: 1 writer, 2 essays, 5 reports.** All five are on
+long-form academic essays in English by the same writer.
+
+- **Essay 1:** two drafts, checked in October 2026, each about 125 prose
+  sentences. Roughly two-thirds of the sentences were highlighted in the
+  first draft and two-fifths in the second.
+- **Essay 2:** three versions, checked on one day in December 2026, each
+  about 170 to 180 prose sentences. Between half and two-thirds of the
+  sentences were highlighted, depending on the version. They are called
+  the rough, the polished and the reworded version here. That is the
+  likely order of writing, read from the text; the writer has not
+  confirmed it, so the comparisons in section 4 are worded to hold either
+  way.
+
+Everything below describes that one writer. Say so whenever you use it.
+Where the two essays disagree, both results are given.
 
 ## Contents
 
 1. How to use this file
 2. How the highlights fall
 3. Block types
-4. What changed between two drafts
+4. What changed between drafts
 5. Adding a report
 6. Test record
 7. Log
@@ -47,37 +58,59 @@ on it. Until then it is "seen in N of M writers".
 
 ## 2. How the highlights fall
 
-Measured on the two reports, tables and references excluded.
+Measured on the five reports, tables and references excluded.
 
-| Observation | Draft 1 | Draft 2 |
-|---|---|---|
-| Highlighted sentences sitting in blocks of 3 or more | 93% | 91% |
-| Highlighted blocks, median length | 5 sentences | 4 sentences |
-| Longest highlighted block | 21 sentences | 8 sentences |
-| Highlighted sentences standing alone | 4 | 5 |
+| Observation | Essay 1, draft 1 | Essay 1, draft 2 | Essay 2, rough | Essay 2, polished | Essay 2, reworded |
+|---|---|---|---|---|---|
+| Highlighted sentences sitting in blocks of 3 or more | 93% | 91% | 93% | 99% | 94% |
+| Highlighted blocks, median length | 5 sentences | 4 | 4 | 11 | 10 |
+| Longest highlighted block | 21 sentences | 8 | 32 | 32 | 20 |
+| Highlighted sentences standing alone | 4 | 5 | 4 | 1 | 2 |
 
-- **Highlights came as passages, not as scattered sentences.** Nine in ten
-  highlighted sentences sat in a block of three or more. This fits
-  Turnitin's statement that each sentence is scored "in context with the
-  surrounding text".
+- **Highlights came as passages, not as scattered sentences.** In all five
+  reports, at least nine in ten highlighted sentences sat in a block of
+  three or more. This fits Turnitin's statement that each sentence is
+  scored "in context with the surrounding text".
 - **Blocks followed units of the argument.** A block usually began where a
   list, a recommendation or a summary began, and ended where the writer
   turned to particulars.
-- **Inside a block, sentence features did not protect a sentence.** In draft
-  1, sentences carrying a citation were highlighted at about the same rate
-  as sentences overall (16 of 25). Sentences working with specific figures were
-  highlighted when they sat inside a highlighted list, and left alone when
-  they sat inside an unhighlighted passage. A sentence with a clear
-  grammatical slip was highlighted along with its neighbours.
-- **The reverse held too.** Short, plain connecting sentences stayed
-  unhighlighted inside unhighlighted passages.
-- **Tables were not highlighted.** This matches Turnitin's exclusions.
+- **Inside a block, sentence features did not protect a sentence.** In
+  essay 1, sentences carrying a citation were highlighted at about the same
+  rate as sentences overall (16 of 25). Sentences working with specific
+  figures were highlighted when they sat inside a highlighted list, and
+  left alone when they sat inside an unhighlighted passage. A sentence with
+  a clear grammatical slip was highlighted along with its neighbours. In
+  essay 2, named organisations and cited figures inside the closing block
+  were highlighted with everything around them.
+- **The reverse held too, and essay 2 showed it at scale.** Short, plain
+  connecting sentences stayed unhighlighted inside unhighlighted passages
+  in essay 1. In essay 2's rough version the opening section, 32 sentences
+  built around named cases and their figures, was clear from end to end.
+  About half of those sentences were general statements with no name or
+  figure in them. They stayed clear with the passage.
+- **Citations: the two essays disagree.** In essay 2, sentences carrying a
+  citation were highlighted less often than sentences overall in all three
+  versions (7 of 27 in the rough version, against about half overall).
+  Most of them sat in passages that worked through particulars, which were
+  clear as passages. Read it as a fact about where the citations sat, not
+  as protection.
+- **The end of the document carried the most highlights.** The last fifth
+  was the most highlighted fifth in 4 of the 5 reports, and the last
+  sentence was highlighted in all 5. In two versions of essay 2 the last
+  section and a half sat in one block of 32 sentences. Both essays put
+  their recommendations and summaries there, so this may be the passage
+  type and not the position.
+- **The opening carried the fewest in essay 2**: 2 of the first 34
+  sentences in the rough version. Essay 1 did not show this. Its opening
+  was over half highlighted.
+- **Tables were not highlighted.** This matches Turnitin's exclusions. A
+  table restated in prose was highlighted (section 3).
 - **Bullets written as full sentences were highlighted**: 5 of 6 bullet
-  openers in draft 1.
+  openers in essay 1, draft 1. Essay 2 had no bullets.
 - **Tells did not predict highlights.** An unhighlighted sentence used a
   negative parallelism from `tells.md`; highlighted definitions used none.
 - **Sentence length did not separate the groups.** Both averaged about 20
-  words.
+  words in essay 1 and about 26 in essay 2.
 
 What follows for reading a report: ask why a *passage* is highlighted, and
 where it starts and stops, before asking about any one sentence in it.
@@ -85,32 +118,53 @@ where it starts and stops, before asking about any one sentence in it.
 ## 3. Block types
 
 The shapes show how a passage is built. Bracketed slots stand for any
-content. "Seen" counts blocks of that type in draft 1; a block counts as
-highlighted when most of its sentences were.
+content. "Seen" counts passages of that type in the first report studied
+on each essay (essay 1, draft 1; essay 2, rough version). A passage counts
+as highlighted when most of its sentences were. A dash means the type did
+not come up in that essay.
 
 **Mostly highlighted in the writer studied**
 
-| Block type | Shape | Turnitin risk it may match | Highlighted / seen |
-|---|---|---|---|
-| Definition, then signpost | [Term] is [standard definition]. [This case] is covered in [number] [reasons, criteria, parts]. | Paraphrase without new ideas; probable wording | 3 / 3 |
-| Signposted list of matched items | [Label]. [Two or three sentences of general explanation]. Repeated at similar length for each item. | Little structural variation | 3 / 4 |
-| Recommendation sequence | First, [actor] should [action]. [Its benefit]. Second, [actor] should [action]. | Probable wording; little structural variation | 1 / 1 |
-| Parallel survey of options | [Option A] fits [well] because [reason]. [Option B] fits [partly] because [reason]. | Little structural variation | 1 / 2 |
-| Requirement list | [Actor] needs or must fund [a list of general requirements]. | Probable wording | 2 / 2 |
-| General consequences | [A group] faces or must [a general implication], with no particular case attached. | Paraphrase without new ideas | 2 / 2 |
-| Closing summary | Across [all parts], [one common theme]. [Each part restated in a clause]. | Repeats itself | 1 / 1 |
+| Block type | Shape | Turnitin risk it may match | Essay 1: highlighted / seen | Essay 2: highlighted / seen |
+|---|---|---|---|---|
+| Definition, then signpost | [Term] is [standard definition]. [This case] is covered in [number] [reasons, criteria, parts]. | Paraphrase without new ideas; probable wording | 3 / 3 | 1 / 1 |
+| Signposted list of matched items | [Label]. [Two or three sentences of general explanation]. Repeated at similar length for each item. | Little structural variation | 3 / 4 | 3 / 3, one of them split |
+| Recommendation sequence | First, [actor] should [action]. [Its benefit]. Second, [actor] should [action]. | Probable wording; little structural variation | 1 / 1 | 3 / 6, and the other 3 were split |
+| Parallel survey of options | [Option A] fits [well] because [reason]. [Option B] fits [partly] because [reason]. | Little structural variation | 1 / 2 | 0 / 1 |
+| Requirement list | [Actor] needs or must fund [a list of general requirements]. | Probable wording | 2 / 2 | - |
+| General consequences | [A group] faces or must [a general implication], with no particular case attached. | Paraphrase without new ideas | 2 / 2 | - |
+| Closing summary | Across [all parts], [one common theme]. [Each part restated in a clause]. | Repeats itself | 1 / 1 | - |
+| Table restated in prose | [Item] receives [amount] ([share]), [item] receives [amount]. The last column shows [what the table already shows]. | Little structural variation; repeats itself | - | 1 / 1 |
+| Case for one position | [This] is the most important [issue], because [general reasoning that links the other parts]. | Paraphrase without new ideas | - | 1 / 1 |
 
 **Mostly not highlighted in the writer studied**
 
-| Block type | Shape | Highlighted / seen |
-|---|---|---|
-| Opening exposition applied to a named case | How [a mechanism] works, stepped through with [one named case], in the writer's own plain phrasing | 0 / 1 |
-| Worked comparison of figures | [Several figures or estimates] set against each other, with [a doubt about the writer's own evidence] | 0 / 1 |
-| List whose items carry particulars | Second, [a specific fact with its figure]. Third, [another]. Items differ in length and content. | 0 / 1 |
-| Stated assumptions | [What the writer takes as given for this case], set out before the analysis | 0 / 1 |
-| Particulars of an event | [Conditions, dates and named parties], listed with specifics | 0 / 1 |
+| Block type | Shape | Essay 1: highlighted / seen | Essay 2: highlighted / seen |
+|---|---|---|---|
+| Opening exposition applied to a named case | How [a mechanism] works, stepped through with [one named case], in the writer's own plain phrasing | 0 / 1 | - |
+| Worked comparison of figures | [Several figures or estimates] set against each other, with [a doubt about the writer's own evidence] | 0 / 1 | - |
+| List whose items carry particulars | Second, [a specific fact with its figure]. Third, [another]. Items differ in length and content. | 0 / 1 | 0 / 3, one of them split |
+| Stated assumptions | [What the writer takes as given for this case], set out before the analysis | 0 / 1 | - |
+| Particulars of an event | [Conditions, dates and named parties], listed with specifics | 0 / 1 | - |
 
-Two cautions about this table:
+How essay 2's split passages divided:
+
+- **A matched list, split.** Three items of similar length. The first
+  opened with a cited figure and stayed clear. The other two were general
+  explanation throughout and were highlighted.
+- **A list carrying particulars, split.** Four items. Three were tied to a
+  named programme, body or report and stayed clear. The one item argued
+  from general reasoning alone was highlighted.
+- **Two recommendation sequences, split the same way.** The steps tied to
+  a named source or case stayed clear. The general "should" statements
+  that followed were highlighted.
+- **One recommendation passage alternated** in runs of one to four
+  sentences. It fits no rule here.
+- **The survey of options that stayed clear** worked each option through a
+  named organisation and its figures. The one highlighted in essay 1 gave
+  each option a general reason.
+
+Cautions about this table:
 
 - **The same type went both ways.** One list of matched items was not
   highlighted: the one whose items each carried a specific fact (it is
@@ -120,16 +174,29 @@ Two cautions about this table:
   against particulars worked through" than to any one sentence shape.
 - **When types overlap, the enclosing passage decided.** A list of general
   explanations with one or two figure-heavy items was highlighted as a
-  whole, in both lists where that came up. The list that stayed clear was
-  different in kind: every item was a particular fact. Do not split a list
-  item by item unless the report itself does, and when a list sits between
-  the two cases, call it uncertain.
+  whole, in both lists where that came up in essay 1. The list that stayed
+  clear was different in kind: every item was a particular fact. Do not
+  split a list item by item unless the report itself does, and when a list
+  sits between the two cases, call it uncertain.
+- **It decided in the other direction too.** In essay 2, general sentences
+  inside a passage built around named cases stayed clear with the passage
+  (section 2). Do not mark a sentence highlighted because it is general
+  when the passage around it works through particulars.
+- **Essay 2's reports did split some passages** (above). Each split fell
+  between whole items or whole steps, never inside one, and followed the
+  same line: tied to a named source, or general.
+- **Phrasing mattered as well as type.** In essay 2, passages changed
+  state between versions when only their wording was polished (section 4).
+  A type describes how a passage is built. It does not capture how
+  predictable its wording is, and Turnitin names both.
 - **Short passages are the least certain.** Stretches of one to three
   sentences between two longer blocks went either way.
 - **Every count is out of a handful of blocks from one writer.** "1 / 1"
   means it happened once.
 
-## 4. What changed between two drafts
+## 4. What changed between drafts
+
+### Essay 1: two drafts
 
 The writer revised about a third of the essay and resubmitted it.
 
@@ -150,6 +217,52 @@ The writer revised about a third of the essay and resubmitted it.
   ten of them highlighted, including the closing summary. The percentage
   fell for that reason too, with nothing about the remaining text changed.
 
+### Essay 2: three versions
+
+**Rough against polished: small wording changes, more highlights.** The
+two versions matched except for 36 sentences with a small edit each
+(grammar, tighter wording, a stock linking phrase present or absent) and 6
+sentences found only in the rough one. Nothing was restructured.
+
+- Of the 36 sentences that differed in wording, 7 were clear in the rough
+  version and highlighted in the polished one. None went the other way.
+- Of the sentences that were word-for-word the same, 16 were clear in the
+  rough version and highlighted in the polished one. One went the other
+  way. Most sat beside a sentence that differed.
+- One sentence differed by a single comma. It and two identical
+  neighbours were clear in one version and highlighted in the other.
+- In all, the polished version had 23 more highlighted sentences.
+
+The rougher wording was the less highlighted. This fits Turnitin's
+statement that it looks for consistently probable wording: the passages
+that were clear only in the rough version carried the writer's own uneven
+phrasing, slips included. It does not mean a slip protects a sentence. In
+essay 1 a sentence with a slip was highlighted with its neighbours.
+
+**Polished against reworded: heavy rewording, and the highlights moved.**
+Most of the highlighted text differed between these two: 90 sentences
+reworded, and 29 sentences in the polished version standing where the
+reworded one has 42 others.
+
+- Of 74 sentences highlighted in the polished version and reworded in the
+  other, 54 were still highlighted there and 20 were clear.
+- Of the 42 sentences found only in the reworded version, 25 were
+  highlighted.
+- 16 sentences clear in the polished version were highlighted in the
+  reworded one. Eleven of them were word-for-word the same.
+- The reworded version had fewer highlights than the polished one and more
+  than the rough one.
+
+Rewording sentence by sentence, with the passages built the same way, left
+about three in four of those sentences highlighted. Compare essay 1, where
+rebuilding a list as connected prose cleared most of it.
+
+**Across both essays.** Sentences that were not touched changed state in
+every comparison: 11 in essay 1, 17 and 12 in essay 2's two. In essay 1
+they mostly cleared. In essay 2 they mostly went the other way. A change
+to a passage changes the reading of the sentences around it, and the
+direction cannot be assumed.
+
 ## 5. Adding a report
 
 When the user offers a report to strengthen this file:
@@ -160,7 +273,7 @@ When the user offers a report to strengthen this file:
 2. Run `checker_report.py` and type each block as in section 1, before
    looking at how the existing rows would predict it.
 3. Update the "Evidence so far" line. Two drafts of one piece count as one
-   writer. Note the month of the report: Turnitin updates its model, and an
+   writer, and so do two pieces by the same person. Note the month of the report: Turnitin updates its model, and an
    observation may not survive an update.
 4. For each block type seen, add the new counts beside the old ones, per
    writer. Add a row for a new type. Describe it by shape only, with no
@@ -178,26 +291,56 @@ first, from the text alone, then compare.
 
 | Checked | Report | Models | Best guess minus Turnitin's score | Score inside the range |
 |---|---|---|---|---|
-| December 2026 | Draft 1 (this log was built from it) | Haiku, Sonnet, Opus | -2, -4, -2 points | 3 of 3 |
-| December 2026 | Draft 2 (log cut back to draft 1 for the check) | Haiku, Sonnet, Opus | +2, -6, +3 points | 3 of 3 |
-| December 2026, second round | Draft 1 (this log was built from it) | Haiku, Sonnet, Opus | +4, +4, -1 points | 3 of 3 |
-| December 2026, second round | Draft 2 (log cut back to draft 1 for the check) | Haiku, Sonnet, Opus | -7, -3, -6 points | 3 of 3 |
-| December 2026, third round | Draft 1 (this log was built from it) | Haiku, Sonnet, Opus | +3, -3, -3 points | 3 of 3 |
-| December 2026, third round | Draft 2 (log cut back to draft 1 for the check) | Haiku, Sonnet, Opus | +1, -5, +1 points | 3 of 3 |
+| December 2026 | Essay 1, draft 1 (this log was built from it) | Haiku, Sonnet, Opus | -2, -4, -2 points | 3 of 3 |
+| December 2026 | Essay 1, draft 2 (log cut back to draft 1 for the check) | Haiku, Sonnet, Opus | +2, -6, +3 points | 3 of 3 |
+| December 2026, second round | Essay 1, draft 1 (this log was built from it) | Haiku, Sonnet, Opus | +4, +4, -1 points | 3 of 3 |
+| December 2026, second round | Essay 1, draft 2 (log cut back to draft 1 for the check) | Haiku, Sonnet, Opus | -7, -3, -6 points | 3 of 3 |
+| December 2026, third round | Essay 1, draft 1 (this log was built from it) | Haiku, Sonnet, Opus | +3, -3, -3 points | 3 of 3 |
+| December 2026, third round | Essay 1, draft 2 (log cut back to draft 1 for the check) | Haiku, Sonnet, Opus | +1, -5, +1 points | 3 of 3 |
+| December 2026, blind | Essay 2, rough version (nothing from essay 2 was in this log) | Haiku, Sonnet, Opus | +21, +12, +12 points | 0 of 3 |
+| December 2026, blind | Essay 2, polished version (same) | Haiku, Sonnet, Opus | +13, -1, 0 points | 2 of 3 |
+| December 2026, blind | Essay 2, reworded version (same) | Haiku, Sonnet, Opus | +11, +3, +6 points | 2 of 3 |
+| December 2026, after essay 2 was added | Essay 1, draft 1 | Haiku, Sonnet, Opus | -3, -7, +4 points | 3 of 3 |
+| December 2026, after essay 2 was added | Essay 1, draft 2 (log without that draft) | Haiku, Sonnet, Opus | -8, +3, +1 points | 3 of 3 |
+| December 2026, after essay 2 was added, not blind | Essay 2, rough version | Haiku, Sonnet, Opus | +23, +11, +5 points | 1 of 3 |
+| December 2026, after essay 2 was added, not blind | Essay 2, polished version | Haiku, Sonnet, Opus | -4, -9, -4 points | 3 of 3 |
+| December 2026, after essay 2 was added, not blind | Essay 2, reworded version | Haiku, Sonnet, Opus | +17, +14, +3 points | 1 of 3 |
 
 How to read this record:
 
-- It is one writer, three runs per model. The draft 1 rows are not
-  independent, and one model said so unprompted in every round: it
+- **The essay 2 blind rows are the only real test of prediction so far.**
+  The log held nothing from that essay when they were run. Seven of the
+  nine best guesses were above Turnitin's score, by up to 21 points, and
+  the range held the score in 4 of 9 runs. The method ran high on text it
+  had not seen.
+- **Where it ran high.** The models marked general sentences as
+  highlighted one at a time, inside passages that were built around named
+  cases. Turnitin left those passages clear as wholes. The miss was
+  largest on the rough version, whose wording was the least polished.
+  Sections 2 to 4 now record both findings.
+- **Adding essay 2 to this log did not fix it for every model.** With the
+  essay described here, one model came within 5 points on all three
+  versions. The other two still ran 11 to 23 points high on the rough and
+  reworded versions. A description of the passages was not enough for
+  them: they still sorted sentence by sentence where Turnitin had treated
+  the passage as one. Read a high estimate on a draft built around named
+  cases with that in mind.
+- **Essay 1 did not get worse** when essay 2 was added: six runs, all
+  inside the range, best guesses 1 to 8 points off.
+- **Sentence by sentence on essay 2**, the models agreed with Turnitin on
+  51% to 71% of sentences when blind and 53% to 82% afterwards. Guessing
+  the more common state throughout would score 51% to 63%.
+- The essay 1 rows are one essay, three runs per model. The draft 1 rows
+  are not independent, and one model said so unprompted in every round: it
   recognised the essay from this log.
 - The later rounds repeated the first on the same text. The same model on
   the same draft gave a best guess up to 9 points away from its own
   earlier answer. Read any single best guess as good to about 9 points either way,
   before counting the method's own error.
 - For draft 2 the models were told, as a user would say, that about a third
-  had been rewritten. Their ranges were 21 to 64 points wide, so "inside
+  had been rewritten. Their ranges were 21 to 65 points wide, so "inside
   the range" was not hard to achieve.
-- Sentence by sentence, the models agreed with Turnitin on 61% to 80% of
+- Sentence by sentence on essay 1, the models agreed with Turnitin on 56% to 83% of
   sentences. Guessing the more common state for every sentence would score
   59% to 64%, and in several runs a model did no better than that. The estimate is a count of passage types, not a reading of
   which sentences will be highlighted.
@@ -210,12 +353,15 @@ How to read this record:
 - An earlier version of the method had no "uncertain" class. On draft 2 it
   ran up to 22 points high, because it marked rewritten passages by type.
 
-Say it this way with an estimate: best guesses have landed within 7 points
-on the one writer checked so far, the same check repeated moved by up to 9
-points, and the method is untested on anyone else.
+Say it this way with an estimate: on the essay this log was first built
+from, best guesses landed within 8 points. On a second essay by the same
+writer, checked before it was added here, they ran high by up to 21
+points and the range missed Turnitin's score in 5 of 9 runs. The method
+is untested on any other writer.
 
 ## 7. Log
 
 | Added | Writers | Reports | Notes |
 |---|---|---|---|
 | December 2026 | 1 | 2 | First entries: two drafts of one essay, checked October 2026 |
+| December 2026 | 1 | 5 | Second essay by the same writer, three versions, checked December 2026. Disagrees with essay 1 on citations (highlighted less than average here) and on untouched sentences (here they mostly became highlighted). Its reports split one matched list, one list of particulars and two recommendation sequences, each between whole items. New rows: table restated in prose, case for one position. New finding: wording alone moved highlights |
