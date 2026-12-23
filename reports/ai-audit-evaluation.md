@@ -428,3 +428,57 @@ the user's request. The skill now runs on whichever model the chat is set
 to and names no model for any phase. The evidence behind the table was one
 writer, two reports and one run per model, which was too thin to tell the
 models apart. The three-model results above stay as a test record only.
+
+### Second round: optimizer and rate score rerun
+
+Run after the model table was removed, on the skill as it then stood.
+Optimizer first, rate-score checks after.
+
+Trigger evaluation, same description and the same 34 queries:
+
+| Probe model | Queries | Runs each | Correct runs |
+|---|---|---|---|
+| Sonnet, 21 train queries | 21 | 10 | 210/210 |
+| Sonnet, 13 held-out queries | 13 | 10 | 130/130 |
+| Opus | 34 | 3 | 102/102 |
+| Haiku | 34 | 3 | 100/102 |
+
+No rewrite was needed. Haiku missed one run each on two should-trigger
+queries (2 of 3 on both). Results: `results/ai-audit/v4-rerun/`.
+
+Rate score against the two real reports, same setup as the first round:
+
+| Report | Model | Range width | Best guess minus Turnitin's score | Score inside range | Sentence agreement | Change in best guess from round one |
+|---|---|---|---|---|---|---|
+| Draft 1 (log built from it) | Haiku | 20 points | +4 | yes | 63% | +6 |
+| Draft 1 (log built from it) | Sonnet | 20 | +4 | yes | 64% | +8 |
+| Draft 1 (log built from it) | Opus | 20 | -1 | yes | 80% | +1 |
+| Draft 2 (held out) | Haiku | 64 | -7 | yes | 63% | -9 |
+| Draft 2 (held out) | Sonnet | 39 | -3 | yes | 62% | +3 |
+| Draft 2 (held out) | Opus | 30 | -6 | yes | 70% | -9 |
+
+Reading:
+
+- Over both rounds, all twelve ranges contained Turnitin's score and best
+  guesses were 1 to 7 points off. The first round's "within 6 points" was
+  one point too kind, and the skill now says 7.
+- The same model on the same text moved its best guess by up to 9 points
+  between rounds. That is larger than the gaps to Turnitin's score, so the
+  two rounds cannot rank the models, and a single best guess should be
+  read as good to about 9 points either way.
+- Sentence agreement for Haiku and Sonnet (62% to 64%) was no better than
+  guessing the more common state for every sentence (59% to 64%). The
+  estimate works as a count of passage types. It is not a reliable reading
+  of which sentences will be highlighted.
+- The caveats from the first round stand: one writer, and draft 1 is not
+  independent of the log.
+
+On the made-up essay the three models again marked the same 18 of 33
+sentences (48-68% from two, 46-66% from one). Without the keyword, all
+three models gave no number and named "Turnitin rate score".
+
+The skill's test record and its example wording were updated to match.
+Points the helpers found unclear and that are not yet addressed: a heading
+fused to a sentence, whether the pattern script runs for a rate score,
+which low end the best guess starts from, and lists that mix general lines
+with figures.

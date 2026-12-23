@@ -172,31 +172,40 @@ When the user offers a report to strengthen this file:
 ## 6. Test record
 
 How close the Turnitin rate score method (`ai-checkers.md`, section 7) has
-come when checked against real reports. Quote the latest row with every
-estimate. Add a row whenever a new report allows a blind check: estimate
+come when checked against real reports. Quote the summary line at the end
+of this section with every estimate. Add a row whenever a new report allows a blind check: estimate
 first, from the text alone, then compare.
 
 | Checked | Report | Models | Best guess minus Turnitin's score | Score inside the range |
 |---|---|---|---|---|
 | December 2026 | Draft 1 (this log was built from it) | Haiku, Sonnet, Opus | -2, -4, -2 points | 3 of 3 |
 | December 2026 | Draft 2 (log cut back to draft 1 for the check) | Haiku, Sonnet, Opus | +2, -6, +3 points | 3 of 3 |
+| December 2026, second round | Draft 1 (this log was built from it) | Haiku, Sonnet, Opus | +4, +4, -1 points | 3 of 3 |
+| December 2026, second round | Draft 2 (log cut back to draft 1 for the check) | Haiku, Sonnet, Opus | -7, -3, -6 points | 3 of 3 |
 
 How to read this record:
 
-- It is one writer, one run per model. The draft 1 row is not independent,
-  and one model said so unprompted: it recognised the essay from this log.
+- It is one writer, two runs per model. The draft 1 rows are not
+  independent, and one model said so unprompted in both rounds: it
+  recognised the essay from this log.
+- The second round repeated the first on the same text. The same model on
+  the same draft gave a best guess up to 9 points away from its own first
+  answer. Read any single best guess as good to about 9 points either way,
+  before counting the method's own error.
 - For draft 2 the models were told, as a user would say, that about a third
-  had been rewritten. Their ranges were 35 to 57 points wide, so "inside
+  had been rewritten. Their ranges were 30 to 64 points wide, so "inside
   the range" was not hard to achieve.
-- Sentence by sentence, the models agreed with Turnitin on 64% to 77% of
+- Sentence by sentence, the models agreed with Turnitin on 62% to 80% of
   sentences. Guessing the more common state for every sentence would score
-  59% to 64%.
+  59% to 64%, and in the second round two of the three models did no better
+  than that. The estimate is a count of passage types, not a reading of
+  which sentences will be highlighted.
 - An earlier version of the method had no "uncertain" class. On draft 2 it
   ran up to 22 points high, because it marked rewritten passages by type.
 
-Say it this way with an estimate: best guesses have landed within 6 points
-on the one writer checked so far, and the method is untested on anyone
-else.
+Say it this way with an estimate: best guesses have landed within 7 points
+on the one writer checked so far, the same check repeated moved by up to 9
+points, and the method is untested on anyone else.
 
 ## 7. Log
 
