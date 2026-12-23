@@ -1,0 +1,1 @@
+description: "Check a questionnaire pilot test from SPSS output or data: Cronbach's alpha, item analysis, content validity and an APA report paragraph. Use for pilot test, reliability or ujian rintis requests."
