@@ -482,3 +482,60 @@ Points the helpers found unclear and that are not yet addressed: a heading
 fused to a sentence, whether the pattern script runs for a rate score,
 which low end the best guess starts from, and lists that mix general lines
 with figures.
+
+### Third round: fixes to the rate score steps
+
+Four points in the steps had been read differently by the test helpers in
+every round. All four were rewritten, then checked with the same nine runs.
+
+| Point | Change | Result |
+|---|---|---|
+| Headings | A heading, caption or bullet label standing alone is left out of every count; a heading that runs into a sentence does not stop the sentence counting | Kept. All models left out the same heading lines |
+| Pattern script | The estimate uses section 7, section 5 and the log only; `fingerprints.py` and the tell catalogue belong to the audit | Kept. No helper raised it again |
+| Best guess | Formulas for the low end, high end and best guess, worked out before the range is widened, with a worked example | Kept. No helper raised it again |
+| Lists | Sort a list whole, by what two-thirds of its items are | Removed after testing |
+
+The list rule made the estimate worse. With it in place:
+
+| Report | Model | Range width | Best guess minus Turnitin's score | Score inside range |
+|---|---|---|---|---|
+| Draft 1 (log built from it) | Haiku | 21 points | +14 | no |
+| Draft 1 (log built from it) | Sonnet | 45 | -8 | yes |
+| Draft 1 (log built from it) | Opus | 20 | +2 | yes |
+| Draft 2 (held out) | Haiku | 55 | +13 | yes |
+| Draft 2 (held out) | Sonnet | 72 | -8 | yes |
+| Draft 2 (held out) | Opus | 42 | -1 | yes |
+
+One model marked 69% of a draft uncertain, and on the made-up essay one
+model moved 15 points away from the other two. The rule was taken out and
+the earlier wording restored. The third round is the check of that version:
+
+| Report | Model | Range width | Best guess minus Turnitin's score | Score inside range | Sentence agreement |
+|---|---|---|---|---|---|
+| Draft 1 (log built from it) | Haiku | 21 points | +3 | yes | 61% |
+| Draft 1 (log built from it) | Sonnet | 26 | -3 | yes | 72% |
+| Draft 1 (log built from it) | Opus | 20 | -3 | yes | 79% |
+| Draft 2 (held out) | Haiku | 58 | +1 | yes | 62% |
+| Draft 2 (held out) | Sonnet | 47 | -5 | yes | 72% |
+| Draft 2 (held out) | Opus | 21 | +1 | yes | 67% |
+
+On the made-up essay all three models gave the same answer again: the same
+18 of 33 sentences, 48-68%, best guess 57%.
+
+Reading:
+
+- Across the three rounds of the method as shipped, eighteen runs, every
+  range contained Turnitin's score and best guesses were 1 to 7 points off.
+  A repeat by the same model still moved by up to 9 points.
+- The list rule is the lesson of this round. A threshold that looked
+  sensible on paper, and that matched the one writer's reports when checked
+  by hand, made the models' estimates worse. One writer is not enough to
+  set a threshold, and the test record now says so.
+- The description did not change in this round, so the trigger evaluation
+  was not rerun.
+
+Still open, raised by helpers and not addressed: lists that mix general
+lines with figures (the earlier wording stays, with no threshold); what to
+do when the writer has revised and cannot say which parts; how to round
+when widening leaves half points; and a short closing passage, which is
+neither "between two longer ones" nor clearly its own type.

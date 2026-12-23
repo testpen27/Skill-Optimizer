@@ -301,19 +301,6 @@ it predicts as AI-generated, so estimate in sentences:
    Uncertain covers short passages (one to three sentences) between two
    longer ones, types the log has seen go both ways, and anything the log
    has not seen.
-
-   A list is one passage, from the sentence that announces it to its last
-   item. Sort it whole, by what most of its items are:
-   - About two-thirds or more of the items are general explanation: the
-     whole list is expected highlighted, including the items that carry
-     figures.
-   - About two-thirds or more of the items are particular facts (a name, a
-     figure, a date or a source belonging to this case): the whole list is
-     expected clear.
-   - Anything in between: the whole list is uncertain.
-
-   Do not sort a list item by item. The two-thirds line is a working rule
-   from one writer's reports, not a measured threshold.
 4. A passage the writer has reworked in their own phrasing is expected
    clear or uncertain, never expected highlighted. In testing, passage type
    alone over-predicted highlights on rewritten text by a wide margin. If
