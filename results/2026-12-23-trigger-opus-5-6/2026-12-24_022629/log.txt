@@ -1,0 +1,36 @@
+Split: 14 train, 8 test (holdout=0.4)
+
+============================================================
+Iteration 1/2
+Description: Reviews a journal article, literature review, thesis chapter, research proposal or student research draft the way a journal reviewer panel would: independent methods, theory and evidence reviewers, then an editor verdict (accept, minor revision, major revision or reject) with every major and minor correction and how to fix it. Use when someone asks to critique, appraise, evaluate, peer review, referee or kritik a paper or manuscript, wants honest feedback before submitting, has to give feedback on a student's research work, or asks what is wrong with a paper, why a supervisor or reviewer called it weak, or what reviewers would say. Not for summarising, proofreading, formatting references or writing sections.
+============================================================
+Train: 138/140 correct, precision=100% recall=97% accuracy=99% (486.0s)
+  [PASS] rate=10/10 expected=True: need a critical appraisal of this RCT for journal club tmrw,
+  [PASS] rate=10/10 expected=True: is this paper any good? a lecturer told us to cite it but th
+  [PASS] rate=10/10 expected=True: my student submitted this research proposal draft and i need
+  [PASS] rate=8/10 expected=True: my supervisor said my literature review article is 'not syst
+  [PASS] rate=10/10 expected=True: i've attached my draft manuscript on social media use and st
+  [PASS] rate=10/10 expected=True: tolong kritik artikel jurnal ni untuk tugasan kelas COM701. 
+  [PASS] rate=0/10 expected=False: check my APA 7 reference list formatting and fix the mistake
+  [PASS] rate=0/10 expected=False: explain what PRISMA is and how a systematic review differs f
+  [PASS] rate=0/10 expected=False: proofread this article for grammar and typos only please, do
+  [PASS] rate=0/10 expected=False: can you build me a literature review matrix from these 12 pa
+  [PASS] rate=0/10 expected=False: the reviewers sent back comments on my paper (pasted below).
+  [PASS] rate=0/10 expected=False: summarise this journal article in 200 words for my reading n
+  [PASS] rate=0/10 expected=False: write the discussion section for my paper, findings are: H1 
+  [PASS] rate=0/10 expected=False: review this pull request for bugs before I merge: https://gi
+Test : 80/80 correct, precision=100% recall=100% accuracy=100% (0.0s)
+  [PASS] rate=10/10 expected=True: boleh semak draf kertas penyelidikan saya sebelum hantar ke 
+  [PASS] rate=10/10 expected=True: act like reviewer 2 and tear my thesis chapter 3 apart, I'd 
+  [PASS] rate=10/10 expected=True: I've been asked to referee a paper for a journal, first time
+  [PASS] rate=10/10 expected=True: we got rejected from two journals already. here is the paper
+  [PASS] rate=0/10 expected=False: i ran a pilot test with 30 respondents, here is the SPSS out
+  [PASS] rate=0/10 expected=False: find me recent papers (2020 onwards) on parasocial relations
+  [PASS] rate=0/10 expected=False: this paragraph of my article sounds too AI-written, rewrite 
+  [PASS] rate=0/10 expected=False: write a critical review of the new Dune movie for my blog, a
+
+All train queries passed on iteration 1!
+
+Exit reason: all_passed (iteration 1)
+Best score: 8/8 (iteration 1)
+Results saved to: results/2026-12-23-trigger-opus-5-6/2026-12-24_022629

@@ -149,4 +149,30 @@ Round 2 to round 3:
 
 ## Trigger description
 
-See the section below, added after the optimizer run.
+Harness: `scripts/run_loop_resilient.py`, probe model Opus 5.6, rewrite model
+Fable 5.2, 22 queries (10 should trigger, 12 should not; English and Malay),
+10 runs per query, 60/40 train and held-out split, user-level skills excluded
+and six neighbouring skills (research-matrix, pre-research, ai-audit,
+spss-pilot-test-checker, chapter-discussion-checker, ilac-legal-report)
+installed as competitors.
+
+| Description | Train (140 runs) | Held-out (80 runs) |
+|---|---|---|
+| First draft for the panel skill | 127/140, recall 78% | 80/80 |
+| Final | 138/140, recall 97% | 80/80 |
+
+The first draft missed two kinds of request: "my supervisor said my review is
+not systematic enough, what is wrong with it" (2/10) and "give feedback on my
+student's research proposal against this rubric" (5/10). The final description
+names literature reviews, research proposals, feedback on a student's work and
+"what is wrong with a paper"; those two queries now trigger 8/10 and 10/10.
+No should-not-trigger query fired in any run (summaries, matrices, reference
+formatting, proofreading, SPSS pilot checks, response-to-reviewers letters,
+film reviews, code review).
+
+The first optimizer run stopped part-way through its second iteration when the
+account's 5-hour usage limit was reached (`run1-aborted-usage-limit.log`). The
+second run started from a description rewritten from that run's failures and
+passed on its first iteration, so the loop proposed nothing further. The
+installed skill's original description (`evals/original-description.txt`) was
+not measured.

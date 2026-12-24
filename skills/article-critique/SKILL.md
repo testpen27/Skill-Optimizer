@@ -1,6 +1,6 @@
 ---
 name: article-critique
-description: "Reviews a journal article, review paper, thesis chapter or student research draft the way a journal's reviewer panel would: independent methods, theory and evidence reviewers, then an editor's verdict (accept, minor revision, major revision or reject) with every major and minor correction and how to fix it. Use when someone asks to critique, appraise, peer review, referee or kritik a paper or manuscript, wants honest feedback before submitting, or asks what reviewers would say about it."
+description: "Reviews a journal article, literature review, thesis chapter, research proposal or student research draft the way a journal reviewer panel would: independent methods, theory and evidence reviewers, then an editor verdict (accept, minor revision, major revision or reject) with every major and minor correction and how to fix it. Use when someone asks to critique, appraise, evaluate, peer review, referee or kritik a paper or manuscript, wants honest feedback before submitting, has to give feedback on a student's research work, or asks what is wrong with a paper, why a supervisor or reviewer called it weak, or what reviewers would say. Not for summarising, proofreading, formatting references or writing sections."
 ---
 
 # Article critique: the reviewer panel

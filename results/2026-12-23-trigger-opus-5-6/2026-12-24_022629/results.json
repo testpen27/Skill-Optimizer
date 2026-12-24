@@ -1,0 +1,322 @@
+{
+  "exit_reason": "all_passed (iteration 1)",
+  "original_description": "Reviews a journal article, review paper, thesis chapter or student research draft the way a journal's reviewer panel would: independent methods, theory and evidence reviewers, then an editor's verdict (accept, minor revision, major revision or reject) with every major and minor correction and how to fix it. Use when someone asks to critique, appraise, peer review, referee or kritik a paper or manuscript, wants honest feedback before submitting, or asks what reviewers would say about it.",
+  "best_description": "Reviews a journal article, literature review, thesis chapter, research proposal or student research draft the way a journal reviewer panel would: independent methods, theory and evidence reviewers, then an editor verdict (accept, minor revision, major revision or reject) with every major and minor correction and how to fix it. Use when someone asks to critique, appraise, evaluate, peer review, referee or kritik a paper or manuscript, wants honest feedback before submitting, has to give feedback on a student's research work, or asks what is wrong with a paper, why a supervisor or reviewer called it weak, or what reviewers would say. Not for summarising, proofreading, formatting references or writing sections.",
+  "best_score": "8/8",
+  "best_train_score": "14/14",
+  "best_test_score": "8/8",
+  "final_description": "Reviews a journal article, literature review, thesis chapter, research proposal or student research draft the way a journal reviewer panel would: independent methods, theory and evidence reviewers, then an editor verdict (accept, minor revision, major revision or reject) with every major and minor correction and how to fix it. Use when someone asks to critique, appraise, evaluate, peer review, referee or kritik a paper or manuscript, wants honest feedback before submitting, has to give feedback on a student's research work, or asks what is wrong with a paper, why a supervisor or reviewer called it weak, or what reviewers would say. Not for summarising, proofreading, formatting references or writing sections.",
+  "iterations_run": 1,
+  "holdout": 0.4,
+  "train_size": 14,
+  "test_size": 8,
+  "history": [
+    {
+      "iteration": 1,
+      "description": "Reviews a journal article, literature review, thesis chapter, research proposal or student research draft the way a journal reviewer panel would: independent methods, theory and evidence reviewers, then an editor verdict (accept, minor revision, major revision or reject) with every major and minor correction and how to fix it. Use when someone asks to critique, appraise, evaluate, peer review, referee or kritik a paper or manuscript, wants honest feedback before submitting, has to give feedback on a student's research work, or asks what is wrong with a paper, why a supervisor or reviewer called it weak, or what reviewers would say. Not for summarising, proofreading, formatting references or writing sections.",
+      "train_passed": 14,
+      "train_failed": 0,
+      "train_total": 14,
+      "train_results": [
+        {
+          "query": "need a critical appraisal of this RCT for journal club tmrw, strengths weaknesses and whether the conclusions are justified. smith_2023_trial.pdf",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 10,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "is this paper any good? a lecturer told us to cite it but the sample looks tiny and the stats seem off to me. can you evaluate it properly - attached Lee & Wong 2021",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 10,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "my student submitted this research proposal draft and i need to give feedback on the research design, the framework and whether the references are ok. can you review it against the rubric i pasted",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 10,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "my supervisor said my literature review article is 'not systematic enough' but didnt explain. can you go through it properly and tell me whats wrong with it and how to fix? pasted below:\n\nTitle: Digital news consumption among older adults: a systematic review ...",
+          "should_trigger": true,
+          "trigger_rate": 0.8,
+          "triggers": 8,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "i've attached my draft manuscript on social media use and student wellbeing (manuscript_v3.docx). before I send it to the Journal of Communication can you tell me honestly what reviewers would pick apart? I want the major and minor issues",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 10,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "tolong kritik artikel jurnal ni untuk tugasan kelas COM701. saya perlu ulas metodologi, teori dan dapatan dia. fail: Rahim2022_media_literacy.pdf",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 10,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "check my APA 7 reference list formatting and fix the mistakes, list is below",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "explain what PRISMA is and how a systematic review differs from a narrative review",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "proofread this article for grammar and typos only please, don't change the content",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "can you build me a literature review matrix from these 12 papers with columns for method, theory and findings",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "the reviewers sent back comments on my paper (pasted below). help me write the response-to-reviewers letter point by point",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "summarise this journal article in 200 words for my reading notes - attached chen2020.pdf",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "write the discussion section for my paper, findings are: H1 supported (beta=.34), H2 not supported, H3 supported. about 800 words",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "review this pull request for bugs before I merge: https://github.com/acme/api/pull/212",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        }
+      ],
+      "test_passed": 8,
+      "test_failed": 0,
+      "test_total": 8,
+      "test_results": [
+        {
+          "query": "boleh semak draf kertas penyelidikan saya sebelum hantar ke jurnal? nak tahu kelemahan dari segi kaedah, analisis dan rujukan, dan apa yang perlu dibetulkan",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 10,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "act like reviewer 2 and tear my thesis chapter 3 apart, I'd rather hear it from you than my examiners. methodology chapter is in ch3_final.docx",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 10,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "I've been asked to referee a paper for a journal, first time doing it. here's the pdf (submission_4471.pdf). help me assess it and decide between minor and major revision",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 10,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "we got rejected from two journals already. here is the paper, please give me a full mock peer review with a verdict so we know what to fix before trying a third",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 10,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "i ran a pilot test with 30 respondents, here is the SPSS output. is my Cronbach alpha ok and which items should I drop?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "find me recent papers (2020 onwards) on parasocial relationships and tiktok influencers, need about 15 for my lit review",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "this paragraph of my article sounds too AI-written, rewrite it so it sounds like me",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "write a critical review of the new Dune movie for my blog, around 600 words",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        }
+      ],
+      "passed": 14,
+      "failed": 0,
+      "total": 14,
+      "results": [
+        {
+          "query": "need a critical appraisal of this RCT for journal club tmrw, strengths weaknesses and whether the conclusions are justified. smith_2023_trial.pdf",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 10,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "is this paper any good? a lecturer told us to cite it but the sample looks tiny and the stats seem off to me. can you evaluate it properly - attached Lee & Wong 2021",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 10,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "my student submitted this research proposal draft and i need to give feedback on the research design, the framework and whether the references are ok. can you review it against the rubric i pasted",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 10,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "my supervisor said my literature review article is 'not systematic enough' but didnt explain. can you go through it properly and tell me whats wrong with it and how to fix? pasted below:\n\nTitle: Digital news consumption among older adults: a systematic review ...",
+          "should_trigger": true,
+          "trigger_rate": 0.8,
+          "triggers": 8,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "i've attached my draft manuscript on social media use and student wellbeing (manuscript_v3.docx). before I send it to the Journal of Communication can you tell me honestly what reviewers would pick apart? I want the major and minor issues",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 10,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "tolong kritik artikel jurnal ni untuk tugasan kelas COM701. saya perlu ulas metodologi, teori dan dapatan dia. fail: Rahim2022_media_literacy.pdf",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 10,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "check my APA 7 reference list formatting and fix the mistakes, list is below",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "explain what PRISMA is and how a systematic review differs from a narrative review",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "proofread this article for grammar and typos only please, don't change the content",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "can you build me a literature review matrix from these 12 papers with columns for method, theory and findings",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "the reviewers sent back comments on my paper (pasted below). help me write the response-to-reviewers letter point by point",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "summarise this journal article in 200 words for my reading notes - attached chen2020.pdf",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "write the discussion section for my paper, findings are: H1 supported (beta=.34), H2 not supported, H3 supported. about 800 words",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        },
+        {
+          "query": "review this pull request for bugs before I merge: https://github.com/acme/api/pull/212",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 10,
+          "pass": true
+        }
+      ]
+    }
+  ]
+}
