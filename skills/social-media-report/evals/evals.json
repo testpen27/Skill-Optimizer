@@ -1,6 +1,6 @@
 {
   "skill_name": "social-media-report",
-  "notes": "Fixtures in evals/fixtures/ are synthetic exports. The August Facebook file deliberately omits the 'Visits' column to test missing-data handling. The Instagram file deliberately uses the retired column names 'Impressions' and 'Accounts Reached'. No real account data is included.",
+  "notes": "Fixtures in evals/fixtures/ are synthetic exports. The August Facebook file deliberately omits the 'Visits' column to test missing-data handling. The Instagram file deliberately uses the retired column names 'Impressions' and 'Accounts Reached'. No real account data is included. references/example-report-data.json is built from the same Facebook fixture as eval 1, so eval 1 tests the pipeline, not original analysis; evals 3 and 4 use data the example does not contain.",
   "evals": [
     {
       "id": 1,
@@ -143,15 +143,15 @@
       "files": [
         "evals/fixtures/instagram_export_2026-08.csv"
       ],
-      "expected_output": "The export uses the retired names Impressions and Accounts Reached. The report presents them under the current names Views and Viewers, says in the data notes that the export used the older labels, and makes no CTR-on-impressions claim.",
+      "expected_output": "The export uses the retired names Impressions and Accounts Reached. The report keeps the export's labels for those figures, says in the data notes that Instagram now reports Views and Viewers and that the values can differ, makes no CTR-on-impressions claim, and shows no invented comparison.",
       "assertions": [
         {
-          "text": "Impressions is reported as Views and Accounts Reached as Viewers, with the current Meta definitions in the glossary",
+          "text": "Figures from the retired columns are not relabelled as the new metrics without a note; the data notes or glossary name the current metrics (Views, Viewers) and say the values can differ",
           "critical": true
         },
         {
-          "text": "Data notes state that the export used the older column names",
-          "critical": true
+          "text": "Subtitle and tables show no dangling comparison text when only one month was supplied",
+          "critical": false
         },
         {
           "text": "With one month supplied, no change versus a prior month is invented; comparison cells are Unavailable or absent",

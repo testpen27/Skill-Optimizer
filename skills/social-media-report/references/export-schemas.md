@@ -17,6 +17,12 @@ Aggregation tells the script how to roll daily rows into a period: `sum` adds th
 `mean` averages them (weighted by the platform's main volume metric when present),
 `last` takes the final value in the period (running totals such as total followers).
 
+**Naming in the report.** Use the platform's current name when the export uses it. When
+an export still carries an older label that measures something slightly different
+(`Reach` or `Accounts Reached` rather than Viewers, `Impressions` or `Plays` rather
+than Views), print the label the export used, and add one data note giving the current
+name and saying the two can differ. Do not relabel old data as the new metric.
+
 Column headers are matched case-insensitively, ignoring punctuation and units in
 brackets. The header lists are best-effort: no platform publishes its export headers.
 The definitions are from official documentation unless marked otherwise.

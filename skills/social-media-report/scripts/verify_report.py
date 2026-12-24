@@ -195,7 +195,7 @@ def check_pdf(pdf_path: Path, png_dir):
 
     for i, page in enumerate(reader.pages):
         has_image = bool((page.get("/Resources") or {}).get("/XObject"))
-        if len(texts[i].split()) < 60 and not has_image:
+        if len(texts[i].split()) < (110 if i == n_pages - 1 else 60) and not has_image:
             last = " It is the last page: trim the data notes or definitions by a few lines." \
                 if i == n_pages - 1 else ""
             warn(f"page {i + 1} is nearly empty ({len(texts[i].split())} words, no chart).{last}")

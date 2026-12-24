@@ -1,0 +1,53 @@
+
+=== C: previous (benefit first, triggers last) ===
+  [FAIL] rate=1/3 expected=True: can you crunch the numbers in this youtube studio export (views, CTR, 
+  [FAIL] rate=0/3 expected=True: compare these two facebook insights csvs and tell me if reach actually
+  [PASS] rate=3/3 expected=True: our social manager wants the monthly IG numbers wrapped up — engagemen
+  [FAIL] rate=1/3 expected=True: analyze this tiktok creator export and tell me which videos drove foll
+  [FAIL] rate=0/3 expected=True: our youtube RPM fell in the september export vs august — is that a rea
+  [PASS] rate=3/3 expected=True: pull together the monthly facebook performance summary for the client 
+  [PASS] rate=3/3 expected=True: which instagram month this summer had the best engagement rate? the in
+  [PASS] rate=3/3 expected=True: the tiktok numbers for september are in — how are we tracking against 
+  [PASS] rate=3/3 expected=True: can you produce the Q3 youtube channel report as a pdf, using the thre
+  [PASS] rate=0/3 expected=False: our instagram engagement has been dropping for months — give me 5 cont
+  [PASS] rate=0/3 expected=False: what's the difference between reach and impressions on facebook?
+  [PASS] rate=0/3 expected=False: convert uploads/facebook_export_2026-08.csv to an xlsx with a frozen h
+  [PASS] rate=0/3 expected=False: write a linkedin post announcing our record instagram growth this quar
+  [PASS] rate=0/3 expected=False: build a monthly shopify sales performance pdf report from the orders e
+C: previous (benefit first, triggers last): 10/14 passed
+
+=== D: front-loaded (platforms and trigger first) ===
+  [PASS] rate=3/3 expected=True: compare these two facebook insights csvs and tell me if reach actually
+  [PASS] rate=3/3 expected=True: can you crunch the numbers in this youtube studio export (views, CTR, 
+  [PASS] rate=3/3 expected=True: our social manager wants the monthly IG numbers wrapped up — engagemen
+  [PASS] rate=3/3 expected=True: analyze this tiktok creator export and tell me which videos drove foll
+  [PASS] rate=3/3 expected=True: our youtube RPM fell in the september export vs august — is that a rea
+  [PASS] rate=3/3 expected=True: pull together the monthly facebook performance summary for the client 
+  [PASS] rate=3/3 expected=True: which instagram month this summer had the best engagement rate? the in
+  [PASS] rate=3/3 expected=True: the tiktok numbers for september are in — how are we tracking against 
+  [PASS] rate=3/3 expected=True: can you produce the Q3 youtube channel report as a pdf, using the thre
+  [FAIL] rate=3/3 expected=False: our instagram engagement has been dropping for months — give me 5 cont
+  [FAIL] rate=3/3 expected=False: convert uploads/facebook_export_2026-08.csv to an xlsx with a frozen h
+  [PASS] rate=1/3 expected=False: what's the difference between reach and impressions on facebook?
+  [FAIL] rate=3/3 expected=False: write a linkedin post announcing our record instagram growth this quar
+  [PASS] rate=0/3 expected=False: build a monthly shopify sales performance pdf report from the orders e
+D: front-loaded (platforms and trigger first): 11/14 passed
+C: previous (benefit first, triggers last): already scored, skipping
+D: front-loaded (platforms and trigger first): already scored, skipping
+
+=== E: front-loaded and scoped (analysis only, exclusions stated) ===
+  [PASS] rate=3/3 expected=True: can you crunch the numbers in this youtube studio export (views, CTR, 
+  [PASS] rate=3/3 expected=True: compare these two facebook insights csvs and tell me if reach actually
+  [PASS] rate=3/3 expected=True: our social manager wants the monthly IG numbers wrapped up — engagemen
+  [PASS] rate=3/3 expected=True: analyze this tiktok creator export and tell me which videos drove foll
+  [PASS] rate=3/3 expected=True: our youtube RPM fell in the september export vs august — is that a rea
+  [PASS] rate=3/3 expected=True: pull together the monthly facebook performance summary for the client 
+  [PASS] rate=3/3 expected=True: which instagram month this summer had the best engagement rate? the in
+  [PASS] rate=3/3 expected=True: the tiktok numbers for september are in — how are we tracking against 
+  [PASS] rate=3/3 expected=True: can you produce the Q3 youtube channel report as a pdf, using the thre
+  [PASS] rate=0/3 expected=False: our instagram engagement has been dropping for months — give me 5 cont
+  [PASS] rate=0/3 expected=False: what's the difference between reach and impressions on facebook?
+  [PASS] rate=0/3 expected=False: convert uploads/facebook_export_2026-08.csv to an xlsx with a frozen h
+  [PASS] rate=0/3 expected=False: write a linkedin post announcing our record instagram growth this quar
+  [PASS] rate=0/3 expected=False: build a monthly shopify sales performance pdf report from the orders e
+E: front-loaded and scoped (analysis only, exclusions stated): 14/14 passed

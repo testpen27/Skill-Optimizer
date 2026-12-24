@@ -1,0 +1,63 @@
+Split: 16 train, 8 test (holdout=0.4)
+
+============================================================
+Iteration 1/3
+Description: Builds a professional, corporate-style PDF performance report for one social platform (Facebook, Instagram, TikTok, or YouTube) from uploaded analytics exports — computing engagement rate, CTR, follower growth, and revenue, benchmarking against industry defaults, and rendering through a locked template so every month's report looks identical. Use this whenever the user asks to build, generate, or update a social media report for a platform and time period ("build a Facebook report for August," "generate the 2026 yearly Instagram report"), or shares platform analytics exports (Facebook or Instagram Insights, TikTok, YouTube Studio) and asks any question about the numbers — comparing periods, checking whether a change is real, or finding what drove it — even if they don't say the word "report" and want a quick answer rather than a PDF.
+============================================================
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/home/user/Skill-Optimizer/scripts/trigger_probe.py", line 161, in run_single_query
+    return _run_once(query, skill_name, skill_description, timeout, project_root, model)
+  File "/home/user/Skill-Optimizer/scripts/trigger_probe.py", line 224, in _run_once
+    _require_real_turn(text, proc)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/user/Skill-Optimizer/scripts/trigger_probe.py", line 142, in _require_real_turn
+    raise ProbeFailure(
+    ...<2 lines>...
+    )
+trigger_probe.ProbeFailure: result subtype='success' is_error=True: You've hit your 5-hour limit · resets 8:40pm (UTC)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/concurrent/futures/process.py", line 255, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/home/user/Skill-Optimizer/scripts/trigger_probe.py", line 164, in run_single_query
+    raise ProbeAbort(f"probe failed {attempt}x, aborting pass: {e}") from e
+trigger_probe.ProbeAbort: probe failed 3x, aborting pass: result subtype='success' is_error=True: You've hit your 5-hour limit · resets 8:40pm (UTC)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/Skill-Optimizer/scripts/run_loop_with_fixtures.py", line 112, in <module>
+    runpy.run_path(sys.argv[0], run_name="__main__")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 294, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/user/Skill-Optimizer/scripts/run_loop_resilient.py", line 126, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/Skill-Optimizer/skill-creator/scripts/run_loop.py", line 293, in main
+    output = run_loop(
+        eval_set=eval_set,
+    ...<11 lines>...
+        log_dir=log_dir,
+    )
+  File "/home/user/Skill-Optimizer/skill-creator/scripts/run_loop.py", line 89, in run_loop
+    all_results = run_eval(
+        eval_set=all_queries,
+    ...<7 lines>...
+        model=model,
+    )
+  File "/home/user/Skill-Optimizer/skill-creator/scripts/run_eval.py", line 222, in run_eval
+    query_triggers[query].append(future.result())
+                                 ~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 453, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 402, in __get_result
+    raise self._exception
+trigger_probe.ProbeAbort: probe failed 3x, aborting pass: result subtype='success' is_error=True: You've hit your 5-hour limit · resets 8:40pm (UTC)

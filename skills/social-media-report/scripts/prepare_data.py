@@ -15,6 +15,11 @@ Covers steps 1-4 of the skill so the arithmetic is the same in every report:
   - totals each metric per month and computes the per-day rate;
   - compares the latest month with the two before it, on the per-day rate,
     and withholds a percentage when the earlier value is under 50;
+  - derives the rates (engagement rate on each denominator the export has,
+    click rate, net follows) from summed totals, never from averaged rates;
+  - gives the latest month's daily values, its peak day, and how many of its
+    days fall below the earlier month's typical day, which is the evidence for
+    "is this change real or noise?";
   - with --year, lists all twelve months and marks the absent ones.
 
 It prints a summary and writes the full result as JSON. It makes no judgment
@@ -100,6 +105,47 @@ def to_number(series: pd.Series) -> pd.Series:
     if series.dtype == object:
         series = series.astype(str).str.replace(r"[,%$\s]", "", regex=True)
     return pd.to_numeric(series, errors="coerce")
+
+
+# Engagement-rate denominators to try, in the platform's own terms.
+DENOMINATORS = {
+    "facebook": ["Viewers", "Views"],
+    "instagram": ["Viewers", "Views", "Total followers"],
+    "tiktok": ["Post views", "Total viewers", "Total followers"],
+    "youtube": ["Engaged views", "Views"],
+}
+INTERACTION_PARTS = ["Likes", "Comments", "Shares", "Saves", "Favorites", "Reposts"]
+
+
+def derive(metrics: dict, platform: str) -> dict:
+    """Rates computed from the period's summed totals."""
+    def total(f):
+        m = metrics.get(f, {})
+        return m.get("total", m.get("value")) if m.get("available") else None
+
+    out = {}
+    interactions, parts = total("Interactions"), None
+    if interactions is None:
+        parts = [f for f in INTERACTION_PARTS if total(f) is not None]
+        interactions = sum(total(f) for f in parts) if parts else None
+    if interactions is not None:
+        if parts:
+            out["Interactions (summed)"] = {"value": interactions, "formula": " + ".join(parts)}
+        for den in DENOMINATORS[platform]:
+            if total(den):
+                out[f"Engagement rate (interactions ÷ {den.lower()})"] = {
+                    "value": round(interactions / total(den) * 100, 3), "unit": "%"}
+    if platform in {"facebook", "instagram"} and total("Link clicks") is not None and total("Views"):
+        out["Click rate (link clicks ÷ views)"] = {
+            "value": round(total("Link clicks") / total("Views") * 100, 3), "unit": "%"}
+    for gained, lost, name in [("Follows", "Unfollows", "Net follows"),
+                               ("Subscribers gained", "Subscribers lost", "Net subscribers")]:
+        if total(gained) is not None and total(lost) is not None and total(name) is None:
+            net = total(gained) - total(lost)
+            out[name] = {"value": net, "formula": f"{gained} − {lost}"}
+    if total("Viewers") and total("Views"):
+        out["Views per viewer"] = {"value": round(total("Views") / total("Viewers"), 3)}
+    return out
 
 
 def change(cur, prev, agg):
@@ -195,11 +241,13 @@ def main():
                     else:
                         value, how = float(col.mean()), "simple average of daily values"
                     metrics[f] = {"available": True, "agg": "mean", "value": round(value, 4), "method": how}
+            derived = derive(metrics, args.platform)
             result["periods"].append({
                 "period": str(month), "label": f"{calendar.month_name[month.month]} {month.year}",
                 "days_in_month": days_in_month, "days_present": len(present),
                 "missing_days": missing, "complete": not missing,
-                "source_files": sorted(grp["_file"].unique()), "metrics": metrics})
+                "source_files": sorted(grp["_file"].unique()), "metrics": metrics,
+                "derived": derived})
 
         periods = result["periods"]
         if args.platform == "tiktok" and "Reposts" in fields and "Shares" not in fields:
@@ -241,6 +289,31 @@ def main():
                 comp["metrics"][f] = rows
             result["comparison"] = comp
 
+        # Daily detail for the latest period: values for a distribution chart,
+        # the peak day, and a plain test of "real change or noise".
+        if periods:
+            last = data[data["_month"] == data["_month"].max()].sort_values("Date")
+            prev = data[data["_month"] == sorted(data["_month"].unique())[-2]] if len(periods) > 1 else None
+            daily = {"period": periods[-1]["label"], "dates": [str(d.date()) for d in last["Date"]], "metrics": {}}
+            for f in fields:
+                col = last[f]
+                if agg_of[f] != "sum" or col.dropna().empty:
+                    continue
+                peak = col.idxmax()
+                info = {"values": [None if pd.isna(v) else float(v) for v in col],
+                        "median": float(col.median()),
+                        "peak": {"date": str(last.loc[peak, "Date"].date()), "value": float(col[peak]),
+                                 "share_of_period_pct": round(float(col[peak]) / float(col.sum()) * 100, 1),
+                                 "vs_daily_average_pct": round((float(col[peak]) / float(col.mean()) - 1) * 100, 1)}}
+                if prev is not None and f in prev and not prev[f].dropna().empty:
+                    med = float(prev[f].median())
+                    info["days_below_prior_period_median"] = {
+                        "prior_median": med, "days_below": int((col < med).sum()), "days": int(col.count()),
+                        "reading": "about half the days below means no real shift; most days below "
+                                   "(or above) means the level moved, not just a few outlier days"}
+                daily["metrics"][f] = info
+            result["daily"] = daily
+
         if args.year:
             by_period = {p["period"]: p for p in periods}
             result["year_inventory"] = [
@@ -259,7 +332,8 @@ def main():
         kind = "" if info in files else "  [no date column: read this file directly]"
         print(f"\n{info['file']} ({info['rows']} rows){kind}")
         for col, f in info["mapped"].items():
-            print(f"  ok         {col!r} -> {f}")
+            legacy = "" if norm(col) == norm(f) else "   (label it as the export does if that is an older name)"
+            print(f"  ok         {col!r} -> {f}{legacy if norm(col) in {'reach', 'accounts reached', 'impressions', 'plays'} else ''}")
         for col in info["unmatched"]:
             print(f"  UNMATCHED  {col!r}  (ask if central to the report; else note as not used)")
         for col, fs in info["ambiguous"].items():
@@ -274,6 +348,9 @@ def main():
                 print(f"  {f:28} {m['total']:>16,.2f}   {m['per_day']:>14,.2f} / day")
             else:
                 print(f"  {f:28} {m['value']:>16,.4f}   ({m.get('method', 'end of period')})")
+        for name, dv in p["derived"].items():
+            extra = f"   = {dv['formula']}" if "formula" in dv else ""
+            print(f"  {name:44} {dv['value']:>12,.3f}{dv.get('unit', '')}{extra}")
     if result["comparison"]:
         c = result["comparison"]
         print(f"\nChange, {c['current']} (per-day basis for totals):")
@@ -287,6 +364,15 @@ def main():
                 else:
                     parts.append(f"— vs {r['vs']} ({r['why']})")
             print(f"  {f:28} " + "; ".join(parts))
+    if result.get("daily"):
+        print(f"\nDaily detail, {result['daily']['period']} (full daily values are in the JSON):")
+        for f, info in result["daily"]["metrics"].items():
+            pk, below = info["peak"], info.get("days_below_prior_period_median")
+            line = (f"  {f:28} peak {pk['date']} = {pk['value']:,.0f} "
+                    f"({pk['vs_daily_average_pct']:+.0f}% vs daily average, {pk['share_of_period_pct']}% of period)")
+            if below:
+                line += f"; {below['days_below']}/{below['days']} days below prior month's median day"
+            print(line)
     for row in result.get("year_inventory", []):
         print(f"  {row['month']:16} {row['status']:28} {row['source'] or ''}")
     for n in result["notes"]:

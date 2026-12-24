@@ -1,6 +1,6 @@
 ---
 name: social-media-report
-description: Facebook, Instagram, TikTok or YouTube analytics exports and performance reports — use for any question about the numbers, or to build the monthly or yearly PDF report. Covers requests to build, generate or update a social media report for a platform and period ("build a Facebook report for August", "generate the 2026 yearly Instagram report"), and any shared export (Facebook or Instagram Insights, TikTok Studio, YouTube Studio) with a question about it — comparing periods, checking whether a change is real, or finding what drove it — even without the word "report" and when a quick answer is wanted rather than a PDF. Computes engagement rate, click rate, follower growth and revenue with current platform metric definitions, benchmarks them against sourced industry figures, and renders a corporate-style PDF through a locked template so every report looks the same.
+description: Performance analysis of Facebook, Instagram, TikTok or YouTube analytics exports: reports and metric questions only, not content writing. Use to build, generate or update a social media performance report for a platform and period ("build a Facebook report for August", "generate the 2026 yearly Instagram report"), and whenever an export from Facebook or Instagram Insights, TikTok Studio or YouTube Studio is shared with a question about how the account performed — comparing periods, checking whether a change is real, or finding what drove it — even without the word "report" and when a quick answer is wanted rather than a PDF. Not for writing posts or captions, content ideas or calendars, reformatting or converting a file, or explaining what a metric means. Computes engagement rate, click rate, follower growth and revenue with current platform metric definitions, benchmarks them against sourced industry figures, and renders a corporate-style PDF through a locked template so every report looks the same.
 ---
 
 # Social Media Performance Report
@@ -23,8 +23,11 @@ numbers mean, and how to say it. The rules for that are in this file and
 month" guarantee breaks.
 
 If the user only wants an answer, not a PDF (for example "did reach really drop, or is
-February just shorter?"), run step 2's script, answer from its output using the rules
-in step 4, and stop. Offer the full report in one line.
+February just shorter?"), run step 2's script and answer from its output, then stop.
+Give the per-day change first. To judge "real or noise", use the script's daily
+detail: if most of the month's days sit below (or above) the earlier month's median
+day, the level moved; if about half do, or one peak day explains the gap, it did not.
+Say what the files cannot show. Offer the full report in one line.
 
 One platform per run. If the request or upload doesn't make the platform and period
 obvious, ask before proceeding — guessing wrong here means redoing the whole report.
@@ -48,9 +51,11 @@ python3 scripts/prepare_data.py --platform facebook uploads/*.csv --out metrics.
 ```
 
 Add `--year 2026` for a yearly report. It prints, and saves to `metrics.json`, the
-column mapping for each file, each month's totals and per-day rates, the days and
-metrics that are missing, and the change against the two prior months. Take the
-report's figures from this output; do not recompute them by hand.
+column mapping for each file, each month's totals and per-day rates, the derived
+rates (engagement rate on each available denominator, click rate, net follows), the
+days and metrics that are missing, the change against the two prior months, and the
+latest month's daily values and peak day. Take the report's figures from this output;
+do not recompute them by hand.
 
 The script matches columns against the tables in `references/export-schemas.md`.
 Read that file's section for the platform: it gives each metric's **current official
@@ -82,6 +87,11 @@ Override this only if the user's request explicitly asks for something else (a
 specific different period, a year-over-year comparison, "just last month"). Full
 rules and the reasoning are in `references/report-spec.md`.
 
+If only one period was supplied, there is nothing to compare: leave
+`comparison_labels` empty, show no change markers, say so in the summary and data
+notes, and ask the user for the two prior periods. Do not hold the report back for
+them.
+
 ### Yearly reports
 
 Yearly reports are the messy case, because the source data rarely arrives complete.
@@ -110,10 +120,11 @@ what's actually there:
 
 ## Step 4 — Compute the metrics
 
-`prepare_data.py` has already computed totals, per-day rates and changes, with both
-rules below applied. Compute the derived measures (engagement rate, click rate, share
-of total, share of change) from its totals with the formulas in
-`references/report-spec.md`. Three rules matter enough to repeat here:
+`prepare_data.py` has already computed totals, per-day rates, changes and the derived
+rates, with the first two rules below applied. Only measures it does not print (share
+of total by content type, share of change, revenue per 1,000 views) are left to
+compute, from its totals, with the formulas in `references/report-spec.md`. Three
+rules matter enough to repeat here:
 
 - **Day-count normalization.** Months run 28–31 days, and most of these metrics come
   from daily data summed into a monthly total. Always compute and show the **per-day
@@ -153,7 +164,8 @@ mismatch as not comparable.
 Build a single JSON object for the template. Start from
 `references/example-report-data.json`, a complete working example with every field
 and all four chart types; the same schema is documented at the top of
-`scripts/generate_report.py`. You do not need to read the rest of that script.
+`scripts/generate_report.py` (its opening comment, about the first 75 lines). You do
+not need to read the rest of that script.
 
 The report is corporate in look and plain in language. Follow the writing rules in
 `references/report-spec.md`: lead with the result, give the figure and what it is

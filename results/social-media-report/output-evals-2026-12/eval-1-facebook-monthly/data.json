@@ -1,0 +1,554 @@
+{
+ "meta": {
+  "account_name": "Northbridge Coffee",
+  "platform": "Facebook",
+  "period_label": "August 2026",
+  "comparison_labels": [
+   "July 2026",
+   "June 2026"
+  ],
+  "report_type": "monthly",
+  "data_sources": [
+   "facebook_export_2026-06.csv",
+   "facebook_export_2026-07.csv",
+   "facebook_export_2026-08.csv",
+   "facebook_segments_2026-08.csv"
+  ],
+  "currency": "USD",
+  "prepared_date": "2026-12-24"
+ },
+ "summary": "Views per day fell 7.9% from July to August, in step with estimated viewers, while interactions per day fell only 1.3%. The engagement rate per viewer therefore rose to 1.96%. Test two more Reels a week in September, because Reels earned 44% of earnings from 33% of views. [[See the performance table|perf-table]].",
+ "kpis": [
+  {
+   "name": "Views",
+   "value_display": "12.40M",
+   "per_day_display": "400,051",
+   "change_pct": -7.9,
+   "change_label": "per day vs. July"
+  },
+  {
+   "name": "Viewers",
+   "value_display": "8.68M",
+   "per_day_display": "280,035",
+   "change_pct": -7.9,
+   "change_label": "per day vs. July"
+  },
+  {
+   "name": "Interactions",
+   "value_display": "170,003",
+   "per_day_display": "5,484",
+   "change_pct": -1.3,
+   "change_label": "per day vs. July"
+  },
+  {
+   "name": "Engagement rate",
+   "value_display": "1.96%",
+   "per_day_display": null,
+   "change_pt": 0.13,
+   "change_label": "vs. July (per viewer)"
+  },
+  {
+   "name": "Page visits",
+   "value_display": "",
+   "per_day_display": null,
+   "unavailable": true
+  }
+ ],
+ "performance_table": {
+  "id": "perf-table",
+  "title": "Performance — August 2026 against the two prior months",
+  "columns": [
+   "Metric",
+   "August 2026",
+   "July 2026",
+   "June 2026"
+  ],
+  "rows": [
+   [
+    "Views",
+    {
+     "value": "12,401,581",
+     "sub": "400,051 / day",
+     "change_pct": -7.9
+    },
+    {
+     "value": "13,466,434",
+     "sub": "434,401 / day"
+    },
+    {
+     "value": "13,195,187",
+     "sub": "439,840 / day"
+    }
+   ],
+   [
+    "Viewers (estimated, sum of daily)",
+    {
+     "value": "8,681,092",
+     "sub": "280,035 / day",
+     "change_pct": -7.9
+    },
+    {
+     "value": "9,426,492",
+     "sub": "304,080 / day"
+    },
+    {
+     "value": "9,236,618",
+     "sub": "307,887 / day"
+    }
+   ],
+   [
+    "Interactions",
+    {
+     "value": "170,003",
+     "sub": "5,484 / day",
+     "change_pct": -1.3
+    },
+    {
+     "value": "172,156",
+     "sub": "5,553 / day"
+    },
+    {
+     "value": "168,585",
+     "sub": "5,620 / day"
+    }
+   ],
+   [
+    "Engagement rate (interactions ÷ viewers)",
+    {
+     "value": "1.96%",
+     "change_pt": 0.13
+    },
+    "1.83%",
+    "1.83%"
+   ],
+   [
+    "Follows",
+    {
+     "value": "5,510",
+     "sub": "177.7 / day",
+     "change_pct": -1.2
+    },
+    {
+     "value": "5,579",
+     "sub": "180.0 / day"
+    },
+    {
+     "value": "5,478",
+     "sub": "182.6 / day"
+    }
+   ],
+   [
+    "Unfollows",
+    {
+     "value": "1,802",
+     "sub": "58.1 / day",
+     "change_pct": -0.4
+    },
+    {
+     "value": "1,810",
+     "sub": "58.4 / day"
+    },
+    {
+     "value": "1,814",
+     "sub": "60.5 / day"
+    }
+   ],
+   [
+    "Net follows",
+    {
+     "value": "3,708",
+     "sub": "119.6 / day",
+     "change_pct": -1.6
+    },
+    {
+     "value": "3,769",
+     "sub": "121.6 / day"
+    },
+    {
+     "value": "3,664",
+     "sub": "122.1 / day"
+    }
+   ],
+   [
+    "Page visits",
+    "Unavailable",
+    {
+     "value": "51,754",
+     "sub": "1,669 / day"
+    },
+    {
+     "value": "54,268",
+     "sub": "1,809 / day"
+    }
+   ],
+   [
+    "Link clicks",
+    {
+     "value": "31,114",
+     "sub": "1,004 / day",
+     "change_pct": -3.9
+    },
+    {
+     "value": "32,368",
+     "sub": "1,044 / day"
+    },
+    {
+     "value": "33,613",
+     "sub": "1,120 / day"
+    }
+   ],
+   [
+    "Click rate (link clicks ÷ views)",
+    {
+     "value": "0.25%",
+     "change_pt": 0.01
+    },
+    "0.24%",
+    "0.25%"
+   ],
+   [
+    "Approximate earnings",
+    {
+     "value": "$3,968.51",
+     "sub": "$128.02 / day"
+    },
+    "Unavailable",
+    "Unavailable"
+   ]
+  ]
+ },
+ "segment_table": {
+  "id": "segment-table",
+  "title": "Content types — August 2026",
+  "columns": [
+   "Content type",
+   "Views",
+   "Share of views",
+   "Interactions",
+   "Share of interactions",
+   "Earnings",
+   "Share of earnings"
+  ],
+  "rows": [
+   [
+    "Photos",
+    "6,200,790",
+    "50.0%",
+    "71,401",
+    "42.0%",
+    "$1,865.20",
+    "47.0%"
+   ],
+   [
+    "Reels",
+    "4,092,521",
+    "33.0%",
+    "74,801",
+    "44.0%",
+    "$1,746.14",
+    "44.0%"
+   ],
+   [
+    "Live",
+    "1,116,142",
+    "9.0%",
+    "15,300",
+    "9.0%",
+    "$158.74",
+    "4.0%"
+   ],
+   [
+    "Text",
+    "992,126",
+    "8.0%",
+    "8,500",
+    "5.0%",
+    "$198.43",
+    "5.0%"
+   ],
+   [
+    "Total",
+    "12,401,579",
+    "100%",
+    "170,002",
+    "100%",
+    "$3,968.51",
+    "100%"
+   ]
+  ]
+ },
+ "charts": [
+  {
+   "id": "views-trend",
+   "type": "trend",
+   "title": "Views and viewers per day, June to August 2026",
+   "takeaway": "Views and estimated viewers per day both fell 7.9% from July to August, after a 1.2% fall from June to July. [[Performance table|perf-table]]",
+   "labels": [
+    "Jun 2026",
+    "Jul 2026",
+    "Aug 2026"
+   ],
+   "series": [
+    {
+     "name": "Views / day",
+     "values": [
+      439840,
+      434401,
+      400051
+     ]
+    },
+    {
+     "name": "Viewers / day",
+     "values": [
+      307887,
+      304080,
+      280035
+     ]
+    }
+   ]
+  },
+  {
+   "id": "revenue-mix",
+   "type": "composition",
+   "title": "Approximate earnings by content type, August 2026",
+   "takeaway": "Reels earned $1,746 (44% of earnings) from 33% of views; Photos earned $1,865 (47%) from 50%. [[Content types|segment-table]]",
+   "labels": [
+    "August 2026"
+   ],
+   "series": [
+    {
+     "name": "Photos",
+     "values": [
+      1865.2
+     ]
+    },
+    {
+     "name": "Reels",
+     "values": [
+      1746.14
+     ]
+    },
+    {
+     "name": "Text",
+     "values": [
+      198.43
+     ]
+    },
+    {
+     "name": "Live",
+     "values": [
+      158.74
+     ]
+    }
+   ]
+  },
+  {
+   "id": "er-benchmark",
+   "type": "benchmark",
+   "title": "Engagement rate against the Facebook benchmark",
+   "takeaway": "The account's 1.96% is measured per viewer; the benchmark's 0.13% is per follower. They are not comparable, and the export has no follower total. [[Performance table|perf-table]]",
+   "account_value": 1.96,
+   "benchmark_value": 0.13,
+   "account_basis": "viewer",
+   "benchmark_basis": "follower"
+  },
+  {
+   "id": "daily-interactions",
+   "type": "trend",
+   "title": "Interactions by day, August 2026",
+   "takeaway": "August 16 had 9,106 interactions, 66% above the daily average of 5,484. [[Performance table|perf-table]]",
+   "labels": [
+    "Aug 1",
+    "Aug 2",
+    "Aug 3",
+    "Aug 4",
+    "Aug 5",
+    "Aug 6",
+    "Aug 7",
+    "Aug 8",
+    "Aug 9",
+    "Aug 10",
+    "Aug 11",
+    "Aug 12",
+    "Aug 13",
+    "Aug 14",
+    "Aug 15",
+    "Aug 16",
+    "Aug 17",
+    "Aug 18",
+    "Aug 19",
+    "Aug 20",
+    "Aug 21",
+    "Aug 22",
+    "Aug 23",
+    "Aug 24",
+    "Aug 25",
+    "Aug 26",
+    "Aug 27",
+    "Aug 28",
+    "Aug 29",
+    "Aug 30",
+    "Aug 31"
+   ],
+   "series": [
+    {
+     "name": "Interactions",
+     "values": [
+      4266,
+      5560,
+      4472,
+      7081,
+      6531,
+      5385,
+      7368,
+      3365,
+      4323,
+      4126,
+      5261,
+      6509,
+      5364,
+      5153,
+      4626,
+      9106,
+      5419,
+      5445,
+      5461,
+      5015,
+      5915,
+      4098,
+      5625,
+      6321,
+      6637,
+      6733,
+      5387,
+      4138,
+      4934,
+      4628,
+      5751
+     ]
+    }
+   ]
+  }
+ ],
+ "findings": [
+  "Views fell to 400,051 per day in August, 7.9% below July. Estimated viewers fell by the same 7.9%, so views per viewer held at 1.43. [[Views trend|views-trend]]",
+  "Interactions fell only 1.3% per day, to 5,484. The engagement rate per viewer therefore rose to 1.96%, from 1.83% in July and June. [[Performance table|perf-table]]",
+  "Reels earned 44% of August earnings ($1,746) from 33% of views. Photos earned 47% from 50% of views. [[Earnings by content type|revenue-mix]]",
+  "August 16 produced 9,106 interactions, 66% above the daily average of 5,484. [[Interactions by day|daily-interactions]]",
+  "Page visits are Unavailable for August: the August export has no Visits column. July had 51,754. [[Performance table|perf-table]]"
+ ],
+ "analysis_paragraphs": [
+  "August's fall in views matches the fall in estimated viewers: both dropped 7.9% per day from July. Views per viewer held at 1.43 in all three months. The export does not show why fewer accounts saw the content. [[Views trend|views-trend]]",
+  "June has 30 days and August has 31, so raw totals understate the fall. Raw views fell 6.0% from June to August; views per day fell 9.0%. All comparisons in this report use the per-day rate. [[Performance table|perf-table]]",
+  "Reels earned $0.43 per 1,000 views against $0.30 for Photos. Content-type data was supplied for August only, so no month-to-month change by type can be stated. [[Content types|segment-table]]"
+ ],
+ "recommendations": [
+  {
+   "priority": "High",
+   "title": "Post two more Reels a week in September",
+   "body": "Reels earned $0.43 per 1,000 views against $0.30 for Photos. Measure earnings per 1,000 views by type at the end of September. [[Content types|segment-table]]"
+  },
+  {
+   "priority": "High",
+   "title": "Check what was posted on August 16 and test it again",
+   "body": "That day drew 9,106 interactions against a daily average of 5,484. Post the same format and topic twice in September and compare interactions. [[Interactions by day|daily-interactions]]"
+  },
+  {
+   "priority": "Medium",
+   "title": "Set September targets per day, not per month",
+   "body": "September has 30 days. Matching August's 400,051 views per day gives a September total of 12.0M, not 12.4M. [[Performance table|perf-table]]"
+  },
+  {
+   "priority": "Low",
+   "title": "Include Visits, total followers and earlier content-type files next time",
+   "body": "August page visits are Unavailable, and the 0.13% follower-based benchmark cannot be applied. Earlier content-type files would show how the 44% Reels earnings share is changing. [[Benchmark|er-benchmark]]"
+  }
+ ],
+ "glossary": {
+  "definitions": [
+   {
+    "term": "Views",
+    "meaning": "Times content was played or displayed. Repeat views count. Meta's definition since October 2024."
+   },
+   {
+    "term": "Viewers",
+    "meaning": "Accounts that viewed content at least once; an estimate by Meta, replacing Reach. Monthly figures here are sums of daily viewers, so a person seen on several days is counted more than once."
+   },
+   {
+    "term": "Interactions",
+    "meaning": "Reactions, comments and shares on the Page's content."
+   },
+   {
+    "term": "Follows",
+    "meaning": "Times accounts followed the Page, before unfollows."
+   },
+   {
+    "term": "Unfollows",
+    "meaning": "Times accounts unfollowed the Page."
+   },
+   {
+    "term": "Net follows",
+    "meaning": "Follows minus unfollows."
+   },
+   {
+    "term": "Page visits",
+    "meaning": "Times the Page was visited."
+   },
+   {
+    "term": "Link clicks",
+    "meaning": "Clicks on links in content."
+   },
+   {
+    "term": "Approximate earnings",
+    "meaning": "Content Monetization earnings."
+   }
+  ],
+  "formulas": [
+   {
+    "measure": "Per-day rate",
+    "formula": "Period total ÷ days in the period"
+   },
+   {
+    "measure": "Engagement rate",
+    "formula": "Interactions ÷ viewers × 100"
+   },
+   {
+    "measure": "Click rate",
+    "formula": "Link clicks ÷ views × 100"
+   },
+   {
+    "measure": "Change vs. prior period",
+    "formula": "(current − prior) ÷ prior × 100 on per-day rates. Rates change in points (pt)."
+   },
+   {
+    "measure": "Share of total",
+    "formula": "Content type value ÷ total of all content types × 100"
+   },
+   {
+    "measure": "Earnings per 1,000 views",
+    "formula": "Earnings ÷ views × 1,000"
+   },
+   {
+    "measure": "Net follows",
+    "formula": "Follows − unfollows"
+   }
+  ],
+  "benchmark_sources": [
+   {
+    "platform": "Facebook",
+    "metric": "engagement rate per post (÷ followers)",
+    "value": "0.13%",
+    "source": "Socialinsider Social Media Benchmarks, Q3 2026, updated 4 Nov 2026"
+   }
+  ],
+  "data_notes": [
+   "Supplied: daily exports for June (30 days), July (31) and August (31), and a content-type file for August only.",
+   "The August export has no Visits column. Page visits are marked Unavailable, not estimated.",
+   "Content-type totals match the daily export to within 2 views and 1 interaction.",
+   "No follower total or ad spend was supplied, so no like-for-like benchmark or cost measure is given.",
+   "The exports state no currency; earnings are shown as USD.",
+   "The content-type column 'Segment' is used only as the row label. Earnings come from the content-type file, for August only.",
+   "Viewers are Meta estimates; all three months use Viewers, so Reach is not mixed in."
+  ]
+ }
+}

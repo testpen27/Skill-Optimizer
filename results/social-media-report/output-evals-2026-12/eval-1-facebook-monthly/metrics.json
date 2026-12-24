@@ -1,0 +1,363 @@
+{
+  "platform": "facebook",
+  "schemas_file": "export-schemas.md",
+  "files": [
+    {
+      "file": "facebook_export_2026-06.csv",
+      "rows": 30,
+      "mapped": {
+        "Date": "Date",
+        "Views": "Views",
+        "Viewers": "Viewers",
+        "Interactions": "Interactions",
+        "Follows": "Follows",
+        "Unfollows": "Unfollows",
+        "Visits": "Visits",
+        "Link Clicks": "Link clicks"
+      },
+      "unmatched": [],
+      "ambiguous": {},
+      "date_range": [
+        "2026-06-01",
+        "2026-06-30"
+      ]
+    },
+    {
+      "file": "facebook_export_2026-07.csv",
+      "rows": 31,
+      "mapped": {
+        "Date": "Date",
+        "Views": "Views",
+        "Viewers": "Viewers",
+        "Interactions": "Interactions",
+        "Follows": "Follows",
+        "Unfollows": "Unfollows",
+        "Visits": "Visits",
+        "Link Clicks": "Link clicks"
+      },
+      "unmatched": [],
+      "ambiguous": {},
+      "date_range": [
+        "2026-07-01",
+        "2026-07-31"
+      ]
+    },
+    {
+      "file": "facebook_export_2026-08.csv",
+      "rows": 31,
+      "mapped": {
+        "Date": "Date",
+        "Views": "Views",
+        "Viewers": "Viewers",
+        "Interactions": "Interactions",
+        "Follows": "Follows",
+        "Unfollows": "Unfollows",
+        "Link Clicks": "Link clicks"
+      },
+      "unmatched": [],
+      "ambiguous": {},
+      "date_range": [
+        "2026-08-01",
+        "2026-08-31"
+      ]
+    }
+  ],
+  "undated_files": [
+    {
+      "file": "facebook_segments_2026-08.csv",
+      "rows": 4,
+      "mapped": {
+        "Views": "Views",
+        "Interactions": "Interactions",
+        "Revenue": "Approximate earnings"
+      },
+      "unmatched": [
+        "Segment"
+      ],
+      "ambiguous": {}
+    }
+  ],
+  "periods": [
+    {
+      "period": "2026-06",
+      "label": "June 2026",
+      "days_in_month": 30,
+      "days_present": 30,
+      "missing_days": [],
+      "complete": true,
+      "source_files": [
+        "facebook_export_2026-06.csv"
+      ],
+      "metrics": {
+        "Views": {
+          "available": true,
+          "agg": "sum",
+          "total": 13195187.0,
+          "per_day": 439839.57,
+          "days_with_value": 30
+        },
+        "Viewers": {
+          "available": true,
+          "agg": "sum",
+          "total": 9236618.0,
+          "per_day": 307887.27,
+          "days_with_value": 30,
+          "caution": "sum of daily unique counts: people seen on several days are counted more than once"
+        },
+        "Interactions": {
+          "available": true,
+          "agg": "sum",
+          "total": 168585.0,
+          "per_day": 5619.5,
+          "days_with_value": 30
+        },
+        "Follows": {
+          "available": true,
+          "agg": "sum",
+          "total": 5478.0,
+          "per_day": 182.6,
+          "days_with_value": 30
+        },
+        "Unfollows": {
+          "available": true,
+          "agg": "sum",
+          "total": 1814.0,
+          "per_day": 60.47,
+          "days_with_value": 30
+        },
+        "Visits": {
+          "available": true,
+          "agg": "sum",
+          "total": 54268.0,
+          "per_day": 1808.93,
+          "days_with_value": 30
+        },
+        "Link clicks": {
+          "available": true,
+          "agg": "sum",
+          "total": 33613.0,
+          "per_day": 1120.43,
+          "days_with_value": 30
+        }
+      }
+    },
+    {
+      "period": "2026-07",
+      "label": "July 2026",
+      "days_in_month": 31,
+      "days_present": 31,
+      "missing_days": [],
+      "complete": true,
+      "source_files": [
+        "facebook_export_2026-07.csv"
+      ],
+      "metrics": {
+        "Views": {
+          "available": true,
+          "agg": "sum",
+          "total": 13466434.0,
+          "per_day": 434401.1,
+          "days_with_value": 31
+        },
+        "Viewers": {
+          "available": true,
+          "agg": "sum",
+          "total": 9426492.0,
+          "per_day": 304080.39,
+          "days_with_value": 31,
+          "caution": "sum of daily unique counts: people seen on several days are counted more than once"
+        },
+        "Interactions": {
+          "available": true,
+          "agg": "sum",
+          "total": 172156.0,
+          "per_day": 5553.42,
+          "days_with_value": 31
+        },
+        "Follows": {
+          "available": true,
+          "agg": "sum",
+          "total": 5579.0,
+          "per_day": 179.97,
+          "days_with_value": 31
+        },
+        "Unfollows": {
+          "available": true,
+          "agg": "sum",
+          "total": 1810.0,
+          "per_day": 58.39,
+          "days_with_value": 31
+        },
+        "Visits": {
+          "available": true,
+          "agg": "sum",
+          "total": 51754.0,
+          "per_day": 1669.48,
+          "days_with_value": 31
+        },
+        "Link clicks": {
+          "available": true,
+          "agg": "sum",
+          "total": 32368.0,
+          "per_day": 1044.13,
+          "days_with_value": 31
+        }
+      }
+    },
+    {
+      "period": "2026-08",
+      "label": "August 2026",
+      "days_in_month": 31,
+      "days_present": 31,
+      "missing_days": [],
+      "complete": true,
+      "source_files": [
+        "facebook_export_2026-08.csv"
+      ],
+      "metrics": {
+        "Views": {
+          "available": true,
+          "agg": "sum",
+          "total": 12401581.0,
+          "per_day": 400051.0,
+          "days_with_value": 31
+        },
+        "Viewers": {
+          "available": true,
+          "agg": "sum",
+          "total": 8681092.0,
+          "per_day": 280035.23,
+          "days_with_value": 31,
+          "caution": "sum of daily unique counts: people seen on several days are counted more than once"
+        },
+        "Interactions": {
+          "available": true,
+          "agg": "sum",
+          "total": 170003.0,
+          "per_day": 5483.97,
+          "days_with_value": 31
+        },
+        "Follows": {
+          "available": true,
+          "agg": "sum",
+          "total": 5510.0,
+          "per_day": 177.74,
+          "days_with_value": 31
+        },
+        "Unfollows": {
+          "available": true,
+          "agg": "sum",
+          "total": 1802.0,
+          "per_day": 58.13,
+          "days_with_value": 31
+        },
+        "Visits": {
+          "available": false
+        },
+        "Link clicks": {
+          "available": true,
+          "agg": "sum",
+          "total": 31114.0,
+          "per_day": 1003.68,
+          "days_with_value": 31
+        }
+      }
+    }
+  ],
+  "comparison": {
+    "current": "August 2026",
+    "against": [
+      "July 2026",
+      "June 2026"
+    ],
+    "metrics": {
+      "Views": [
+        {
+          "vs": "July 2026",
+          "pct": -7.9,
+          "basis": "per day",
+          "total_pct": -7.9
+        },
+        {
+          "vs": "June 2026",
+          "pct": -9.0,
+          "basis": "per day",
+          "total_pct": -6.0
+        }
+      ],
+      "Viewers": [
+        {
+          "vs": "July 2026",
+          "pct": -7.9,
+          "basis": "per day",
+          "total_pct": -7.9
+        },
+        {
+          "vs": "June 2026",
+          "pct": -9.0,
+          "basis": "per day",
+          "total_pct": -6.0
+        }
+      ],
+      "Interactions": [
+        {
+          "vs": "July 2026",
+          "pct": -1.3,
+          "basis": "per day",
+          "total_pct": -1.3
+        },
+        {
+          "vs": "June 2026",
+          "pct": -2.4,
+          "basis": "per day",
+          "total_pct": 0.8
+        }
+      ],
+      "Follows": [
+        {
+          "vs": "July 2026",
+          "pct": -1.2,
+          "basis": "per day",
+          "total_pct": -1.2
+        },
+        {
+          "vs": "June 2026",
+          "pct": -2.7,
+          "basis": "per day",
+          "total_pct": 0.6
+        }
+      ],
+      "Unfollows": [
+        {
+          "vs": "July 2026",
+          "pct": -0.4,
+          "basis": "per day",
+          "total_pct": -0.4
+        },
+        {
+          "vs": "June 2026",
+          "pct": -3.9,
+          "basis": "per day",
+          "total_pct": -0.7
+        }
+      ],
+      "Link clicks": [
+        {
+          "vs": "July 2026",
+          "pct": -3.9,
+          "basis": "per day",
+          "total_pct": -3.9
+        },
+        {
+          "vs": "June 2026",
+          "pct": -10.4,
+          "basis": "per day",
+          "total_pct": -7.4
+        }
+      ]
+    }
+  },
+  "notes": [
+    "'Visits' is Unavailable for August 2026 (present for June 2026, July 2026). Mark it Unavailable; do not estimate."
+  ]
+}

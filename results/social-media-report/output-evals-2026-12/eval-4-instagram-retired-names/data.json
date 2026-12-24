@@ -1,0 +1,480 @@
+{
+ "meta": {
+  "account_name": "Northbridge Coffee",
+  "platform": "Instagram",
+  "period_label": "August 2026",
+  "comparison_labels": [
+   "no earlier month (none supplied)"
+  ],
+  "report_type": "monthly",
+  "data_sources": [
+   "instagram_export_2026-08.csv"
+  ],
+  "currency": "Not applicable",
+  "prepared_date": "2026-12-24"
+ },
+ "summary": "Instagram recorded 7,981,516 views and 102,205 interactions in August 2026, or 3,297 interactions per day. No earlier month was supplied, so this report cannot say whether results rose or fell or why. Supply the June and July exports to set the trend. [[Performance table|perf-table]]",
+ "kpis": [
+  {
+   "name": "Views",
+   "value_display": "7.98M",
+   "per_day_display": "257,468",
+   "change_label": "no earlier month supplied"
+  },
+  {
+   "name": "Reach (sum of daily)",
+   "value_display": "4.97M",
+   "per_day_display": "160,344",
+   "change_label": "no earlier month supplied"
+  },
+  {
+   "name": "Interactions",
+   "value_display": "102,205",
+   "per_day_display": "3,297",
+   "change_label": "no earlier month supplied"
+  },
+  {
+   "name": "Engagement rate (per reach)",
+   "value_display": "2.06%",
+   "per_day_display": null,
+   "change_label": "no earlier month supplied"
+  },
+  {
+   "name": "Follows",
+   "value_display": "2,953",
+   "per_day_display": "95",
+   "change_label": "no earlier month supplied"
+  }
+ ],
+ "performance_table": {
+  "id": "perf-table",
+  "title": "Performance, August 2026 (31 days)",
+  "columns": [
+   "Metric",
+   "August 2026"
+  ],
+  "rows": [
+   [
+    "Views",
+    {
+     "value": "7,981,516",
+     "sub": "257,468 / day"
+    }
+   ],
+   [
+    "Reach, accounts reached (estimated, sum of daily)",
+    {
+     "value": "4,970,670",
+     "sub": "160,344 / day"
+    }
+   ],
+   [
+    "Interactions",
+    {
+     "value": "102,205",
+     "sub": "3,297 / day"
+    }
+   ],
+   [
+    "Engagement rate (interactions ÷ reach)",
+    "2.06%"
+   ],
+   [
+    "Engagement rate (interactions ÷ views)",
+    "1.28%"
+   ],
+   [
+    "Views per account reached (daily sum)",
+    "1.61"
+   ],
+   [
+    "Profile visits",
+    {
+     "value": "57,368",
+     "sub": "1,851 / day"
+    }
+   ],
+   [
+    "Follows (gross)",
+    {
+     "value": "2,953",
+     "sub": "95 / day"
+    }
+   ],
+   [
+    "Link clicks",
+    "Unavailable"
+   ],
+   [
+    "Total followers",
+    "Unavailable"
+   ]
+  ]
+ },
+ "segment_table": null,
+ "charts": [
+  {
+   "id": "views-daily",
+   "type": "trend",
+   "title": "Views and accounts reached by day, August 2026",
+   "takeaway": "Views peaked on August 18 at 345,530, 34% above the daily average of 257,468. [[Performance table|perf-table]]",
+   "labels": [
+    "Aug 1",
+    "Aug 2",
+    "Aug 3",
+    "Aug 4",
+    "Aug 5",
+    "Aug 6",
+    "Aug 7",
+    "Aug 8",
+    "Aug 9",
+    "Aug 10",
+    "Aug 11",
+    "Aug 12",
+    "Aug 13",
+    "Aug 14",
+    "Aug 15",
+    "Aug 16",
+    "Aug 17",
+    "Aug 18",
+    "Aug 19",
+    "Aug 20",
+    "Aug 21",
+    "Aug 22",
+    "Aug 23",
+    "Aug 24",
+    "Aug 25",
+    "Aug 26",
+    "Aug 27",
+    "Aug 28",
+    "Aug 29",
+    "Aug 30",
+    "Aug 31"
+   ],
+   "series": [
+    {
+     "name": "Views",
+     "values": [
+      175202,
+      280289,
+      260204,
+      240906,
+      310381,
+      293963,
+      246180,
+      251610,
+      258668,
+      239067,
+      282000,
+      319743,
+      264254,
+      179935,
+      308639,
+      187241,
+      282814,
+      345530,
+      242437,
+      240709,
+      201843,
+      331447,
+      262633,
+      310441,
+      333228,
+      254486,
+      233215,
+      230069,
+      153085,
+      203982,
+      257315
+     ]
+    },
+    {
+     "name": "Accounts reached",
+     "values": [
+      110714,
+      170871,
+      163926,
+      149082,
+      184885,
+      194485,
+      156675,
+      174817,
+      152401,
+      149059,
+      171015,
+      182268,
+      154720,
+      112883,
+      183849,
+      128527,
+      172092,
+      214098,
+      168573,
+      138839,
+      131959,
+      198671,
+      168570,
+      182682,
+      192481,
+      167757,
+      161176,
+      144984,
+      90858,
+      130518,
+      167235
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interactions-daily",
+   "type": "trend",
+   "title": "Interactions by day, August 2026",
+   "takeaway": "Interactions peaked on August 25 at 5,302, 61% above the daily average of 3,297. [[Performance table|perf-table]]",
+   "labels": [
+    "Aug 1",
+    "Aug 2",
+    "Aug 3",
+    "Aug 4",
+    "Aug 5",
+    "Aug 6",
+    "Aug 7",
+    "Aug 8",
+    "Aug 9",
+    "Aug 10",
+    "Aug 11",
+    "Aug 12",
+    "Aug 13",
+    "Aug 14",
+    "Aug 15",
+    "Aug 16",
+    "Aug 17",
+    "Aug 18",
+    "Aug 19",
+    "Aug 20",
+    "Aug 21",
+    "Aug 22",
+    "Aug 23",
+    "Aug 24",
+    "Aug 25",
+    "Aug 26",
+    "Aug 27",
+    "Aug 28",
+    "Aug 29",
+    "Aug 30",
+    "Aug 31"
+   ],
+   "series": [
+    {
+     "name": "Interactions",
+     "values": [
+      2487,
+      2172,
+      3115,
+      2511,
+      4046,
+      3654,
+      2766,
+      3485,
+      2529,
+      3124,
+      3241,
+      3621,
+      2916,
+      2679,
+      3800,
+      2901,
+      3861,
+      3978,
+      3828,
+      3061,
+      2895,
+      3934,
+      3324,
+      4266,
+      5302,
+      3105,
+      3643,
+      2885,
+      2121,
+      2912,
+      4043
+     ]
+    }
+   ]
+  },
+  {
+   "id": "visits-daily",
+   "type": "trend",
+   "title": "Profile visits by day, August 2026",
+   "takeaway": "Profile visits peaked on August 8 at 2,762, 49% above the daily average of 1,851. [[Performance table|perf-table]]",
+   "labels": [
+    "Aug 1",
+    "Aug 2",
+    "Aug 3",
+    "Aug 4",
+    "Aug 5",
+    "Aug 6",
+    "Aug 7",
+    "Aug 8",
+    "Aug 9",
+    "Aug 10",
+    "Aug 11",
+    "Aug 12",
+    "Aug 13",
+    "Aug 14",
+    "Aug 15",
+    "Aug 16",
+    "Aug 17",
+    "Aug 18",
+    "Aug 19",
+    "Aug 20",
+    "Aug 21",
+    "Aug 22",
+    "Aug 23",
+    "Aug 24",
+    "Aug 25",
+    "Aug 26",
+    "Aug 27",
+    "Aug 28",
+    "Aug 29",
+    "Aug 30",
+    "Aug 31"
+   ],
+   "series": [
+    {
+     "name": "Profile visits",
+     "values": [
+      709,
+      1845,
+      1643,
+      1756,
+      1950,
+      2084,
+      2093,
+      2762,
+      968,
+      1696,
+      2158,
+      2188,
+      1749,
+      1049,
+      1859,
+      1728,
+      2435,
+      2610,
+      1740,
+      1692,
+      1520,
+      2600,
+      2062,
+      1965,
+      2383,
+      1617,
+      2198,
+      2082,
+      876,
+      1676,
+      1675
+     ]
+    }
+   ]
+  },
+  {
+   "id": "er-benchmark",
+   "type": "benchmark",
+   "title": "Engagement rate and the published reach-based figure",
+   "takeaway": "The account's 2.06% covers a month of summed daily reach; Buffer's 5.5% is a per-post median. They are not comparable. [[Performance table|perf-table]]",
+   "account_value": 2.06,
+   "benchmark_value": 5.5,
+   "account_basis": "summed daily reach",
+   "benchmark_basis": "reach per post"
+  }
+ ],
+ "findings": [
+  "Views totalled 7,981,516 in August, or 257,468 per day. Estimated daily reach summed to 4,970,670. [[Performance table|perf-table]]",
+  "Interactions totalled 102,205, which is 2.06% of summed daily reach and 1.28% of views. [[Performance table|perf-table]]",
+  "August 25 had the most interactions, 5,302, which is 5.2% of the month's total. [[Interactions by day|interactions-daily]]",
+  "The account gained 2,953 follows, or 95 per day. The export has no unfollows, so net growth is unknown. [[Performance table|perf-table]]"
+ ],
+ "analysis_paragraphs": [
+  "Views and reach both peaked on August 18, at 345,530 views and 214,098 accounts. That day held 4.3% of the month's views. [[Views and reach by day|views-daily]]",
+  "August 29 had the fewest views (153,085), accounts reached (90,858) and interactions (2,121). The export does not show what was posted, so the cause is unknown. [[Views and reach by day|views-daily]]",
+  "Interactions and follows both peaked on August 25, with 5,302 interactions and 111 follows. The data does not show that one caused the other. [[Interactions by day|interactions-daily]]"
+ ],
+ "recommendations": [
+  {
+   "priority": "High",
+   "title": "Add the June and July exports",
+   "body": "August's 3,297 interactions per day has no comparison month. Add both exports to show whether it is a rise or a fall. [[Performance table|perf-table]]"
+  },
+  {
+   "priority": "High",
+   "title": "Review what was posted on August 25",
+   "body": "That day had 5,302 interactions against a daily average of 3,297. Repeat its format and topic twice and compare interactions per day. [[Interactions by day|interactions-daily]]"
+  },
+  {
+   "priority": "Medium",
+   "title": "Set September targets per day",
+   "body": "September has 30 days. Holding August's daily pace means 7.72M views and 98,908 interactions. [[Performance table|perf-table]]"
+  },
+  {
+   "priority": "Low",
+   "title": "Export content type, link clicks and follower totals",
+   "body": "Link clicks and total followers are Unavailable, and the 2,953 follows are gross. These fields would show what drives results. [[Performance table|perf-table]]"
+  }
+ ],
+ "glossary": {
+  "definitions": [
+   {
+    "term": "Views",
+    "meaning": "Times content was played or displayed; repeat views count. The export column is named Impressions."
+   },
+   {
+    "term": "Reach (accounts reached)",
+    "meaning": "Unique accounts that saw content, estimated by Meta. Monthly figures sum daily values, so repeat visitors are counted more than once. Meta's newer metric, Viewers, can differ."
+   },
+   {
+    "term": "Interactions",
+    "meaning": "Likes, comments, saves and shares, net of removals."
+   },
+   {
+    "term": "Profile visits",
+    "meaning": "Visits to the profile."
+   },
+   {
+    "term": "Follows",
+    "meaning": "New follows. Accounts that stopped following are not subtracted."
+   }
+  ],
+  "formulas": [
+   {
+    "measure": "Per-day rate",
+    "formula": "Period total ÷ 31 days"
+   },
+   {
+    "measure": "Engagement rate",
+    "formula": "Interactions ÷ reach (or views) × 100"
+   },
+   {
+    "measure": "Views per account reached",
+    "formula": "Views ÷ summed daily reach"
+   }
+  ],
+  "benchmark_sources": [
+   {
+    "platform": "Instagram",
+    "metric": "Engagement rate per post (÷ reach), median",
+    "value": "about 5.5%",
+    "source": "Buffer, 5 March 2026. Not comparable with this account's monthly rate."
+   }
+  ],
+  "data_notes": [
+   "Supplied: one daily export for August 2026, 31 of 31 days. All six columns were used.",
+   "No June or July data was supplied, so no change figures are shown.",
+   "The export uses the older names Impressions and Accounts Reached. Impressions are reported as Views; the two are not strictly comparable across April 2025.",
+   "Meta recounted Interactions on 14 December 2026. Do not compare these figures directly with values from after that date.",
+   "Link clicks, unfollows, total followers and content types were not supplied."
+  ]
+ }
+}

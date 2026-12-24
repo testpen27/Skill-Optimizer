@@ -498,10 +498,21 @@ def build_chart(spec: dict, out_path: Path) -> Path:
             bottom = cum if v >= 0 else cum + v
             height = abs(v)
             ax.bar(c, height, bottom=bottom, color=color, width=0.6)
+            # Each bar starts where the last one ended; the dotted line and the
+            # signed label make that readable without a legend.
+            ax.text(i, bottom + height, f"{v:+,g}", ha="center", va="bottom",
+                    fontsize=9, color="#334155")
+            if i < len(vals) - 1:
+                ax.plot([i - 0.3, i + 1.3], [cum + v, cum + v], color="#94A3B8",
+                        linewidth=0.8, linestyle=":")
             cum += v
+        ax.bar("Net change", abs(cum), bottom=min(cum, 0), color="#334155", width=0.6)
+        ax.text(len(vals), max(cum, 0), f"{cum:+,g}", ha="center", va="bottom",
+                fontsize=9, color="#334155")
         ax.axhline(0, color="#334155", linewidth=0.8)
         ax.yaxis.set_major_formatter(_axis_formatter())
-        plt.xticks(rotation=20, ha="right")
+        if max(len(str(c)) for c in cats) > 12:
+            plt.xticks(rotation=15, ha="right")
 
     elif ctype == "benchmark":
         cats = ["This account", "Benchmark"]
@@ -758,8 +769,9 @@ def build_report(data: dict, output_path: Path, tmp_dir: Path):
 
     # --- Header block ---
     story.append(Paragraph(f"{meta['platform']} performance report", STYLES["Title"]))
-    subtitle = (f"{meta['account_name']} &nbsp;·&nbsp; {meta['period_label']}, compared "
-                f"against {', '.join(meta['comparison_labels'])}")
+    subtitle = f"{meta['account_name']} &nbsp;·&nbsp; {meta['period_label']}"
+    if meta.get("comparison_labels"):   # empty for a single period with nothing to compare
+        subtitle += f", compared against {', '.join(meta['comparison_labels'])}"
     story.append(Paragraph(subtitle, STYLES["Subtitle"]))
 
     meta_rows = [

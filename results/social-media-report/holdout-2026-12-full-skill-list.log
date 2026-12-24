@@ -1,0 +1,27 @@
+
+=== E: front-loaded and scoped (analysis only, exclusions stated) ===
+  [PASS] rate=2/2 expected=True: generate the 2026 yearly instagram report, i've attached the monthly e
+  [PASS] rate=2/2 expected=True: build a FB report for August
+  [PASS] rate=2/2 expected=True: here's our tiktok analytics csv for september — can you turn it into t
+  [PASS] rate=2/2 expected=True: update the youtube performance report with october's numbers, the expo
+  [PASS] rate=2/2 expected=True: I uploaded our Instagram Insights export for Q3. how did engagement ra
+  [PASS] rate=2/2 expected=True: attached are facebook page exports for june, july and august. summariz
+  [PASS] rate=2/2 expected=True: can you crunch the numbers in this youtube studio export (views, CTR, 
+  [PASS] rate=2/2 expected=True: need a client-ready performance deck in pdf for our tiktok account for
+  [PASS] rate=2/2 expected=True: compare these two facebook insights csvs and tell me if reach actually
+  [PASS] rate=2/2 expected=True: our social manager wants the monthly IG numbers wrapped up — engagemen
+  [PASS] rate=2/2 expected=True: analyze this tiktok creator export and tell me which videos drove foll
+  [PASS] rate=2/2 expected=True: make the annual youtube report for 2025 from the 12 monthly pdf report
+  [PASS] rate=0/2 expected=False: write 10 instagram captions for our fall coffee launch, playful tone, 
+  [PASS] rate=0/2 expected=False: merge these three pdf invoices into one file and add page numbers
+  [PASS] rate=0/2 expected=False: put together a content calendar for our tiktok account for november, 3
+  [PASS] rate=0/2 expected=False: clean up this messy sales csv export and turn it into a properly forma
+  [PASS] rate=0/2 expected=False: what's a good engagement rate for a b2b linkedin page in 2026? just a 
+  [PASS] rate=0/2 expected=False: turn our Q3 financial results spreadsheet into a board-ready pdf repor
+  [PASS] rate=0/2 expected=False: build a google analytics 4 dashboard summary for our website traffic i
+  [PASS] rate=0/2 expected=False: write a python script that pulls video stats from the youtube data api
+  [PASS] rate=0/2 expected=False: our facebook ad account got disabled for 'circumventing systems', how 
+  [PASS] rate=0/2 expected=False: make a bar chart comparing our email newsletter open rates across the 
+  [PASS] rate=0/2 expected=False: design a slide deck pitching our agency's social media management serv
+  [PASS] rate=0/2 expected=False: write a script that auto-posts our new blog articles to facebook and i
+E: front-loaded and scoped (analysis only, exclusions stated): 24/24 passed
