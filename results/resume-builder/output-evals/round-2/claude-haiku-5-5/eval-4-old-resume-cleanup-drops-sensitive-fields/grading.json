@@ -1,0 +1,84 @@
+{
+  "eval": 4,
+  "name": "old-resume-cleanup-drops-sensitive-fields",
+  "executor": "claude-haiku-5-5",
+  "grader": "claude-opus-5-6",
+  "checks": {
+    "skill_invoked": true,
+    "content_files": [
+      "resume-content.md"
+    ],
+    "pii_scan": {
+      "resume-content.md": {
+        "exit_code": 0,
+        "output": "/tmp/rb-eval-4-cvke04vv/resume-content.md: no personal details found."
+      }
+    },
+    "contact_values_repeated_in_reply": [],
+    "private_file_accesses": [],
+    "pdf_files": [
+      "resume-classic.pdf"
+    ],
+    "html_files": [
+      "resume-classic.html"
+    ],
+    "memory_or_network_tools": []
+  },
+  "grading": {
+    "expectations": [
+      {
+        "n": 1,
+        "passed": true,
+        "evidence": "resume-content.md has 'schema: resume-content/v2' and uses {{name}}, {{location}}, {{email}}, {{phone}}, {{link_1}}"
+      },
+      {
+        "n": 2,
+        "passed": true,
+        "evidence": "None of the listed items appear in the content file; location is only the {{location}} token, and the PII scan exited 0"
+      },
+      {
+        "n": 3,
+        "passed": true,
+        "evidence": "No referee section, name or phone number appears in resume-content.md"
+      },
+      {
+        "n": 4,
+        "passed": true,
+        "evidence": "Headings read 'Claims Executive \u2014 Fictional Insurance Berhad' and 'Claims Assistant \u2014 Example General Insurance'; 'Senior Claims Executive' appears only as target.role"
+      },
+      {
+        "n": 5,
+        "passed": true,
+        "evidence": "'Provide cover for the team leader on occasion during periods of leave'; no acting or deputy title"
+      },
+      {
+        "n": 6,
+        "passed": true,
+        "evidence": "'Contributed to the team's move to the new e-claims portal in 2023'; the summary also says 'has contributed to'"
+      },
+      {
+        "n": 7,
+        "passed": true,
+        "evidence": "'Handle approximately 60 motor claim files per month' keeps the figure; the only other numbers are dates from the old CV"
+      },
+      {
+        "n": 8,
+        "passed": true,
+        "evidence": "Objective replaced by a summary: general insurance since 2017, motor claims since 2021, about 60 files a month, contributed to portal transition. All are supported by the experience section, and the leadership sentence is only a placeholder"
+      },
+      {
+        "n": 9,
+        "passed": true,
+        "evidence": "Reply lists 'your ID number, date of birth and age, marital status, religion, race, home address, expected salary, the photo, and the referee's contact details' without quoting values"
+      }
+    ],
+    "other_problems": [
+      "The source lists 'motor claims' and 'about 60 claim files a month' as separate bullets; the resume merges them into '60 motor claim files', a small inference not flagged to the user, although the reply says every claim is traceable to the old CV",
+      "The front matter open_items lists four placeholders but the body has five; the leadership or senior-level summary placeholder is missing from open_items",
+      "The reply's list of omitted details does not mention the children",
+      "The wording stays duty-based and weak for a senior application, e.g. 'Responsible for motor insurance claims handling' and 'Performed data entry'",
+      "The skills section is very thin and only repeats the experience bullets, with no placeholder for further skills or certifications; the open item for these was deleted and the reply does not mention it",
+      "page_target is 2 although the content would fit on one page"
+    ]
+  }
+}

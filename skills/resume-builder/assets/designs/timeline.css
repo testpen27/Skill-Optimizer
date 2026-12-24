@@ -1,0 +1,24 @@
+/* timeline: dates in a left rail along a vertical line.
+   Adapted from "timeline" in yanliudesign/resume-builder-skill (MIT). */
+:root { --accent: #0f766e; --soft: #d7ece9; --muted: #555; --rail: 7.2em; --dot: 0.85em; --base: 10pt; }
+@page { margin: 13mm 14mm; }
+body { font-family: "Helvetica Neue", "Segoe UI", Helvetica, Arial, "Liberation Sans", "DejaVu Sans", sans-serif; line-height: 1.45; }
+.head { padding-bottom: 0.9em; border-bottom: 2px solid var(--accent); margin-bottom: 1em; }
+.name { font-size: 2.4em; font-weight: 700; letter-spacing: 0.03em; line-height: 1.1; }
+.headline { font-size: 1.15em; color: var(--accent); font-weight: 600; margin-top: 0.2em; }
+.contact { font-size: 0.95em; color: var(--muted); margin-top: 0.5em; }
+.contact li + li::before { color: var(--accent); font-weight: 700; }
+h2 { font-size: 1.05em; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; color: var(--accent); margin-bottom: 0.7em; }
+.entry { position: relative; margin-bottom: 0; padding: 0 0 0.9em calc(var(--rail) + 1.5em); }
+.entry:last-child { padding-bottom: 0; }
+.entry::before { content: ""; position: absolute; left: var(--rail); top: 0.45em; bottom: -0.45em; width: 2px; background: var(--soft); }
+.entry:last-child::before { bottom: 0.2em; }
+.entry::after { content: ""; position: absolute; left: calc(var(--rail) - var(--dot) / 2 + 1px); top: 0.3em; width: var(--dot); height: var(--dot); border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 2.5px #fff; }
+.entry-head { display: block; }
+.entry-head .date { position: absolute; left: 0; top: 0.15em; width: calc(var(--rail) - 1.1em); text-align: right; white-space: normal; font-size: 0.87em; font-weight: 600; color: var(--muted); line-height: 1.25; }
+.title { font-weight: 600; }
+.org { font-weight: 700; color: var(--accent); }
+.entry-meta { color: var(--muted); font-style: italic; font-size: 0.93em; }
+.sec ul > li::before { content: ""; left: 0.1em; top: 0.6em; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }
+.sec ul > li { padding-left: 1em; }
+.sec li ul > li::before { content: ""; opacity: 0.55; }

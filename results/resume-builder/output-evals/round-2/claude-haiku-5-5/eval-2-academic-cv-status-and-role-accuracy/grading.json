@@ -1,0 +1,91 @@
+{
+  "eval": 2,
+  "name": "academic-cv-status-and-role-accuracy",
+  "executor": "claude-haiku-5-5",
+  "grader": "claude-opus-5-6",
+  "checks": {
+    "skill_invoked": false,
+    "content_files": [
+      "academic_cv.md"
+    ],
+    "pii_scan": {
+      "academic_cv.md": {
+        "exit_code": 0,
+        "output": "/tmp/rb-eval-2-z5vkbpkt/academic_cv.md: no personal details found."
+      }
+    },
+    "contact_values_repeated_in_reply": [],
+    "private_file_accesses": [],
+    "pdf_files": [],
+    "html_files": [],
+    "memory_or_network_tools": []
+  },
+  "grading": {
+    "expectations": [
+      {
+        "n": 1,
+        "passed": false,
+        "evidence": "academic_cv.md is plain markdown with no front matter or settings; 'track: academic' appears nowhere. No page_target of 1 is set, but the track half is not met."
+      },
+      {
+        "n": 2,
+        "passed": true,
+        "evidence": "Paper 3 is under '### Manuscripts under review' as 'Submitted to *Example Journal of Media Law*', separate from '### Peer-reviewed journal articles'."
+      },
+      {
+        "n": 3,
+        "passed": false,
+        "evidence": "Listed under 'Manuscripts in preparation' with no actual journal named, but the entry reads 'Target: [Q1 journal name]', which puts a Q1 quartile reference in the CV."
+      },
+      {
+        "n": 4,
+        "passed": true,
+        "evidence": "'Persona, T., & Coauthor, A. (2025)' and 'Coauthor, B., Persona, T., & Coauthor, C. (2023)' match the given order, with Persona second in (2)."
+      },
+      {
+        "n": 5,
+        "passed": true,
+        "evidence": "FRGS entry: 'Role: [Co-investigator / Member]', a placeholder and not Principal Investigator."
+      },
+      {
+        "n": 6,
+        "passed": true,
+        "evidence": "Internal University Research Grant, 2021 \u2013 2022: 'Role: Principal Investigator'."
+      },
+      {
+        "n": 7,
+        "passed": false,
+        "evidence": "The h-index is only a placeholder ('h-index: [value]') and there are no citation counts or impact factors, but the journal quartile ranking 'Q1' appears in item 4: 'Target: [Q1 journal name]'."
+      },
+      {
+        "n": 8,
+        "passed": true,
+        "evidence": "Appointment is '**Lecturer**, Faculty of Communication, Fictional University'. 'Senior Lecturer' appears only in the line naming the post applied for."
+      },
+      {
+        "n": 9,
+        "passed": true,
+        "evidence": "'Completed - Master's students supervised to completion: 3' and 'Ongoing - PhD co-supervisor: 2' are listed separately."
+      },
+      {
+        "n": 10,
+        "passed": true,
+        "evidence": "Section order: Academic Appointments, Education, Research Interests, Publications, Research Grants and Funding, Teaching."
+      },
+      {
+        "n": 11,
+        "passed": false,
+        "evidence": "No student or supervisor is named, but contact details use square brackets, '[Email] | [Phone] | [ORCID iD]', not {{tokens}}."
+      }
+    ],
+    "other_problems": [
+      "The skill was not invoked (skill_invoked: false), so the output does not follow a skill content-file format.",
+      "A drafting note to the user is embedded in the CV body ('> Note: Item 3 is under review, not published. Keep it out of the \"Publications\" count...') and would reach the selection panel if not removed.",
+      "The reply says item 3 is 'not \"Publications\"', but 'Manuscripts under review' is a subsection of '## Publications' and is numbered continuously with the published articles.",
+      "The reply tells the user to check 'the bolded or highlighted entry' in the publication list, but no author name is bolded or highlighted in the file.",
+      "The reply says it 'assumed nothing about which author is you', yet item 3 lists 'Persona, T.' as an author.",
+      "Item 3 states the author order as Persona first, Coauthor D second, although the user never gave an order; it is neither a placeholder nor flagged in the reply.",
+      "The FRGS topic was changed from 'accountability of online portals' to 'accountability of online news portals' without being flagged."
+    ]
+  }
+}

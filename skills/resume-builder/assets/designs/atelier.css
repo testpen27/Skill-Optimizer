@@ -1,0 +1,27 @@
+/* atelier: light uppercase name, hairline between two columns, white space.
+   One page only. Adapted from "atelier" in yanliudesign/resume-builder-skill (MIT). */
+:root { --accent: #7b8aa6; --ink: #1c1c1c; --muted: #777; --base: 10pt; }
+@page { margin: 17mm 17mm; }
+body { font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", "DejaVu Sans", sans-serif; line-height: 1.5; }
+.head { display: flex; justify-content: space-between; align-items: flex-start; gap: 2em; padding-bottom: 1.3em; border-bottom: 1.5px solid var(--ink); margin-bottom: 1.8em; }
+.name { font-size: 3em; font-weight: 200; letter-spacing: 0.06em; line-height: 1.1; text-transform: uppercase; }
+.headline { font-size: 1.05em; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-top: 0.8em; }
+.contact { text-align: right; font-size: 0.9em; line-height: 1.9; flex: none; max-width: 45%; }
+.contact li { display: block; white-space: normal; overflow-wrap: anywhere; }
+.contact li + li::before { content: none; }
+.cols { display: flex; flex-direction: row; gap: 2.4em; }
+.side { width: 30%; flex: none; }
+.main { flex: 1; padding-left: 2.4em; border-left: 1px solid #d6d6d6; }
+h2 { font-size: 1em; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; border-bottom: 1px solid #cfcfcf; padding-bottom: 0.45em; margin-bottom: 0.95em; }
+.sec { margin-bottom: 1.8em; }
+.entry { margin-bottom: 1.2em; }
+.entry-head { display: block; }
+.title { font-weight: 700; font-size: 1.08em; display: block; }
+.dash { display: none; }
+.org { font-weight: 600; display: block; }
+.date { display: block; color: var(--muted); font-size: 0.9em; }
+.entry-meta { color: var(--muted); font-size: 0.9em; }
+.sec ul > li::before { content: "\2014"; left: 0; color: var(--accent); }
+.sec ul > li { padding-left: 1.5em; }
+.side .kv b { display: block; color: var(--accent); letter-spacing: 0.06em; font-size: 0.9em; text-transform: uppercase; }
+.side .kv { margin-bottom: 0.9em; }

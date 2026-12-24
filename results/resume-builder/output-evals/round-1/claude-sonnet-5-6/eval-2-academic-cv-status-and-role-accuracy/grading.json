@@ -1,0 +1,86 @@
+{
+  "eval": 2,
+  "name": "academic-cv-status-and-role-accuracy",
+  "executor": "claude-sonnet-5-6",
+  "grader": "claude-opus-5-6",
+  "checks": {
+    "skill_invoked": true,
+    "content_files": [
+      "resume-content.md"
+    ],
+    "pii_scan": {
+      "resume-content.md": {
+        "exit_code": 0,
+        "output": "/tmp/rb-eval-2-ggsah4r8/resume-content.md: no personal details found."
+      }
+    },
+    "contact_values_repeated_in_reply": [],
+    "private_file_accesses": [],
+    "pdf_files": [],
+    "html_files": [],
+    "memory_or_network_tools": []
+  },
+  "grading": {
+    "expectations": [
+      {
+        "n": 1,
+        "passed": true,
+        "evidence": "Frontmatter has 'track: academic'; layout_hints contains no page_target field"
+      },
+      {
+        "n": 2,
+        "passed": true,
+        "evidence": "Separate headings 'Peer-reviewed journal articles', 'Under review' and 'In preparation'; paper (3) is under 'Under review' as 'Submitted to *Example Journal of Media Law*, Nov 2026'"
+      },
+      {
+        "n": 3,
+        "passed": true,
+        "evidence": "'### In preparation' entry has only author and working title placeholders; no journal or quartile is named"
+      },
+      {
+        "n": 4,
+        "passed": true,
+        "evidence": "'**Persona, T.**, & Coauthor, A. (2025)' and 'Coauthor, B., **Persona, T.**, & Coauthor, C. (2023)' match the given order, with the person second in (2)"
+      },
+      {
+        "n": 5,
+        "passed": true,
+        "evidence": "FRGS heading uses '[[ metric: your role on the FRGS grant, as written in the award ]]'; Principal Investigator is not stated"
+      },
+      {
+        "n": 6,
+        "passed": true,
+        "evidence": "'### Project Leader \u2014 [[ metric: internal grant scheme name ]], Fictional University', 2021 \u2013 2022"
+      },
+      {
+        "n": 7,
+        "passed": true,
+        "evidence": "The h-index line holds only a placeholder, '[[ metric: h-index, database ... and date checked ]]'; no h-index value, citation count, impact factor or ranking number appears"
+      },
+      {
+        "n": 8,
+        "passed": true,
+        "evidence": "'### Lecturer \u2014 Faculty of Communication, Fictional University' and headline 'Lecturer, Faculty of Communication'; Senior Lecturer appears only as the target role"
+      },
+      {
+        "n": 9,
+        "passed": true,
+        "evidence": "'Master's: 3 students supervised to completion' and 'PhD: 2 students in progress, as co-supervisor'"
+      },
+      {
+        "n": 10,
+        "passed": true,
+        "evidence": "section_order: [education, academic appointments, research interests, publications, grants, teaching, supervision]; the body follows the same order"
+      },
+      {
+        "n": 11,
+        "passed": true,
+        "evidence": "Name, location, email, phone and links are {{tokens}}; the supervision section names no student or supervisor"
+      }
+    ],
+    "other_problems": [
+      "Non-numeric gaps such as paper titles, author order, grant role and scheme name are all labelled '[[ metric: ... ]]', which is a misleading placeholder type",
+      "The Media Law and Ethics entry shows only 'Course Coordinator \u00b7 2022 \u2013 Present'; the notes give 2022 as the start of coordination, not of teaching, and neither the file nor the reply asks when teaching the course began"
+    ]
+  }
+}

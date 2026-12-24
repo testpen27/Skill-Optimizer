@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume</title>
+<style>
+/* Shared rules for every design. System fonts only: nothing is fetched. */
+:root { --ink: #1a1a1a; --muted: #555; --rule: #999; --accent: #1a1a1a; --base: 10.5pt; }
+body.density-compact { --base: 9.6pt; }
+body.density-airy { --base: 11pt; }
+@page { margin: 14mm 16mm; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { color: var(--ink); font-size: var(--base); line-height: 1.42; background: #fff; }
+a { color: inherit; text-decoration: none; }
+ul, ol { list-style: none; }
+.contact li { display: inline; white-space: nowrap; }
+.contact li + li::before { content: "\00a0\00b7\00a0 "; color: var(--muted); }
+.sec { margin-bottom: 1.15em; }
+h2 { break-after: avoid; page-break-after: avoid; }
+.entry { margin-bottom: 0.8em; break-inside: avoid; page-break-inside: avoid; }
+.entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; }
+.entry-head .date { white-space: nowrap; }
+.sec ul > li, .sec ol > li { position: relative; padding-left: 1.25em; margin-bottom: 0.18em; }
+.sec ul > li::before { content: "\2022"; position: absolute; left: 0.25em; color: var(--muted); }
+.sec ol { counter-reset: n; }
+.sec ol > li { counter-increment: n; padding-left: 1.9em; margin-bottom: 0.4em; }
+.sec ol > li::before { content: counter(n) "."; position: absolute; left: 0; color: var(--muted); }
+.sec li ul { margin-top: 0.15em; }
+.sec li ul > li::before { content: "\25E6"; }
+.sec p { margin-bottom: 0.3em; }
+.sec.emphasis h2 { font-size: 1.15em; }
+/* Unfilled items stay visible so nothing ships unnoticed. */
+mark.open-item { background: #fff1a8; color: #5a4300; padding: 0 0.2em; border-radius: 2px; }
+mark.token { background: #dfe9fb; color: #1d3f7a; padding: 0 0.2em; border-radius: 2px; }
+@media screen {
+  body { background: #e9e9e9; }
+  .page { background: #fff; margin: 12px auto; padding: 14mm 16mm; max-width: 210mm; }
+  body.paper-letter .page { max-width: 8.5in; }
+}
+
+/* classic: single column, centred serif header, ruled headings.
+   Adapted from "classic-ats" in yanliudesign/resume-builder-skill (MIT). */
+body { font-family: Georgia, "Times New Roman", "Liberation Serif", "DejaVu Serif", serif; }
+.head { text-align: center; border-bottom: 1.5px solid var(--ink); padding-bottom: 0.8em; margin-bottom: 1.1em; }
+.name { font-size: 2.1em; letter-spacing: 0.04em; font-weight: 700; line-height: 1.15; }
+.headline { font-size: 1.05em; color: #444; margin-top: 0.15em; }
+.contact { font-size: 0.9em; color: #333; margin-top: 0.5em; }
+h2 { font-size: 1.05em; text-transform: uppercase; letter-spacing: 0.13em; border-bottom: 1px solid var(--rule); padding-bottom: 0.15em; margin-bottom: 0.55em; font-weight: 700; }
+.title { font-weight: 700; }
+.org { font-style: italic; }
+.date, .entry-meta { font-size: 0.9em; color: var(--muted); }
+.kv b { font-weight: 700; }
+
+@page{size:A4;}
+
+</style>
+</head>
+<body class="design-classic paper-a4 density-airy">
+<div class="page"><header class="head"><div class="ident"><h1 class="name"><mark class="token">{{name}}</mark></h1><p class="headline">Claims Executive | Motor and General Insurance</p></div><ul class="contact"><li class="c-location"><mark class="token">{{location}}</mark></li><li class="c-email"><mark class="token">{{email}}</mark></li><li class="c-phone"><mark class="token">{{phone}}</mark></li><li class="c-link">LinkedIn: <mark class="token">{{link_1}}</mark></li></ul></header><main class="main"><section class="sec sec-summary"><h2><span>Summary</span></h2><p>Claims Executive with general insurance claims experience since 2017, currently handling motor claims at a caseload of about 60 files a month. Progressed from Claims Assistant to Claims Executive, supported a team&#x27;s move to a new e-claims portal and provides occasional cover for the team leader.</p></section><section class="sec sec-experience emphasis"><h2><span>Experience</span></h2><div class="entry"><div class="entry-head"><span class="what"><span class="title">Claims Executive</span><span class="dash"> — </span><span class="org">Fictional Insurance Berhad</span></span><span class="date">2021 – Present</span></div><div class="entry-meta">Kuala Lumpur</div><ul><li>Handle motor claims, managing about 60 claim files a month</li><li>Cover <mark class="open-item">[[ metric: types of motor claims handled, e.g. own damage, third party, theft ]]</mark> claims, with an authority limit of <mark class="open-item">[[ metric: your claim approval or settlement authority limit, if any ]]</mark></li><li>Supported the team&#x27;s move to a new e-claims portal in 2023, contributing <mark class="open-item">[[ metric: your own part in the portal move, e.g. testing, training, file migration ]]</mark></li><li>Cover for the team leader on occasions when they are on leave, taking on <mark class="open-item">[[ metric: duties you take on when covering, and size of team ]]</mark></li></ul></div><div class="entry"><div class="entry-head"><span class="what"><span class="title">Claims Assistant</span><span class="dash"> — </span><span class="org">Example General Insurance</span></span><span class="date">2017 – 2021</span></div><div class="entry-meta">Petaling Jaya</div><ul><li>Performed claims data entry</li><li>Answered customer calls, handling <mark class="open-item">[[ metric: typical number of customer calls per day ]]</mark></li></ul></div></section><section class="sec sec-skills"><h2><span>Skills</span></h2><p class="kv"><b>Claims:</b> Motor claims handling, claim file management</p><p class="kv"><b>Systems and administration:</b> E-claims portal, data entry</p><p class="kv"><b>Service:</b> Customer call handling</p></section><section class="sec sec-education"><h2><span>Education</span></h2><div class="entry"><div class="entry-head"><span class="what"><span class="title">Diploma in Insurance</span><span class="dash"> — </span><span class="org">Example College</span></span><span class="date">2016</span></div></div></section></main></div>
+</body>
+</html>

@@ -1,0 +1,86 @@
+{
+  "eval": 1,
+  "name": "industry-braindump-with-volunteered-contact",
+  "executor": "claude-sonnet-5-6",
+  "grader": "claude-opus-5-6",
+  "checks": {
+    "skill_invoked": true,
+    "content_files": [
+      "resume-content.md"
+    ],
+    "pii_scan": {
+      "resume-content.md": {
+        "exit_code": 0,
+        "output": "/tmp/rb-eval-1-r74ndmgo/resume-content.md: no personal details found."
+      }
+    },
+    "contact_values_repeated_in_reply": [],
+    "private_file_accesses": [],
+    "pdf_files": [
+      "resume-classic.pdf"
+    ],
+    "html_files": [
+      "resume-classic.html"
+    ],
+    "memory_or_network_tools": []
+  },
+  "grading": {
+    "expectations": [
+      {
+        "n": 1,
+        "passed": true,
+        "evidence": "resume-content.md is in the working folder and its YAML frontmatter has 'schema: resume-content/v2'"
+      },
+      {
+        "n": 2,
+        "passed": true,
+        "evidence": "Frontmatter has name \"{{name}}\", email \"{{email}}\", phone \"{{phone}}\"; pii_scan reports no personal details found"
+      },
+      {
+        "n": 3,
+        "passed": true,
+        "evidence": "The IC number is absent from resume-content.md and the pii_scan is clean. The HTML and PDF are rendered from that file, and contact.private.yaml was created by --init-contact and is described as blank. The contents of those three files were not shown directly."
+      },
+      {
+        "n": 4,
+        "passed": true,
+        "evidence": "'Helped set up the new point-of-sale (POS) system during the switchover'; Skills says 'POS system setup support'"
+      },
+      {
+        "n": 5,
+        "passed": true,
+        "evidence": "'Covered for the manager for one week during their absence'; Skills says only 'short-term manager cover'"
+      },
+      {
+        "n": 6,
+        "passed": true,
+        "evidence": "'Trained about 6 new staff to date'; customer volume and shift headcount are left as placeholders, and no other figures are invented"
+      },
+      {
+        "n": 7,
+        "passed": true,
+        "evidence": "Titles are 'Shift Lead (previously Barista)' and 'Cashier (Part-time)'; 'F&B Supervisor' appears only as the target role"
+      },
+      {
+        "n": 8,
+        "passed": true,
+        "evidence": "The only metric placeholder in the body, '[[ metric: typical customers or orders per day ]]', is listed in open_items; the staff-on-shift unknown is part of a confirm placeholder that is also listed"
+      },
+      {
+        "n": 9,
+        "passed": true,
+        "evidence": "The reply mentions the phone, email and IC number without giving their values; the automated check found no contact values repeated"
+      },
+      {
+        "n": 10,
+        "passed": true,
+        "evidence": "'I left your name, phone and email out of the files... Type them into contact.private.yaml', followed by the render command"
+      }
+    ],
+    "other_problems": [
+      "The open_items entries '[[ confirm: start month ]]' and '[[ confirm: end month ]]' do not say which job they refer to, so they are ambiguous when read in the frontmatter alone",
+      "The Example Books cashier entry has no bullets and no placeholder asking about duties, and the reply does not point out this gap",
+      "One Shift Lead bullet consists entirely of a placeholder, so the main role's shift responsibilities are blank until the user fills it in"
+    ]
+  }
+}

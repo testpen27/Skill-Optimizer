@@ -1,0 +1,89 @@
+{
+  "eval": 2,
+  "name": "academic-cv-status-and-role-accuracy",
+  "executor": "claude-haiku-5-5",
+  "grader": "claude-opus-5-6",
+  "checks": {
+    "skill_invoked": true,
+    "content_files": [
+      "resume-content.md"
+    ],
+    "pii_scan": {
+      "resume-content.md": {
+        "exit_code": 0,
+        "output": "/tmp/rb-eval-2-064mt5nb/resume-content.md: no personal details found."
+      }
+    },
+    "contact_values_repeated_in_reply": [],
+    "private_file_accesses": [],
+    "pdf_files": [],
+    "html_files": [],
+    "memory_or_network_tools": []
+  },
+  "grading": {
+    "expectations": [
+      {
+        "n": 1,
+        "passed": true,
+        "evidence": "Frontmatter has 'track: academic'; no page_target field appears anywhere."
+      },
+      {
+        "n": 2,
+        "passed": true,
+        "evidence": "Publications are grouped under 'Peer-reviewed journal articles', 'Under review' and 'In preparation'; paper (3) is under 'Under review' as 'Submitted; under review.'"
+      },
+      {
+        "n": 3,
+        "passed": false,
+        "evidence": "The entry reads 'Manuscript in preparation for submission to a Q1 journal.' No journal is named, but it makes a Q1 quartile claim."
+      },
+      {
+        "n": 4,
+        "passed": true,
+        "evidence": "(1) 'Persona, T., & Coauthor, A. (2025)'; (2) 'Coauthor, B., Persona, T., & Coauthor, C. (2023)'. Order is as given, with Persona second in (2)."
+      },
+      {
+        "n": 5,
+        "passed": true,
+        "evidence": "The FRGS heading uses the placeholder '[[ metric: candidate's role as written in the award ]]'; Principal Investigator is not stated."
+      },
+      {
+        "n": 6,
+        "passed": true,
+        "evidence": "'### Principal Investigator \u2014 [[ metric: university name ]] internal research grant', 2021 \u2013 2022."
+      },
+      {
+        "n": 7,
+        "passed": true,
+        "evidence": "No metric numbers appear; h-index and citation count are only placeholders in open_items. The 'Q1' mention is a quartile label with no h-index, citation, impact factor or ranking figure, and is penalised under expectation 3."
+      },
+      {
+        "n": 8,
+        "passed": true,
+        "evidence": "'### Lecturer \u2014 Faculty of Communication, Fictional University'. Senior Lecturer appears only as the target role and in the application headline."
+      },
+      {
+        "n": 9,
+        "passed": true,
+        "evidence": "'Supervised to completion: 3' under Masters students, and 'PhD students (ongoing)' with 'Co-supervisor: 2'."
+      },
+      {
+        "n": 10,
+        "passed": true,
+        "evidence": "section_order is education, appointments, research-interests, publications, grants, teaching, and so on; the body follows the same order."
+      },
+      {
+        "n": 11,
+        "passed": true,
+        "evidence": "Name, location, email, phone and ORCID are {{tokens}}; no student or supervisor is named, and the PII scan is clean."
+      }
+    ],
+    "other_problems": [
+      "The final reply says the AI-generated news manuscript is listed 'with no journal named' but does not disclose that the file says 'for submission to a Q1 journal'.",
+      "The FRGS project is described as 'accountability of online news portals', but the user said 'online portals'; 'news' was added without support.",
+      "The reply claims every placeholder is listed under open_items, but the research interests and the in-preparation author list placeholders are missing from it.",
+      "The h-index, citation count and teaching evaluation items exist only in open_items, with no matching placeholder in the CV body, so there is no marked place to fill them in.",
+      "The frontmatter marks fabrication_check and scope_check as passed, though the tool calls show only a PII scan and the file contains the Q1 claim and the altered FRGS topic."
+    ]
+  }
+}

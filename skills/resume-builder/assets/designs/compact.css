@@ -1,0 +1,20 @@
+/* compact: dense single column sans with one accent colour.
+   Adapted from "tech-compact" in yanliudesign/resume-builder-skill (MIT). */
+:root { --accent: #0a7d5a; --ink: #1c1c1c; --muted: #666; --base: 9.6pt; }
+body.density-compact { --base: 9pt; }
+body.density-airy { --base: 10.3pt; }
+@page { margin: 12mm 15mm; }
+body { font-family: Inter, "Helvetica Neue", Helvetica, Arial, "Liberation Sans", "DejaVu Sans", sans-serif; line-height: 1.4; }
+.head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1.5em; border-bottom: 2px solid var(--accent); padding-bottom: 0.65em; margin-bottom: 1em; }
+.name { font-size: 2.1em; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
+.headline { color: var(--accent); font-weight: 600; font-size: 1.05em; }
+.contact { text-align: right; font-size: 0.9em; color: var(--muted); line-height: 1.55; max-width: 55%; }
+h2 { font-size: 0.95em; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin-bottom: 0.55em; font-weight: 700; }
+.sec { margin-bottom: 1em; }
+.entry { margin-bottom: 0.65em; }
+.title { font-weight: 700; font-size: 1.05em; }
+.dash { color: var(--muted); }
+.org { color: var(--accent); font-weight: 600; }
+.date, .entry-meta { font-size: 0.9em; color: var(--muted); }
+.sec ul > li::before { content: "\25B8"; color: var(--accent); left: 0.1em; }
+.kv b { color: var(--muted); font-weight: 700; }

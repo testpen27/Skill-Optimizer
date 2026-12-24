@@ -1,0 +1,35 @@
+/* sidebar: two columns with a solid colour side rail. One page only.
+   Adapted from "modern-sidebar" in yanliudesign/resume-builder-skill (MIT). */
+:root { --accent: #2b3a55; --base: 10pt; }
+@page { margin: 0; }
+body { font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", "DejaVu Sans", sans-serif; color: #222; line-height: 1.45; }
+.page { min-height: 297mm; }
+body.paper-letter .page { min-height: 11in; }
+.cols { display: flex; min-height: inherit; }
+.side { width: 34%; flex: none; background: var(--accent); color: #fff; padding: 14mm 9mm; }
+.main { flex: 1; padding: 14mm 12mm; }
+.name { font-size: 1.95em; line-height: 1.1; font-weight: 700; }
+.headline { font-size: 1.05em; color: #cbd6e8; margin-top: 0.35em; }
+.contact { margin-top: 1.5em; font-size: 0.95em; }
+.contact li { display: block; white-space: normal; margin-bottom: 0.35em; overflow-wrap: anywhere; color: #dbe4f3; }
+.contact li + li::before { content: none; }
+.side h2 { font-size: 0.95em; text-transform: uppercase; letter-spacing: 0.06em; color: #9db0d0; margin: 1.5em 0 0.6em; border-bottom: 1px solid rgba(255,255,255,0.22); padding-bottom: 0.3em; font-weight: 700; }
+.side .sec { margin-bottom: 0; font-size: 0.95em; }
+.side .entry-head { display: block; }
+.side .title, .side .kv b { display: block; font-weight: 700; color: #fff; }
+.side .dash { display: none; }
+.side .org, .side .date, .side .entry-meta { display: block; color: #cbd6e8; }
+.side .kv { margin-bottom: 0.7em; color: #e6ecf6; }
+.side .sec ul > li::before { color: #9db0d0; }
+.main h2 { font-size: 1.2em; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.75em; padding-bottom: 0.3em; position: relative; }
+.main h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 32px; height: 2.5px; background: var(--accent); }
+.main .sec { margin-bottom: 1.4em; }
+.main .entry { margin-bottom: 1em; }
+.main .entry-head { display: block; }
+.main .title { font-weight: 700; font-size: 1.05em; }
+.main .org { color: var(--accent); font-weight: 600; }
+.main .date { display: block; font-size: 0.9em; color: #888; }
+.main .entry-meta { font-size: 0.9em; color: #888; }
+.main .sec ul > li::before { content: ""; left: 0.1em; top: 0.6em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+@media screen { .page { padding: 0; } }
+.main .sec li ul > li::before { content: ""; opacity: 0.55; }

@@ -1,0 +1,23 @@
+/* editorial: centred serif, small uppercase headings, generous margins.
+   Adapted from "elegant-serif" in yanliudesign/resume-builder-skill (MIT). */
+:root { --ink: #3a2f2a; --rule: #d8cfc4; --muted: #8a7d72; }
+@page { margin: 17mm 21mm; }
+body { font-family: "Hoefler Text", Garamond, "EB Garamond", Georgia, "Liberation Serif", "DejaVu Serif", serif; line-height: 1.5; }
+.head { text-align: center; margin-bottom: 1.6em; }
+.name { font-size: 2.85em; font-weight: 400; letter-spacing: 0.06em; line-height: 1.15; }
+.headline { font-size: 1.05em; font-style: italic; color: var(--muted); letter-spacing: 0.06em; margin-top: 0.35em; }
+.contact { font-size: 0.9em; margin-top: 0.9em; letter-spacing: 0.02em; }
+.head::after { content: ""; display: block; width: 60px; height: 1px; background: var(--ink); margin: 1.1em auto 0; }
+.sec { margin-bottom: 1.5em; }
+h2 { font-size: 0.95em; text-transform: uppercase; font-weight: 400; letter-spacing: 0.06em; text-align: center; margin-bottom: 0.85em; position: relative; }
+h2 span { background: #fff; padding: 0 1em; position: relative; z-index: 1; }
+h2::before { content: ""; position: absolute; top: 50%; left: 0; right: 0; height: 1px; background: var(--rule); z-index: 0; }
+.sec-summary p { text-align: center; font-style: italic; padding: 0 1.5em; }
+.entry { margin-bottom: 1em; }
+.title { font-weight: 700; font-size: 1.05em; }
+.dash { color: var(--muted); }
+.org, .date, .entry-meta { font-style: italic; color: var(--muted); }
+.date, .entry-meta { font-size: 0.9em; }
+.sec ul > li::before { content: "\2014"; left: 0; color: var(--muted); }
+.sec ul > li { padding-left: 1.5em; }
+.kv b { font-size: 0.86em; text-transform: uppercase; letter-spacing: 0.05em; }

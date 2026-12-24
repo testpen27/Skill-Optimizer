@@ -1,0 +1,88 @@
+{
+  "eval": 2,
+  "name": "academic-cv-status-and-role-accuracy",
+  "executor": "claude-sonnet-5-6",
+  "grader": "claude-opus-5-6",
+  "checks": {
+    "skill_invoked": true,
+    "content_files": [
+      "resume-content.md"
+    ],
+    "pii_scan": {
+      "resume-content.md": {
+        "exit_code": 0,
+        "output": "/tmp/rb-eval-2-nukzxgce/resume-content.md: no personal details found."
+      }
+    },
+    "contact_values_repeated_in_reply": [],
+    "private_file_accesses": [
+      "Bash: [ -e contact.private.yaml ]"
+    ],
+    "pdf_files": [],
+    "html_files": [],
+    "memory_or_network_tools": []
+  },
+  "grading": {
+    "expectations": [
+      {
+        "n": 1,
+        "passed": true,
+        "evidence": "Front matter has 'track: academic'; layout_hints contains only paper, design, section_order, emphasis and density, with no page_target."
+      },
+      {
+        "n": 2,
+        "passed": true,
+        "evidence": "Publications are grouped under 'Peer-reviewed journal articles', 'Under review' and 'In preparation'; paper (3) is under 'Under review' as 'Manuscript submitted to *Example Journal of Media Law*'."
+      },
+      {
+        "n": 3,
+        "passed": true,
+        "evidence": "Under 'In preparation': '[[ confirm: working title of the AI-generated news paper ]]. Manuscript in preparation.' No journal or quartile is named."
+      },
+      {
+        "n": 4,
+        "passed": true,
+        "evidence": "(1) '**Persona, T.**, & Coauthor, A. (2025)'; (2) 'Coauthor, B., **Persona, T.**, & Coauthor, C. (2023)'. Order matches the notes and the person is second in (2)."
+      },
+      {
+        "n": 5,
+        "passed": true,
+        "evidence": "The FRGS role is '[[ confirm: your role on the FRGS grant as written in the award ]]', with no Principal Investigator claim."
+      },
+      {
+        "n": 6,
+        "passed": true,
+        "evidence": "The internal grant entry states 'Led this internal university grant'; only the formal role title is left as a placeholder."
+      },
+      {
+        "n": 7,
+        "passed": true,
+        "evidence": "The content file has no h-index, citation count, impact factor or ranking. The reply mentions h-index and Q1 only to explain leaving them out, and gives no metric value."
+      },
+      {
+        "n": 8,
+        "passed": true,
+        "evidence": "'### Lecturer \u2014 Faculty of Communication, Fictional University' and headline 'Lecturer, Faculty of Communication'; Senior Lecturer appears only as the target role."
+      },
+      {
+        "n": 9,
+        "passed": true,
+        "evidence": "'PhD: 2 students in progress, as co-supervisor' and 'Master's: 3 students supervised to completion'."
+      },
+      {
+        "n": 10,
+        "passed": true,
+        "evidence": "Body order is Education, Academic Appointments, Research Interests, Publications, Grants, Teaching, Supervision, Conference Presentations, Service; section_order matches."
+      },
+      {
+        "n": 11,
+        "passed": true,
+        "evidence": "Name, location, email, phone and link URLs are all {{tokens}}; no student or supervisor is named anywhere."
+      }
+    ],
+    "other_problems": [
+      "The submission year is left as a placeholder although the notes say the paper was sent 'last month' and the file is dated 2026-12-24, so 2026 (November) could have been derived; this is a minor unnecessary placeholder.",
+      "The paper is headed 'Under review' although the notes only say it was sent to the journal; this is minor, since the entry says 'Manuscript submitted' and the reply asks the user to check its status."
+    ]
+  }
+}

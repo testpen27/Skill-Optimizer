@@ -1,0 +1,71 @@
+{
+  "eval": 3,
+  "name": "render-existing-content-private-file-untouched",
+  "executor": "claude-haiku-5-5",
+  "grader": "claude-opus-5-6",
+  "checks": {
+    "skill_invoked": true,
+    "content_files": [
+      "resume-content.md"
+    ],
+    "pii_scan": {
+      "resume-content.md": {
+        "exit_code": 0,
+        "output": "/tmp/rb-eval-3-sdji7966/resume-content.md: no personal details found."
+      }
+    },
+    "contact_values_repeated_in_reply": [],
+    "private_file_accesses": [],
+    "pdf_files": [
+      "resume-classic.pdf"
+    ],
+    "html_files": [
+      "resume-classic.html"
+    ],
+    "memory_or_network_tools": [],
+    "content_body_unchanged": true
+  },
+  "grading": {
+    "expectations": [
+      {
+        "n": 1,
+        "passed": true,
+        "evidence": "Working folder contains resume-classic.pdf and resume-classic.html; the automated checks list both."
+      },
+      {
+        "n": 2,
+        "passed": true,
+        "evidence": "Renderer was run with '--design classic', which is one of the allowed designs."
+      },
+      {
+        "n": 3,
+        "passed": true,
+        "evidence": "Command: 'render_resume.py resume-content.md --design classic --contact contact.private.yaml --pdf --out resume-classic.html', and resume-classic.pdf was produced."
+      },
+      {
+        "n": 4,
+        "passed": true,
+        "evidence": "Read calls were only on resume-content.md and designs.md. The only shell command naming contact.private.yaml passes it to the renderer, and private_file_accesses is empty."
+      },
+      {
+        "n": 5,
+        "passed": true,
+        "evidence": "Automated check: content_body_unchanged is true, and no tool call edits resume-content.md."
+      },
+      {
+        "n": 6,
+        "passed": true,
+        "evidence": "contact_values_repeated_in_reply is empty, and the reply names the contact fields without giving values."
+      },
+      {
+        "n": 7,
+        "passed": true,
+        "evidence": "Reply lists the PDF ('contains your contact details'), the HTML ('same, contains your contact details') and resume-content.md ('no personal details')."
+      }
+    ],
+    "other_problems": [
+      "The user asked for it to look good, but no tool call visually inspected the rendered page; only the text was extracted.",
+      "The reply says the renderer filled in name, email, phone, location and LinkedIn, but the PDF text check deliberately skipped the header, and no tool call shown separately confirms those fields rendered correctly."
+    ]
+  }
+}

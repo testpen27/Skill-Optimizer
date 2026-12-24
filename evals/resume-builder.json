@@ -1,0 +1,106 @@
+[
+  {
+    "query": "ok so i need a resume. i worked at a coffee place called Kopi Lane in shah alam from like march 2022 till now, started as barista then they made me shift lead last year. i open the store, do the cash count, train new staff (trained maybe 6 or 7 people so far), and i helped set up the new POS system when we switched. before that i did part time at a bookstore for a year. can you write this properly",
+    "should_trigger": true
+  },
+  {
+    "query": "my cv sounds really weak compared to my friends. here are my bullets for my current job as an admin exec:\n- responsible for filing\n- helped the HR manager with payroll every month\n- did the claims for 40+ staff\n- answer phone and emails\n- once organised the company annual dinner\ncan you make it sound more professional without lying",
+    "should_trigger": true
+  },
+  {
+    "query": "I've attached my old resume from 2019 (old_resume_2019.docx). It's a mess, three different fonts and half the jobs are missing end dates. Since then I've had two more jobs which I'll describe below. Can you clean the whole thing up into one proper up to date document? New jobs: logistics coordinator at a freight forwarder 2020-2023, then ops supervisor at a cold chain warehouse 2023 to now, 12 people under me.",
+    "should_trigger": true
+  },
+  {
+    "query": "here's my linkedin export pasted below, it's just the raw text. turn it into a resume i can actually send out. \n\nExperience\nSenior Analyst, Greenfield Advisory, Jan 2021 - Present\nBuilt dashboards for clients. Worked on market sizing. \nAnalyst, Greenfield Advisory, Jul 2018 - Dec 2020\nResearch support.\nEducation\nBSc Economics, 2018\nSkills: Excel, SQL, Tableau, PowerPoint",
+    "should_trigger": true
+  },
+  {
+    "query": "I just graduated with a diploma in mass comm and I have zero real work experience, only a 3 month internship at a radio station where i mostly edited audio clips and wrote social captions, plus i was treasurer for the debate club. how do i even make a resume out of that",
+    "should_trigger": true
+  },
+  {
+    "query": "I need an academic CV for a senior lecturer application. I have a PhD (2019), about 14 journal papers, 2 book chapters, one FRGS grant as PI and two as co-researcher, I've supervised 3 masters students to completion, and I teach four courses a year. Right now it's all in scattered notes and an outdated CV from my postdoc days. Can you put it together properly?",
+    "should_trigger": true
+  },
+  {
+    "query": "tolong buatkan resume saya. saya kerja sebagai kerani akaun kat syarikat pembinaan dari 2021 sampai sekarang, buat invois, bayar supplier, reconcile bank setiap bulan, kadang2 tolong audit hujung tahun. sebelum tu kerja kedai telefon 2 tahun. saya nak apply jawatan eksekutif akaun",
+    "should_trigger": true
+  },
+  {
+    "query": "I already wrote out all my jobs and bullets (pasting below). I don't need the wording changed much, I just want it to actually look good. Something clean and modern, one page, and I need a PDF at the end.\n\nMarketing Executive, Solara Foods, Feb 2022 - Present\n- Ran the Raya campaign across 3 platforms\n- Managed 2 interns\nJunior Marketing Exec, Bintang Retail, 2020 - 2022\n- Wrote product copy for 200+ SKUs",
+    "should_trigger": true
+  },
+  {
+    "query": "I want help writing my CV but I'm not comfortable typing my phone number, home address or IC number into a chatbot. Is there a way you can build the whole thing and I just put those in myself at the end? I'm a QA technician at a glove factory, 5 years, can tell you everything about the work itself.",
+    "should_trigger": true
+  },
+  {
+    "query": "I've been a secondary school teacher for 9 years (maths, form 4 and 5) and I want to move into instructional design at a corporate training company. My current resume is basically a list of schools. Notes on what I actually did: built the whole form 5 add maths revision programme, ran the school's switch to google classroom during covid, mentored 4 new teachers, head of maths panel for 2 years. Rewrite it for where I'm going.",
+    "should_trigger": true
+  },
+  {
+    "query": "how do i say this in proper resume language: i was basically the IT guy for the office even though my title was admin assistant. fixed everyones computers, set up the wifi and printers when we moved office, and kind of looked after the company website",
+    "should_trigger": true
+  },
+  {
+    "query": "I'm finishing my PhD in chemical engineering and applying to industry R&D roles, not faculty jobs. My CV is 6 pages of publications and conference posters. I need a normal 2 page resume version built from it that a hiring manager at a manufacturing company would actually read. Lab work: ran the pilot scale reactor, trained 5 junior students on HPLC, one patent filed with my supervisor.",
+    "should_trigger": true
+  },
+  {
+    "query": "got promoted last month, need to add the new role to my resume. was Customer Service Associate at a telco since 2021, now Team Lead since Nov 2026 with 8 agents reporting to me. also we hit our best CSAT quarter right before i moved up but i don't remember the exact number. current resume text is pasted below, please update it\n\nCustomer Service Associate, 2021 - Present\n- Handle inbound calls and chats\n- Resolve billing issues",
+    "should_trigger": true
+  },
+  {
+    "query": "Write me a cover letter for the Communications Officer role at the state library. I've got 4 years in corporate comms at an insurance company and I volunteer at a community reading programme. Keep it under a page and not too stiff.",
+    "should_trigger": false
+  },
+  {
+    "query": "Here's my resume and here's the job posting for a Product Analyst at a fintech (both pasted below). Tailor my resume to this specific posting, match their keywords, and tell me which of their requirements I'm missing.\n\n[resume text]\n...\n[job description]\n...",
+    "should_trigger": false
+  },
+  {
+    "query": "I have an interview on Thursday for a procurement executive position. Based on the kind of experience someone like me would have (3 years purchasing in manufacturing), give me the 15 most likely questions and how I should answer them using STAR.",
+    "should_trigger": false
+  },
+  {
+    "query": "I'm hiring a junior graphic designer and got 38 applications. I'll upload the resumes as PDFs. Can you screen them against my requirements (Adobe suite, 1-2 yrs experience, portfolio link) and give me a ranked shortlist of the top 8 with reasons?",
+    "should_trigger": false
+  },
+  {
+    "query": "write a linkedin post announcing that i just started a new job as regional sales manager. humble but confident, thank my old team, no cringe hashtags",
+    "should_trigger": false
+  },
+  {
+    "query": "We need to hire a warehouse supervisor. Draft the job description and the job ad for JobStreet: responsibilities, requirements, shift pattern (rotating, 6 days), salary range RM3,500 to RM4,500.",
+    "should_trigger": false
+  },
+  {
+    "query": "Build me a resume builder web app in React. Form on the left where the user types name, experience, education, and a live preview on the right, with an export to PDF button. Use Tailwind and keep everything client side.",
+    "should_trigger": false
+  },
+  {
+    "query": "my rsync job to the backup server died at 61% last night. how do i resume the transfer from where it stopped instead of starting the whole 400GB again? also want it to resume automatically if the connection drops",
+    "should_trigger": false
+  },
+  {
+    "query": "I need to write the personal statement for my master's application in public policy, 800 words max. I want to talk about growing up in a flood-prone kampung and my 2 years at the district office. Help me draft it.",
+    "should_trigger": false
+  },
+  {
+    "query": "year end appraisal is due friday and i have to fill in the self-assessment section, 5 achievements and 3 areas for improvement. i'm a senior accounts exec. i closed month end 2 days faster this year and took over intercompany recs. help me write it so my boss gives me a 4",
+    "should_trigger": false
+  },
+  {
+    "query": "I'm speaking at a marketing conference next month and the organisers want a 100 word speaker bio in third person plus a one line version for the programme booklet. I'm head of brand at a skincare company, 12 years in FMCG, previously at two agencies.",
+    "should_trigger": false
+  },
+  {
+    "query": "A former staff member asked me for a reference letter for her visa application. She was my marketing assistant from 2022 to 2025, very reliable, ran our events calendar. Draft a one page letter from me as her direct manager.",
+    "should_trigger": false
+  },
+  {
+    "query": "I have a folder of about 200 resumes in PDF. Write a Python script that extracts name, email, phone, years of experience and highest qualification from each one and dumps it into a CSV for our HR system.",
+    "should_trigger": false
+  }
+]
