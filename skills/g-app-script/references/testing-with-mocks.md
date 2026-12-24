@@ -96,6 +96,7 @@ class MockSpreadsheet {
   constructor(id) { this.id = id; this.sheets = {}; this._active = null; }
   getId() { return this.id; }
   getSheetByName(n) { return this.sheets[n] || null; }
+  getSheetById(id) { return Object.values(this.sheets).find(s => s.sheetId === id) || null; }
   getSheets() { return Object.values(this.sheets); }
   addSheet(s) { this.sheets[s.name] = s; if (!this._active) this._active = s; }
   getActiveSheet() { return this._active; }

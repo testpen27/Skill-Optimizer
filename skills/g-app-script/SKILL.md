@@ -102,7 +102,10 @@ job without batching it first.
 
 ### V8 Runtime
 
-V8 is the only runtime (Rhino was removed). Modern JS works: `const`,
+V8 is the only runtime. Rhino scripts stopped executing on 31 January
+2026, so an old project that suddenly won't run at all may still have
+`"runtimeVersion": "DEPRECATED_ES5"` in `appsscript.json`; change it to
+`"V8"`. Modern JS works: `const`,
 arrow functions, template literals, destructuring, classes. **Not
 available** — use the Apps Script alternative instead:
 
@@ -164,6 +167,14 @@ that needs to persist across edits:
 
 ```javascript
 props.setProperty("lastEdit_" + sheet.getSheetId(), String(Date.now()));
+```
+
+To get the tab back from a stored ID, use `getSheetById` (added December
+2024). It returns `null` when no tab has that ID:
+
+```javascript
+const sheet = ss.getSheetById(Number(savedId)); // properties are strings
+if (!sheet) return; // the tab is gone, so drop the state instead of throwing
 ```
 
 Sheet *names* are fine for one-shot decisions made fresh each time
@@ -322,6 +333,43 @@ account rather than an individual's, and record the installing account in
 the `_LOG` sheet so the answer to "whose trigger is this?" survives that
 person's departure.
 
+### A User Can Grant Only Some Permissions
+
+Google's consent screen now lists each permission with its own checkbox
+(editor runs since January 2025, add-ons and web apps since), and people
+untick the ones that look alarming. The script then runs normally until
+it reaches the line that needs the declined permission, and fails there.
+At the top of any feature that needs more than the sheet itself, and in
+the function that *installs* a trigger (a scheduled run has nobody there
+to answer a prompt), require the scopes first:
+
+```javascript
+function enableDailyEmail() {
+  // Ends the run and shows the consent prompt if either is missing.
+  ScriptApp.requireScopes(ScriptApp.AuthMode.FULL, [
+    'https://www.googleapis.com/auth/script.scriptapp',
+    'https://www.googleapis.com/auth/script.send_mail'
+  ]);
+  ScriptApp.newTrigger('dailyEmail').timeBased().atHour(8).everyDays(1).create();
+}
+```
+
+The non-prompting check (`getAuthorizationInfo`) and the scope strings a
+Sheets script commonly needs are in `references/platform-updates.md`.
+
+---
+
+## What Google Has Changed
+
+Apps Script keeps moving, and training knowledge of it goes stale.
+`references/platform-updates.md` lists what Google has added, changed and
+switched off, with the date it was last checked. Read it before using an
+API you believe is new, before telling someone a feature doesn't exist,
+and when a script broke with nobody editing it. Beyond the rules above it
+covers Sheets **tables** (advanced Sheets service only), the admin
+allowlist that can block `UrlFetchApp`, Gemini in the script editor, and
+the Vertex AI advanced service for calling a model from a sheet.
+
 ---
 
 ## Common Patterns
@@ -404,12 +452,15 @@ trigger-based or date/time logic — those are exactly the categories that
 
 | Resource | Free | Workspace |
 |---|---|---|
-| Script runtime | 6 min/execution | 6 min/execution |
-| Time-driven trigger runtime | 30 min | 30 min |
+| Script runtime (triggers included) | 6 min/execution | 6 min/execution |
+| Custom function runtime | 30 sec/execution | 30 sec/execution |
 | Triggers total daily runtime | 90 min | 6 hours |
 | Triggers total | 20/user/script | 20/user/script |
-| Properties storage | 500 KB | 500 KB |
-| Simultaneous executions | 30 | 30 |
+| Properties storage | 500 KB per store | 500 KB per store |
+| Simultaneous executions | 30/user, 1,000/script | 30/user, 1,000/script |
+
+Google changes these without notice; check its quotas page before sizing
+a job close to a limit.
 
 ## Error Prevention
 
@@ -430,6 +481,10 @@ trigger-based or date/time logic — those are exactly the categories that
 | Form value renders with brackets | `e.namedValues[...]` is an array; take `[0]` |
 | `onEdit` doesn't fire when another script or a formula writes the cell | Simple triggers only respond to human edits — use `onChange` (installable) |
 | Auth popup doesn't appear | User must click Advanced > Go to (unsafe) > Allow |
+| Works until it reaches the email or API line, then an authorization error | The user unticked that permission on the consent screen. Call `ScriptApp.requireScopes()` at the top of the feature |
+| `UrlFetchApp` works on a personal account, fails on the company one | A Workspace admin allowlist is blocking the domain. Ask the admin to add it |
+| An old script nobody touched stopped running in early 2026 | Still set to Rhino. Set `runtimeVersion` to `V8` in `appsscript.json` |
+| Need to create or resize a Sheets table from a script | No `SpreadsheetApp` method. Use the advanced Sheets service (see `references/platform-updates.md`) |
 | Script exceeds 6 min | Chunk the work, drive it with a time-driven trigger |
 
 ## Deployment Checklist
@@ -440,6 +495,7 @@ trigger-based or date/time logic — those are exactly the categories that
 - [ ] Structural assumptions (row/column boundaries) detected from content, not hardcoded, wherever the layout could plausibly change
 - [ ] Anything persisted across edits is keyed by sheet ID, not name
 - [ ] Trigger-enable functions check each handler independently
+- [ ] Features that send email, call an API or install a trigger call `ScriptApp.requireScopes()` first, so a partly-granted consent fails at the start instead of halfway through
 - [ ] Triggers for anything a team depends on installed from a shared/service account, with the installing account recorded somewhere durable
 - [ ] Every destructive/automated action has a manual "run now" + confirm dialog, tested before the schedule is trusted
 - [ ] Configuration constants at the top, no magic numbers buried in functions
@@ -451,4 +507,6 @@ trigger-based or date/time logic — those are exactly the categories that
 - **Logger.log() / console.log()** — View > Execution Log in the editor
 - **Executions tab** (script.google.com > My Projects > Executions) — the *only* way to see a time-driven trigger's actual run history and errors; there's no API to query this from inside a script. Scoped to the signed-in account, so an empty history may just mean the trigger belongs to someone else
 - **Run manually** — select the function in the editor dropdown, click Run
+- **Trigger failure emails** go only to the account that installed the trigger, from `noreply-apps-scripts-notifications@google.com`. Have that person search their inbox and spam for it
+- **Gemini side panel** in the editor (generally available since November 2026) can explain an error against the open project. Treat its fix as a draft and test it like any other change
 - Always test on a copy of the real sheet before trusting a trigger with it
