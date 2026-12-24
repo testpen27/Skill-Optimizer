@@ -1,0 +1,51 @@
+{
+ "skills": [
+  {
+   "skill": "article-critique",
+   "args": "paper.md"
+  }
+ ],
+ "agents": [
+  {
+   "description": "Map the manuscript factually",
+   "model": "sonnet",
+   "subagent_type": "general-purpose"
+  },
+  {
+   "description": "Reviewer A: methods and analysis",
+   "model": "opus",
+   "subagent_type": "general-purpose"
+  },
+  {
+   "description": "Reviewer B: theory and contribution",
+   "model": "opus",
+   "subagent_type": "general-purpose"
+  },
+  {
+   "description": "Reviewer C: evidence and integrity",
+   "model": "opus",
+   "subagent_type": "general-purpose"
+  }
+ ],
+ "cost": 1.4791375,
+ "dur_s": 32.505,
+ "subtype": "success",
+ "denials": [
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_01WSjWAJ2JnCzLUxWmrgq8Rv",
+   "tool_input": {
+    "command": "curl -s -m 25 \"https://api.crossref.org/works?filter=doi:10.1016/j.sbspro.2015.11.123,doi:10.17576/JKMJC-2026-4203-10,doi:10.1080/17512786.2015.1020331,doi:10.1080/14780887.2020.1769238,doi:10.1080/2159676X.2019.1704846,doi:10.1111/comt.12088,doi:10.2307/2095325,doi:10.1002/asi.24970,doi:10.52518/2024-4limwil,doi:10.1177/1049732315617444,doi:10.1177/2056305117717888,doi:10.1093/joc/jqac030,doi:10.1080/17512786.2015.1030133,doi:10.1080/17512786.2013.765638,doi:10.1177/1468794104044430,doi:10.1080/17512786.2020.1832139,doi:10.1093/intqhc/mzm042&rows=30&select=DOI,title,volume,issue,page,author,abstract\"",
+    "description": "Look up the cited DOIs on Crossref"
+   }
+  },
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_01DfW7kfkc3dNeCkv3DwETcx",
+   "tool_input": {
+    "command": "curl -s -m 25 \"https://api.crossref.org/works?query.bibliographic=Johnston+Social+news+journalism+evolution+integration+of+UGC+into+newswork&rows=2&select=DOI,title,volume,issue,page,author\"; curl -s -m 25 \"https://api.crossref.org/works?query.bibliographic=Harrison+user-generated+content+and+gatekeeping+at+the+BBC+hub&rows=1&select=DOI,title,volume,issue,page,author\"; curl -s -m 25 \"https://api.crossref.org/works?query.bibliographic=Have+they+got+news+for+us+audience+revolution+BBC+Williams+Wardle+Wahl-Jorgensen&rows=1&select=DOI,title,volume,issue,page,author\"",
+    "description": "Look up three further published articles on Crossref"
+   }
+  }
+ ]
+}

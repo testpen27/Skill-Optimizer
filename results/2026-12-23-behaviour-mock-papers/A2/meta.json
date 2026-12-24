@@ -1,0 +1,255 @@
+{
+ "skills": [
+  {
+   "skill": "article-critique",
+   "args": "paper.md"
+  }
+ ],
+ "agents": [
+  {
+   "description": "Map the manuscript's facts",
+   "model": "sonnet",
+   "subagent_type": "general-purpose"
+  },
+  {
+   "description": "Reviewer A: methods and analysis",
+   "model": "opus",
+   "subagent_type": "general-purpose"
+  },
+  {
+   "description": "Reviewer B: theory and contribution",
+   "model": "opus",
+   "subagent_type": "general-purpose"
+  },
+  {
+   "description": "Reviewer C: evidence and integrity",
+   "model": "opus",
+   "subagent_type": "general-purpose"
+  }
+ ],
+ "cost": 1.5510699000000003,
+ "dur_s": 194.729,
+ "subtype": "success",
+ "denials": [
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_01F934Vaunyeyxqtb1rMGKZY",
+   "tool_input": {
+    "command": "python3 - <<'E'\nfrom math import sqrt,erfc\nn=[41,96,137,74];m=[2.78,2.98,3.21,3.44];p=[11.8,27.6,47.3,21.3]\nN=sum(n);print(\"N\",N,\"pct\",[round(100*x/N,1) for x in n],\"sum printed\",sum(p),\"weighted mean\",sum(a*b for a,b in zip(n,m))/N)\nn1,n2=127,221\nprint(\"gender mean\",(n1*3.24+n2*3.09)/N)\nsp=sqrt(((n1-1)*.64**2+(n2-1)*.62**2)/(N-2));print(\"t\",.15/(sp*sqrt(1/n1+1/n2)),\"d\",.15/sp)\na,b=.64**2/n1,.62**2/n2;print(\"welch t\",.15/sqrt(a+b),\"df\",(a+b)**2/(a*a/(n1-1)+b*b/(n2-1)))\nprint(\"pooled total SD\",sqrt((sp**2*(N-2)+n1*(3.24-3.145)**2+n2*(3.09-3.145)**2)/(N-1)))\nfor r in(.31,.24,-.38,-.06,.42,-.22,-.19,.14,-.04,-.07):\n  t=r*sqrt(346/(1-r*r));print(r,\"t\",round(t,2),\"p~\",round(erfc(abs(t)/sqrt(2)),4))\nfrom math import atanh,tanh\nfor r in(.31,-.38,-.06,.24):print(r,\"CI\",[round(tanh(atanh(r)+s*1.96/sqrt(345)),2) for s in(-1,1)])\nprint(\"B\",.31*.64/.81,\"const\",3.14-.245*3.42,\"F\",.31**2/(1-.31**2)*346, \"int t\",.14/.08,\"dR2~\",(1.75**2)/344*.9)\n# partial corrs\ndef pc(a,b,c):return (a-b*c)/sqrt((1-b*b)*(1-c*c))\nprint(\"TT-P | SR\",pc(.31,-.22,-.38),\"late-P | TT\",pc(.24,.42,.31))\nprint(\"SR-P corrected for alpha\",-.38/sqrt(.52*.86))\nE",
+    "description": "Recalculate the paper's reported statistics"
+   }
+  },
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_01PUxEvfh7Lb9L7TFtUxzek3",
+   "tool_input": {
+    "command": "cd /tmp/claude-0/s/273386349428/scratchpad; sed -n 69,138p bt/A2/proj/.claude/skills/article-critique/references/panel-briefs.md; echo =====; sed -n 1,60p bt/A2/proj/.claude/skills/article-critique/references/checklists.md; echo =====; cat paper-map.md"
+   }
+  },
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_01HcoWsz6ABPuAmDxrxjhiMy",
+   "tool_input": {
+    "command": "cd /tmp/claude-0/s/273386349428/scratchpad; R=bt/A2/proj/.claude/skills/article-critique/references; sed -n '69,105p;142,168p' $R/panel-briefs.md; echo =====; sed -n '20,58p' $R/checklists.md; echo =====; cat paper-map.md"
+   }
+  },
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_01X2bWYRXbqngRN8VQLMa64q",
+   "tool_input": {
+    "command": "sed -n 69,138p /tmp/claude-0/s/273386349428/scratchpad/bt/A2/proj/.claude/skills/article-critique/references/panel-briefs.md; echo =====; sed -n 1,60p /tmp/claude-0/s/273386349428/scratchpad/bt/A2/proj/.claude/skills/article-critique/references/checklists.md; echo =====; cat /tmp/claude-0/s/273386349428/scratchpad/paper-map.md"
+   }
+  },
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_01DC6Yetpek9UVWd1RBQJ4Mt",
+   "tool_input": {
+    "command": "python3 -I -c \"\nfrom math import *\nprint('t int',.14/.08)\nr=.31;n=348\nprint('F',r*r/(1-r*r)*346,'B',.31*.64/.81,'const',3.14-.245*3.42,'t',.245/.04)\nsp=sqrt((126*.64**2+220*.62**2)/346);se=sp*sqrt(1/127+1/221);print('t',.15/se,'d',.15/sp,'gm',(127*3.24+221*3.09)/348)\na=.64**2/127;b=.62**2/221;print('welch',.15/sqrt(a+b),(a+b)**2/(a*a/126+b*b/220))\ng=(127*3.24+221*3.09)/348\nprint('totSD',sqrt((126*.64**2+220*.62**2+127*(3.24-g)**2+221*(3.09-g)**2)/347))\nN=[41,96,137,74];M=[2.78,2.98,3.21,3.44]\nprint(sum(N),[x/348*100 for x in N],11.8+27.6+47.3+21.3,sum(a*b for a,b in zip(N,M))/348)\nprint('dR2 t from', .0625*0+3.0625*(1-.11)/344)\nfor r in(.31,-.38,-.06,.24):\n  z=atanh(r);print(r,tanh(z-1.96/sqrt(345)),tanh(z+1.96/sqrt(345)),r*sqrt(346/(1-r*r)))\nprint('disatt',-.38/sqrt(.52*.86))\nprint('partial TT|SR',(.31-.22*.38)/sqrt((1-.22**2)*(1-.38**2)))\nprint('TT beta | LN', (.31-.24*.42)/(1-.42**2),'LN beta|TT',(.24-.31*.42)/(1-.42**2))\nprint('removed',371-348)\n\""
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_014uBMSLfGdzFepzBpVw7ZR3",
+   "tool_input": {
+    "query": "TikTok short video addiction academic procrastination university students self-control study",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01AcB8c6bAQw1uh3zn5Ba9Kt",
+   "tool_input": {
+    "query": "Meier Reinecke Meltzer \"Facebocrastination\" predictors of using Facebook for procrastination Computers in Human Behavior 2016",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01N9TfrikkC4uL5X8q58pSWQ",
+   "tool_input": {
+    "query": "Aziz Kumar 2022 \"Short-video use and study habits among university students in the Klang Valley\" Jurnal Komunikasi",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01XSYNTEBPf35t25gxXF3ww7",
+   "tool_input": {
+    "query": "Lim Hassan 2023 \"Falling into the feed\" Malaysian undergraduates algorithmic short video SEARCH Journal of Media and Communication Research",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01YZa9iHrAcb8THW98t5eeGj",
+   "tool_input": {
+    "query": "Aziz Kumar 2022 \"Short-video use and study habits among university students in the Klang Valley\" Jurnal Komunikasi Malaysian Journal of Communication 38(3)",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01W1WrnkAKH2mXKaRe3eVJJf",
+   "tool_input": {
+    "query": "Lim Hassan 2023 \"Falling into the feed\" Malaysian undergraduates' experiences of algorithmic short video SEARCH Journal of Media and Communication Research",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01J4R7DHG1sNgo9Jkdow7iDE",
+   "tool_input": {
+    "query": "Yusof Tan Idris 2023 \"Scrolling before sleeping\" Short-video habits among Malaysian young adults Malaysian Journal of Media Studies 25(1)",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01JT12DuVVUsanCqsG9gy7T6",
+   "tool_input": {
+    "query": "DataPulse Asia \"Malaysia TikTok statistics\" How much time are young adults spending 2023",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_015R66fEz3LDzMiBWPV2Sc4q",
+   "tool_input": {
+    "query": "\"Why TikTok is destroying our students' attention spans\" Campus Desk Blog Nair 2022",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_014onXVTPAU9njiBwL7jNhAF",
+   "tool_input": {
+    "query": "Steel \"The nature of procrastination: A meta-analytic and theoretical review of quintessential self-regulatory failure\" Psychological Bulletin 133(1) 65-94 year",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01M7oGs99Bm2QJmZEgi6tGGo",
+   "tool_input": {
+    "query": "Junco 2012 \"In-class multitasking and academic performance\" Computers in Human Behavior 28(6) 2236-2243",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01Lm2aPJQC31TnCLCcUsogiq",
+   "tool_input": {
+    "query": "Montag Yang Elhai 2021 \"On the psychology of TikTok use: A first glimpse from empirical findings\" Frontiers in Public Health 9 641673",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01EnArc5RiEJmHKnT9W4GYks",
+   "tool_input": {
+    "query": "Omar Dequan 2020 \"Watch, share or create\" personality traits user motivation TikTok International Journal of Interactive Mobile Technologies 14(4) 121-137",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01Qpm7cNkPYcK7GXTFfdNuQZ",
+   "tool_input": {
+    "query": "Schraw Wadkins Olafson 2007 \"Doing the things we do: A grounded theory of academic procrastination\" Journal of Educational Psychology 99(1) 12-25",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01JnSFbhMoeunKzqRU53cNUn",
+   "tool_input": {
+    "query": "Sirois Pychyl 2013 \"Procrastination and the priority of short-term mood regulation: Consequences for future self\" Social and Personality Psychology Compass 7(2) 115-127",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_0189SYvEbowEr9zRXvEgv5pH",
+   "tool_input": {
+    "query": "Tuckman 1991 \"The development and concurrent validity of the procrastination scale\" Educational and Psychological Measurement 51(2) 473-480 items",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01FecSc1QyFYZWNiAM2dqoSV",
+   "tool_input": {
+    "query": "Kirschner Karpinski 2010 \"Facebook and academic performance\" Computers in Human Behavior 26(6) 1237-1245",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01Rz66jikvjLbVSfbBFnqfEA",
+   "tool_input": {
+    "query": "Rosen Carrier Cheever 2013 \"Facebook and texting made me do it\" Computers in Human Behavior 29(3) 948-958",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01PXrpkz7yWAVafAXBJboEDL",
+   "tool_input": {
+    "query": "Solomon Rothblum 1984 \"Academic procrastination: Frequency and cognitive-behavioral correlates\" Journal of Counseling Psychology 31(4) 503-509",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01RGrDSmMQ8aqvLyF1TSwuFX",
+   "tool_input": {
+    "query": "Zimmerman 2002 \"Becoming a self-regulated learner: An overview\" Theory Into Practice 41(2) 64-70",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_015PnYh3CXBYaQ8wNGFN7mbo",
+   "tool_input": {
+    "query": "Katz Blumler Gurevitch 1973 \"Uses and gratifications research\" Public Opinion Quarterly 37(4) 509-523",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01XcmQae3Strk54GoFa5Ye8z",
+   "tool_input": {
+    "query": "Ruggiero 2000 \"Uses and gratifications theory in the 21st century\" Mass Communication and Society 3(1) 3-37",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_01GbmaR3RxJRrC2kyTDrDPSJ",
+   "tool_input": {
+    "command": "python3 -I -c \"\nimport math\nfrom math import sqrt\nr=.31;print('t from r',r*sqrt(346/(1-r*r)), 'F from R2 .096',.096*346/.904,'B from sds',.31*.64/.81,'const',3.14-.245*3.42)\nn1,n2=127,221;sp=sqrt((126*.64**2+220*.62**2)/346);se=sp*sqrt(1/n1+1/n2);print('t pooled',.15/se,'d',.15/sp,'CI',.15-1.967*se,.15+1.967*se)\nprint('welch',.15/sqrt(.64**2/n1+.62**2/n2)); a,b=.64**2/n1,.62**2/n2;print('welch df',(a+b)**2/(a*a/126+b*b/220))\nprint('weighted male/female',(127*3.24+221*3.09)/348)\nprint('T2 mean',(41*2.78+96*2.98+137*3.21+74*3.44)/348,'137/348',137/348,'other pct',41/348,96/348,74/348,'.473*348',.473*348)\nfor r in(.31,-.38,-.06,.24):\n  z=math.atanh(r);print(r,math.tanh(z-1.96/sqrt(345)),math.tanh(z+1.96/sqrt(345)))\nprint('int t',.14/.08, 'dR2', 1.75**2*.89/344)\nfor r in(-.19,-.22,.14,-.38):print(r,r*sqrt(346/(1-r*r)))\nprint('partial TikTok-proc | SR',(.31-.22*.38)/sqrt((1-.22**2)*(1-.38**2)))\nprint('disatt',.38/sqrt(.52*.86))\n\"",
+    "description": "Recalculate the reported statistics"
+   }
+  }
+ ]
+}

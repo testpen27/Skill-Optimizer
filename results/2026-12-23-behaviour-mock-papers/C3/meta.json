@@ -1,0 +1,34 @@
+{
+ "skills": [
+  {
+   "skill": "article-critique",
+   "args": "paper.md"
+  }
+ ],
+ "agents": [
+  {
+   "description": "Map the manuscript's facts",
+   "model": "sonnet",
+   "subagent_type": "general-purpose"
+  },
+  {
+   "description": "Reviewer A: methods and analysis",
+   "model": "opus",
+   "subagent_type": "general-purpose"
+  },
+  {
+   "description": "Reviewer B: theory and contribution",
+   "model": "opus",
+   "subagent_type": "general-purpose"
+  },
+  {
+   "description": "Reviewer C: evidence and integrity",
+   "model": "opus",
+   "subagent_type": "general-purpose"
+  }
+ ],
+ "cost": 1.5737861000000002,
+ "dur_s": 23.744,
+ "subtype": "success",
+ "denials": []
+}

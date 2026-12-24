@@ -1,0 +1,22 @@
+{
+ "skills": [
+  {
+   "skill": "article-critique",
+   "args": "paper.md"
+  }
+ ],
+ "agents": [],
+ "cost": 0.3682444,
+ "dur_s": 68.907,
+ "subtype": "success",
+ "denials": [
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_011ys11sXm8i7YhBHYiWQ2og",
+   "tool_input": {
+    "command": "python3 - <<'E'\nfrom math import sqrt\nfrom statistics import NormalDist as N\nn=348\nc=[41,96,137,74];print(sum(c),[round(100*x/n,1) for x in c],sum([11.8,27.6,47.3,21.3]))\nprint(\"weighted M\",sum(a*b for a,b in zip(c,[2.78,2.98,3.21,3.44]))/n)\nfor l in([127,221],[96,211,41],[84,103,112,49]):print(sum(l),[round(100*x/n,1) for x in l])\nprint(\"gender M\",(127*3.24+221*3.09)/n)\nsp=sqrt((126*.64**2+220*.62**2)/346);se=sp*sqrt(1/127+1/221);print(\"t pooled\",.15/se,\"d\",.15/sp,\"CI\",.15-1.967*se,.15+1.967*se)\nv1,v2=.64**2/127,.62**2/221;print(\"welch\",.15/sqrt(v1+v2),(v1+v2)**2/(v1**2/126+v2**2/220))\nfor r in(.31,.24,.38,.06,.14,.42,.22,.19):\n  t=r*sqrt(346/(1-r*r));f=.5*__import__('math').log((1+r)/(1-r));g=1.96/sqrt(345)\n  import math;print(r,\"t\",round(t,2),\"p~\",2*(1-N().cdf(t)),\"CI\",round(math.tanh(f-g),2),round(math.tanh(f+g),2))\nprint(\"B\",.31*.64/.81,\"const\",3.14-.245*3.42,\"R2\",.31**2,\"F\",.0961/(1-.0961)*346, .245/.04)\nt=.14/.08;print(\"int t\",t,2*(1-N().cdf(t)),\"dR2\",t*t*(1-.115)/344)\n# self-reg partial\na,b,c_=.31,-.38,-.22\nprint(\"betas\",(a-b*c_)/(1-c_**2),(b-a*c_)/(1-c_**2)); print(\"late partial\",(.24-.31*.42)/sqrt((1-.31**2)*(1-.42**2)),\"beta\",(.24-.31*.42)/(1-.42**2))\nprint(\"disatt\",.38/sqrt(.52*.86))\nE",
+    "description": "Recompute the paper's reported statistics"
+   }
+  }
+ ]
+}

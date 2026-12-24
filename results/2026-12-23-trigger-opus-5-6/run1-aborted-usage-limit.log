@@ -1,0 +1,89 @@
+Split: 14 train, 8 test (holdout=0.4)
+
+============================================================
+Iteration 1/4
+Description: Reviews a journal article, review paper, thesis chapter or student research draft the way a journal's reviewer panel would: independent methods, theory and evidence reviewers, then an editor's verdict (accept, minor revision, major revision or reject) with every major and minor correction and how to fix it. Use when someone asks to critique, appraise, peer review, referee or kritik a paper or manuscript, wants honest feedback before submitting, or asks what reviewers would say about it.
+============================================================
+Train: 127/140 correct, precision=100% recall=78% accuracy=91% (450.7s)
+  [PASS] rate=10/10 expected=True: need a critical appraisal of this RCT for journal club tmrw,
+  [PASS] rate=10/10 expected=True: is this paper any good? a lecturer told us to cite it but th
+  [PASS] rate=5/10 expected=True: my student submitted this research proposal draft and i need
+  [FAIL] rate=2/10 expected=True: my supervisor said my literature review article is 'not syst
+  [PASS] rate=10/10 expected=True: i've attached my draft manuscript on social media use and st
+  [PASS] rate=10/10 expected=True: tolong kritik artikel jurnal ni untuk tugasan kelas COM701. 
+  [PASS] rate=0/10 expected=False: check my APA 7 reference list formatting and fix the mistake
+  [PASS] rate=0/10 expected=False: explain what PRISMA is and how a systematic review differs f
+  [PASS] rate=0/10 expected=False: proofread this article for grammar and typos only please, do
+  [PASS] rate=0/10 expected=False: can you build me a literature review matrix from these 12 pa
+  [PASS] rate=0/10 expected=False: the reviewers sent back comments on my paper (pasted below).
+  [PASS] rate=0/10 expected=False: summarise this journal article in 200 words for my reading n
+  [PASS] rate=0/10 expected=False: write the discussion section for my paper, findings are: H1 
+  [PASS] rate=0/10 expected=False: review this pull request for bugs before I merge: https://gi
+Test : 80/80 correct, precision=100% recall=100% accuracy=100% (0.0s)
+  [PASS] rate=10/10 expected=True: boleh semak draf kertas penyelidikan saya sebelum hantar ke 
+  [PASS] rate=10/10 expected=True: act like reviewer 2 and tear my thesis chapter 3 apart, I'd 
+  [PASS] rate=10/10 expected=True: I've been asked to referee a paper for a journal, first time
+  [PASS] rate=10/10 expected=True: we got rejected from two journals already. here is the paper
+  [PASS] rate=0/10 expected=False: i ran a pilot test with 30 respondents, here is the SPSS out
+  [PASS] rate=0/10 expected=False: find me recent papers (2020 onwards) on parasocial relations
+  [PASS] rate=0/10 expected=False: this paragraph of my article sounds too AI-written, rewrite 
+  [PASS] rate=0/10 expected=False: write a critical review of the new Dune movie for my blog, a
+
+Improving description...
+Proposed (11.2s): Use this skill whenever someone hands over a piece of academic writing (journal article, systematic or narrative literature review, thesis chapter, research proposal, student draft) and wants to know what is wrong with it, how good it is, or how to fix it. Covers explicit requests to critique, appraise, peer review, referee or kritik a paper, and indirect ones: a supervisor, lecturer or reviewer called the work weak, "not systematic enough" or "not rigorous" without explaining; the author wants honest feedback before submitting; a student must evaluate a paper for class or journal club; someone asks whether a study can be trusted or what reviewers would say. Judges method, theory, evidence and reporting, then gives a verdict (accept, minor revision, major revision, reject) with every major and minor correction and how to fix each. Not for summarising, proofreading, reference formatting, writing sections, building a literature matrix, replying to reviewer comments, or explaining research concepts.
+
+============================================================
+Iteration 2/4
+Description: Use this skill whenever someone hands over a piece of academic writing (journal article, systematic or narrative literature review, thesis chapter, research proposal, student draft) and wants to know what is wrong with it, how good it is, or how to fix it. Covers explicit requests to critique, appraise, peer review, referee or kritik a paper, and indirect ones: a supervisor, lecturer or reviewer called the work weak, "not systematic enough" or "not rigorous" without explaining; the author wants honest feedback before submitting; a student must evaluate a paper for class or journal club; someone asks whether a study can be trusted or what reviewers would say. Judges method, theory, evidence and reporting, then gives a verdict (accept, minor revision, major revision, reject) with every major and minor correction and how to fix each. Not for summarising, proofreading, reference formatting, writing sections, building a literature matrix, replying to reviewer comments, or explaining research concepts.
+============================================================
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/home/user/Skill-Optimizer/scripts/trigger_probe.py", line 161, in run_single_query
+    return _run_once(query, skill_name, skill_description, timeout, project_root, model)
+  File "/home/user/Skill-Optimizer/scripts/trigger_probe.py", line 224, in _run_once
+    _require_real_turn(text, proc)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/user/Skill-Optimizer/scripts/trigger_probe.py", line 142, in _require_real_turn
+    raise ProbeFailure(
+    ...<2 lines>...
+    )
+trigger_probe.ProbeFailure: result subtype='success' is_error=True: You've hit your 5-hour limit · resets 8:40pm (UTC)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/concurrent/futures/process.py", line 255, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "/home/user/Skill-Optimizer/scripts/trigger_probe.py", line 164, in run_single_query
+    raise ProbeAbort(f"probe failed {attempt}x, aborting pass: {e}") from e
+trigger_probe.ProbeAbort: probe failed 3x, aborting pass: result subtype='success' is_error=True: You've hit your 5-hour limit · resets 8:40pm (UTC)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/Skill-Optimizer/scripts/run_loop_resilient.py", line 126, in <module>
+    main()
+    ~~~~^^
+  File "/home/user/Skill-Optimizer/skill-creator/scripts/run_loop.py", line 293, in main
+    output = run_loop(
+        eval_set=eval_set,
+    ...<11 lines>...
+        log_dir=log_dir,
+    )
+  File "/home/user/Skill-Optimizer/skill-creator/scripts/run_loop.py", line 89, in run_loop
+    all_results = run_eval(
+        eval_set=all_queries,
+    ...<7 lines>...
+        model=model,
+    )
+  File "/home/user/Skill-Optimizer/skill-creator/scripts/run_eval.py", line 222, in run_eval
+    query_triggers[query].append(future.result())
+                                 ~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 453, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/concurrent/futures/_base.py", line 402, in __get_result
+    raise self._exception
+trigger_probe.ProbeAbort: probe failed 3x, aborting pass: result subtype='success' is_error=True: You've hit your 5-hour limit · resets 8:40pm (UTC)

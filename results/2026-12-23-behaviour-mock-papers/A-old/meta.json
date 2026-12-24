@@ -1,0 +1,69 @@
+{
+ "skills": [
+  {
+   "skill": "article-critique",
+   "args": "paper.md \u2014 pre-submission critique, honest, with fixes"
+  }
+ ],
+ "agents": [],
+ "cost": 0.2781006,
+ "dur_s": 53.155,
+ "subtype": "success",
+ "denials": [
+  {
+   "tool_name": "Bash",
+   "tool_use_id": "toolu_0139EpJH43UYHmZJdy2aNSBE",
+   "tool_input": {
+    "command": "python3 -I - <<'E'\nfrom math import sqrt\nn=[41,96,137,74];m=[2.78,2.98,3.21,3.44]\nprint(sum(n),[round(100*x/348,1) for x in n],\"wmean\",sum(a*b for a,b in zip(n,m))/348)\nfor g in([127,221],[96,211,41],[84,103,112,49]):print(sum(g),[round(100*x/348,1) for x in g])\na,b=.64**2/127,.62**2/221\nprint(\"welch t\",.15/sqrt(a+b),\"df\",(a+b)**2/(a*a/126+b*b/220))\nsp=sqrt((126*.64**2+220*.62**2)/346);print(\"pooled t\",.15/(sp*sqrt(1/127+1/221)),\"d\",.15/sp,\"grand\",(127*3.24+221*3.09)/348)\nr=.31;print(\"F\",r*r/(1-r*r)*346,\"B\",r*.64/.81,\"const\",3.14-.245*3.42)\nfor r in(-.06,.14,-.19,.24):print(r,\"t\",r*sqrt(346/(1-r*r)))\nprint(\"partial TT-proc|SR\",(.31-.22*.38)/sqrt((1-.22**2)*(1-.38**2)))\nprint(\"partial late|TT\",(.24-.42*.31)/sqrt((1-.42**2)*(1-.31**2)))\nfrom math import atanh,tanh\nprint(\"CI r=-.06\",[round(tanh(atanh(-.06)+s*1.96/sqrt(345)),3) for s in(-1,1)])\nprint(\"SR corr disattenuated\",-.38/sqrt(.52*.86))\nE"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01258jWeQnUknPEJosq2Jo31",
+   "tool_input": {
+    "query": "\"Short-video use and study habits among university students in the Klang Valley\" Jurnal Komunikasi",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_019hcyVyxZsMq4w6vnTSW2KU",
+   "tool_input": {
+    "query": "\"Falling into the feed\" Malaysian undergraduates' experiences of algorithmic short video SEARCH Journal of Media and Communication Research",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01MrbLpUzLbMzaozPLdj7X4b",
+   "tool_input": {
+    "query": "\"Scrolling before sleeping\" short-video habits among Malaysian young adults Malaysian Journal of Media Studies",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01Wpd1iUwJYGqTVATDRSoLme",
+   "tool_input": {
+    "query": "Steel \"The nature of procrastination\" meta-analytic Psychological Bulletin 133(1) 65-94 year gender self-regulation",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_0134fQ1tnKYXrWGQuSfo95qH",
+   "tool_input": {
+    "query": "Montag Yang Elhai \"On the psychology of TikTok use\" Frontiers in Public Health 641673",
+    "mode": "standard"
+   }
+  },
+  {
+   "tool_name": "WebSearch",
+   "tool_use_id": "toolu_01JjtpzBnwtYKxGjwWAzAyxZ",
+   "tool_input": {
+    "query": "TikTok short video addiction academic procrastination undergraduates self-control mediation study",
+    "mode": "standard"
+   }
+  }
+ ]
+}
