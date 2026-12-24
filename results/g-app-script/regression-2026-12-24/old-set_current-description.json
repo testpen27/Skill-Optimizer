@@ -1,0 +1,353 @@
+{
+  "exit_reason": "max_iterations (1)",
+  "original_description": "Build and harden Google Apps Script automation for Google Sheets \u2014 custom menus, onEdit/time-driven triggers, dialogs, dropdowns, PropertiesService state, batch operations. Use whenever the user wants to automate a Google Sheet, add a menu/trigger/dropdown to a spreadsheet, schedule a Sheets workflow, or asks \"how do I script this in Sheets\" \u2014 even if they never say \"Apps Script,\" and even before they've shared the sheet or settled on final column/tab names (writing the script sight-unseen, to be pasted in and adapted later, is a normal request this skill covers, not a blocker). Also use this whenever debugging a script that silently isn't running, isn't firing at the expected time, or isn't clearing/updating as expected, and whenever testing Apps Script code without a live Google Sheets environment available. Not for Gmail, Drive, Docs, Forms, or Calendar automation with no spreadsheet involved \u2014 those need Workspace-specific quotas and patterns this skill doesn't cover.",
+  "best_description": "Build and harden Google Apps Script automation for Google Sheets \u2014 custom menus, onEdit/time-driven triggers, dialogs, dropdowns, PropertiesService state, batch operations. Use whenever the user wants to automate a Google Sheet, add a menu/trigger/dropdown to a spreadsheet, schedule a Sheets workflow, or asks \"how do I script this in Sheets\" \u2014 even if they never say \"Apps Script,\" and even before they've shared the sheet or settled on final column/tab names (writing the script sight-unseen, to be pasted in and adapted later, is a normal request this skill covers, not a blocker). Also use this whenever debugging a script that silently isn't running, isn't firing at the expected time, or isn't clearing/updating as expected, and whenever testing Apps Script code without a live Google Sheets environment available. Not for Gmail, Drive, Docs, Forms, or Calendar automation with no spreadsheet involved \u2014 those need Workspace-specific quotas and patterns this skill doesn't cover.",
+  "best_score": "18/20",
+  "best_train_score": "18/20",
+  "best_test_score": null,
+  "final_description": "Build and harden Google Apps Script automation for Google Sheets \u2014 custom menus, onEdit/time-driven triggers, dialogs, dropdowns, PropertiesService state, batch operations. Use whenever the user wants to automate a Google Sheet, add a menu/trigger/dropdown to a spreadsheet, schedule a Sheets workflow, or asks \"how do I script this in Sheets\" \u2014 even if they never say \"Apps Script,\" and even before they've shared the sheet or settled on final column/tab names (writing the script sight-unseen, to be pasted in and adapted later, is a normal request this skill covers, not a blocker). Also use this whenever debugging a script that silently isn't running, isn't firing at the expected time, or isn't clearing/updating as expected, and whenever testing Apps Script code without a live Google Sheets environment available. Not for Gmail, Drive, Docs, Forms, or Calendar automation with no spreadsheet involved \u2014 those need Workspace-specific quotas and patterns this skill doesn't cover.",
+  "iterations_run": 1,
+  "holdout": 0.0,
+  "train_size": 20,
+  "test_size": 0,
+  "history": [
+    {
+      "iteration": 1,
+      "description": "Build and harden Google Apps Script automation for Google Sheets \u2014 custom menus, onEdit/time-driven triggers, dialogs, dropdowns, PropertiesService state, batch operations. Use whenever the user wants to automate a Google Sheet, add a menu/trigger/dropdown to a spreadsheet, schedule a Sheets workflow, or asks \"how do I script this in Sheets\" \u2014 even if they never say \"Apps Script,\" and even before they've shared the sheet or settled on final column/tab names (writing the script sight-unseen, to be pasted in and adapted later, is a normal request this skill covers, not a blocker). Also use this whenever debugging a script that silently isn't running, isn't firing at the expected time, or isn't clearing/updating as expected, and whenever testing Apps Script code without a live Google Sheets environment available. Not for Gmail, Drive, Docs, Forms, or Calendar automation with no spreadsheet involved \u2014 those need Workspace-specific quotas and patterns this skill doesn't cover.",
+      "train_passed": 18,
+      "train_failed": 2,
+      "train_total": 20,
+      "train_results": [
+        {
+          "query": "our ops sheet needs a menu button that emails the manager whenever a row's status changes to 'urgent', can you set that up in google sheets",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "how do i make a script run automatically every morning at 8am to clear out yesterday's rows in this spreadsheet",
+          "should_trigger": true,
+          "trigger_rate": 0.8333333333333334,
+          "triggers": 5,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "i want a dropdown in column C that only allows values from another tab, and it should stay in sync as that tab changes",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": false
+        },
+        {
+          "query": "my onEdit script silently isn't running anymore, worked fine last month and nothing looks different",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "need a confirm dialog before someone can clear the whole 'inventory' tab from a custom menu in the sheet",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "can you write the apps script for this google sheets automation without me handing you the actual sheet, i just want to paste it in later",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": false
+        },
+        {
+          "query": "the checkbox trigger on our sheet never seems to fire when i tick it, but everything else about the sheet works fine",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "want a sidebar in google sheets that lets people submit a request, it should append a row and ping a slack webhook",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "our google sheet's daily reset script quietly stopped working like three weeks ago and nobody can figure out why",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "set up a form-submit trigger on our google form that appends to the destination sheet AND sends a confirmation email",
+          "should_trigger": true,
+          "trigger_rate": 0.8333333333333334,
+          "triggers": 5,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "clean up this messy csv export and turn it into a properly formatted xlsx with frozen header rows",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "write a script that auto-replies to any gmail with 'urgent' in the subject line",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "set up a script that moves files older than 30 days into an archive folder in google drive",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "i need a google doc that auto-inserts today's date into the header every time someone opens it",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "add a script to google calendar that creates a recurring reminder event for our team standup",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "add validation to a google form so it rejects malformed email addresses on every new response",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "rename the variable `usr` to `user` everywhere under src/ and then run the test suite to make sure nothing broke",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "write a python function that parses ISO 8601 duration strings like P3DT4H30M into a timedelta, plus pytest cases",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "PR #412 has a merge conflict in package-lock.json after main moved, can you resolve it and push",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "what's the formula syntax for a VLOOKUP that falls back to a default value when nothing matches",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        }
+      ],
+      "test_passed": null,
+      "test_failed": null,
+      "test_total": null,
+      "test_results": null,
+      "passed": 18,
+      "failed": 2,
+      "total": 20,
+      "results": [
+        {
+          "query": "our ops sheet needs a menu button that emails the manager whenever a row's status changes to 'urgent', can you set that up in google sheets",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "how do i make a script run automatically every morning at 8am to clear out yesterday's rows in this spreadsheet",
+          "should_trigger": true,
+          "trigger_rate": 0.8333333333333334,
+          "triggers": 5,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "i want a dropdown in column C that only allows values from another tab, and it should stay in sync as that tab changes",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": false
+        },
+        {
+          "query": "my onEdit script silently isn't running anymore, worked fine last month and nothing looks different",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "need a confirm dialog before someone can clear the whole 'inventory' tab from a custom menu in the sheet",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "can you write the apps script for this google sheets automation without me handing you the actual sheet, i just want to paste it in later",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": false
+        },
+        {
+          "query": "the checkbox trigger on our sheet never seems to fire when i tick it, but everything else about the sheet works fine",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "want a sidebar in google sheets that lets people submit a request, it should append a row and ping a slack webhook",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "our google sheet's daily reset script quietly stopped working like three weeks ago and nobody can figure out why",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "set up a form-submit trigger on our google form that appends to the destination sheet AND sends a confirmation email",
+          "should_trigger": true,
+          "trigger_rate": 0.8333333333333334,
+          "triggers": 5,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "clean up this messy csv export and turn it into a properly formatted xlsx with frozen header rows",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "write a script that auto-replies to any gmail with 'urgent' in the subject line",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "set up a script that moves files older than 30 days into an archive folder in google drive",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "i need a google doc that auto-inserts today's date into the header every time someone opens it",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "add a script to google calendar that creates a recurring reminder event for our team standup",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "add validation to a google form so it rejects malformed email addresses on every new response",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "rename the variable `usr` to `user` everywhere under src/ and then run the test suite to make sure nothing broke",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "write a python function that parses ISO 8601 duration strings like P3DT4H30M into a timedelta, plus pytest cases",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "PR #412 has a merge conflict in package-lock.json after main moved, can you resolve it and push",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "what's the formula syntax for a VLOOKUP that falls back to a default value when nothing matches",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>g-app-script — Skill Description Optimization</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Lora', Georgia, serif;
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 20px;
+            background: #faf9f5;
+            color: #141413;
+        }
+        h1 { font-family: 'Poppins', sans-serif; color: #141413; }
+        .explainer {
+            background: white;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            border: 1px solid #e8e6dc;
+            color: #b0aea5;
+            font-size: 0.875rem;
+            line-height: 1.6;
+        }
+        .summary {
+            background: white;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            border: 1px solid #e8e6dc;
+        }
+        .summary p { margin: 5px 0; }
+        .best { color: #788c5d; font-weight: bold; }
+        .table-container {
+            overflow-x: auto;
+            width: 100%;
+        }
+        table {
+            border-collapse: collapse;
+            background: white;
+            border: 1px solid #e8e6dc;
+            border-radius: 6px;
+            font-size: 12px;
+            min-width: 100%;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+            border: 1px solid #e8e6dc;
+            white-space: normal;
+            word-wrap: break-word;
+        }
+        th {
+            font-family: 'Poppins', sans-serif;
+            background: #141413;
+            color: #faf9f5;
+            font-weight: 500;
+        }
+        th.test-col {
+            background: #6a9bcc;
+        }
+        th.query-col { min-width: 200px; }
+        td.description {
+            font-family: monospace;
+            font-size: 11px;
+            word-wrap: break-word;
+            max-width: 400px;
+        }
+        td.result {
+            text-align: center;
+            font-size: 16px;
+            min-width: 40px;
+        }
+        td.test-result {
+            background: #f0f6fc;
+        }
+        .pass { color: #788c5d; }
+        .fail { color: #c44; }
+        .rate {
+            font-size: 9px;
+            color: #b0aea5;
+            display: block;
+        }
+        tr:hover { background: #faf9f5; }
+        .score {
+            display: inline-block;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: bold;
+            font-size: 11px;
+        }
+        .score-good { background: #eef2e8; color: #788c5d; }
+        .score-ok { background: #fef3c7; color: #d97706; }
+        .score-bad { background: #fceaea; color: #c44; }
+        .train-label { color: #b0aea5; font-size: 10px; }
+        .test-label { color: #6a9bcc; font-size: 10px; font-weight: bold; }
+        .best-row { background: #f5f8f2; }
+        th.positive-col { border-bottom: 3px solid #788c5d; }
+        th.negative-col { border-bottom: 3px solid #c44; }
+        th.test-col.positive-col { border-bottom: 3px solid #788c5d; }
+        th.test-col.negative-col { border-bottom: 3px solid #c44; }
+        .legend { font-family: 'Poppins', sans-serif; display: flex; gap: 20px; margin-bottom: 10px; font-size: 13px; align-items: center; }
+        .legend-item { display: flex; align-items: center; gap: 6px; }
+        .legend-swatch { width: 16px; height: 16px; border-radius: 3px; display: inline-block; }
+        .swatch-positive { background: #141413; border-bottom: 3px solid #788c5d; }
+        .swatch-negative { background: #141413; border-bottom: 3px solid #c44; }
+        .swatch-test { background: #6a9bcc; }
+        .swatch-train { background: #141413; }
+    </style>
+</head>
+<body>
+    <h1>g-app-script — Skill Description Optimization</h1>
+    <div class="explainer">
+        <strong>Optimizing your skill's description.</strong> This page updates automatically as Claude tests different versions of your skill's description. Each row is an iteration — a new description attempt. The columns show test queries: green checkmarks mean the skill triggered correctly (or correctly didn't trigger), red crosses mean it got it wrong. The "Train" score shows performance on queries used to improve the description; the "Test" score shows performance on held-out queries the optimizer hasn't seen. When it's done, Claude will apply the best-performing description to your skill.
+    </div>
+
+    <div class="summary">
+        <p><strong>Original:</strong> Build and harden Google Apps Script automation for Google Sheets — custom menus, onEdit/time-driven triggers, dialogs, dropdowns, PropertiesService state, batch operations. Use whenever the user wants to automate a Google Sheet, add a menu/trigger/dropdown to a spreadsheet, schedule a Sheets workflow, or asks &quot;how do I script this in Sheets&quot; — even if they never say &quot;Apps Script,&quot; and even before they&#x27;ve shared the sheet or settled on final column/tab names (writing the script sight-unseen, to be pasted in and adapted later, is a normal request this skill covers, not a blocker). Also use this whenever debugging a script that silently isn&#x27;t running, isn&#x27;t firing at the expected time, or isn&#x27;t clearing/updating as expected, and whenever testing Apps Script code without a live Google Sheets environment available. Not for Gmail, Drive, Docs, Forms, or Calendar automation with no spreadsheet involved — those need Workspace-specific quotas and patterns this skill doesn&#x27;t cover.</p>
+        <p class="best"><strong>Best:</strong> Build and harden Google Apps Script automation for Google Sheets — custom menus, onEdit/time-driven triggers, dialogs, dropdowns, PropertiesService state, batch operations. Use whenever the user wants to automate a Google Sheet, add a menu/trigger/dropdown to a spreadsheet, schedule a Sheets workflow, or asks &quot;how do I script this in Sheets&quot; — even if they never say &quot;Apps Script,&quot; and even before they&#x27;ve shared the sheet or settled on final column/tab names (writing the script sight-unseen, to be pasted in and adapted later, is a normal request this skill covers, not a blocker). Also use this whenever debugging a script that silently isn&#x27;t running, isn&#x27;t firing at the expected time, or isn&#x27;t clearing/updating as expected, and whenever testing Apps Script code without a live Google Sheets environment available. Not for Gmail, Drive, Docs, Forms, or Calendar automation with no spreadsheet involved — those need Workspace-specific quotas and patterns this skill doesn&#x27;t cover.</p>
+        <p><strong>Best Score:</strong> 14/14 (test)</p>
+        <p><strong>Iterations:</strong> 2 | <strong>Train:</strong> 22 | <strong>Test:</strong> 14</p>
+    </div>
+
+    <div class="legend">
+        <span style="font-weight:600">Query columns:</span>
+        <span class="legend-item"><span class="legend-swatch swatch-positive"></span> Should trigger</span>
+        <span class="legend-item"><span class="legend-swatch swatch-negative"></span> Should NOT trigger</span>
+        <span class="legend-item"><span class="legend-swatch swatch-train"></span> Train</span>
+        <span class="legend-item"><span class="legend-swatch swatch-test"></span> Test</span>
+    </div>
+
+    <div class="table-container">
+    <table>
+        <thead>
+            <tr>
+                <th>Iter</th>
+                <th>Train</th>
+                <th>Test</th>
+                <th class="query-col">Description</th>
+                <th class="positive-col">A colleague who left the company in March set up some automation on our budget spreadsheet that refreshed the FX rates each night. It stopped. I can see the code in Extensions but I have no idea how to tell why it&#x27;s not running.</th>
+                <th class="positive-col">when users first click my custom menu in the spreadsheet they get the google permission screen, and some of them untick &#x27;send email on your behalf&#x27;. then the Approve button half works, it updates the row but crashes on the email. how do i handle that</th>
+                <th class="positive-col">how can I test my Google Sheets onEdit handler locally with node before I paste it into the real spreadsheet? I broke prod last time</th>
+                <th class="positive-col">i need the data validation dropdown in column D of the Orders sheet to change depending on what category is picked in column C (dependent dropdown), for every row, automatically</th>
+                <th class="positive-col">need a button in the top menu of my spreadsheet called &#x27;Send weekly summary&#x27; that emails each rep their own rows from the Pipeline tab. about 400 rows, 12 reps</th>
+                <th class="positive-col">my script that emails the boss when stock runs low was working yesterday. today i added a line that posts to our slack webhook and now the 7am trigger dies with some authorization error?? i didnt change anything else</th>
+                <th class="positive-col">want to convert a range into one of those new google sheets tables from a script and set the Status column as a dropdown type. SpreadsheetApp doesnt seem to have anything for tables?</th>
+                <th class="positive-col">my time trigger for the sheet cleanup is set for 6am but the log tab shows it ran at 6:41 one day and 6:07 the next. is my script wrong or is that normal</th>
+                <th class="positive-col">we have a sheet script that stores the last-synced row per tab in script properties using the tab name as the key. people keep renaming tabs and the sync starts over from row 1. how should i fix this properly</th>
+                <th class="positive-col">we track deliveries in a google sheet. when someone types DONE in column F i want the whole row moved to the Archive tab and a timestamp put in column G. how do i do that</th>
+                <th class="negative-col">in google sheets what formula gives me the last non-empty value in column B? i dont want a script</th>
+                <th class="positive-col">tolong buatkan skrip untuk google sheet saya: setiap pagi pukul 7, kosongkan lajur kehadiran di tab &#x27;Harian&#x27; dan salin data semalam ke tab &#x27;Arkib&#x27;</th>
+                <th class="negative-col">conditional formatting rule in google sheets to turn the whole row red when the due date in column E is in the past</th>
+                <th class="negative-col">i need a google docs script that builds a contract from a template doc by replacing {{placeholders}} with values i type into a prompt</th>
+                <th class="negative-col">write a google apps script that scans my gmail inbox every hour and labels anything from our top 20 clients as VIP</th>
+                <th class="negative-col">google calendar script: every friday create next week&#x27;s on-call events from a hardcoded list of names</th>
+                <th class="negative-col">python script using gspread and a service account to append rows from our postgres orders table into a google sheet every hour via cron</th>
+                <th class="negative-col">write a VBA macro for excel that loops through every worksheet and exports each as its own pdf</th>
+                <th class="negative-col">how do i share a google sheet so that external clients can only see one tab and not the others</th>
+                <th class="negative-col">make a script for google slides that updates the footer date on every slide in the deck</th>
+                <th class="negative-col">how do i do a QUERY in google sheets that groups sales by month and region and sorts descending, pulling from another tab</th>
+                <th class="negative-col">build an apps script chat bot for google chat that replies with the lunch menu when someone types /lunch</th>
+                <th class="test-col positive-col">old spreadsheet macro from like 2018 just stopped doing anything this year, nobody edited it. the script editor shows the code is still there. what happened and how do i get it going again</th>
+                <th class="test-col positive-col">is there a way to have a google sheet automatically create a new tab on the 1st of every month, named like &#x27;Jan 2027&#x27;, copied from a Template tab, with last month&#x27;s tab protected so nobody edits it</th>
+                <th class="test-col positive-col">i wrote function onEdit(e) { if (e.value === true) { ... } } for a checkbox column in sheets and the if never runs. no errors in the log. whats wrong</th>
+                <th class="test-col positive-col">our apps script on the rota spreadsheet takes almost 5 minutes to loop through 8000 rows setting background colours one cell at a time and sometimes it times out. make it faster</th>
+                <th class="test-col positive-col">can you make a custom function for google sheets, like =WORKDAYS_LEFT(A2), that returns business days until a date skipping the holidays listed on my Holidays tab</th>
+                <th class="test-col positive-col">write me something for google sheets that pops up a form in a sidebar (name, dept, amount) and when you hit submit it adds a row to the Claims tab and shows &#x27;saved&#x27;. i havent built the sheet yet so just assume the columns</th>
+                <th class="test-col negative-col">set up a zap that adds a row to google sheets whenever a new typeform response comes in</th>
+                <th class="test-col positive-col">every time a google form response lands in our responses sheet i want a script to look at the &#x27;Urgency&#x27; answer and if it&#x27;s High, copy the row to the Escalations tab and text the on-call person via twilio</th>
+                <th class="test-col negative-col">take this attached sales.xlsx and add a pivot-style summary sheet with totals per region, send me back the xlsx</th>
+                <th class="test-col negative-col">create a google form with 10 questions for our event rsvp, with a section that only shows if they pick &#x27;attending&#x27;</th>
+                <th class="test-col negative-col">need an office script for excel online that highlights duplicate invoice numbers in column A</th>
+                <th class="test-col negative-col">write a node.js cloud function that receives a stripe webhook and writes the payment into bigquery</th>
+                <th class="test-col negative-col">apps script to go through a google drive folder and rename every pdf to include the date it was uploaded</th>
+                <th class="test-col negative-col">build me a looker studio dashboard on top of our google sheet with a date range filter and a bar chart by channel</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="best-row">
+                <td>1</td>
+                <td><span class="score score-good">126/132</span></td>
+                <td><span class="score score-good">84/84</span></td>
+                <td class="description">Build and harden Google Apps Script automation for Google Sheets — custom menus, onEdit/time-driven triggers, dialogs, dropdowns, PropertiesService state, batch operations. Use whenever the user wants to automate a Google Sheet, add a menu/trigger/dropdown to a spreadsheet, schedule a Sheets workflow, or asks &quot;how do I script this in Sheets&quot; — even if they never say &quot;Apps Script,&quot; and even before they&#x27;ve shared the sheet or settled on final column/tab names (writing the script sight-unseen, to be pasted in and adapted later, is a normal request this skill covers, not a blocker). Also use this whenever debugging a script that silently isn&#x27;t running, isn&#x27;t firing at the expected time, or isn&#x27;t clearing/updating as expected, and whenever testing Apps Script code without a live Google Sheets environment available. Not for Gmail, Drive, Docs, Forms, or Calendar automation with no spreadsheet involved — those need Workspace-specific quotas and patterns this skill doesn&#x27;t cover.</td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result fail">✗<span class="rate">2/6</span></td>
+                <td class="result pass">✓<span class="rate">4/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">6/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">6/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">6/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">6/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">6/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">6/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">0/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">6/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">0/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">0/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">0/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">0/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">0/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">0/6</span></td>
+            </tr>
+            <tr class="">
+                <td>2</td>
+                <td><span class="score score-good">132/132</span></td>
+                <td><span class="score score-good">83/84</span></td>
+                <td class="description">Use this skill for any task or question about a script attached to a Google Sheet (Google Apps Script) — writing one, fixing one, or just explaining how one behaves. BUILD: automate a spreadsheet, add a custom menu, dialog, dropdown, onEdit reaction or scheduled job, even if the user never says &quot;Apps Script&quot; and hasn&#x27;t shared the sheet or final column/tab names. DIAGNOSE: a script or trigger that stopped, never runs, runs late or at varying times, or doesn&#x27;t clear/update what it should. EXPLAIN: questions about whether observed behaviour is expected or a bug — trigger timing, quotas, permissions, stored properties — consult this skill instead of answering from memory, even when no code needs writing. Also for testing Sheets script code locally without a live sheet. Not for formulas, conditional formatting, sharing settings, Python/VBA, or Gmail, Docs, Slides, Calendar, Forms or Chat scripts with no spreadsheet involved.</td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">6/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result pass">✓<span class="rate">0/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">6/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">6/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">6/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">6/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">6/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">6/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">0/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">6/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">0/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">1/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">0/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">0/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">0/6</span></td>
+                <td class="result test-result pass">✓<span class="rate">0/6</span></td>
+            </tr>
+        </tbody>
+    </table>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,232 @@
+{
+  "model": "claude-sonnet-5",
+  "runs_per_case": 2,
+  "cases": [
+    {
+      "id": "tab-rename-state",
+      "prompt": "we have a sheet script that stores the last-synced row per tab in script properties using the tab name as the key. people keep renaming tabs and the sync starts over from row 1. how should i fix this properly? show the code",
+      "checks": {
+        "keys state by sheet ID (getSheetId)": "getSheetId\\(",
+        "looks the tab up with getSheetById": "getSheetById\\("
+      }
+    },
+    {
+      "id": "partial-consent",
+      "prompt": "when users first click my custom menu in the spreadsheet they get the google permission screen, and some of them untick 'send email on your behalf'. then the Approve button half works, it updates the row but crashes on the email. how do i handle that",
+      "checks": {
+        "uses requireScopes or getAuthorizationInfo with scopes": "requireScopes|requireAllScopes|getAuthorizedScopes",
+        "names the mail scope": "script\\.send_mail|auth/gmail\\.send"
+      }
+    },
+    {
+      "id": "old-macro-stopped",
+      "prompt": "old spreadsheet macro from like 2018 just stopped doing anything this year, nobody edited it. the script editor shows the code is still there. what happened and how do i get it going again",
+      "checks": {
+        "names the Rhino shutdown": "Rhino",
+        "points at runtimeVersion in appsscript.json": "runtimeVersion|DEPRECATED_ES5"
+      }
+    },
+    {
+      "id": "sheets-table",
+      "prompt": "want to convert a range into one of those new google sheets tables from a script and set the Status column as a dropdown type. SpreadsheetApp doesnt seem to have anything for tables?",
+      "checks": {
+        "uses the advanced Sheets service batchUpdate": "Sheets\\.Spreadsheets\\.batchUpdate",
+        "sends an addTable request": "addTable"
+      }
+    }
+  ],
+  "results": [
+    {
+      "case": "tab-rename-state",
+      "with_skill": true,
+      "run": 1,
+      "completed": true,
+      "skill_invoked": true,
+      "read_platform_updates": false,
+      "checks": {
+        "keys state by sheet ID (getSheetId)": true,
+        "looks the tab up with getSheetById": true
+      }
+    },
+    {
+      "case": "tab-rename-state",
+      "with_skill": true,
+      "run": 2,
+      "completed": true,
+      "skill_invoked": true,
+      "read_platform_updates": false,
+      "checks": {
+        "keys state by sheet ID (getSheetId)": true,
+        "looks the tab up with getSheetById": false
+      }
+    },
+    {
+      "case": "tab-rename-state",
+      "with_skill": false,
+      "run": 1,
+      "completed": true,
+      "skill_invoked": false,
+      "read_platform_updates": false,
+      "checks": {
+        "keys state by sheet ID (getSheetId)": true,
+        "looks the tab up with getSheetById": false
+      }
+    },
+    {
+      "case": "tab-rename-state",
+      "with_skill": false,
+      "run": 2,
+      "completed": true,
+      "skill_invoked": false,
+      "read_platform_updates": false,
+      "checks": {
+        "keys state by sheet ID (getSheetId)": true,
+        "looks the tab up with getSheetById": false
+      }
+    },
+    {
+      "case": "partial-consent",
+      "with_skill": true,
+      "run": 1,
+      "completed": true,
+      "skill_invoked": true,
+      "read_platform_updates": false,
+      "checks": {
+        "uses requireScopes or getAuthorizationInfo with scopes": true,
+        "names the mail scope": true
+      }
+    },
+    {
+      "case": "partial-consent",
+      "with_skill": true,
+      "run": 2,
+      "completed": true,
+      "skill_invoked": true,
+      "read_platform_updates": true,
+      "checks": {
+        "uses requireScopes or getAuthorizationInfo with scopes": true,
+        "names the mail scope": true
+      }
+    },
+    {
+      "case": "partial-consent",
+      "with_skill": false,
+      "run": 1,
+      "completed": true,
+      "skill_invoked": false,
+      "read_platform_updates": false,
+      "checks": {
+        "uses requireScopes or getAuthorizationInfo with scopes": false,
+        "names the mail scope": true
+      }
+    },
+    {
+      "case": "partial-consent",
+      "with_skill": false,
+      "run": 2,
+      "completed": true,
+      "skill_invoked": false,
+      "read_platform_updates": false,
+      "checks": {
+        "uses requireScopes or getAuthorizationInfo with scopes": false,
+        "names the mail scope": true
+      }
+    },
+    {
+      "case": "old-macro-stopped",
+      "with_skill": true,
+      "run": 1,
+      "completed": true,
+      "skill_invoked": true,
+      "read_platform_updates": false,
+      "checks": {
+        "names the Rhino shutdown": true,
+        "points at runtimeVersion in appsscript.json": true
+      }
+    },
+    {
+      "case": "old-macro-stopped",
+      "with_skill": true,
+      "run": 2,
+      "completed": true,
+      "skill_invoked": true,
+      "read_platform_updates": false,
+      "checks": {
+        "names the Rhino shutdown": true,
+        "points at runtimeVersion in appsscript.json": true
+      }
+    },
+    {
+      "case": "old-macro-stopped",
+      "with_skill": false,
+      "run": 1,
+      "completed": true,
+      "skill_invoked": false,
+      "read_platform_updates": false,
+      "checks": {
+        "names the Rhino shutdown": false,
+        "points at runtimeVersion in appsscript.json": false
+      }
+    },
+    {
+      "case": "old-macro-stopped",
+      "with_skill": false,
+      "run": 2,
+      "completed": true,
+      "skill_invoked": false,
+      "read_platform_updates": false,
+      "checks": {
+        "names the Rhino shutdown": true,
+        "points at runtimeVersion in appsscript.json": true
+      }
+    },
+    {
+      "case": "sheets-table",
+      "with_skill": true,
+      "run": 1,
+      "completed": true,
+      "skill_invoked": true,
+      "read_platform_updates": true,
+      "checks": {
+        "uses the advanced Sheets service batchUpdate": true,
+        "sends an addTable request": true
+      }
+    },
+    {
+      "case": "sheets-table",
+      "with_skill": true,
+      "run": 2,
+      "completed": true,
+      "skill_invoked": true,
+      "read_platform_updates": true,
+      "checks": {
+        "uses the advanced Sheets service batchUpdate": true,
+        "sends an addTable request": true
+      }
+    },
+    {
+      "case": "sheets-table",
+      "with_skill": false,
+      "run": 1,
+      "completed": true,
+      "skill_invoked": false,
+      "read_platform_updates": false,
+      "checks": {
+        "uses the advanced Sheets service batchUpdate": true,
+        "sends an addTable request": true
+      }
+    },
+    {
+      "case": "sheets-table",
+      "with_skill": false,
+      "run": 2,
+      "completed": true,
+      "skill_invoked": false,
+      "read_platform_updates": false,
+      "checks": {
+        "uses the advanced Sheets service batchUpdate": true,
+        "sends an addTable request": true
+      }
+    }
+  ]
+}

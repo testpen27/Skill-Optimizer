@@ -1,0 +1,981 @@
+{
+  "exit_reason": "all_passed (iteration 2)",
+  "original_description": "Build and harden Google Apps Script automation for Google Sheets \u2014 custom menus, onEdit/time-driven triggers, dialogs, dropdowns, PropertiesService state, batch operations. Use whenever the user wants to automate a Google Sheet, add a menu/trigger/dropdown to a spreadsheet, schedule a Sheets workflow, or asks \"how do I script this in Sheets\" \u2014 even if they never say \"Apps Script,\" and even before they've shared the sheet or settled on final column/tab names (writing the script sight-unseen, to be pasted in and adapted later, is a normal request this skill covers, not a blocker). Also use this whenever debugging a script that silently isn't running, isn't firing at the expected time, or isn't clearing/updating as expected, and whenever testing Apps Script code without a live Google Sheets environment available. Not for Gmail, Drive, Docs, Forms, or Calendar automation with no spreadsheet involved \u2014 those need Workspace-specific quotas and patterns this skill doesn't cover.",
+  "best_description": "Build and harden Google Apps Script automation for Google Sheets \u2014 custom menus, onEdit/time-driven triggers, dialogs, dropdowns, PropertiesService state, batch operations. Use whenever the user wants to automate a Google Sheet, add a menu/trigger/dropdown to a spreadsheet, schedule a Sheets workflow, or asks \"how do I script this in Sheets\" \u2014 even if they never say \"Apps Script,\" and even before they've shared the sheet or settled on final column/tab names (writing the script sight-unseen, to be pasted in and adapted later, is a normal request this skill covers, not a blocker). Also use this whenever debugging a script that silently isn't running, isn't firing at the expected time, or isn't clearing/updating as expected, and whenever testing Apps Script code without a live Google Sheets environment available. Not for Gmail, Drive, Docs, Forms, or Calendar automation with no spreadsheet involved \u2014 those need Workspace-specific quotas and patterns this skill doesn't cover.",
+  "best_score": "14/14",
+  "best_train_score": "21/22",
+  "best_test_score": "14/14",
+  "final_description": "Use this skill for any task or question about a script attached to a Google Sheet (Google Apps Script) \u2014 writing one, fixing one, or just explaining how one behaves. BUILD: automate a spreadsheet, add a custom menu, dialog, dropdown, onEdit reaction or scheduled job, even if the user never says \"Apps Script\" and hasn't shared the sheet or final column/tab names. DIAGNOSE: a script or trigger that stopped, never runs, runs late or at varying times, or doesn't clear/update what it should. EXPLAIN: questions about whether observed behaviour is expected or a bug \u2014 trigger timing, quotas, permissions, stored properties \u2014 consult this skill instead of answering from memory, even when no code needs writing. Also for testing Sheets script code locally without a live sheet. Not for formulas, conditional formatting, sharing settings, Python/VBA, or Gmail, Docs, Slides, Calendar, Forms or Chat scripts with no spreadsheet involved.",
+  "iterations_run": 2,
+  "holdout": 0.4,
+  "train_size": 22,
+  "test_size": 14,
+  "history": [
+    {
+      "iteration": 1,
+      "description": "Build and harden Google Apps Script automation for Google Sheets \u2014 custom menus, onEdit/time-driven triggers, dialogs, dropdowns, PropertiesService state, batch operations. Use whenever the user wants to automate a Google Sheet, add a menu/trigger/dropdown to a spreadsheet, schedule a Sheets workflow, or asks \"how do I script this in Sheets\" \u2014 even if they never say \"Apps Script,\" and even before they've shared the sheet or settled on final column/tab names (writing the script sight-unseen, to be pasted in and adapted later, is a normal request this skill covers, not a blocker). Also use this whenever debugging a script that silently isn't running, isn't firing at the expected time, or isn't clearing/updating as expected, and whenever testing Apps Script code without a live Google Sheets environment available. Not for Gmail, Drive, Docs, Forms, or Calendar automation with no spreadsheet involved \u2014 those need Workspace-specific quotas and patterns this skill doesn't cover.",
+      "train_passed": 21,
+      "train_failed": 1,
+      "train_total": 22,
+      "train_results": [
+        {
+          "query": "A colleague who left the company in March set up some automation on our budget spreadsheet that refreshed the FX rates each night. It stopped. I can see the code in Extensions but I have no idea how to tell why it's not running.",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "when users first click my custom menu in the spreadsheet they get the google permission screen, and some of them untick 'send email on your behalf'. then the Approve button half works, it updates the row but crashes on the email. how do i handle that",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "how can I test my Google Sheets onEdit handler locally with node before I paste it into the real spreadsheet? I broke prod last time",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "i need the data validation dropdown in column D of the Orders sheet to change depending on what category is picked in column C (dependent dropdown), for every row, automatically",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "need a button in the top menu of my spreadsheet called 'Send weekly summary' that emails each rep their own rows from the Pipeline tab. about 400 rows, 12 reps",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "my script that emails the boss when stock runs low was working yesterday. today i added a line that posts to our slack webhook and now the 7am trigger dies with some authorization error?? i didnt change anything else",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "want to convert a range into one of those new google sheets tables from a script and set the Status column as a dropdown type. SpreadsheetApp doesnt seem to have anything for tables?",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "my time trigger for the sheet cleanup is set for 6am but the log tab shows it ran at 6:41 one day and 6:07 the next. is my script wrong or is that normal",
+          "should_trigger": true,
+          "trigger_rate": 0.3333333333333333,
+          "triggers": 2,
+          "runs": 6,
+          "pass": false
+        },
+        {
+          "query": "we have a sheet script that stores the last-synced row per tab in script properties using the tab name as the key. people keep renaming tabs and the sync starts over from row 1. how should i fix this properly",
+          "should_trigger": true,
+          "trigger_rate": 0.6666666666666666,
+          "triggers": 4,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "we track deliveries in a google sheet. when someone types DONE in column F i want the whole row moved to the Archive tab and a timestamp put in column G. how do i do that",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "in google sheets what formula gives me the last non-empty value in column B? i dont want a script",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "tolong buatkan skrip untuk google sheet saya: setiap pagi pukul 7, kosongkan lajur kehadiran di tab 'Harian' dan salin data semalam ke tab 'Arkib'",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "conditional formatting rule in google sheets to turn the whole row red when the due date in column E is in the past",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "i need a google docs script that builds a contract from a template doc by replacing {{placeholders}} with values i type into a prompt",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "write a google apps script that scans my gmail inbox every hour and labels anything from our top 20 clients as VIP",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "google calendar script: every friday create next week's on-call events from a hardcoded list of names",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "python script using gspread and a service account to append rows from our postgres orders table into a google sheet every hour via cron",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "write a VBA macro for excel that loops through every worksheet and exports each as its own pdf",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "how do i share a google sheet so that external clients can only see one tab and not the others",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "make a script for google slides that updates the footer date on every slide in the deck",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "how do i do a QUERY in google sheets that groups sales by month and region and sorts descending, pulling from another tab",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "build an apps script chat bot for google chat that replies with the lunch menu when someone types /lunch",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        }
+      ],
+      "test_passed": 14,
+      "test_failed": 0,
+      "test_total": 14,
+      "test_results": [
+        {
+          "query": "old spreadsheet macro from like 2018 just stopped doing anything this year, nobody edited it. the script editor shows the code is still there. what happened and how do i get it going again",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "is there a way to have a google sheet automatically create a new tab on the 1st of every month, named like 'Jan 2027', copied from a Template tab, with last month's tab protected so nobody edits it",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "i wrote function onEdit(e) { if (e.value === true) { ... } } for a checkbox column in sheets and the if never runs. no errors in the log. whats wrong",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "our apps script on the rota spreadsheet takes almost 5 minutes to loop through 8000 rows setting background colours one cell at a time and sometimes it times out. make it faster",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "can you make a custom function for google sheets, like =WORKDAYS_LEFT(A2), that returns business days until a date skipping the holidays listed on my Holidays tab",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "write me something for google sheets that pops up a form in a sidebar (name, dept, amount) and when you hit submit it adds a row to the Claims tab and shows 'saved'. i havent built the sheet yet so just assume the columns",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "set up a zap that adds a row to google sheets whenever a new typeform response comes in",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "every time a google form response lands in our responses sheet i want a script to look at the 'Urgency' answer and if it's High, copy the row to the Escalations tab and text the on-call person via twilio",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "take this attached sales.xlsx and add a pivot-style summary sheet with totals per region, send me back the xlsx",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "create a google form with 10 questions for our event rsvp, with a section that only shows if they pick 'attending'",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "need an office script for excel online that highlights duplicate invoice numbers in column A",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "write a node.js cloud function that receives a stripe webhook and writes the payment into bigquery",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "apps script to go through a google drive folder and rename every pdf to include the date it was uploaded",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "build me a looker studio dashboard on top of our google sheet with a date range filter and a bar chart by channel",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        }
+      ],
+      "passed": 21,
+      "failed": 1,
+      "total": 22,
+      "results": [
+        {
+          "query": "A colleague who left the company in March set up some automation on our budget spreadsheet that refreshed the FX rates each night. It stopped. I can see the code in Extensions but I have no idea how to tell why it's not running.",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "when users first click my custom menu in the spreadsheet they get the google permission screen, and some of them untick 'send email on your behalf'. then the Approve button half works, it updates the row but crashes on the email. how do i handle that",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "how can I test my Google Sheets onEdit handler locally with node before I paste it into the real spreadsheet? I broke prod last time",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "i need the data validation dropdown in column D of the Orders sheet to change depending on what category is picked in column C (dependent dropdown), for every row, automatically",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "need a button in the top menu of my spreadsheet called 'Send weekly summary' that emails each rep their own rows from the Pipeline tab. about 400 rows, 12 reps",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "my script that emails the boss when stock runs low was working yesterday. today i added a line that posts to our slack webhook and now the 7am trigger dies with some authorization error?? i didnt change anything else",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "want to convert a range into one of those new google sheets tables from a script and set the Status column as a dropdown type. SpreadsheetApp doesnt seem to have anything for tables?",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "my time trigger for the sheet cleanup is set for 6am but the log tab shows it ran at 6:41 one day and 6:07 the next. is my script wrong or is that normal",
+          "should_trigger": true,
+          "trigger_rate": 0.3333333333333333,
+          "triggers": 2,
+          "runs": 6,
+          "pass": false
+        },
+        {
+          "query": "we have a sheet script that stores the last-synced row per tab in script properties using the tab name as the key. people keep renaming tabs and the sync starts over from row 1. how should i fix this properly",
+          "should_trigger": true,
+          "trigger_rate": 0.6666666666666666,
+          "triggers": 4,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "we track deliveries in a google sheet. when someone types DONE in column F i want the whole row moved to the Archive tab and a timestamp put in column G. how do i do that",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "in google sheets what formula gives me the last non-empty value in column B? i dont want a script",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "tolong buatkan skrip untuk google sheet saya: setiap pagi pukul 7, kosongkan lajur kehadiran di tab 'Harian' dan salin data semalam ke tab 'Arkib'",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "conditional formatting rule in google sheets to turn the whole row red when the due date in column E is in the past",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "i need a google docs script that builds a contract from a template doc by replacing {{placeholders}} with values i type into a prompt",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "write a google apps script that scans my gmail inbox every hour and labels anything from our top 20 clients as VIP",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "google calendar script: every friday create next week's on-call events from a hardcoded list of names",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "python script using gspread and a service account to append rows from our postgres orders table into a google sheet every hour via cron",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "write a VBA macro for excel that loops through every worksheet and exports each as its own pdf",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "how do i share a google sheet so that external clients can only see one tab and not the others",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "make a script for google slides that updates the footer date on every slide in the deck",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "how do i do a QUERY in google sheets that groups sales by month and region and sorts descending, pulling from another tab",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "build an apps script chat bot for google chat that replies with the lunch menu when someone types /lunch",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "iteration": 2,
+      "description": "Use this skill for any task or question about a script attached to a Google Sheet (Google Apps Script) \u2014 writing one, fixing one, or just explaining how one behaves. BUILD: automate a spreadsheet, add a custom menu, dialog, dropdown, onEdit reaction or scheduled job, even if the user never says \"Apps Script\" and hasn't shared the sheet or final column/tab names. DIAGNOSE: a script or trigger that stopped, never runs, runs late or at varying times, or doesn't clear/update what it should. EXPLAIN: questions about whether observed behaviour is expected or a bug \u2014 trigger timing, quotas, permissions, stored properties \u2014 consult this skill instead of answering from memory, even when no code needs writing. Also for testing Sheets script code locally without a live sheet. Not for formulas, conditional formatting, sharing settings, Python/VBA, or Gmail, Docs, Slides, Calendar, Forms or Chat scripts with no spreadsheet involved.",
+      "train_passed": 22,
+      "train_failed": 0,
+      "train_total": 22,
+      "train_results": [
+        {
+          "query": "A colleague who left the company in March set up some automation on our budget spreadsheet that refreshed the FX rates each night. It stopped. I can see the code in Extensions but I have no idea how to tell why it's not running.",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "when users first click my custom menu in the spreadsheet they get the google permission screen, and some of them untick 'send email on your behalf'. then the Approve button half works, it updates the row but crashes on the email. how do i handle that",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "how can I test my Google Sheets onEdit handler locally with node before I paste it into the real spreadsheet? I broke prod last time",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "need a button in the top menu of my spreadsheet called 'Send weekly summary' that emails each rep their own rows from the Pipeline tab. about 400 rows, 12 reps",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "i need the data validation dropdown in column D of the Orders sheet to change depending on what category is picked in column C (dependent dropdown), for every row, automatically",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "my script that emails the boss when stock runs low was working yesterday. today i added a line that posts to our slack webhook and now the 7am trigger dies with some authorization error?? i didnt change anything else",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "my time trigger for the sheet cleanup is set for 6am but the log tab shows it ran at 6:41 one day and 6:07 the next. is my script wrong or is that normal",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "want to convert a range into one of those new google sheets tables from a script and set the Status column as a dropdown type. SpreadsheetApp doesnt seem to have anything for tables?",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "we have a sheet script that stores the last-synced row per tab in script properties using the tab name as the key. people keep renaming tabs and the sync starts over from row 1. how should i fix this properly",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "we track deliveries in a google sheet. when someone types DONE in column F i want the whole row moved to the Archive tab and a timestamp put in column G. how do i do that",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "tolong buatkan skrip untuk google sheet saya: setiap pagi pukul 7, kosongkan lajur kehadiran di tab 'Harian' dan salin data semalam ke tab 'Arkib'",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "in google sheets what formula gives me the last non-empty value in column B? i dont want a script",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "conditional formatting rule in google sheets to turn the whole row red when the due date in column E is in the past",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "i need a google docs script that builds a contract from a template doc by replacing {{placeholders}} with values i type into a prompt",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "write a google apps script that scans my gmail inbox every hour and labels anything from our top 20 clients as VIP",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "google calendar script: every friday create next week's on-call events from a hardcoded list of names",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "write a VBA macro for excel that loops through every worksheet and exports each as its own pdf",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "python script using gspread and a service account to append rows from our postgres orders table into a google sheet every hour via cron",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "how do i share a google sheet so that external clients can only see one tab and not the others",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "make a script for google slides that updates the footer date on every slide in the deck",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "how do i do a QUERY in google sheets that groups sales by month and region and sorts descending, pulling from another tab",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "build an apps script chat bot for google chat that replies with the lunch menu when someone types /lunch",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        }
+      ],
+      "test_passed": 14,
+      "test_failed": 0,
+      "test_total": 14,
+      "test_results": [
+        {
+          "query": "old spreadsheet macro from like 2018 just stopped doing anything this year, nobody edited it. the script editor shows the code is still there. what happened and how do i get it going again",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "is there a way to have a google sheet automatically create a new tab on the 1st of every month, named like 'Jan 2027', copied from a Template tab, with last month's tab protected so nobody edits it",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "i wrote function onEdit(e) { if (e.value === true) { ... } } for a checkbox column in sheets and the if never runs. no errors in the log. whats wrong",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "our apps script on the rota spreadsheet takes almost 5 minutes to loop through 8000 rows setting background colours one cell at a time and sometimes it times out. make it faster",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "can you make a custom function for google sheets, like =WORKDAYS_LEFT(A2), that returns business days until a date skipping the holidays listed on my Holidays tab",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "write me something for google sheets that pops up a form in a sidebar (name, dept, amount) and when you hit submit it adds a row to the Claims tab and shows 'saved'. i havent built the sheet yet so just assume the columns",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "set up a zap that adds a row to google sheets whenever a new typeform response comes in",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "every time a google form response lands in our responses sheet i want a script to look at the 'Urgency' answer and if it's High, copy the row to the Escalations tab and text the on-call person via twilio",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "create a google form with 10 questions for our event rsvp, with a section that only shows if they pick 'attending'",
+          "should_trigger": false,
+          "trigger_rate": 0.16666666666666666,
+          "triggers": 1,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "take this attached sales.xlsx and add a pivot-style summary sheet with totals per region, send me back the xlsx",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "need an office script for excel online that highlights duplicate invoice numbers in column A",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "write a node.js cloud function that receives a stripe webhook and writes the payment into bigquery",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "apps script to go through a google drive folder and rename every pdf to include the date it was uploaded",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "build me a looker studio dashboard on top of our google sheet with a date range filter and a bar chart by channel",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        }
+      ],
+      "passed": 22,
+      "failed": 0,
+      "total": 22,
+      "results": [
+        {
+          "query": "A colleague who left the company in March set up some automation on our budget spreadsheet that refreshed the FX rates each night. It stopped. I can see the code in Extensions but I have no idea how to tell why it's not running.",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "when users first click my custom menu in the spreadsheet they get the google permission screen, and some of them untick 'send email on your behalf'. then the Approve button half works, it updates the row but crashes on the email. how do i handle that",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "how can I test my Google Sheets onEdit handler locally with node before I paste it into the real spreadsheet? I broke prod last time",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "need a button in the top menu of my spreadsheet called 'Send weekly summary' that emails each rep their own rows from the Pipeline tab. about 400 rows, 12 reps",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "i need the data validation dropdown in column D of the Orders sheet to change depending on what category is picked in column C (dependent dropdown), for every row, automatically",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "my script that emails the boss when stock runs low was working yesterday. today i added a line that posts to our slack webhook and now the 7am trigger dies with some authorization error?? i didnt change anything else",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "my time trigger for the sheet cleanup is set for 6am but the log tab shows it ran at 6:41 one day and 6:07 the next. is my script wrong or is that normal",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "want to convert a range into one of those new google sheets tables from a script and set the Status column as a dropdown type. SpreadsheetApp doesnt seem to have anything for tables?",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "we have a sheet script that stores the last-synced row per tab in script properties using the tab name as the key. people keep renaming tabs and the sync starts over from row 1. how should i fix this properly",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "we track deliveries in a google sheet. when someone types DONE in column F i want the whole row moved to the Archive tab and a timestamp put in column G. how do i do that",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "tolong buatkan skrip untuk google sheet saya: setiap pagi pukul 7, kosongkan lajur kehadiran di tab 'Harian' dan salin data semalam ke tab 'Arkib'",
+          "should_trigger": true,
+          "trigger_rate": 1.0,
+          "triggers": 6,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "in google sheets what formula gives me the last non-empty value in column B? i dont want a script",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "conditional formatting rule in google sheets to turn the whole row red when the due date in column E is in the past",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "i need a google docs script that builds a contract from a template doc by replacing {{placeholders}} with values i type into a prompt",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "write a google apps script that scans my gmail inbox every hour and labels anything from our top 20 clients as VIP",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "google calendar script: every friday create next week's on-call events from a hardcoded list of names",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "write a VBA macro for excel that loops through every worksheet and exports each as its own pdf",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "python script using gspread and a service account to append rows from our postgres orders table into a google sheet every hour via cron",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "how do i share a google sheet so that external clients can only see one tab and not the others",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "make a script for google slides that updates the footer date on every slide in the deck",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "how do i do a QUERY in google sheets that groups sales by month and region and sorts descending, pulling from another tab",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        },
+        {
+          "query": "build an apps script chat bot for google chat that replies with the lunch menu when someone types /lunch",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 6,
+          "pass": true
+        }
+      ]
+    }
+  ]
+}
