@@ -73,19 +73,27 @@ this skill was modeled on.
 1. **Header block** — account name, platform, reporting period, comparison period(s),
    data source(s) supplied, currency, date prepared. One compact info box, not a
    multi-page front matter.
-2. **Executive summary** — a short lead paragraph, then 3–5 KPI cards (period total +
-   per-day rate + change vs. comparison window), then 3–5 bullet key findings, each
-   citing the section/exhibit it comes from.
+2. **Executive summary** — the bottom line in two or three sentences (the `summary`
+   field: what happened to the headline metric, the main reason, and the one thing to
+   do about it), then 3–5 KPI cards (period total + per-day rate + change vs.
+   comparison window), then 3–5 bullet key findings, each citing the section/exhibit
+   it comes from. A reader who stops after this page should know the result.
 3. **Performance table** — full metric-by-metric comparison table across the period and
-   its comparison window, with per-day rates shown alongside raw totals. Show the
+   its comparison window, with per-day rates shown alongside raw totals. Put the
+   total in the cell's `value` and the per-day rate in its `sub` line
+   (`{"value": "12,401,581", "sub": "400,051 / day", "change_pct": -7.9}`); one
+   line holding both is hard to scan. Show the
    direction and size of change as an inline colored marker (▲ green / ▼ red) on
    the value itself, not as a separate "Change vs X" column — see Change markers
    below.
 4. **Segment/content-type breakdown** — if the export supports it (e.g. Facebook's
    Photo/Reel/Text/Story/Live, Instagram's Feed/Reel/Story/Carousel), a table showing
    each segment's share of views/interactions/revenue and how that share is shifting.
-5. **Visual analysis** — 3–6 charts (see Chart Library below), each with a one-line
-   takeaway underneath, not just a caption. Every chart references the table it draws
+   Instagram's current content types are Post (includes carousels), Reel, Story and
+   Live.
+5. **Visual analysis** — 3–6 charts (see Chart Library below). Each chart's
+   `takeaway` is one sentence stating what the chart shows, with the number; the
+   template prints it above the chart. Every chart references the table it draws
    from and is clickable back to it.
 6. **Analysis** — narrative explanation of what's driving the biggest changes,
    including an attribution breakdown (which segment/component contributed how much of
@@ -118,13 +126,76 @@ Pick from these based on what the data supports — not every report needs all o
 
 | Measure | Formula |
 |---|---|
-| Engagement rate (%) | interactions ÷ views (or ÷ followers, ÷ reach — state which) × 100 |
-| CTR (%) | link clicks (or impressions-CTR) ÷ impressions × 100 |
+| Engagement rate (%) | interactions ÷ a stated denominator × 100. Use what the export has: Facebook and Instagram, views or viewers; TikTok, post views or followers; YouTube, engaged views when present. Print the denominator in the row label. |
+| Click rate (%) | Facebook and Instagram: link clicks ÷ views × 100 (neither reports impressions any more). YouTube: use the export's own Thumbnail impressions CTR column; never recompute it from views. |
 | Per-day rate | period total ÷ days in period |
 | Share of period total (%) | segment value ÷ period total for that metric × 100 |
 | Share of change (%) | component's change ÷ total change × 100 |
 | Change vs. comparison period (%) | (current − prior) ÷ prior × 100, suppressed if prior < 50 |
 | Change, already-percentage metrics | current − prior, stated in percentage points (pt), never as a % of a % |
+
+## Periods that cannot be compared directly
+
+Platforms redefine metrics, and a change in definition looks like a change in
+performance. When the report's periods fall on both sides of one of these dates, say
+so in the data notes and next to the affected figure, and do not call the difference
+growth or decline. `references/export-schemas.md` has the detail.
+
+| Platform | Date | What changed |
+|---|---|---|
+| Facebook | Nov 2025 | Views replaced Impressions (repeat views now count) |
+| Facebook | mid to late 2026 | Viewers replaced Reach |
+| Instagram | Apr 2025 | Views replaced Impressions and Plays |
+| Instagram | 14 Dec 2026 | Interactions recounted; Viewers introduced beside Reach |
+| YouTube | 31 Mar 2025 | Shorts views count every play |
+| YouTube | Aug 2026 | Views count from the first frame in every format |
+| YouTube | 16 Nov 2026 | Views and watch time include TV co-viewers |
+
+For YouTube, trend on Engaged views across these dates. The same applies when one
+period's export says `Reach` and another's says `Viewers`: two names, two measures.
+
+Metrics the platform itself labels as estimates (Viewers, Accounts engaged, Skip rate,
+TikTok rewards) carry the word "estimated" when they headline a finding.
+
+## Writing rules
+
+The report is read by people who did not see the data. Write so that each sentence
+can be understood on its own and acted on.
+
+- **Lead with the result.** State what happened and by how much, then why, then what
+  to do. "Views fell 7.9% per day from July, because reach fell by the same share"
+  beats a paragraph that builds up to it.
+- **Name the metric, the period and the comparison in every claim.** "Up 12%" is
+  incomplete. "Interactions per day rose 12% from July to August" is complete.
+- **One claim per sentence, 35 words at most.** Split anything longer.
+- **Describe, then interpret.** Give the figure first, then say what it means for the
+  account. Keep the two apart so the reader can check the first and weigh the second.
+- **Use plain, exact words.** "Fell", "rose", "held at". No filler ("it is worth
+  noting", "going forward", "leverage", "overall"), and no adjectives the numbers do
+  not support ("strong", "impressive", "disappointing").
+- **Say what is not known.** A missing metric, a denominator mismatch or a small base
+  is stated once, plainly, where it matters. Do not hedge every sentence.
+- **Recommendations are instructions.** Each has an action, the finding it rests on,
+  and what result to expect or measure. "Post two more Reels a week through
+  September; Reels earned 44% of revenue from 33% of views" is an instruction.
+- **Use the platform's current metric names** from `references/export-schemas.md`, and
+  define each in the glossary.
+- **Use the account's real name.** If it is not in the files or the request, ask.
+
+`scripts/verify_report.py` flags filler phrases, sentences over 35 words, and findings
+or recommendations without a figure or a source link.
+
+## Before you render: checks on the numbers
+
+Adapted from the data-validation checklist in Anthropic's knowledge-work plugins
+(Apache-2.0):
+
+- Rates use the stated denominator, and it is not zero.
+- Compared periods are the same kind of period; a partial month is labelled partial.
+- Segment values add up to the period total, or the difference is explained.
+- Percentages of a whole lie between 0 and 100.
+- A rate for a longer period is computed from summed raw totals, never by averaging
+  the monthly rates.
 
 ## Internal cross-references
 

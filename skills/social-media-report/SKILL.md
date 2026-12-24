@@ -1,6 +1,6 @@
 ---
 name: social-media-report
-description: Builds a professional, corporate-style PDF performance report for one social platform (Facebook, Instagram, TikTok, or YouTube) from uploaded analytics exports — computing engagement rate, CTR, follower growth, and revenue, benchmarking against industry defaults, and rendering through a locked template so every month's report looks identical. Use this whenever the user asks to build, generate, or update a social media report for a platform and time period ("build a Facebook report for August," "generate the 2026 yearly Instagram report"), or shares platform analytics exports (Facebook or Instagram Insights, TikTok, YouTube Studio) and asks any question about the numbers — comparing periods, checking whether a change is real, or finding what drove it — even if they don't say the word "report" and want a quick answer rather than a PDF.
+description: Facebook, Instagram, TikTok or YouTube analytics exports and performance reports — use for any question about the numbers, or to build the monthly or yearly PDF report. Covers requests to build, generate or update a social media report for a platform and period ("build a Facebook report for August", "generate the 2026 yearly Instagram report"), and any shared export (Facebook or Instagram Insights, TikTok Studio, YouTube Studio) with a question about it — comparing periods, checking whether a change is real, or finding what drove it — even without the word "report" and when a quick answer is wanted rather than a PDF. Computes engagement rate, click rate, follower growth and revenue with current platform metric definitions, benchmarks them against sourced industry figures, and renders a corporate-style PDF through a locked template so every report looks the same.
 ---
 
 # Social Media Performance Report
@@ -8,16 +8,23 @@ description: Builds a professional, corporate-style PDF performance report for o
 ## Overview
 
 This skill turns a raw platform analytics export into a polished, client-ready PDF
-report. It has two locked pieces that should not be improvised around:
+report. Three scripts do the mechanical work, so it is done the same way every time.
+Use them; do not rewrite what they do by hand.
 
-1. **The visual template** (`scripts/generate_report.py`) — fonts, colors, chart
-   style, and layout are fixed in code. Every report is produced by feeding this
-   script structured data; never hand-build a PDF a different way, or the "looks the
-   same every month" guarantee breaks.
-2. **The report logic** (this file + `references/`) — how to parse exports, which
-   comparison window to use, how to normalize for day-count differences, and how to
-   handle missing data. This is where judgment happens; the template just renders
-   whatever this logic decides.
+| Stage | Script | What it does |
+|---|---|---|
+| Read and compute (steps 2–4) | `scripts/prepare_data.py` | Maps export columns to metrics, finds gaps, totals each month, computes per-day rates and changes |
+| Render (step 7) | `scripts/generate_report.py` | The locked visual template: fonts, colors, charts, layout |
+| Check (step 8) | `scripts/verify_report.py` | Tests the data file and the PDF for the faults that have shipped before |
+
+Judgment stays with you: what to ask the user, which benchmark applies, what the
+numbers mean, and how to say it. The rules for that are in this file and
+`references/`. Never hand-build a PDF another way, or the "looks the same every
+month" guarantee breaks.
+
+If the user only wants an answer, not a PDF (for example "did reach really drop, or is
+February just shorter?"), run step 2's script, answer from its output using the rules
+in step 4, and stop. Offer the full report in one line.
 
 One platform per run. If the request or upload doesn't make the platform and period
 obvious, ask before proceeding — guessing wrong here means redoing the whole report.
@@ -25,7 +32,8 @@ obvious, ask before proceeding — guessing wrong here means redoing the whole r
 ## Step 1 — Identify platform, period, and inputs
 
 Determine from the request: which platform (Facebook, Instagram, TikTok, or YouTube),
-whether it's a monthly or yearly report, and the specific period. Then check what's
+whether it's a monthly or yearly report, the specific period, and the account's name
+(ask if it is in neither the request nor the files; never print a placeholder). Then check what's
 been supplied: a raw CSV/XLSX export, a prior month's own PDF report (re-extract data
 from it — see Step 2), or some mix. For yearly reports, the source data may arrive as
 12 monthly files, a handful of staggered files with gaps, or a single annual export —
@@ -33,13 +41,34 @@ handle whatever's actually there rather than assuming a complete set.
 
 ## Step 2 — Extract and normalize the data
 
-Read the file(s) with pandas (CSV/XLSX) or pdfplumber (PDF — see `/mnt/skills/public/pdf/SKILL.md`
-for extraction techniques). Match columns against `references/export-schemas.md`,
-which lists the expected fields and common aliases per platform. That file is a
-best-effort default, not a guarantee — if a column central to the report (views,
-interactions, revenue) can't be confidently matched, ask the user what it is rather
-than guessing. If it's a minor column that doesn't match anything, say so in the data
-notes rather than silently dropping it.
+Run the helper on every CSV/XLSX export for the platform:
+
+```
+python3 scripts/prepare_data.py --platform facebook uploads/*.csv --out metrics.json
+```
+
+Add `--year 2026` for a yearly report. It prints, and saves to `metrics.json`, the
+column mapping for each file, each month's totals and per-day rates, the days and
+metrics that are missing, and the change against the two prior months. Take the
+report's figures from this output; do not recompute them by hand.
+
+The script matches columns against the tables in `references/export-schemas.md`.
+Read that file's section for the platform: it gives each metric's **current official
+name and definition**, and the dates on which platforms redefined them. Act on what
+the script reports:
+
+- `UNMATCHED` or `AMBIGUOUS` on a column central to the report (views, interactions,
+  revenue): ask the user what it is. Do not guess.
+- `UNMATCHED` on a minor column: list it in the data notes as not used. Do not drop it
+  silently.
+- A new name for a known metric: add the alias to `references/export-schemas.md` and
+  re-run.
+- A `NOTE`: follow it. Notes cover metrics missing in some periods, dates that appear
+  in two files, and columns that need a question.
+
+For a prior PDF report as input, extract its tables with pdfplumber (see
+`/mnt/skills/public/pdf/SKILL.md`). Files with no date column, such as a content-type
+breakdown, are listed by the script but left for you to read.
 
 If a platform provides the same period's data across multiple files (e.g. Facebook's
 daily export plus a separate monetization export), reconcile them and note the
@@ -81,8 +110,10 @@ what's actually there:
 
 ## Step 4 — Compute the metrics
 
-Use the formulas in `references/report-spec.md` (engagement rate, CTR, per-day rate,
-share of total, share of change, etc.). Two rules matter enough to repeat here:
+`prepare_data.py` has already computed totals, per-day rates and changes, with both
+rules below applied. Compute the derived measures (engagement rate, click rate, share
+of total, share of change) from its totals with the formulas in
+`references/report-spec.md`. Three rules matter enough to repeat here:
 
 - **Day-count normalization.** Months run 28–31 days, and most of these metrics come
   from daily data summed into a monthly total. Always compute and show the **per-day
@@ -93,6 +124,11 @@ share of total, share of change, etc.). Two rules matter enough to repeat here:
 - **Small-base suppression.** If a prior-period value is under ~50, don't show a
   percentage change (a jump from 2 to 6 is "+200%" and is noise) — show a dash and
   state the raw values instead.
+
+- **Changed definitions.** If the compared periods fall on both sides of a date when
+  the platform redefined a metric (listed in `references/report-spec.md`), or one
+  export says Reach and another Viewers, say so and do not report the difference as
+  performance.
 
 Skip ROI/cost-per-X metrics entirely unless ad spend data is actually present in what
 was supplied. Don't ask for it and don't compute it from an assumed number.
@@ -114,11 +150,19 @@ mismatch as not comparable.
 
 ## Step 6 — Assemble the report data
 
-Build a single JSON object matching the schema documented at the top of
-`scripts/generate_report.py` (meta, kpis, performance_table, segment_table, charts,
-findings, analysis_paragraphs, recommendations, glossary). A few things that make the
+Build a single JSON object for the template. Start from
+`references/example-report-data.json`, a complete working example with every field
+and all four chart types; the same schema is documented at the top of
+`scripts/generate_report.py`. You do not need to read the rest of that script.
+
+The report is corporate in look and plain in language. Follow the writing rules in
+`references/report-spec.md`: lead with the result, give the figure and what it is
+compared with, one claim per sentence, no filler. A few more things that make the
 output good rather than just correct:
 
+- Write the `summary` first: two or three sentences giving the result, the main
+  reason and the main action. Everything else in the report supports it.
+- Put per-day rates in a table cell's `sub` line, not in `value`.
 - Every finding, analysis paragraph, and recommendation should read like a specific
   claim about this account's data, not a generic template sentence — cite the actual
   numbers.
@@ -144,16 +188,18 @@ don't work around it by generating a differently-styled PDF for one report.
 
 ## Step 8 — Verify before delivering
 
-A PDF that renders without an error can still be wrong in ways the script can't
-catch, so inspect the output rather than assuming success. Convert a few pages to
-images and look at them:
+A PDF that renders without an error can still be wrong, so check it before delivering.
 
-```python
-from pdf2image import convert_from_path
-pages = convert_from_path("report.pdf", dpi=120)
-for i, p in enumerate(pages):
-    p.save(f"page_{i+1}.png")
+First run the checker, and fix every ERROR it reports:
+
 ```
+python3 scripts/verify_report.py data.json report.pdf --png-dir pages/
+```
+
+It tests links, section sizes, benchmark denominators, the writing rules, embedded
+fonts and page margins, and saves one image per page. A WARN is a judgment call: fix
+it or be ready to say why it stands. Then look at the page images, because layout
+faults are only visible to the eye.
 
 Check for the failure modes that actually happen: a table running off the page edge,
 a chart with unreadable or overlapping labels, a heading stranded at the bottom of a
@@ -161,15 +207,6 @@ page away from its chart, an "Unavailable" that should have been a real number (
 number that should have been Unavailable), and totals that don't reconcile against
 the source export. Fix and re-render before handing it over — the user seeing a
 broken chart costs far more trust than the extra minute of checking.
-
-Two checks worth running programmatically rather than by eye:
-
-- **Axis labels on rate charts.** Percentages like CTR sit between 4 and 6, so a
-  formatter tuned for view counts can collapse every tick to the same label. Confirm
-  ticks on any percentage axis show distinct values.
-- **Internal links resolve.** A link that renders blue but points nowhere looks fine
-  in an image. Walk the PDF's link annotations and confirm each destination maps to a
-  real page.
 
 Name the output `<account>_<platform>_<period>_report.pdf` (e.g.
 `northbridge_facebook_2026-08_report.pdf`) and present it to the user.
@@ -201,6 +238,11 @@ makes five reports on a desk visually sortable by platform at a glance. Adding a
 fifth platform means adding a theme entry there (a dark tone for headers/KPI cards
 plus a bright accent for chart lines); anything not in the dict falls back to
 `DEFAULT_THEME` rather than failing.
+
+Platforms rename and redefine metrics every year. `references/export-schemas.md` and
+`references/benchmarks.md` each carry a "last checked" date. If that date is more than
+a year old, tell the user the definitions and benchmarks may be out of date before
+building the report.
 
 `evals/evals.json` holds the test prompts this skill was validated against, and
 `evals/fixtures/` holds synthetic exports to run them with. Whenever

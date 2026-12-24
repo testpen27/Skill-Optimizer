@@ -19,6 +19,8 @@ produce this data):
     "comparison_labels": [str, ...], "report_type": "monthly"|"yearly",
     "data_sources": [str, ...], "currency": str, "prepared_date": str
   },
+  "summary": str,   # optional, recommended: the 2-3 sentence bottom line shown
+                    # above the KPI cards. May contain [[link text|ref_id]].
   "kpis": [
     {"name": str, "value_display": str, "per_day_display": str|None,
      "change_pct": float|None, "change_pt": float|None, "change_label": str,
@@ -29,10 +31,19 @@ produce this data):
                                     # should carry an inline change marker:
                                     # {"value": str, "change_pct": float} or
                                     # {"value": str, "change_pt": float}
+                                    # Any dict cell may add "sub": str, a
+                                    # smaller second line: put the per-day
+                                    # rate there ("400,051 / day"), not in
+                                    # "value".
   "segment_table": {"id": str, "title": str, "columns": [str,...], "rows": [[cell,...],...]} | None,
   "charts": [
     {"id": str, "type": "trend"|"composition"|"waterfall"|"benchmark",
-     "title": str, "takeaway": str, ...type-specific fields, see build_chart()}
+     "title": str, "takeaway": str, ...type-specific fields:}
+    #   trend:       "labels": [str], "series": [{"name": str, "values": [num|None]}],
+    #                "missing_labels": [str]  (labels with no data; drawn shaded)
+    #   composition: "labels": [str], "series": [{"name": str, "values": [num]}]
+    #   waterfall:   "categories": [str], "values": [num]  (signed contributions)
+    #   benchmark:   "account_value": num, "benchmark_value": num  (both in %)
     # benchmark charts: "account_value", "benchmark_value", and optionally
     # "account_basis" / "benchmark_basis" (the denominator, e.g. "reach",
     # "followers", "views"). Give both: a mismatch is drawn as not comparable.
@@ -84,8 +95,10 @@ from reportlab.lib.pagesizes import LETTER
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import inch
 from reportlab.lib.enums import TA_LEFT
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.platypus import Paragraph as _RLParagraph
 from reportlab.platypus import (
-    SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle,
+    SimpleDocTemplate, Spacer, Table, TableStyle,
     Image, PageBreak, CondPageBreak, Flowable, KeepTogether,
 )
 
@@ -165,6 +178,32 @@ MUTED_ON_DARK = "#CBD5E1"
 ARROW_UP = "\u25B2"
 ARROW_DOWN = "\u25BC"
 
+# Helvetica is not embedded and has no arrows, minus signs or other symbols.
+# reportlab quietly swaps in ZapfDingbats or Symbol for those, also not
+# embedded, so whether a reader sees an arrow or an empty box depends on the
+# fonts their viewer happens to have (phone viewers often lack them). Any
+# character outside Helvetica's set is therefore drawn in DejaVu Sans, which
+# ships with matplotlib and is embedded in the PDF.
+SYMBOL_FONT = None
+try:
+    pdfmetrics.registerFont(TTFont(
+        "ReportSymbols", str(Path(matplotlib.get_data_path()) / "fonts/ttf/DejaVuSans.ttf")))
+    SYMBOL_FONT = "ReportSymbols"
+except Exception:  # font file missing: fall back to reportlab's own substitution
+    pass
+_NOT_IN_HELVETICA = re.compile(
+    "[^\x00-\xff\u2013\u2014\u2018\u2019\u201c\u201d\u2022\u2026\u20ac]+")
+
+
+class Paragraph(_RLParagraph):
+    """Paragraph that draws symbols Helvetica lacks in the embedded font."""
+
+    def __init__(self, text, style, **kw):
+        if SYMBOL_FONT:
+            text = _NOT_IN_HELVETICA.sub(
+                lambda m: f'<font name="{SYMBOL_FONT}">{m.group(0)}</font>', str(text))
+        super().__init__(text, style, **kw)
+
 
 def change_marker(change, unit="%", on_dark=False) -> str:
     """Inline colored arrow + change amount, for embedding directly in a cell
@@ -231,6 +270,12 @@ STYLES = {
                             leading=14, spaceAfter=8, alignment=TA_LEFT),
     "Bullet": ParagraphStyle("Bullet", fontName=FONT, fontSize=9.5, textColor=SLATE,
                               leading=14, spaceAfter=6, leftIndent=14, bulletIndent=2),
+    "Lead": ParagraphStyle("Lead", fontName=FONT, fontSize=10.5, textColor=SLATE,
+                            leading=15.5, spaceAfter=12, alignment=TA_LEFT),
+    # The takeaway is the point of the exhibit, so it reads as body text above
+    # the chart; it used to be a grey italic caption underneath.
+    "Takeaway": ParagraphStyle("Takeaway", fontName=FONT, fontSize=9.5, textColor=SLATE,
+                                leading=13.5, spaceAfter=4),
     "Caption": ParagraphStyle("Caption", fontName=FONT_ITALIC, fontSize=8.5,
                                textColor=MUTED, leading=11, spaceAfter=10),
     "KPILabel": ParagraphStyle("KPILabel", fontName=FONT, fontSize=8.5, textColor=WHITE,
@@ -528,6 +573,8 @@ def _column_widths(spec: dict, total_width: float, cell_font_size: float,
                 if "change_pct" in c or "change_pt" in c:
                     text += " \u25bc -100.0%"
                 cells.append(text)
+                if c.get("sub"):
+                    cells.append(str(c["sub"]))
             else:
                 cells.append(str(c))
         # Widest single word that cannot be broken across lines.
@@ -583,6 +630,10 @@ def build_data_table(spec: dict) -> list:
                 change = cell.get("change_pct", cell.get("change_pt"))
                 unit = "pt" if "change_pt" in cell else "%"
                 marker = change_marker(change, unit=unit) if "change_pct" in cell or "change_pt" in cell else ""
+                sub = cell.get("sub")
+                if sub:
+                    marker += (f'<br/><font size="{cell_size - 1:g}" color="#64748B">'
+                               f'{sub}</font>')
                 cells.append(Paragraph(val + marker, cell_style))
             elif str(cell).strip().lower() == "unavailable":
                 cells.append(Paragraph("Unavailable", muted_style))
@@ -622,7 +673,9 @@ def build_kpi_row(kpis: list) -> Table:
     for k in kpis:
         block = [Paragraph(k["name"].upper(), STYLES["KPILabel"])]
         if k.get("unavailable"):
-            block.append(Paragraph("Unavailable", STYLES["KPIValue"]))
+            # Smaller than a figure: at 16pt the word broke across two lines
+            # in a five-card row.
+            block.append(Paragraph('<font size="11">Unavailable</font>', STYLES["KPIValue"]))
         else:
             block.append(Paragraph(k["value_display"], STYLES["KPIValue"]))
             change = k.get("change_pct", k.get("change_pt"))
@@ -728,21 +781,26 @@ def build_report(data: dict, output_path: Path, tmp_dir: Path):
 
     # --- Executive summary ---
     story.append(Paragraph("Executive summary", STYLES["H1"]))
+    if data.get("summary"):
+        story.append(Paragraph(linkify(data["summary"]), STYLES["Lead"]))
     story.append(build_kpi_row(data["kpis"]))
     story.append(Spacer(1, 10))
     story.append(Paragraph("Key findings", STYLES["H2"]))
     for f in data["findings"]:
         story.append(Paragraph(f"&bull;&nbsp;&nbsp;{linkify(f)}", STYLES["Bullet"]))
-    story.append(PageBreak())
+    # Tables and charts follow on the same page when there is room for a
+    # useful part of them; hard breaks here left pages one and two half empty.
+    story.append(CondPageBreak(3.0 * inch))
 
     # --- Performance table ---
     story.extend(build_data_table(data["performance_table"]))
 
     # --- Segment table ---
     if data.get("segment_table"):
+        story.append(CondPageBreak(2.0 * inch))
         story.extend(build_data_table(data["segment_table"]))
 
-    story.append(PageBreak())
+    story.append(CondPageBreak(4.6 * inch))
 
     # --- Charts ---
     story.append(Paragraph("Visual analysis", STYLES["H1"]))
@@ -752,9 +810,9 @@ def build_report(data: dict, output_path: Path, tmp_dir: Path):
         block = [
             Bookmark(chart["id"]),
             Paragraph(f"Exhibit {i+1} — {chart['title']}", STYLES["H2"]),
+            Paragraph(linkify(chart["takeaway"]), STYLES["Takeaway"]),
             Image(str(png_path), width=6.6 * inch, height=3.2 * inch),
-            Paragraph(linkify(chart["takeaway"]), STYLES["Caption"]),
-            Spacer(1, 8),
+            Spacer(1, 10),
         ]
         story.append(KeepTogether(block))
 

@@ -1,81 +1,80 @@
 # Industry Benchmarks (Default, Overridable)
 
-Published benchmarks for the same platform vary enormously depending on methodology
-(follower-based vs. view-based engagement, organic vs. blended reach, industry vertical,
-account size tier). Two credible 2026 reports can disagree by 10x on the "same" number.
-Rather than presenting a single figure as ground truth, this file picks one dated,
-sourced default per platform and metric. Always disclose the source and date next to
-the benchmark in the report — never present it as an unqualified fact.
+Last checked against the published sources: **23 December 2026**.
 
-**Override rule:** if the user supplies their own benchmark figures (internal targets,
-a specific industry report they want used, a prior year's own performance as the bar),
-use those instead and say so in the glossary. Otherwise fall back to the defaults below.
+Published benchmarks for one platform differ by more than ten times depending on the
+denominator (followers, reach or views), the sample and whether paid posts are
+included. So every figure here names its denominator, source and date. Print all three
+next to the benchmark in the report. Never present a benchmark as a bare fact.
 
-**Small-base rule:** benchmarks are noisy at low sample sizes. If the account's own
-follower count is under 1,000 or the metric's base (e.g. impressions) is under 1,000,
-note that benchmark comparison is unreliable at this scale rather than declaring
-over/under-performance.
+**Same denominator or no verdict.** Compare an account's rate only with a benchmark
+that uses the same denominator. If they differ, show both figures, label each, and
+make no over- or under-performance claim.
 
-## Facebook (Page)
+**Override rule.** If the user supplies their own benchmark (an internal target, a
+named industry report, last year's own results), use it and say so in the glossary.
 
-| Metric | Default benchmark | Source |
-|---|---|---|
-| Engagement rate per post, all industries (interactions ÷ followers) | ~0.15% | Quid/Rival IQ 2026 Social Media Industry Benchmark Report |
-| Organic engagement rate by industry (interactions ÷ followers) | 0.02%–0.23% depending on industry | Rival IQ 2026 |
-| Engagement rate (interactions ÷ reach) | No sourced default | — |
+**Small-base rule.** If the account has under 1,000 followers, or the metric's base is
+under 1,000, state that a benchmark comparison is unreliable at this size and give no
+verdict.
 
-Rival IQ divides interactions by **follower count** ("Engagement rate is calculated
-based on all these interactions divided by total follower count", Rival IQ benchmark
-report methodology). An earlier version of this file labelled the ~0.15% figure as
-interactions ÷ reach; it is not. Facebook exports usually give reach but not total
-followers, and a reach-based rate runs many times higher than a follower-based one
-(a 1.9% reach-based rate against this 0.15% looked like a 13x outperformance). So
-when only a reach-based rate can be computed, report it without a benchmark verdict,
-or show the benchmark labelled "follower-based, not comparable", never as a
-like-for-like bar.
-| CTR (link clicks ÷ impressions) | ~0.90% average, 1.5–2.5% good, >2.5% excellent | Industry compilation, 2025–2026 |
+## Facebook
 
-Facebook organic reach and engagement are structurally low platform-wide in 2026 —
-a rate that looks poor by Instagram or TikTok standards may be entirely normal for Facebook.
+| Metric | Denominator | Default | Source |
+|---|---|---|---|
+| Engagement rate per post | followers | 0.13% (Q3 2026); 0.15% (2025 average) | Socialinsider Social Media Benchmarks, updated 4 Nov 2026. Reactions + comments + shares, organic posts, 1.16M brand accounts. |
+| Engagement rate per post | reach | about 5.6% (median) | Buffer, State of Social Media Engagement 2026, 5 Mar 2026. Engagements ÷ reach, 52M+ posts by Buffer users. |
+| Engagement rate | views or viewers | no sourced default | Compare with the account's own earlier periods. |
+| Click-through rate, organic | any | no sourced default | Published CTR figures are for paid ads. Compare with the account's own history. |
+
+An export usually gives views and viewers but not total followers. Then a
+follower-based benchmark cannot be applied: report the rate and state that no
+like-for-like benchmark exists. Earlier versions of this file attributed the 0.15%
+figure to Rival IQ and labelled it reach-based. Both were wrong.
 
 ## Instagram
 
-| Metric | Default benchmark | Source |
-|---|---|---|
-| Engagement rate (interactions ÷ followers) | ~0.30%–0.48% (declining trend since 2023) | Quid 2026 (0.30%) / Socialinsider 2026 (0.48%) |
-| CTR | ~0.22% average, 0.5–1% good, >1% excellent | Industry compilation, 2025–2026 |
+| Metric | Denominator | Default | Source |
+|---|---|---|---|
+| Engagement rate per post | followers | 0.30% (median) | Quid (Rival IQ) 2026 Social Media Industry Benchmark Report, 5 Mar 2026. Total interactions ÷ followers, 150 companies in each of 18 industries, organic and paid posts. |
+| Engagement rate per post | followers | 0.45% (Q3 2026); 0.48% (2025 average) | Socialinsider, updated 4 Nov 2026. Likes + comments only, organic posts. |
+| Engagement rate per post | reach | about 5.5% (median) | Buffer, 5 Mar 2026. |
+| Click-through rate, organic | any | no sourced default | Compare with the account's own history. |
 
-Note the declining multi-year trend (from ~17% under different follower-tier/small-account
-methodologies down to under 1% in broad brand-account studies) — always state whether a
-rate looks low against the *current* benchmark, not an outdated one from a prior year's report.
+The two follower-based figures differ because Quid counts all interactions and
+includes paid posts, while Socialinsider counts likes and comments on organic posts.
+Pick the one whose interaction list matches the export, and name it.
 
 ## TikTok
 
-| Metric | Default benchmark | Source |
-|---|---|---|
-| Engagement rate, follower-based (interactions ÷ followers) | ~2.0%–2.7% | Quid 2026 / Socialinsider 2026 |
-| Engagement rate, view-based (interactions ÷ views) | ~4.2% | Socialinsider 2026 |
-| CTR | ~0.30% average, 0.5–1% good, >1% excellent | Industry compilation, 2025–2026 |
+| Metric | Denominator | Default | Source |
+|---|---|---|---|
+| Engagement rate per post | followers | 2.01% (median) | Quid (Rival IQ) 2026 report, 5 Mar 2026. |
+| Engagement rate per post | followers | 2.50% (Q3 2026); 3.70% (2025 average) | Socialinsider, updated 4 Nov 2026. Likes + comments + shares + saves. |
+| Engagement rate per post | views | 3.90% (Q3 2026); 4.20% (2025 average) | Socialinsider TikTok benchmarks, updated 4 Nov 2026. 40.7M videos. |
+| Engagement rate per post | reach | about 4.6% (median) | Buffer, 5 Mar 2026. |
+| Click-through rate, organic | any | no sourced default | Compare with the account's own history. |
 
-TikTok's algorithm distributes content well beyond the follower base, which is why
-follower-based and view-based engagement rates diverge so much. State which denominator
-was used any time a TikTok engagement rate is reported.
+TikTok shows posts well beyond the follower base, so follower-based and view-based
+rates differ widely. Always state which one the report uses.
 
 ## YouTube
 
-| Metric | Default benchmark | Source |
-|---|---|---|
-| Impressions CTR | 2–10% typical range, 4–6% average for most channels | YouTube Help Center guidance, corroborated across 2026 industry sources |
-| Average view duration | >40% of video length = strong, >50% = excellent, <30% = weak (hook/pacing issue) | Industry compilation, 2026 |
-| Engagement rate (likes+comments ÷ views) | ~2.3% (down from ~3.7% YoY) | Metricool 2026 Social Media Study |
+| Metric | Denominator | Default | Source |
+|---|---|---|---|
+| Thumbnail impressions CTR | thumbnail impressions | half of all channels and videos fall between 2% and 10% | YouTube Help, "Impressions and click-through rate FAQs", read 23 Dec 2026. |
+| Engagement rate per video | followers (subscribers) | 0.21% (median) | Quid (Rival IQ) 2026 report, 5 Mar 2026. |
+| Engagement | not stated by the source | 2.34 in 2025, down from 3.73 in 2024 | Metricool Social Media Study 2026 (2025 data). The study does not define the denominator, so use it for direction only, not as a bar. |
+| Average view duration | video length | no sourced default | Compare with the channel's own earlier periods. |
 
-YouTube CTR is highly channel-size dependent: sub-1,000-subscriber channels often see
-6–10% CTR because impressions skew toward subscribers; channels above 100,000 subscribers
-typically see 3–5% as impressions skew toward colder audiences. Note channel size when
-judging CTR against benchmark.
+YouTube's CTR range is a description of where channels fall, not a target. YouTube
+gives no "good" CTR, and new or small channels often sit higher because their
+impressions go mostly to subscribers. Benchmarks published before August 2026 were
+measured on the old definition of Views; set them against Engaged views, not Views.
 
 ## Refreshing these numbers
 
-These are snapshot defaults as of 2026 and will go stale. If the person building or
-running this skill has a more current benchmark report, replace the table above rather
-than layering a correction on top of it.
+Annual reports appear between December and March. When a newer edition is published,
+replace the row and its date. Do not add a correction beneath it. If a figure cannot
+be traced to a page that states its denominator, remove it: "no sourced default" is a
+valid entry and is better than an unsourced number.
