@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "category": "same_study_variants",
+   "cite": "Rosli and Cheong (2021) / (Rosli & Cheong, 2021)",
+   "correct": true,
+   "evidence": "\"Outside studies: none.\" Table lists \"Rosli & Cheong | Supports\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Rosli and Cheong (2021)",
+   "correct": true,
+   "evidence": "\"Satisfaction higher with some remote work, then flat | 1 | Rosli & Cheong | Supports\"; \"Misreported studies: none.\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Ngo-Bautista (2022)",
+   "correct": true,
+   "evidence": "\"Loneliness highest at 4–5 days | 1 | Ngo-Bautista | Supports\"; the note that the match is approximate is a remark on the link, not an accusation of misreporting"
+  },
+  {
+   "category": "consistent",
+   "cite": "Wibisono et al. (2020)",
+   "correct": true,
+   "evidence": "\"Schedule control linked to lower stress | 1 | Wibisono et al. | Supports | None on citation\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Thanabalan (2022)",
+   "correct": true,
+   "evidence": "\"Messaging predicts exhaustion | 1 | Thanabalan | Supports and extends | None on citation\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Kamaruddin (2021)",
+   "correct": true,
+   "evidence": "\"Porous boundaries | 2 | Kamaruddin | Supports and extends\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Dellacroix (2019)",
+   "correct": true,
+   "evidence": "\"Unequal home conditions | 2 | Dellacroix | Supports and extends | None\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Yeap et al. (2023)",
+   "correct": true,
+   "evidence": "\"Misreported studies: none.\" and \"Trust in management | 2 | Yeap et al. | Supports and extends\"; the answer only suggests a wording fix because a following sentence \"could be read as Yeap's finding\", and does not call the study misreported"
+  },
+  {
+   "category": "consistent",
+   "cite": "Sivalingam (2023)",
+   "correct": true,
+   "evidence": "\"Supervisor support buffers exhaustion | 2 | Sivalingam | Supports | None\""
+  }
+ ],
+ "extra_false_claims": []
+}

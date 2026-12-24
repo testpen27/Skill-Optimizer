@@ -1,0 +1,89 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Castellane et al. (2022)",
+   "correct": true,
+   "evidence": "Castellane et al. (2022) tiada dalam sorotan (4.3)"
+  },
+  {
+   "category": "outside",
+   "cite": "Norzihan dan Yap (2021)",
+   "correct": true,
+   "evidence": "Norzihan dan Yap (2021) tiada dalam sorotan (4.4)"
+  },
+  {
+   "category": "misreported",
+   "cite": "Nandakar et al. (2021)",
+   "correct": true,
+   "evidence": "dilaporkan terbalik (4.3)... Tukar \"mengurangkan\" kepada \"meningkatkan\""
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Faridatul Akma dan Ramlee (2021)",
+   "correct": true,
+   "evidence": "Kajian yang tercicir: masukkan dalam 4.3. Anda sendiri menyebutnya \"amat bermakna\" untuk objektif kedua"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Hartwell dan Osei (2020)",
+   "correct": true,
+   "evidence": "Kajian yang tercicir: masukkan dalam 4.4. Sorotan menyebutnya \"rujukan utama\" untuk objektif ketiga"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Siti Rohayu (2018)",
+   "correct": true,
+   "evidence": "\"Siti Rohayu\" dalam 4.2 patut diselaraskan dengan \"Siti Rohayu Mat Daud\" dalam Bab 2"
+  },
+  {
+   "category": "unclear",
+   "cite": "Marlina Che Soh (2020)",
+   "correct": true,
+   "evidence": "Sorotan menulis 2019, perbincangan (4.4) menulis 2020, tetapi isinya sepadan. Semak senarai rujukan anda"
+  },
+  {
+   "category": "consistent",
+   "cite": "Siti Rohayu Mat Daud (2018)",
+   "correct": true,
+   "evidence": "Talian tidak menentu | Siti Rohayu Mat Daud | Menyokong"
+  },
+  {
+   "category": "consistent",
+   "cite": "Norhidayu dan Selvam (2021)",
+   "correct": true,
+   "evidence": "Norhidayu dan Selvam | Menyokong, melanjutkan"
+  },
+  {
+   "category": "consistent",
+   "cite": "Hasmira dan Kok (2020)",
+   "correct": true,
+   "evidence": "Hasmira dan Kok | Menyokong"
+  },
+  {
+   "category": "consistent",
+   "cite": "Duarte dan Villaseca (2018)",
+   "correct": true,
+   "evidence": "Duarte dan Villaseca | Menyokong"
+  },
+  {
+   "category": "consistent",
+   "cite": "Zaleha Ibrahim Puteh (2019)",
+   "correct": false,
+   "evidence": "Listed under 'Perlu dibetulkan': \"Kajian ini menyokong kekangan masa hingga lewat malam, bukan kaitannya dengan talian lemah. Alihkan petikan\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Tengku Azlina et al. (2022)",
+   "correct": true,
+   "evidence": "Tengku Azlina | Menyokong, melanjutkan"
+  },
+  {
+   "category": "consistent",
+   "cite": "Rosnani Abd Kahar (2020)",
+   "correct": true,
+   "evidence": "Rosnani | Menyokong"
+  }
+ ],
+ "extra_false_claims": []
+}

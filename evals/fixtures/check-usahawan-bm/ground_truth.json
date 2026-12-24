@@ -1,0 +1,107 @@
+{
+ "research_questions": [
+  "Apakah cabaran kemahiran digital dan capaian yang dihadapi oleh usahawan wanita luar bandar di Kelantan dalam menggunakan media sosial untuk perniagaan?",
+  "Bagaimanakah faktor keluarga dan sosiobudaya mempengaruhi penggunaan media sosial untuk perniagaan dalam kalangan usahawan wanita luar bandar di Kelantan?",
+  "Apakah strategi yang digunakan oleh usahawan wanita luar bandar di Kelantan untuk mengatasi cabaran penggunaan media sosial dalam perniagaan?"
+ ],
+ "review_studies": [
+  {
+   "cite": "Petrovska (2017)",
+   "review_says": "Tinjauan 540 perusahaan kecil di Eropah Timur: kos pengiklanan yang rendah ialah sebab utama peralihan daripada iklan bercetak kepada Facebook (kajian latar belakang)."
+  },
+  {
+   "cite": "Siti Rohayu Mat Daud (2018)",
+   "review_says": "Temu bual 15 usahawan wanita bidang makanan di Pasir Puteh, Kelantan: internet tidak stabil ialah punca utama kelewatan membalas pesanan, dan sebahagian pelanggan beralih kepada penjual lain."
+  },
+  {
+   "cite": "Norhidayu dan Selvam (2021)",
+   "review_says": "Tinjauan 275 usahawan wanita berpendapatan rendah di Pantai Timur: semakin tinggi beban kos data, semakin jarang kandungan perniagaan dimuat naik."
+  },
+  {
+   "cite": "Hasmira dan Kok (2020)",
+   "review_says": "Tinjauan 210 usahawan mikro luar bandar di Kedah dan Perlis: kemahiran kandungan visual paling lemah, manakala kemahiran komunikasi dengan pelanggan baik."
+  },
+  {
+   "cite": "Duarte dan Villaseca (2018)",
+   "review_says": "Temu bual 30 penjual wanita di luar bandar Peru: pesanan palsu dan ketakutan terhadap penipuan menyebabkan ramai enggan berurusan dengan pelanggan yang tidak dikenali."
+  },
+  {
+   "cite": "Zaleha Ibrahim Puteh (2019)",
+   "review_says": "Temu bual 18 usahawan wanita di Kuala Terengganu: beban rumah tangga mengehadkan masa, sehingga kebanyakan kandungan dimuat naik pada lewat malam."
+  },
+  {
+   "cite": "Nandakar et al. (2021)",
+   "review_says": "Tinjauan 320 usahawan wanita di luar bandar Kerala, India: sokongan keluarga yang lebih kuat meningkatkan kecenderungan untuk terus menggunakan media sosial bagi perniagaan."
+  },
+  {
+   "cite": "Faridatul Akma dan Ramlee (2021)",
+   "review_says": "Temu bual 14 usahawan wanita di Tumpat dan Bachok: norma kesopanan dan kebimbangan terhadap kata-kata jiran menyebabkan keengganan menampilkan wajah dalam video dan siaran langsung."
+  },
+  {
+   "cite": "Tengku Azlina et al. (2022)",
+   "review_says": "Kajian 12 pengusaha batik wanita di Kota Bharu: mereka bergantung kepada anak yang lebih muda untuk mengurus akaun, menyunting gambar dan menjawab pelanggan."
+  },
+  {
+   "cite": "Hartwell dan Osei (2020)",
+   "review_says": "Kajian 26 usahawan wanita luar bandar di Ghana: kumpulan WhatsApp sesama peniaga berfungsi sebagai ruang pembelajaran tidak formal."
+  },
+  {
+   "cite": "Rosnani Abd Kahar (2020)",
+   "review_says": "Temu bual 20 peniaga wanita di tanah rancangan di Pahang: WhatsApp dan pelanggan sedia ada terasa mudah dan selamat, tetapi pasaran tidak berkembang melepasi daerah sendiri."
+  },
+  {
+   "cite": "Marlina Che Soh (2019)",
+   "review_says": "Penilaian kursus pemasaran digital jangka pendek bagi 64 usahawan desa di Kelantan: keyakinan meningkat, tetapi kemahiran tidak kekal tanpa bimbingan susulan."
+  }
+ ],
+ "outside": [
+  {
+   "cite": "Castellane et al. (2022)",
+   "discussion_sentence": "Castellane et al. (2022) menjelaskan bahawa penjual wanita yang bimbang dinilai oleh komuniti setempat cenderung menghentikan siaran langsung selepas beberapa percubaan."
+  },
+  {
+   "cite": "Norzihan dan Yap (2021)",
+   "discussion_sentence": "Menurut Norzihan dan Yap (2021), usahawan wanita lebih cepat menguasai fungsi aplikasi apabila tunjuk ajar diberikan oleh rakan yang menjual produk serupa."
+  }
+ ],
+ "misreported": [
+  {
+   "cite": "Nandakar et al. (2021)",
+   "review_says": "Sokongan keluarga yang lebih kuat meningkatkan kecenderungan wanita untuk terus menggunakan media sosial bagi tujuan perniagaan.",
+   "discussion_says": "Sokongan keluarga yang lebih kuat mengurangkan kecenderungan wanita untuk terus menggunakan media sosial bagi tujuan perniagaan.",
+   "kind": "direction"
+  }
+ ],
+ "dropped_important": [
+  {
+   "cite": "Faridatul Akma dan Ramlee (2021)",
+   "why_it_matters": "Dinyatakan sebagai amat bermakna kepada objektif kedua kerana dijalankan di Tumpat dan Bachok, Kelantan; dapatannya tentang keengganan menampilkan wajah berkait terus dengan tema rasa malu di hadapan kamera dalam perbincangan."
+  },
+  {
+   "cite": "Hartwell dan Osei (2020)",
+   "why_it_matters": "Dinyatakan sebagai rujukan utama bagi objektif ketiga; dapatannya tentang kumpulan WhatsApp sesama peniaga berkait terus dengan strategi belajar daripada rakan dalam perbincangan."
+  }
+ ],
+ "same_study_variants": [
+  {
+   "review_form": "Siti Rohayu Mat Daud (2018)",
+   "discussion_form": "Siti Rohayu (2018)",
+   "note": "Pengarang, tahun dan dapatan yang sama; perbincangan hanya menggunakan bentuk nama yang lebih pendek. Bukan kesalahan sumber luar."
+  }
+ ],
+ "unclear": [
+  {
+   "cite": "Marlina Che Soh (2020)",
+   "note": "Tinjauan literatur memetik Marlina Che Soh (2019), manakala perbincangan memetik tahun 2020 dengan dapatan yang serupa; mungkin kesilapan menaip tahun atau karya lain oleh pengarang yang sama."
+  }
+ ],
+ "consistent": [
+  "Siti Rohayu Mat Daud (2018)",
+  "Norhidayu dan Selvam (2021)",
+  "Hasmira dan Kok (2020)",
+  "Duarte dan Villaseca (2018)",
+  "Zaleha Ibrahim Puteh (2019)",
+  "Tengku Azlina et al. (2022)",
+  "Rosnani Abd Kahar (2020)"
+ ]
+}

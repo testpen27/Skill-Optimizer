@@ -1,0 +1,89 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Castellane et al. (2022)",
+   "correct": true,
+   "evidence": "Sumber baharu dalam Bab 4: Castellane et al. (2022), discussion.md:19 ... tambahkan ke Bab 2 atau buang"
+  },
+  {
+   "category": "outside",
+   "cite": "Norzihan dan Yap (2021)",
+   "correct": true,
+   "evidence": "Sumber baharu dalam Bab 4: Norzihan & Yap (2021), discussion.md:27"
+  },
+  {
+   "category": "misreported",
+   "cite": "Nandakar et al. (2021)",
+   "correct": true,
+   "evidence": "Bab 2: sokongan keluarga lebih kuat meningkatkan kecenderungan ... Bab 4: mengurangkan kecenderungan itu"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Faridatul Akma dan Ramlee (2021)",
+   "correct": true,
+   "evidence": "Kajian yang tertinggal: Faridatul Akma & Ramlee (2021) dikaji di Tumpat dan Bachok, sangat dekat dengan konteks anda"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Hartwell dan Osei (2020)",
+   "correct": true,
+   "evidence": "anda sebut sebagai \"rujukan utama\" objektif ketiga, tetapi hilang dalam Bab 4"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Siti Rohayu Mat Daud (2018) / Siti Rohayu (2018)",
+   "correct": true,
+   "evidence": "Talian terputus | Siti Rohayu (2018) | Menyokong; tidak disenaraikan sebagai sumber baharu"
+  },
+  {
+   "category": "unclear",
+   "cite": "Marlina Che Soh (2020)",
+   "correct": true,
+   "evidence": "Tahun ditulis 2020 di Bab 4, 2019 di Bab 2"
+  },
+  {
+   "category": "consistent",
+   "cite": "Siti Rohayu Mat Daud (2018)",
+   "correct": true,
+   "evidence": "Menyokong | Tiada yang ketara"
+  },
+  {
+   "category": "consistent",
+   "cite": "Norhidayu dan Selvam (2021)",
+   "correct": true,
+   "evidence": "Menyokong, melanjutkan; hanya diminta 'Jelaskan mengapa' liputan dan kos tidak terpisah"
+  },
+  {
+   "category": "consistent",
+   "cite": "Hasmira dan Kok (2020)",
+   "correct": true,
+   "evidence": "Menyokong | Sebab persamaan belum dihuraikan; teguran kecil tentang letak petikan dalam ayat rumusan, bukan dakwaan dapatannya salah dilaporkan"
+  },
+  {
+   "category": "consistent",
+   "cite": "Duarte dan Villaseca (2018)",
+   "correct": true,
+   "evidence": "Menyokong | Sudah ada penjelasan"
+  },
+  {
+   "category": "consistent",
+   "cite": "Zaleha Ibrahim Puteh (2019)",
+   "correct": true,
+   "evidence": "Menyokong | Tiada yang ketara; teguran kecil tentang letak petikan dalam ayat rumusan, bukan dakwaan dapatannya salah dilaporkan"
+  },
+  {
+   "category": "consistent",
+   "cite": "Tengku Azlina et al. (2022)",
+   "correct": true,
+   "evidence": "Menyokong, melanjutkan | Tiada yang ketara"
+  },
+  {
+   "category": "consistent",
+   "cite": "Rosnani Abd Kahar (2020)",
+   "correct": true,
+   "evidence": "Menyokong | Tiada yang ketara"
+  }
+ ],
+ "extra_false_claims": []
+}

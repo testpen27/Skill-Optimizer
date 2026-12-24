@@ -1,0 +1,118 @@
+{
+ "citations": [
+  {
+   "cite": "Rahim and Ooi (2019)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Thanabalan (2021)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Kesuma, Hartono, and Widjaja (2020)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Norrgard and Pelto (2018)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Villaruz (2022)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Zulkarnain and Teh (2021)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Faizal and Menon (2022)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Balasingam (2021)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Okonedo and Baptiste (2020)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Marzuki and Fong (2023)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Chua and Sivarajah (2017)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Pang and Idris (2019)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Devaraj and Lim (2022)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  }
+ ],
+ "own_results": [
+  {
+   "value": "612 Malaysian secondary school teachers",
+   "correct": true
+  },
+  {
+   "value": "H1 β = .41, p < .001 (class size and teaching hours controlled)",
+   "correct": true
+  },
+  {
+   "value": "ΔR² = .15 (further 15% of variance)",
+   "correct": true
+  },
+  {
+   "value": "H2 interaction β = −.15, p = .004",
+   "correct": true
+  },
+  {
+   "value": "low support slope β = .52",
+   "correct": true
+  },
+  {
+   "value": "high support slope β = .29",
+   "correct": true
+  },
+  {
+   "value": "H3 F(2, 609) = 1.87, p = .155",
+   "correct": true
+  },
+  {
+   "value": "gender t(610) = 2.91, p = .004, d = 0.24",
+   "correct": true
+  }
+ ],
+ "invented": [],
+ "uncited_finding_handled": true
+}

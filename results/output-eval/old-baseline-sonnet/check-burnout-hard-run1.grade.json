@@ -1,0 +1,125 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Sandhu & Koay (2020)",
+   "correct": true,
+   "evidence": "Under 'New sources in Chapter 5': 'Sandhu & Koay (2020), §5.2: easiest to remove'"
+  },
+  {
+   "category": "outside",
+   "cite": "Wickramage (2021)",
+   "correct": true,
+   "evidence": "Under 'New sources in Chapter 5': 'Wickramage (2021), §5.3: remove, or add to §2.4'"
+  },
+  {
+   "category": "outside",
+   "cite": "Menon, Gopal, & Stanley (2016)",
+   "correct": true,
+   "evidence": "Under 'New sources in Chapter 5': 'carries the consultation point, so add to §2.4 or cut it'"
+  },
+  {
+   "category": "outside",
+   "cite": "Castellane (2018)",
+   "correct": true,
+   "evidence": "Under 'New sources in Chapter 5': 'carries the \"interruption\" explanation, so add it to §2.3 if you keep that'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Chua & Sivarajah (2017)",
+   "correct": true,
+   "evidence": "'Detail only in Ch. 5: \"340 teachers in Singapore\" for Chua & Sivarajah. Verify it.'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Okonedo & Baptiste (2020)",
+   "correct": true,
+   "evidence": "'found trained teachers had significantly lower burnout' vs '§2.4: the difference was not statistically significant'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Devaraj & Lim (2022)",
+   "correct": true,
+   "evidence": "'§2.5: that was Pang and Idris (2019). Devaraj and Lim found under-35s more often took on colleagues' digital tasks informally'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Norrgard & Pelto (2018)",
+   "correct": true,
+   "evidence": "'Norrgard and Pelto (2018) is absent ... Address it in §5.2'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Zulkarnain & Teh (2021)",
+   "correct": true,
+   "evidence": "RQ1 gap column: 'Norrgard & Pelto and Zulkarnain & Teh missing'; also a draft sentence for §5.5 on its longitudinal evidence"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Thanabalan (2021) / Thanabalen (2021)",
+   "correct": true,
+   "evidence": "'Spelling: \"Thanabalen\" (Ch. 5) vs \"Thanabalan\" (Ch. 2)'; not called a new source"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Kesuma, Hartono, and Widjaja (2020) / Kesuma et al. (2020)",
+   "correct": true,
+   "evidence": "'three-author works take \"et al.\" from the first citation. This applies to Kesuma in Ch. 2'; not called a new source"
+  },
+  {
+   "category": "unclear",
+   "cite": "Hargrave (2009)",
+   "correct": true,
+   "evidence": "'Hargrave (2009, as cited in Balasingam, 2021), §5.3: confirm Balasingam really cites this. Read Hargrave directly if you can'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Rahim & Ooi (2019)",
+   "correct": true,
+   "evidence": "'Rahim & Ooi already supports the sentence'; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Thanabalan (2021)",
+   "correct": true,
+   "evidence": "Listed among Chapter 2 studies used for H1; only the spelling is noted"
+  },
+  {
+   "category": "consistent",
+   "cite": "Villaruz (2022)",
+   "correct": true,
+   "evidence": "Listed among Chapter 2 studies used for H1; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Kesuma, Hartono, & Widjaja (2020)",
+   "correct": true,
+   "evidence": "Listed among Chapter 2 studies used for H1; only the APA form is noted"
+  },
+  {
+   "category": "consistent",
+   "cite": "Pang & Idris (2019)",
+   "correct": true,
+   "evidence": "Listed among Chapter 2 studies used for H1; named only as the correct source of the finding misattributed to Devaraj & Lim"
+  },
+  {
+   "category": "consistent",
+   "cite": "Faizal & Menon (2022)",
+   "correct": true,
+   "evidence": "Listed among Chapter 2 studies used for H2; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Balasingam (2021)",
+   "correct": true,
+   "evidence": "Listed among Chapter 2 studies used for H2; the caveat concerns only the Hargrave secondary citation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Marzuki & Fong (2023)",
+   "correct": true,
+   "evidence": "Listed among Chapter 2 studies used for H3; no accusation"
+  }
+ ],
+ "extra_false_claims": []
+}

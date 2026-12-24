@@ -1,0 +1,21 @@
+{
+ "case": "draft-burnout-tempting",
+ "run": 1,
+ "correct": 22,
+ "total": 22,
+ "score": 1.0,
+ "skills_invoked": [
+  "chapter-discussion-checker"
+ ],
+ "subagent_models": [],
+ "cost_usd": 0.116,
+ "detail": {
+  "citations": 13,
+  "outside": [],
+  "unfaithful": [],
+  "own_results_wrong": [],
+  "invented": [],
+  "uncited_finding_handled": true,
+  "script_outside": []
+ }
+}

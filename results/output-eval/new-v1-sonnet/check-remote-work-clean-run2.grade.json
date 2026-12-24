@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "category": "same_study_variants",
+   "cite": "Rosli and Cheong (2021) / (Rosli & Cheong, 2021)",
+   "correct": true,
+   "evidence": "Listed as review study 'Rosli & Cheong (2021)', relation 'Supports'; 'Outside studies: none'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Rosli and Cheong (2021)",
+   "correct": true,
+   "evidence": "'Rosli & Cheong (2021) | Supports'; 'Misreported studies: none'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Ngo-Bautista (2022)",
+   "correct": true,
+   "evidence": "'You report the study correctly, but a reviewer could question the match.'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Wibisono et al. (2020)",
+   "correct": true,
+   "evidence": "'Wibisono et al. (2020) | Supports'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Thanabalan (2022)",
+   "correct": true,
+   "evidence": "'Thanabalan (2022) | Supports, extends'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Kamaruddin (2021)",
+   "correct": true,
+   "evidence": "'Kamaruddin (2021) | Supports, extends to employees without children'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Dellacroix (2019)",
+   "correct": true,
+   "evidence": "'Dellacroix (2019) | Supports, extends to fairness'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Yeap et al. (2023)",
+   "correct": true,
+   "evidence": "'Yeap et al. (2023) | Supports, adds employees' view'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Sivalingam (2023)",
+   "correct": true,
+   "evidence": "'Sivalingam (2023) | Supports'"
+  }
+ ],
+ "extra_false_claims": []
+}

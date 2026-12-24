@@ -1,0 +1,31 @@
+4.1 Pengenalan
+
+Bab ini melaporkan dan membincangkan dapatan temu bual separa berstruktur dengan 12 usahawan wanita luar bandar di Kelantan, yang dirujuk sebagai P1 hingga P12. Mereka menjual makanan, pakaian, kraf dan produk kesihatan. Dapatan disusun mengikut tiga persoalan kajian.
+
+4.2 Cabaran Kemahiran Digital dan Capaian
+
+Tema pertama ialah capaian internet yang tidak menentu. Sembilan peserta melaporkan bahawa talian kerap terputus, terutamanya ketika hujan. P4 menjelaskan, 'Kadang-kadang mesej pelanggan masuk petang, malam baru saya nampak. Dia pun sudah beli dengan orang lain.' Pengalaman ini menyokong dapatan Siti Rohayu (2018) bahawa talian yang tidak stabil melambatkan balasan kepada pelanggan dan menyebabkan peniaga kehilangan pesanan. Tujuh peserta turut menyatakan bahawa mereka mengurangkan muat naik video apabila data hampir habis. Hal ini selari dengan hubungan antara beban kos data dengan kekerapan memuat naik kandungan yang dilaporkan dalam kajian lepas (Norhidayu & Selvam, 2021). Bagi peserta kajian ini, liputan dan kos bukan dua masalah yang terpisah kerana mereka sering membeli data tambahan daripada syarikat telekomunikasi kedua sebagai persediaan.
+
+Tema kedua ialah kesukaran menghasilkan kandungan. Lapan peserta berasa yakin ketika melayan pelanggan, tetapi tidak pandai mengambil gambar yang menarik atau menyunting video. Corak ini hampir sama dengan dapatan Hasmira dan Kok (2020), yang menunjukkan bahawa kemahiran visual usahawan mikro luar bandar lebih lemah daripada kemahiran komunikasi mereka. P9 menyifatkan gambar produknya sebagai 'gelap dan tidak menyelerakan' walaupun kuih yang dijual mendapat sambutan di pasar.
+
+Tema ketiga ialah kebimbangan terhadap penipuan. Lima peserta pernah menerima pesanan palsu atau resit pembayaran yang diubah suai. Selepas kejadian itu, mereka hanya melayan pembeli yang dikenali atau diperkenalkan oleh rakan. Reaksi ini menyamai keengganan penjual wanita di luar bandar Peru untuk berurusan dengan pelanggan yang tidak dikenali (Duarte & Villaseca, 2018). Kebimbangan tersebut wajar dilihat sebagai tindak balas yang munasabah kerana kerugian satu pesanan sahaja boleh menjejaskan modal pusingan mingguan.
+
+4.3 Pengaruh Keluarga dan Sosiobudaya
+
+Bagi persoalan kedua, kekangan masa merupakan tema yang paling ketara. Sepuluh peserta mengurus akaun perniagaan selepas anak tidur. P2 berkata, 'Siang saya masak, hantar anak, jaga mak. Pukul sebelas malam baru boleh pegang telefon.' Dapatan ini mengukuhkan kajian Zaleha Ibrahim Puteh (2019), yang mengaitkan beban rumah tangga dengan kebiasaan memuat naik kandungan pada lewat malam. Akibatnya, pertanyaan pelanggan pada waktu siang sering tidak dijawab dengan segera.
+
+Peranan keluarga pula tidak semudah yang dijangka. Empat peserta yang mendapat sokongan kuat daripada suami menjadi kurang aktif di media sosial kerana suami mengambil alih urusan jualan atau menggalakkan mereka menumpukan perhatian kepada pelanggan di kampung. Keadaan ini sejajar dengan kajian Nandakar et al. (2021), yang mendapati bahawa sokongan keluarga yang lebih kuat mengurangkan kecenderungan wanita untuk terus menggunakan media sosial bagi tujuan perniagaan. Oleh itu, bentuk sokongan yang diterima perlu diteliti dan bukan sekadar kewujudannya.
+
+Rasa malu untuk tampil di hadapan kamera turut dibangkitkan oleh tujuh peserta. P7 lebih selesa menunjukkan tangan dan produknya sahaja kerana bimbang dikatakan 'suka menunjuk-nunjuk' oleh orang kampung. Castellane et al. (2022) menjelaskan bahawa penjual wanita yang bimbang dinilai oleh komuniti setempat cenderung menghentikan siaran langsung selepas beberapa percubaan. Dalam kajian ini, tiga peserta pernah mencuba siaran langsung, tetapi hanya seorang yang meneruskannya. Hal ini menunjukkan bahawa pengetahuan teknikal semata-mata tidak mencukupi untuk mengubah amalan promosi.
+
+4.4 Strategi Mengatasi Cabaran
+
+Strategi yang paling kerap digunakan ialah mendapatkan bantuan anak. Lapan peserta menyerahkan tugas menyunting gambar, menulis kapsyen atau membalas mesej kepada anak remaja mereka. Pergantungan yang sama ditemui dalam kalangan pengusaha batik di Kota Bharu (Tengku Azlina et al., 2022). Walaupun berkesan, strategi ini rapuh kerana akaun dua peserta menjadi tidak aktif apabila anak mereka melanjutkan pelajaran di luar Kelantan.
+
+Strategi kedua ialah mengutamakan WhatsApp dan pelanggan tetap. Sembilan peserta menganggap aplikasi ini lebih mudah dikawal berbanding Facebook atau TikTok. Namun, kebanyakan pembeli mereka masih datang dari mukim yang sama. Dapatan ini bertepatan dengan kajian Rosnani Abd Kahar (2020), yang menunjukkan bahawa pilihan tersebut terasa selamat tetapi tidak meluaskan pasaran melepasi daerah peniaga.
+
+Strategi ketiga ialah belajar daripada rakan peniaga dan kursus. Enam peserta bertanya kepada rakan dalam kumpulan WhatsApp apabila menghadapi masalah teknikal. Menurut Norzihan dan Yap (2021), usahawan wanita lebih cepat menguasai fungsi aplikasi apabila tunjuk ajar diberikan oleh rakan yang menjual produk serupa. Lima peserta pula pernah menghadiri kursus pemasaran digital, tetapi empat daripadanya mengakui bahawa mereka telah melupakan sebahagian besar kandungannya. P11 berkata, 'Masa kursus rasa boleh buat, balik rumah tidak tahu hendak mula di mana.' Pengalaman ini menggambarkan masalah yang dibangkitkan oleh Marlina Che Soh (2020), iaitu peningkatan keyakinan selepas kursus tidak disusuli oleh pengekalan kemahiran apabila tiada bimbingan susulan.
+
+4.5 Rumusan
+
+Keseluruhannya, cabaran capaian, kemahiran, masa dan norma sosial saling bertindih dalam kehidupan peserta. Talian yang lemah menjadi lebih membebankan apabila peserta hanya mempunyai masa pada waktu malam (Zaleha Ibrahim Puteh, 2019), manakala kelemahan dalam penghasilan kandungan visual (Hasmira & Kok, 2020) mendorong mereka bergantung kepada anak. Strategi yang dipilih membantu perniagaan bertahan, tetapi belum tentu membolehkannya berkembang. Program sokongan pada masa hadapan wajar menyediakan bimbingan berterusan, jadual latihan yang fleksibel dan pilihan promosi yang menghormati keselesaan peserta. Oleh sebab kajian ini melibatkan 12 orang peserta sahaja, dapatannya tidak bertujuan untuk digeneralisasikan kepada semua usahawan wanita luar bandar.

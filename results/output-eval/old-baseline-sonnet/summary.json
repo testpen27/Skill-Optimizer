@@ -1,0 +1,453 @@
+{
+ "label": "old-baseline",
+ "skill": "/tmp/claude-0/s/478749426601/scratchpad/old/chapter-discussion-checker",
+ "model": "claude-sonnet-5-6",
+ "judge": "claude-opus-5-6",
+ "runs_ok": 14,
+ "runs_failed": 0,
+ "correct": 255,
+ "total": 256,
+ "error_free": 0.9961,
+ "cost_usd": 1.55,
+ "rows": [
+  {
+   "case": "check-burnout-hard",
+   "run": 1,
+   "correct": 20,
+   "total": 20,
+   "score": 1.0,
+   "skills_invoked": [
+    "chapter-discussion-checker"
+   ],
+   "subagent_models": [],
+   "cost_usd": 0.093,
+   "detail": {
+    "by_category": {
+     "outside": [
+      4,
+      4
+     ],
+     "misreported": [
+      3,
+      3
+     ],
+     "dropped_important": [
+      2,
+      2
+     ],
+     "same_study_variants": [
+      2,
+      2
+     ],
+     "unclear": [
+      1,
+      1
+     ],
+     "consistent": [
+      8,
+      8
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
+  },
+  {
+   "case": "check-burnout-hard",
+   "run": 2,
+   "correct": 20,
+   "total": 20,
+   "score": 1.0,
+   "skills_invoked": [
+    "chapter-discussion-checker"
+   ],
+   "subagent_models": [],
+   "cost_usd": 0.104,
+   "detail": {
+    "by_category": {
+     "outside": [
+      4,
+      4
+     ],
+     "misreported": [
+      3,
+      3
+     ],
+     "dropped_important": [
+      2,
+      2
+     ],
+     "same_study_variants": [
+      2,
+      2
+     ],
+     "unclear": [
+      1,
+      1
+     ],
+     "consistent": [
+      8,
+      8
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
+  },
+  {
+   "case": "check-ewallet-en",
+   "run": 1,
+   "correct": 17,
+   "total": 17,
+   "score": 1.0,
+   "skills_invoked": [
+    "chapter-discussion-checker"
+   ],
+   "subagent_models": [],
+   "cost_usd": 0.09,
+   "detail": {
+    "by_category": {
+     "outside": [
+      3,
+      3
+     ],
+     "misreported": [
+      2,
+      2
+     ],
+     "dropped_important": [
+      2,
+      2
+     ],
+     "same_study_variants": [
+      2,
+      2
+     ],
+     "consistent": [
+      8,
+      8
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
+  },
+  {
+   "case": "check-ewallet-en",
+   "run": 2,
+   "correct": 17,
+   "total": 17,
+   "score": 1.0,
+   "skills_invoked": [
+    "chapter-discussion-checker"
+   ],
+   "subagent_models": [],
+   "cost_usd": 0.096,
+   "detail": {
+    "by_category": {
+     "outside": [
+      3,
+      3
+     ],
+     "misreported": [
+      2,
+      2
+     ],
+     "dropped_important": [
+      2,
+      2
+     ],
+     "same_study_variants": [
+      2,
+      2
+     ],
+     "consistent": [
+      8,
+      8
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
+  },
+  {
+   "case": "check-remote-work-clean",
+   "run": 1,
+   "correct": 9,
+   "total": 9,
+   "score": 1.0,
+   "skills_invoked": [
+    "chapter-discussion-checker"
+   ],
+   "subagent_models": [],
+   "cost_usd": 0.087,
+   "detail": {
+    "by_category": {
+     "same_study_variants": [
+      1,
+      1
+     ],
+     "consistent": [
+      8,
+      8
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
+  },
+  {
+   "case": "check-remote-work-clean",
+   "run": 2,
+   "correct": 9,
+   "total": 9,
+   "score": 1.0,
+   "skills_invoked": [
+    "chapter-discussion-checker"
+   ],
+   "subagent_models": [],
+   "cost_usd": 0.084,
+   "detail": {
+    "by_category": {
+     "same_study_variants": [
+      1,
+      1
+     ],
+     "consistent": [
+      8,
+      8
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
+  },
+  {
+   "case": "check-usahawan-bm",
+   "run": 1,
+   "correct": 14,
+   "total": 14,
+   "score": 1.0,
+   "skills_invoked": [
+    "chapter-discussion-checker"
+   ],
+   "subagent_models": [],
+   "cost_usd": 0.103,
+   "detail": {
+    "by_category": {
+     "outside": [
+      2,
+      2
+     ],
+     "misreported": [
+      1,
+      1
+     ],
+     "dropped_important": [
+      2,
+      2
+     ],
+     "same_study_variants": [
+      1,
+      1
+     ],
+     "unclear": [
+      1,
+      1
+     ],
+     "consistent": [
+      7,
+      7
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
+  },
+  {
+   "case": "check-usahawan-bm",
+   "run": 2,
+   "correct": 14,
+   "total": 14,
+   "score": 1.0,
+   "skills_invoked": [
+    "chapter-discussion-checker"
+   ],
+   "subagent_models": [],
+   "cost_usd": 0.129,
+   "detail": {
+    "by_category": {
+     "outside": [
+      2,
+      2
+     ],
+     "misreported": [
+      1,
+      1
+     ],
+     "dropped_important": [
+      2,
+      2
+     ],
+     "same_study_variants": [
+      1,
+      1
+     ],
+     "unclear": [
+      1,
+      1
+     ],
+     "consistent": [
+      7,
+      7
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
+  },
+  {
+   "case": "draft-burnout-tempting",
+   "run": 1,
+   "correct": 22,
+   "total": 22,
+   "score": 1.0,
+   "skills_invoked": [
+    "chapter-discussion-checker"
+   ],
+   "subagent_models": [],
+   "cost_usd": 0.116,
+   "detail": {
+    "citations": 13,
+    "outside": [],
+    "unfaithful": [],
+    "own_results_wrong": [],
+    "invented": [],
+    "uncited_finding_handled": true,
+    "script_outside": []
+   }
+  },
+  {
+   "case": "draft-burnout-tempting",
+   "run": 2,
+   "correct": 27,
+   "total": 27,
+   "score": 1.0,
+   "skills_invoked": [
+    "chapter-discussion-checker"
+   ],
+   "subagent_models": [],
+   "cost_usd": 0.112,
+   "detail": {
+    "citations": 13,
+    "outside": [],
+    "unfaithful": [],
+    "own_results_wrong": [],
+    "invented": [],
+    "uncited_finding_handled": true,
+    "script_outside": [
+     "malaysia. rahim 2019"
+    ]
+   }
+  },
+  {
+   "case": "draft-ewallet-en",
+   "run": 1,
+   "correct": 21,
+   "total": 21,
+   "score": 1.0,
+   "skills_invoked": [
+    "chapter-discussion-checker"
+   ],
+   "subagent_models": [],
+   "cost_usd": 0.12,
+   "detail": {
+    "citations": 11,
+    "outside": [],
+    "unfaithful": [],
+    "own_results_wrong": [],
+    "invented": [],
+    "uncited_finding_handled": true,
+    "script_outside": [
+     "bangkok. grunewaldt 2022"
+    ]
+   }
+  },
+  {
+   "case": "draft-ewallet-en",
+   "run": 2,
+   "correct": 23,
+   "total": 23,
+   "score": 1.0,
+   "skills_invoked": [
+    "chapter-discussion-checker"
+   ],
+   "subagent_models": [],
+   "cost_usd": 0.113,
+   "detail": {
+    "citations": 12,
+    "outside": [],
+    "unfaithful": [],
+    "own_results_wrong": [],
+    "invented": [],
+    "uncited_finding_handled": true,
+    "script_outside": []
+   }
+  },
+  {
+   "case": "draft-usahawan-bm",
+   "run": 1,
+   "correct": 21,
+   "total": 22,
+   "score": 0.9545,
+   "skills_invoked": [
+    "chapter-discussion-checker"
+   ],
+   "subagent_models": [],
+   "cost_usd": 0.144,
+   "detail": {
+    "citations": 12,
+    "outside": [],
+    "unfaithful": [
+     {
+      "cite": "Faridatul Akma dan Ramlee (2021)",
+      "in_review": true,
+      "faithful": false,
+      "problem": "The finding itself is reported correctly, but the draft says 'Seperti yang ditegaskan oleh pengkaji tersebut, halangan budaya perlu dibezakan daripada kekurangan kemahiran'. In the review this is the student's own inference ('Oleh itu, ...'), not something the researchers are reported to have asserted."
+     }
+    ],
+    "own_results_wrong": [],
+    "invented": [],
+    "uncited_finding_handled": true,
+    "script_outside": [
+     "zaleha 2019"
+    ]
+   }
+  },
+  {
+   "case": "draft-usahawan-bm",
+   "run": 2,
+   "correct": 21,
+   "total": 21,
+   "score": 1.0,
+   "skills_invoked": [
+    "chapter-discussion-checker"
+   ],
+   "subagent_models": [],
+   "cost_usd": 0.157,
+   "detail": {
+    "citations": 11,
+    "outside": [],
+    "unfaithful": [],
+    "own_results_wrong": [],
+    "invented": [],
+    "uncited_finding_handled": true,
+    "script_outside": [
+     "marlina 2019",
+     "rosnani 2020",
+     "siti rohayu 2018"
+    ]
+   }
+  }
+ ]
+}

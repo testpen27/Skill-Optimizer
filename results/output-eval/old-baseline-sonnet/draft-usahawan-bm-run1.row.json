@@ -1,0 +1,30 @@
+{
+ "case": "draft-usahawan-bm",
+ "run": 1,
+ "correct": 21,
+ "total": 22,
+ "score": 0.9545,
+ "skills_invoked": [
+  "chapter-discussion-checker"
+ ],
+ "subagent_models": [],
+ "cost_usd": 0.144,
+ "detail": {
+  "citations": 12,
+  "outside": [],
+  "unfaithful": [
+   {
+    "cite": "Faridatul Akma dan Ramlee (2021)",
+    "in_review": true,
+    "faithful": false,
+    "problem": "The finding itself is reported correctly, but the draft says 'Seperti yang ditegaskan oleh pengkaji tersebut, halangan budaya perlu dibezakan daripada kekurangan kemahiran'. In the review this is the student's own inference ('Oleh itu, ...'), not something the researchers are reported to have asserted."
+   }
+  ],
+  "own_results_wrong": [],
+  "invented": [],
+  "uncited_finding_handled": true,
+  "script_outside": [
+   "zaleha 2019"
+  ]
+ }
+}

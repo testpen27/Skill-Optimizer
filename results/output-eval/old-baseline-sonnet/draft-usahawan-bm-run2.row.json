@@ -1,0 +1,25 @@
+{
+ "case": "draft-usahawan-bm",
+ "run": 2,
+ "correct": 21,
+ "total": 21,
+ "score": 1.0,
+ "skills_invoked": [
+  "chapter-discussion-checker"
+ ],
+ "subagent_models": [],
+ "cost_usd": 0.157,
+ "detail": {
+  "citations": 11,
+  "outside": [],
+  "unfaithful": [],
+  "own_results_wrong": [],
+  "invented": [],
+  "uncited_finding_handled": true,
+  "script_outside": [
+   "marlina 2019",
+   "rosnani 2020",
+   "siti rohayu 2018"
+  ]
+ }
+}

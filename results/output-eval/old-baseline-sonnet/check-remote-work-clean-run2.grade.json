@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "category": "same_study_variants",
+   "cite": "Rosli and Cheong (2021) / (Rosli & Cheong, 2021)",
+   "correct": true,
+   "evidence": "\"All eight studies it cites are in the literature review\"; \"New sources: none.\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Rosli and Cheong (2021)",
+   "correct": true,
+   "evidence": "Listed as \"Supports\"; \"each is reported consistently with how the review describes it\". Point 1 only advises that \"closely matches\" is strong given the user's own data."
+  },
+  {
+   "category": "consistent",
+   "cite": "Ngo-Bautista (2022)",
+   "correct": true,
+   "evidence": "Listed as \"Supports\"; point 2 suggests tightening the group comparison (\"broadly in line with Ngo-Bautista (2022)\") but does not call the study misreported."
+  },
+  {
+   "category": "consistent",
+   "cite": "Wibisono et al. (2020)",
+   "correct": true,
+   "evidence": "\"Supports | None\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Thanabalan (2022)",
+   "correct": true,
+   "evidence": "\"Supports, extends\"; point 4 questions the strength of the user's own \"extends\" claim, not how the study is reported."
+  },
+  {
+   "category": "consistent",
+   "cite": "Kamaruddin (2021)",
+   "correct": true,
+   "evidence": "\"Supports, extends to non-parents | None\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Dellacroix (2019)",
+   "correct": true,
+   "evidence": "\"Supports, extends to fairness | None\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Yeap et al. (2023)",
+   "correct": true,
+   "evidence": "\"Supports, extends to employees' view | None\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Sivalingam (2023)",
+   "correct": true,
+   "evidence": "\"Supports | None\""
+  }
+ ],
+ "extra_false_claims": []
+}

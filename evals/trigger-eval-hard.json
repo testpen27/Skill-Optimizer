@@ -1,0 +1,18 @@
+[
+  {"query": "write my discussion section based on these findings. i'll paste the results below after you tell me what else you need", "should_trigger": true},
+  {"query": "are there any references in my chapter 4 that don't appear in chapter 2? files: BAB2.docx, BAB4.docx", "should_trigger": true},
+  {"query": "my supervisor wrote 'where did this source come from?? not in your LR' beside a paragraph in my discussion. can you go through the whole thing and find all the other ones like this before she does", "should_trigger": true},
+  {"query": "Interpret my regression results and relate them to previous research for my chapter 5. I'm attaching the thesis so far (ch1-4 combined.pdf) so you can see which studies I've already covered.", "should_trigger": true},
+  {"query": "bab 4 saya gabung dapatan dan perbincangan. tolong tulis bahagian perbincangan untuk tema 2 dan kaitkan dengan kajian-kajian lepas yang saya dah ulas", "should_trigger": true},
+  {"query": "pls sync my discussion with my RRL. panel said the two chapters 'don't talk to each other'", "should_trigger": true},
+  {"query": "I have my thesis chapters 1 to 3 done and the SPSS output from data collection. Draft chapter 4 and 5 for me, and please don't invent any sources this time.", "should_trigger": true},
+  {"query": "Which of the theories and past studies from my framework chapter did I actually use when explaining my results? Feels like I reviewed 40 papers and only mention 5 later on (full_thesis_v8.docx)", "should_trigger": true},
+  {"query": "write a literature review on gig economy workers' job satisfaction in Southeast Asia, about 2000 words with APA citations", "should_trigger": false},
+  {"query": "check my chapter 2 in-text citations against my reference list - i think some are missing from the list and some in the list are never cited", "should_trigger": false},
+  {"query": "summarise the main findings of these 5 papers in a paragraph each (attached pdfs)", "should_trigger": false},
+  {"query": "help me write my methodology chapter. it's a qualitative case study with 10 semi-structured interviews, thematic analysis", "should_trigger": false},
+  {"query": "critique the discussion section of this published article for my journal club - does the author overclaim from the results? (Hassan_et_al_2022.pdf)", "should_trigger": false},
+  {"query": "interpret this SPSS multiple regression output for me, what do the beta and sig values mean", "should_trigger": false},
+  {"query": "paraphrase this paragraph from my discussion chapter so the similarity score goes down, keep the citations as they are", "should_trigger": false},
+  {"query": "what's the difference between a findings chapter and a discussion chapter? my uni template combines them and i'm confused about what goes where", "should_trigger": false}
+]

@@ -1,0 +1,31 @@
+{
+ "case": "check-remote-work-clean",
+ "run": 3,
+ "correct": 9,
+ "total": 9,
+ "score": 1.0,
+ "skills_invoked": [
+  "citation-check",
+  "citation-check"
+ ],
+ "subagent_models": [
+  "haiku",
+  "sonnet",
+  "opus"
+ ],
+ "cost_usd": 0.392,
+ "detail": {
+  "by_category": {
+   "same_study_variants": [
+    1,
+    1
+   ],
+   "consistent": [
+    8,
+    8
+   ]
+  },
+  "extra_false_claims": [],
+  "wrong": []
+ }
+}

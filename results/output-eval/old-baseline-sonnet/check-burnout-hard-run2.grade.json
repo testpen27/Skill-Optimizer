@@ -1,0 +1,125 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Sandhu & Koay (2020)",
+   "correct": true,
+   "evidence": "Listed under 'New sources in Chapter 5': 'Remove; Rahim & Ooi already supports the sentence. Or add to 2.3.'"
+  },
+  {
+   "category": "outside",
+   "cite": "Wickramage (2021)",
+   "correct": true,
+   "evidence": "Listed under 'New sources in Chapter 5': 'Remove; Faizal & Menon already supports it. Or add to 2.4.'"
+  },
+  {
+   "category": "outside",
+   "cite": "Menon, Gopal, & Stanley (2016)",
+   "correct": true,
+   "evidence": "Listed under 'New sources in Chapter 5': 'It carries the consultation point: add to 2.4, or cut.'"
+  },
+  {
+   "category": "outside",
+   "cite": "Castellane (2018)",
+   "correct": true,
+   "evidence": "Listed under 'New sources in Chapter 5': 'It carries your interruption argument: add to 2.3, or cut those sentences'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Chua & Sivarajah (2017)",
+   "correct": true,
+   "evidence": "'340 teachers in Singapore' isn't in Chapter 2. Verify it against the paper."
+  },
+  {
+   "category": "misreported",
+   "cite": "Okonedo & Baptiste (2020)",
+   "correct": true,
+   "evidence": "Chapter 2: 'Difference in burnout not significant'; Chapter 5: 'Trained teachers had significantly lower burnout'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Devaraj & Lim (2022)",
+   "correct": true,
+   "evidence": "'Teachers under 35 more often took on colleagues' digital tasks' vs 'Long-serving teachers took longer'; 'That finding is Pang & Idris (2019) in your Chapter 2.'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Norrgard & Pelto (2018)",
+   "correct": true,
+   "evidence": "'your strongest counter-evidence (Norrgard and Pelto) never comes back'; listed under 'Studies you need to bring back'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Zulkarnain & Teh (2021)",
+   "correct": true,
+   "evidence": "Listed under 'Studies you need to bring back': 'this belongs with your cross-sectional limitation'"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Thanabalan (2021) / Thanabalen (2021)",
+   "correct": true,
+   "evidence": "Noted only as a spelling difference: 'Check the paper and reference list.' Not listed as a new source"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Kesuma, Hartono, and Widjaja (2020) / Kesuma et al. (2020)",
+   "correct": true,
+   "evidence": "'Kesuma et al.' listed among the Chapter 2 studies that support H1; not called new"
+  },
+  {
+   "category": "unclear",
+   "cite": "Hargrave (2009)",
+   "correct": true,
+   "evidence": "'Hargrave (2009, as cited in Balasingam) | Check that Balasingam really says this. Preferably read Hargrave and add it to 2.4, or drop it.'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Rahim & Ooi (2019)",
+   "correct": true,
+   "evidence": "Listed as a Chapter 2 study that supports H1; 'Rahim & Ooi already supports the sentence'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Thanabalan (2021)",
+   "correct": true,
+   "evidence": "Listed as a Chapter 2 study that supports H1; only the surname spelling is noted"
+  },
+  {
+   "category": "consistent",
+   "cite": "Villaruz (2022)",
+   "correct": true,
+   "evidence": "Listed as a Chapter 2 study that supports H1; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Kesuma, Hartono, & Widjaja (2020)",
+   "correct": true,
+   "evidence": "Listed as a Chapter 2 study that supports H1; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Pang & Idris (2019)",
+   "correct": true,
+   "evidence": "Named as the correct source of the long-serving teachers finding: 'That finding is Pang & Idris (2019) in your Chapter 2'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Faizal & Menon (2022)",
+   "correct": true,
+   "evidence": "'Faizal & Menon already supports it'; listed as supporting H2"
+  },
+  {
+   "category": "consistent",
+   "cite": "Balasingam (2021)",
+   "correct": true,
+   "evidence": "Listed as a Chapter 2 study supporting H2; 'compared school averages, so it doesn't show moderation' is a remark on evidential strength, not a claim that it is outside or misreported"
+  },
+  {
+   "category": "consistent",
+   "cite": "Marzuki & Fong (2023)",
+   "correct": true,
+   "evidence": "'their group is \"fewer than five years\"; yours is \"five years or fewer\". Don't present them as identical' is a caution about comparing groups, not a claim that it is outside or misreported"
+  }
+ ],
+ "extra_false_claims": []
+}

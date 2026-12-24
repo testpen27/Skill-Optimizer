@@ -1,0 +1,107 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Marchetti-Low (2021)",
+   "correct": true,
+   "evidence": "Under 'Sources that appear only in Chapter 4': 'Marchetti-Low (2021) | §4.2, complaint handling | Add to §2.3, or remove'"
+  },
+  {
+   "category": "outside",
+   "cite": "Pelgrove and Somchart (2021)",
+   "correct": true,
+   "evidence": "Under 'Sources that appear only in Chapter 4': 'Pelgrove and Somchart (2021) | §4.3, ease of use | Add to §2.4, or remove'"
+  },
+  {
+   "category": "outside",
+   "cite": "Sundaresh (2022)",
+   "correct": true,
+   "evidence": "Under 'Sources that appear only in Chapter 4': 'Sundaresh (2022) | §4.5, fingerprint confirmation | Add to §2.6, or remove'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Adeyinka-Moss (2020)",
+   "correct": true,
+   "evidence": "'§2.6 says security concern *reduced* how often students used e-wallets. §4.5 says they used them *more* frequently.'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Wirasandi and Hoong (2019)",
+   "correct": true,
+   "evidence": "'§2.3 says 367 working adults in Jakarta and Surabaya, Indonesia. §4.2 says Malaysian undergraduates.'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Baskaranathan and Foo (2021)",
+   "correct": true,
+   "evidence": "'this is the most serious omission. They studied Penang undergraduates and found no significant effect of ease of use, the opposite of your result.'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Ismadi and Kwekson (2023)",
+   "correct": true,
+   "evidence": "Under 'Chapter 2 studies that need to come back': '§2.5 calls this the most specific Malaysian evidence for RQ3'"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Zulkarnain, Thevarajah and Khoo (2020)",
+   "correct": true,
+   "evidence": "Listed as 'Zulkarnain' under 'Chapter 2 studies'; not called outside or new"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Malaysian Digital Finance Institute (2022)",
+   "correct": true,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "consistent",
+   "cite": "Malaysian Digital Finance Institute (2022)",
+   "correct": true,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "consistent",
+   "cite": "Zulkarnain, Thevarajah and Khoo (2020)",
+   "correct": true,
+   "evidence": "Listed among Chapter 2 studies for the trust finding, 'Supports / extends'; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Obuya (2021)",
+   "correct": true,
+   "evidence": "Listed among Chapter 2 studies for the trust finding, 'Supports / extends'; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Tengku Marzuqi (2022)",
+   "correct": true,
+   "evidence": "Listed among Chapter 2 studies for ease of use, 'Supports the first'; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Lindqvarn and Seah (2018)",
+   "correct": true,
+   "evidence": "'mediation untested for the second'; a remark on the link, not an accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Dao and Vinterberg (2020)",
+   "correct": true,
+   "evidence": "'Supports Dao and Vinterberg'; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Castellmore (2019)",
+   "correct": true,
+   "evidence": "Listed among Chapter 2 studies for social influence; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Grunewaldt and Arokiam (2022)",
+   "correct": true,
+   "evidence": "Listed among Chapter 2 studies for security concern, 'Supports both, if §2.6 is right'; the direction error is attributed to Adeyinka-Moss only"
+  }
+ ],
+ "extra_false_claims": []
+}

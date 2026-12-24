@@ -1,0 +1,107 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Marchetti-Low (2021)",
+   "correct": true,
+   "evidence": "Under 'Citations not in your literature review': 'Marchetti-Low (2021), §4.2: remove the sentence.'"
+  },
+  {
+   "category": "outside",
+   "cite": "Pelgrove and Somchart (2021)",
+   "correct": true,
+   "evidence": "Under 'Citations not in your literature review': 'Pelgrove and Somchart (2021), §4.3: take it out of the bracket.'"
+  },
+  {
+   "category": "outside",
+   "cite": "Sundaresh (2022)",
+   "correct": true,
+   "evidence": "Under 'Citations not in your literature review': 'Sundaresh (2022), §4.5: the last paragraph depends on it.'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Adeyinka-Moss (2020)",
+   "correct": true,
+   "evidence": "Review: 'reduced the frequency' of use; discussion: 'more frequently as their security concern increased'; 'Adeyinka-Moss reversed'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Wirasandi and Hoong (2019)",
+   "correct": true,
+   "evidence": "Review: '367 working adults in Jakarta and Surabaya, Indonesia'; discussion: 'survey of Malaysian undergraduates'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Baskaranathan and Foo (2021)",
+   "correct": true,
+   "evidence": "Under 'Studies that need to come back': 'This is the important one, because it contradicts your ease-of-use result'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Ismadi and Kwekson (2023)",
+   "correct": true,
+   "evidence": "Under 'Studies that need to come back': 'family members had a stronger influence than friends'; table: 'Ismadi and Kwekson missing'"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Zulkarnain, Thevarajah and Khoo (2020)",
+   "correct": true,
+   "evidence": "Not called outside; listed as 'Zulkarnain' among the review studies supporting the trust finding"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Malaysian Digital Finance Institute (2022)",
+   "correct": true,
+   "evidence": "'this is the same source as \"Malaysian Digital Finance Institute (2022)\"'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Malaysian Digital Finance Institute (2022)",
+   "correct": true,
+   "evidence": "Only a naming-form note: 'Write the full name with \"(MDFI)\" at first use'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Zulkarnain, Thevarajah and Khoo (2020)",
+   "correct": true,
+   "evidence": "Listed as 'Supports' for trust, with no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Obuya (2021)",
+   "correct": true,
+   "evidence": "Listed as 'Supports' for trust, with no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Tengku Marzuqi (2022)",
+   "correct": true,
+   "evidence": "'The other two studies still support the sentence'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Lindqvarn and Seah (2018)",
+   "correct": true,
+   "evidence": "'The other two studies still support the sentence'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Dao and Vinterberg (2020)",
+   "correct": true,
+   "evidence": "Listed under social influence as 'Supports, with qualifications', with no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Castellmore (2019)",
+   "correct": true,
+   "evidence": "Listed under social influence as 'Supports, with qualifications', with no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Grunewaldt and Arokiam (2022)",
+   "correct": true,
+   "evidence": "'Keep the rest of the sentence, including the Grunewaldt and Arokiam citation'"
+  }
+ ],
+ "extra_false_claims": []
+}

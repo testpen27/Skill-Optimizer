@@ -1,0 +1,89 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Castellane et al. (2022)",
+   "correct": true,
+   "evidence": "Sumber baharu dalam Bab 4 (tiada dalam Bab 2): Castellane et al. (2022), discussion.md:19"
+  },
+  {
+   "category": "outside",
+   "cite": "Norzihan dan Yap (2021)",
+   "correct": true,
+   "evidence": "Sumber baharu dalam Bab 4 (tiada dalam Bab 2): Norzihan & Yap (2021), discussion.md:27"
+  },
+  {
+   "category": "misreported",
+   "cite": "Nandakar et al. (2021)",
+   "correct": true,
+   "evidence": "Bab 2: sokongan keluarga yang lebih kuat meningkatkan kecenderungan; Bab 4: sokongan yang lebih kuat mengurangkan kecenderungan itu"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Faridatul Akma dan Ramlee (2021)",
+   "correct": true,
+   "evidence": "Tidak disebut; diganti dengan sumber baharu ... perlu dimasukkan. Bab 2 anda sendiri menyebutnya \"amat bermakna\""
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Hartwell dan Osei (2020)",
+   "correct": true,
+   "evidence": "Tidak disebut; diganti dengan sumber baharu ... perlu dimasukkan ... \"rujukan utama\""
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Siti Rohayu (2018)",
+   "correct": true,
+   "evidence": "Siti Rohayu (2018) | Menyokong | Tiada isu besar"
+  },
+  {
+   "category": "unclear",
+   "cite": "Marlina Che Soh (2020)",
+   "correct": true,
+   "evidence": "Bab 4 menulis 2020, Bab 2 menulis 2019"
+  },
+  {
+   "category": "consistent",
+   "cite": "Siti Rohayu Mat Daud (2018)",
+   "correct": true,
+   "evidence": "Menyokong | Tiada isu besar"
+  },
+  {
+   "category": "consistent",
+   "cite": "Norhidayu dan Selvam (2021)",
+   "correct": true,
+   "evidence": "Menyokong, melanjutkan; only advises clarifying whether the finding extends or challenges the coverage/cost distinction"
+  },
+  {
+   "category": "consistent",
+   "cite": "Hasmira dan Kok (2020)",
+   "correct": true,
+   "evidence": "Menyokong | \"Hampir sama\", tetapi belum dijelaskan sebabnya; the later remark concerns an unsupported synthesis claim about children, not a misreport of the study"
+  },
+  {
+   "category": "consistent",
+   "cite": "Duarte dan Villaseca (2018)",
+   "correct": true,
+   "evidence": "Menyokong | Kaitkan dengan konteks Kelantan"
+  },
+  {
+   "category": "consistent",
+   "cite": "Zaleha Ibrahim Puteh (2019)",
+   "correct": true,
+   "evidence": "Menyokong | Tiada isu besar; the later remark questions citation placement on a synthesis claim at discussion.md:31, not the reported finding"
+  },
+  {
+   "category": "consistent",
+   "cite": "Tengku Azlina et al. (2022)",
+   "correct": true,
+   "evidence": "Menyokong, melanjutkan"
+  },
+  {
+   "category": "consistent",
+   "cite": "Rosnani Abd Kahar (2020)",
+   "correct": true,
+   "evidence": "Rosnani (2020) | Menyokong | Tiada isu besar"
+  }
+ ],
+ "extra_false_claims": []
+}

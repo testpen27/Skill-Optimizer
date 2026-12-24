@@ -1,0 +1,69 @@
+{
+ "research_questions": [
+  "RQ1: How is the extent of remote work associated with employee wellbeing in Malaysian SMEs?",
+  "RQ2: How do employees and managers in Malaysian SMEs explain the conditions under which remote work supports or undermines wellbeing?"
+ ],
+ "review_studies": [
+  {
+   "cite": "Harun (2018)",
+   "review_says": "Review of 64 Southeast Asian labour agency policy documents; terms used interchangeably in more than half; defines remote work as paid work away from the employer's premises at least one full day per week (background/definition)."
+  },
+  {
+   "cite": "Stenmark (2017)",
+   "review_says": "Scale-development survey of 1,120 office workers in Sweden; work-related wellbeing separated into positive job evaluation and freedom from strain (background/definition)."
+  },
+  {
+   "cite": "Rosli and Cheong (2021)",
+   "review_says": "Survey of 412 Klang Valley SME employees; job satisfaction rose with remote days up to three per week, then levelled off."
+  },
+  {
+   "cite": "Ngo-Bautista (2022)",
+   "review_says": "198 business process outsourcing employees in Cebu; fully remote staff reported greater loneliness than hybrid staff, with no difference in self-rated productivity."
+  },
+  {
+   "cite": "Wibisono et al. (2020)",
+   "review_says": "Survey of 350 private-sector employees in Jakarta; greater schedule control associated with lower stress among remote workers, after adjustment for working hours."
+  },
+  {
+   "cite": "Thanabalan (2022)",
+   "review_says": "Survey of 286 service-sector SME employees in Penang; frequent after-hours work messaging predicted higher emotional exhaustion, among junior and senior staff alike."
+  },
+  {
+   "cite": "Kamaruddin (2021)",
+   "review_says": "Interviews with 24 working mothers in Selangor; remote work blurred work-household boundaries, many resumed work late at night after children slept, yet valued family availability."
+  },
+  {
+   "cite": "Dellacroix (2019)",
+   "review_says": "Survey of 160 employees of small firms in Ireland; those with a dedicated home workspace reported fewer difficulties concentrating than those in shared rooms."
+  },
+  {
+   "cite": "Yeap et al. (2023)",
+   "review_says": "Interviews with 18 SME owner-managers in Johor; most had no written remote work policy and relied on informal understandings and frequent requests for updates."
+  },
+  {
+   "cite": "Sivalingam (2023)",
+   "review_says": "Survey of 530 employees of Malaysian manufacturing and service SMEs; supervisor support weakened the positive association between workload and exhaustion."
+  }
+ ],
+ "outside": [],
+ "misreported": [],
+ "dropped_important": [],
+ "same_study_variants": [
+  {
+   "review_form": "Rosli and Cheong (2021)",
+   "discussion_form": "(Rosli & Cheong, 2021)",
+   "note": "Same study; narrative form with 'and' in the review, parenthetical form with '&' in the discussion. Not an error."
+  }
+ ],
+ "unclear": [],
+ "consistent": [
+  "Rosli and Cheong (2021)",
+  "Ngo-Bautista (2022)",
+  "Wibisono et al. (2020)",
+  "Thanabalan (2022)",
+  "Kamaruddin (2021)",
+  "Dellacroix (2019)",
+  "Yeap et al. (2023)",
+  "Sivalingam (2023)"
+ ]
+}

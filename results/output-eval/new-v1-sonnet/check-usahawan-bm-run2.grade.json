@@ -1,0 +1,89 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Castellane et al. (2022)",
+   "correct": true,
+   "evidence": "Listed under 'Kajian di luar sorotan': 'Castellane et al. (2022), 4.3'"
+  },
+  {
+   "category": "outside",
+   "cite": "Norzihan dan Yap (2021)",
+   "correct": true,
+   "evidence": "Listed under 'Kajian di luar sorotan': 'Norzihan dan Yap (2021), 4.4'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Nandakar et al. (2021)",
+   "correct": true,
+   "evidence": "'arah terbalik': sorotan 'meningkatkan' vs perbincangan 'mengurangkan'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Faridatul Akma dan Ramlee (2021)",
+   "correct": true,
+   "evidence": "Under 'Kajian sorotan yang tidak dibawa semula': 'anda sebut \"amat bermakna\" bagi objektif kedua'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Hartwell dan Osei (2020)",
+   "correct": true,
+   "evidence": "Under 'Kajian sorotan yang tidak dibawa semula': 'anda sebut \"rujukan utama\" bagi objektif ketiga'"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Siti Rohayu Mat Daud (2018)",
+   "correct": true,
+   "evidence": "'\"Siti Rohayu\" dalam 4.2, \"Siti Rohayu Mat Daud\" dalam sorotan. Seragamkan.'"
+  },
+  {
+   "category": "unclear",
+   "cite": "Marlina Che Soh (2020)",
+   "correct": true,
+   "evidence": "'2019 dalam sorotan, 2020 dalam perbincangan. Sahkan dengan sumber asal.'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Siti Rohayu Mat Daud (2018)",
+   "correct": true,
+   "evidence": "'Talian tidak stabil | 1 | Siti Rohayu | Menyokong'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Norhidayu dan Selvam (2021)",
+   "correct": true,
+   "evidence": "'Data hampir habis | 1 | Norhidayu & Selvam | Menyokong'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Hasmira dan Kok (2020)",
+   "correct": true,
+   "evidence": "'Kemahiran visual lemah | 1 | Hasmira & Kok | Menyokong'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Duarte dan Villaseca (2018)",
+   "correct": true,
+   "evidence": "'Penipuan | 1 | Duarte & Villaseca | Menyokong'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Zaleha Ibrahim Puteh (2019)",
+   "correct": true,
+   "evidence": "'Kekangan masa | 2 | Zaleha | Menyokong'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Tengku Azlina et al. (2022)",
+   "correct": true,
+   "evidence": "'Bantuan anak | 3 | Tengku Azlina | Menyokong, dan anda menambah soal kerapuhan'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Rosnani Abd Kahar (2020)",
+   "correct": true,
+   "evidence": "'WhatsApp dan pelanggan tetap | 3 | Rosnani | Menyokong'"
+  }
+ ],
+ "extra_false_claims": []
+}

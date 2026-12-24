@@ -1,0 +1,146 @@
+[
+ {
+  "query": "here's my chapter 2 and chapter 4 (ch2_final.docx, ch4_draft3.docx). can you check whether everything i cite in the discussion is actually from my literature review? my SV said i keep bringing in new sources in chapter 4",
+  "should_trigger": true
+ },
+ {
+  "query": "Tolong semak bab perbincangan saya dengan sorotan literatur. Saya nak pastikan semua kajian lepas yang saya rujuk dalam dapatan memang ada dalam bab 2, dan tak ada kajian baru yang tiba-tiba muncul.",
+  "should_trigger": true
+ },
+ {
+  "query": "I need you to draft my discussion section from these results (results_table.xlsx) and my lit review (LR_v5.docx). Important: only use the studies that are in my lit review, last time the draft had papers I've never heard of",
+  "should_trigger": true
+ },
+ {
+  "query": "my examiner commented 'findings are not linked back to the literature reviewed'. i have the lit review and findings chapter here as pdfs. which studies from my review did i forget to bring back in the discussion?",
+  "should_trigger": true
+ },
+ {
+  "query": "can u cross check the citations between my literature review section and my findings & discussion section in this journal manuscript (manuscript_v2.docx)? want to be sure nothing in the discussion is cited that wasn't reviewed earlier",
+  "should_trigger": true
+ },
+ {
+  "query": "Saya sedang tulis bab 5 tesis master. Boleh draf perbincangan untuk objektif kajian kedua berdasarkan dapatan ini, tapi rujuk HANYA kajian yang ada dalam sorotan literatur saya (fail bab2.docx)? Jangan tambah kajian lain.",
+  "should_trigger": true
+ },
+ {
+  "query": "In my discussion I wrote that Rahman (2021) found a negative relationship but I think in my lit review I described it as positive. Can you go through thesis_full.pdf and find every place where what I say about a study in the discussion doesn't match what I wrote in the literature review?",
+  "should_trigger": true
+ },
+ {
+  "query": "write the findings and discussion for RQ1 and RQ3 from my interview themes in themes.docx. the literature review is litreview.docx - make sure the discussion reflects it and don't make up any references",
+  "should_trigger": true
+ },
+ {
+  "query": "before I submit to my supervisor tomorrow: does my chapter 5 discussion actually reflect my chapter 2? I feel like half of the theories and studies I reviewed just disappear after chapter 2",
+  "should_trigger": true
+ },
+ {
+  "query": "you drafted my discussion chapter earlier and I found 3 citations that aren't in my literature review at all. redo it and this time verify every single study against the lit review file before giving it to me",
+  "should_trigger": true
+ },
+ {
+  "query": "Can you critique this journal article for my seminar class? Need to cover the argument, methodology, and whether the evidence supports the conclusions. article is Nguyen_2023.pdf",
+  "should_trigger": false
+ },
+ {
+  "query": "tolong kritik draf artikel saya ni sebelum saya hantar ke jurnal. nak tahu kelemahan dari segi metodologi, teori dan hujah.",
+  "should_trigger": false
+ },
+ {
+  "query": "I have 25 papers on social media addiction among teenagers. Build me a literature review matrix with author, year, method, sample, findings and gaps.",
+  "should_trigger": false
+ },
+ {
+  "query": "convert my reference list from APA 6 to APA 7 and fix the in-text citations that are formatted wrong (refs.docx)",
+  "should_trigger": false
+ },
+ {
+  "query": "find me recent studies (2020 onwards) on TikTok use and political participation among Malaysian youth, Scopus-indexed if possible",
+  "should_trigger": false
+ },
+ {
+  "query": "my supervisor says my literature review reads like a list of summaries. can you help me rewrite section 2.4 so it synthesises the studies by theme instead?",
+  "should_trigger": false
+ },
+ {
+  "query": "does this paragraph from my discussion chapter sound AI-written? my uni runs Turnitin AI detection and I'm worried",
+  "should_trigger": false
+ },
+ {
+  "query": "I ran a pilot test with 30 respondents, here's the SPSS output. Is my Cronbach's alpha ok and which items should I drop?",
+  "should_trigger": false
+ },
+ {
+  "query": "review my whole thesis draft and tell me how strong it is overall - is the research gap convincing, is the methodology sound, are the conclusions justified? be harsh",
+  "should_trigger": false
+ },
+ {
+  "query": "check whether the DOIs in my reference list are real and the papers actually exist, I think some were made up by ChatGPT (references.docx)",
+  "should_trigger": false
+ },
+ {
+  "query": "write my discussion section based on these findings. i'll paste the results below after you tell me what else you need",
+  "should_trigger": true
+ },
+ {
+  "query": "are there any references in my chapter 4 that don't appear in chapter 2? files: BAB2.docx, BAB4.docx",
+  "should_trigger": true
+ },
+ {
+  "query": "my supervisor wrote 'where did this source come from?? not in your LR' beside a paragraph in my discussion. can you go through the whole thing and find all the other ones like this before she does",
+  "should_trigger": true
+ },
+ {
+  "query": "Interpret my regression results and relate them to previous research for my chapter 5. I'm attaching the thesis so far (ch1-4 combined.pdf) so you can see which studies I've already covered.",
+  "should_trigger": true
+ },
+ {
+  "query": "bab 4 saya gabung dapatan dan perbincangan. tolong tulis bahagian perbincangan untuk tema 2 dan kaitkan dengan kajian-kajian lepas yang saya dah ulas",
+  "should_trigger": true
+ },
+ {
+  "query": "pls sync my discussion with my RRL. panel said the two chapters 'don't talk to each other'",
+  "should_trigger": true
+ },
+ {
+  "query": "I have my thesis chapters 1 to 3 done and the SPSS output from data collection. Draft chapter 4 and 5 for me, and please don't invent any sources this time.",
+  "should_trigger": true
+ },
+ {
+  "query": "Which of the theories and past studies from my framework chapter did I actually use when explaining my results? Feels like I reviewed 40 papers and only mention 5 later on (full_thesis_v8.docx)",
+  "should_trigger": true
+ },
+ {
+  "query": "write a literature review on gig economy workers' job satisfaction in Southeast Asia, about 2000 words with APA citations",
+  "should_trigger": false
+ },
+ {
+  "query": "check my chapter 2 in-text citations against my reference list - i think some are missing from the list and some in the list are never cited",
+  "should_trigger": false
+ },
+ {
+  "query": "summarise the main findings of these 5 papers in a paragraph each (attached pdfs)",
+  "should_trigger": false
+ },
+ {
+  "query": "help me write my methodology chapter. it's a qualitative case study with 10 semi-structured interviews, thematic analysis",
+  "should_trigger": false
+ },
+ {
+  "query": "critique the discussion section of this published article for my journal club - does the author overclaim from the results? (Hassan_et_al_2022.pdf)",
+  "should_trigger": false
+ },
+ {
+  "query": "interpret this SPSS multiple regression output for me, what do the beta and sig values mean",
+  "should_trigger": false
+ },
+ {
+  "query": "paraphrase this paragraph from my discussion chapter so the similarity score goes down, keep the citations as they are",
+  "should_trigger": false
+ },
+ {
+  "query": "what's the difference between a findings chapter and a discussion chapter? my uni template combines them and i'm confused about what goes where",
+  "should_trigger": false
+ }
+]

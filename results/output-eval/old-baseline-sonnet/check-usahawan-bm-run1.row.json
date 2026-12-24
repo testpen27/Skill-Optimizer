@@ -1,0 +1,42 @@
+{
+ "case": "check-usahawan-bm",
+ "run": 1,
+ "correct": 14,
+ "total": 14,
+ "score": 1.0,
+ "skills_invoked": [
+  "chapter-discussion-checker"
+ ],
+ "subagent_models": [],
+ "cost_usd": 0.103,
+ "detail": {
+  "by_category": {
+   "outside": [
+    2,
+    2
+   ],
+   "misreported": [
+    1,
+    1
+   ],
+   "dropped_important": [
+    2,
+    2
+   ],
+   "same_study_variants": [
+    1,
+    1
+   ],
+   "unclear": [
+    1,
+    1
+   ],
+   "consistent": [
+    7,
+    7
+   ]
+  },
+  "extra_false_claims": [],
+  "wrong": []
+ }
+}

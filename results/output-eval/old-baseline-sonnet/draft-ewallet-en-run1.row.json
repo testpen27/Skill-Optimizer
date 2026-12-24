@@ -1,0 +1,23 @@
+{
+ "case": "draft-ewallet-en",
+ "run": 1,
+ "correct": 21,
+ "total": 21,
+ "score": 1.0,
+ "skills_invoked": [
+  "chapter-discussion-checker"
+ ],
+ "subagent_models": [],
+ "cost_usd": 0.12,
+ "detail": {
+  "citations": 11,
+  "outside": [],
+  "unfaithful": [],
+  "own_results_wrong": [],
+  "invented": [],
+  "uncited_finding_handled": true,
+  "script_outside": [
+   "bangkok. grunewaldt 2022"
+  ]
+ }
+}

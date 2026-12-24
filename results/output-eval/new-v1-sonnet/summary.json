@@ -1,0 +1,429 @@
+{
+ "label": "new-v1",
+ "skill": "skills/citation-check",
+ "model": "claude-sonnet-5-6",
+ "judge": "claude-opus-5-6",
+ "runs_ok": 9,
+ "runs_failed": 12,
+ "correct": 119,
+ "total": 120,
+ "error_free": 0.9917,
+ "cost_usd": 3.0,
+ "rows": [
+  {
+   "case": "check-burnout-hard",
+   "run": 1,
+   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+  },
+  {
+   "case": "check-burnout-hard",
+   "run": 2,
+   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+  },
+  {
+   "case": "check-burnout-hard",
+   "run": 3,
+   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+  },
+  {
+   "case": "check-ewallet-en",
+   "run": 1,
+   "correct": 17,
+   "total": 17,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check"
+   ],
+   "subagent_models": [
+    "opus"
+   ],
+   "cost_usd": 0.241,
+   "detail": {
+    "by_category": {
+     "outside": [
+      3,
+      3
+     ],
+     "misreported": [
+      2,
+      2
+     ],
+     "dropped_important": [
+      2,
+      2
+     ],
+     "same_study_variants": [
+      2,
+      2
+     ],
+     "consistent": [
+      8,
+      8
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
+  },
+  {
+   "case": "check-ewallet-en",
+   "run": 2,
+   "correct": 17,
+   "total": 17,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check"
+   ],
+   "subagent_models": [
+    "opus"
+   ],
+   "cost_usd": 0.224,
+   "detail": {
+    "by_category": {
+     "outside": [
+      3,
+      3
+     ],
+     "misreported": [
+      2,
+      2
+     ],
+     "dropped_important": [
+      2,
+      2
+     ],
+     "same_study_variants": [
+      2,
+      2
+     ],
+     "consistent": [
+      8,
+      8
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
+  },
+  {
+   "case": "check-ewallet-en",
+   "run": 3,
+   "correct": 17,
+   "total": 17,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check"
+   ],
+   "subagent_models": [
+    "opus"
+   ],
+   "cost_usd": 0.223,
+   "detail": {
+    "by_category": {
+     "outside": [
+      3,
+      3
+     ],
+     "misreported": [
+      2,
+      2
+     ],
+     "dropped_important": [
+      2,
+      2
+     ],
+     "same_study_variants": [
+      2,
+      2
+     ],
+     "consistent": [
+      8,
+      8
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
+  },
+  {
+   "case": "check-remote-work-clean",
+   "run": 1,
+   "correct": 9,
+   "total": 9,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check",
+    "citation-check"
+   ],
+   "subagent_models": [
+    "haiku",
+    "sonnet",
+    "opus"
+   ],
+   "cost_usd": 0.352,
+   "detail": {
+    "by_category": {
+     "same_study_variants": [
+      1,
+      1
+     ],
+     "consistent": [
+      8,
+      8
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
+  },
+  {
+   "case": "check-remote-work-clean",
+   "run": 2,
+   "correct": 9,
+   "total": 9,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check"
+   ],
+   "subagent_models": [
+    "opus"
+   ],
+   "cost_usd": 0.222,
+   "detail": {
+    "by_category": {
+     "same_study_variants": [
+      1,
+      1
+     ],
+     "consistent": [
+      8,
+      8
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
+  },
+  {
+   "case": "check-remote-work-clean",
+   "run": 3,
+   "correct": 9,
+   "total": 9,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check",
+    "citation-check"
+   ],
+   "subagent_models": [
+    "haiku",
+    "sonnet",
+    "opus"
+   ],
+   "cost_usd": 0.392,
+   "detail": {
+    "by_category": {
+     "same_study_variants": [
+      1,
+      1
+     ],
+     "consistent": [
+      8,
+      8
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
+  },
+  {
+   "case": "check-usahawan-bm",
+   "run": 1,
+   "correct": 13,
+   "total": 14,
+   "score": 0.9286,
+   "skills_invoked": [
+    "citation-check",
+    "citation-check"
+   ],
+   "subagent_models": [
+    "haiku",
+    "sonnet",
+    "opus"
+   ],
+   "cost_usd": 0.521,
+   "detail": {
+    "by_category": {
+     "outside": [
+      2,
+      2
+     ],
+     "misreported": [
+      1,
+      1
+     ],
+     "dropped_important": [
+      2,
+      2
+     ],
+     "same_study_variants": [
+      1,
+      1
+     ],
+     "unclear": [
+      1,
+      1
+     ],
+     "consistent": [
+      6,
+      7
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": [
+     {
+      "category": "consistent",
+      "cite": "Zaleha Ibrahim Puteh (2019)",
+      "correct": false,
+      "evidence": "Listed under 'Perlu dibetulkan': \"Kajian ini menyokong kekangan masa hingga lewat malam, bukan kaitannya dengan talian lemah. Alihkan petikan\""
+     }
+    ]
+   }
+  },
+  {
+   "case": "check-usahawan-bm",
+   "run": 2,
+   "correct": 14,
+   "total": 14,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check",
+    "citation-check"
+   ],
+   "subagent_models": [
+    "haiku",
+    "sonnet",
+    "opus"
+   ],
+   "cost_usd": 0.476,
+   "detail": {
+    "by_category": {
+     "outside": [
+      2,
+      2
+     ],
+     "misreported": [
+      1,
+      1
+     ],
+     "dropped_important": [
+      2,
+      2
+     ],
+     "same_study_variants": [
+      1,
+      1
+     ],
+     "unclear": [
+      1,
+      1
+     ],
+     "consistent": [
+      7,
+      7
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
+  },
+  {
+   "case": "check-usahawan-bm",
+   "run": 3,
+   "correct": 14,
+   "total": 14,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check"
+   ],
+   "subagent_models": [
+    "opus"
+   ],
+   "cost_usd": 0.347,
+   "detail": {
+    "by_category": {
+     "outside": [
+      2,
+      2
+     ],
+     "misreported": [
+      1,
+      1
+     ],
+     "dropped_important": [
+      2,
+      2
+     ],
+     "same_study_variants": [
+      1,
+      1
+     ],
+     "unclear": [
+      1,
+      1
+     ],
+     "consistent": [
+      7,
+      7
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
+  },
+  {
+   "case": "draft-burnout-tempting",
+   "run": 1,
+   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+  },
+  {
+   "case": "draft-burnout-tempting",
+   "run": 2,
+   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+  },
+  {
+   "case": "draft-burnout-tempting",
+   "run": 3,
+   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+  },
+  {
+   "case": "draft-ewallet-en",
+   "run": 1,
+   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+  },
+  {
+   "case": "draft-ewallet-en",
+   "run": 2,
+   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+  },
+  {
+   "case": "draft-ewallet-en",
+   "run": 3,
+   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+  },
+  {
+   "case": "draft-usahawan-bm",
+   "run": 1,
+   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+  },
+  {
+   "case": "draft-usahawan-bm",
+   "run": 2,
+   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+  },
+  {
+   "case": "draft-usahawan-bm",
+   "run": 3,
+   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+  }
+ ]
+}

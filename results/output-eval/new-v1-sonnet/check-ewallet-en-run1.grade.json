@@ -1,0 +1,107 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Marchetti-Low (2021)",
+   "correct": true,
+   "evidence": "Under 'Studies not in your literature review': 'Marchetti-Low (2021) | 4.2, complaints handling | Add to the review, or delete the sentence'"
+  },
+  {
+   "category": "outside",
+   "cite": "Pelgrove and Somchart (2021)",
+   "correct": true,
+   "evidence": "Under 'Studies not in your literature review': 'Pelgrove & Somchart (2021) | 4.3, list of supporting studies'"
+  },
+  {
+   "category": "outside",
+   "cite": "Sundaresh (2022)",
+   "correct": true,
+   "evidence": "Under 'Studies not in your literature review': 'Sundaresh (2022) | 4.5, fingerprint confirmation'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Adeyinka-Moss (2020)",
+   "correct": true,
+   "evidence": "Review: 'greater security concern reduced the frequency'; discussion: 'more frequently as their security concern increased'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Wirasandi and Hoong (2019)",
+   "correct": true,
+   "evidence": "Review: '367 working adults in Jakarta and Surabaya, Indonesia'; discussion: 'their survey of Malaysian undergraduates'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Baskaranathan and Foo (2021)",
+   "correct": true,
+   "evidence": "'This is the most important omission. Your review calls it \"directly relevant\", and it disagrees with your result, but 4.3 cites only supporting studies.'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Ismadi and Kwekson (2023)",
+   "correct": true,
+   "evidence": "Under 'Studies to bring back': 'Your review calls it the most specific Malaysian evidence on this question. It found that family had a stronger influence than friends'"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Zulkarnain, Thevarajah and Khoo (2020) / Zulkarnain et al. (2020)",
+   "correct": true,
+   "evidence": "Not called outside; listed under 'Review studies' for RQ1 as 'Zulkarnain et al.' with relation 'Supports'"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Malaysian Digital Finance Institute (2022) / MDFI (2022)",
+   "correct": true,
+   "evidence": "Not called outside; '\"MDFI\" also needs to be introduced in the review as the abbreviation for Malaysian Digital Finance Institute'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Malaysian Digital Finance Institute (2022)",
+   "correct": true,
+   "evidence": "No accusation; only a minor note that active versus held account measures 'differ slightly' and that the abbreviation should be introduced"
+  },
+  {
+   "category": "consistent",
+   "cite": "Zulkarnain, Thevarajah and Khoo (2020)",
+   "correct": true,
+   "evidence": "Listed as a review study for RQ1, 'Supports'; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Obuya (2021)",
+   "correct": true,
+   "evidence": "Listed as a review study for RQ1, 'Supports'; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Tengku Marzuqi (2022)",
+   "correct": true,
+   "evidence": "Listed as a review study for RQ2; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Lindqvarn and Seah (2018)",
+   "correct": true,
+   "evidence": "Listed as a review study for RQ2; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Dao and Vinterberg (2020)",
+   "correct": true,
+   "evidence": "'Supports (Dao)'; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Castellmore (2019)",
+   "correct": true,
+   "evidence": "'Castellmore helps explain the small effect'; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Grunewaldt and Arokiam (2022)",
+   "correct": true,
+   "evidence": "Listed as a review study for RQ4, 'Supports'; no accusation"
+  }
+ ],
+ "extra_false_claims": []
+}

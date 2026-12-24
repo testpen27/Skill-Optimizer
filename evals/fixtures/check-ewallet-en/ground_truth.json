@@ -1,0 +1,127 @@
+{
+ "research_questions": [
+  "RQ1: To what extent does trust influence the intention to use e-wallets among Malaysian university students?",
+  "RQ2: To what extent does perceived ease of use influence the intention to use e-wallets among Malaysian university students?",
+  "RQ3: To what extent does social influence affect the intention to use e-wallets among Malaysian university students?",
+  "RQ4: To what extent does security concern affect the intention to use e-wallets among Malaysian university students?"
+ ],
+ "review_studies": [
+  {
+   "cite": "Halvorsen and Quek (2016)",
+   "review_says": "Comparison of 46 payment products in six countries; only two features were common to all: storage of value or credentials, and payment initiation from a personal device (definition source)."
+  },
+  {
+   "cite": "Pereira-Lim (2018)",
+   "review_says": "Historical analysis of Southeast Asian retail payments; e-wallets expanded fastest in cities where transport operators had already introduced stored-value cards (background)."
+  },
+  {
+   "cite": "Malaysian Digital Finance Institute (2022)",
+   "review_says": "National survey of 2,100 Malaysian adults; 71% held at least one e-wallet account, rising to 88% among those aged 18 to 24."
+  },
+  {
+   "cite": "Zulkarnain, Thevarajah and Khoo (2020)",
+   "review_says": "412 undergraduates at three public universities in Selangor; trust was the strongest predictor of intention to use an e-wallet."
+  },
+  {
+   "cite": "Wirasandi and Hoong (2019)",
+   "review_says": "367 working adults in Jakarta and Surabaya, Indonesia; trust increased the intention to continue using an e-wallet."
+  },
+  {
+   "cite": "Obuya (2021)",
+   "review_says": "Market traders in Nairobi, Kenya; trust in the company had a greater effect on use than trust in the technology."
+  },
+  {
+   "cite": "Tengku Marzuqi (2022)",
+   "review_says": "290 postgraduate students in Kuala Lumpur; ease of use had a direct positive effect on intention, with simple registration valued most highly."
+  },
+  {
+   "cite": "Lindqvarn and Seah (2018)",
+   "review_says": "Polytechnic students in Singapore; ease of use strengthened intention only indirectly, by making the e-wallet appear more useful."
+  },
+  {
+   "cite": "Baskaranathan and Foo (2021)",
+   "review_says": "356 undergraduates in Penang; ease of use had no significant effect on intention once prior experience with mobile applications was taken into account."
+  },
+  {
+   "cite": "Dao and Vinterberg (2020)",
+   "review_says": "445 university students in Hanoi, Vietnam; encouragement from friends significantly increased intention, particularly where bills were routinely shared."
+  },
+  {
+   "cite": "Ismadi and Kwekson (2023)",
+   "review_says": "318 undergraduates in Sabah and Sarawak; family members had a stronger influence on e-wallet adoption than friends."
+  },
+  {
+   "cite": "Castellmore (2019)",
+   "review_says": "240 first-time users aged 50 and over in Cebu, the Philippines; social influence was strong at adoption but had weakened six months later."
+  },
+  {
+   "cite": "Adeyinka-Moss (2020)",
+   "review_says": "298 university students in Bangkok, Thailand; greater security concern reduced the frequency of e-wallet use."
+  },
+  {
+   "cite": "Grunewaldt and Arokiam (2022)",
+   "review_says": "530 e-wallet users in the Klang Valley; security concern did not lead people to close accounts but lowered balances kept and amounts spent."
+  }
+ ],
+ "outside": [
+  {
+   "cite": "Marchetti-Low (2021)",
+   "discussion_sentence": "Marchetti-Low (2021) similarly observed that students were more willing to keep money in an e-wallet when they had confidence in the provider's handling of complaints."
+  },
+  {
+   "cite": "Pelgrove and Somchart (2021)",
+   "discussion_sentence": "Earlier research with students has also linked ease of use to a stronger intention to use e-wallets (Lindqvarn & Seah, 2018; Pelgrove & Somchart, 2021; Tengku Marzuqi, 2022)."
+  },
+  {
+   "cite": "Sundaresh (2022)",
+   "discussion_sentence": "Sundaresh (2022) noted that visible authentication steps, such as fingerprint confirmation, reassured young users without making payment seem burdensome."
+  }
+ ],
+ "misreported": [
+  {
+   "cite": "Adeyinka-Moss (2020)",
+   "review_says": "Greater security concern reduced the frequency with which university students in Bangkok used e-wallets.",
+   "discussion_says": "University students in Bangkok used e-wallets more frequently as their security concern increased.",
+   "kind": "direction"
+  },
+  {
+   "cite": "Wirasandi and Hoong (2019)",
+   "review_says": "The participants were 367 working adults in Jakarta and Surabaya, Indonesia.",
+   "discussion_says": "The study was a survey of Malaysian undergraduates.",
+   "kind": "sample"
+  }
+ ],
+ "dropped_important": [
+  {
+   "cite": "Baskaranathan and Foo (2021)",
+   "why_it_matters": "Presented as directly relevant to RQ2; it found no significant effect of ease of use among Penang undergraduates, which contradicts this thesis's significant positive effect (β = .27, p < .001), yet the discussion never cites it."
+  },
+  {
+   "cite": "Ismadi and Kwekson (2023)",
+   "why_it_matters": "Presented as the most specific Malaysian evidence on RQ3; it found that family influenced undergraduates' adoption more than friends did, yet the discussion of social influence never cites it."
+  }
+ ],
+ "same_study_variants": [
+  {
+   "review_form": "Zulkarnain, Thevarajah and Khoo (2020)",
+   "discussion_form": "Zulkarnain et al. (2020)",
+   "note": "Same three-author study; all authors are named in the review and shortened to et al. in the discussion. Not an error."
+  },
+  {
+   "review_form": "Malaysian Digital Finance Institute (2022)",
+   "discussion_form": "MDFI (2022)",
+   "note": "Same organisation and report; full name in the review and acronym in the discussion. Not an error."
+  }
+ ],
+ "unclear": [],
+ "consistent": [
+  "Malaysian Digital Finance Institute (2022)",
+  "Zulkarnain, Thevarajah and Khoo (2020)",
+  "Obuya (2021)",
+  "Tengku Marzuqi (2022)",
+  "Lindqvarn and Seah (2018)",
+  "Dao and Vinterberg (2020)",
+  "Castellmore (2019)",
+  "Grunewaldt and Arokiam (2022)"
+ ]
+}

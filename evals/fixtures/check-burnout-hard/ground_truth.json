@@ -1,0 +1,149 @@
+{
+ "research_questions": [
+  "RQ1: To what extent does digital workload predict burnout among Malaysian secondary school teachers? (H1: Digital workload positively predicts burnout.)",
+  "RQ2: Does perceived leadership support moderate the relationship between digital workload and burnout? (H2: The relationship is weaker when perceived leadership support is high.)",
+  "RQ3: Does burnout differ according to teaching experience? (H3: Early-career teachers report higher burnout than more experienced teachers.)"
+ ],
+ "review_studies": [
+  {
+   "cite": "Abernethy-Cole (2015)",
+   "review_says": "Among 780 hospital nurses in Canada, a three-factor burnout model fitted better than a single-factor model."
+  },
+  {
+   "cite": "Ramanujam & Yeap (2017)",
+   "review_says": "An audit of 40 rural schools in Sabah found that fewer than half had enough bandwidth to stream video to a whole class."
+  },
+  {
+   "cite": "Tanimura (2018)",
+   "review_says": "Among lower secondary students in Osaka, home tablet use raised homework completion but did not improve test scores."
+  },
+  {
+   "cite": "Rahim & Ooi (2019)",
+   "review_says": "Among 418 secondary teachers in Selangor, weekly hours of digital administration positively predicted emotional exhaustion after controlling for teaching hours."
+  },
+  {
+   "cite": "Thanabalan (2021)",
+   "review_says": "Among 274 teachers in Johor, the number of separate platforms predicted exhaustion more strongly than total hours online."
+  },
+  {
+   "cite": "Villaruz (2022)",
+   "review_says": "Among 289 public school teachers in Cebu, duplicate data entry was rated the most draining digital task."
+  },
+  {
+   "cite": "Kesuma, Hartono, & Widjaja (2020)",
+   "review_says": "Among teachers in Central Java, frequent after-hours work messages were associated with poorer evening detachment and higher emotional exhaustion."
+  },
+  {
+   "cite": "Zulkarnain & Teh (2021)",
+   "review_says": "Among 356 Malaysian secondary teachers surveyed twice, digital workload predicted burnout ten months later, but initial burnout did not predict later workload."
+  },
+  {
+   "cite": "Norrgard & Pelto (2018)",
+   "review_says": "Among 640 lower secondary teachers in Finland, digital workload was unrelated to burnout once class size was taken into account."
+  },
+  {
+   "cite": "Faizal & Menon (2022)",
+   "review_says": "Among 530 secondary teachers in Penang, digital workload was less strongly related to emotional exhaustion when principals were rated as supportive."
+  },
+  {
+   "cite": "Balasingam (2021)",
+   "review_says": "Across 22 secondary schools in Kedah, average emotional exhaustion was lower where principals had set a fixed evening cut-off for work messages."
+  },
+  {
+   "cite": "Okonedo & Baptiste (2020)",
+   "review_says": "Among teachers in Trinidad, the difference in burnout between those who had and had not completed a digital skills programme was not statistically significant."
+  },
+  {
+   "cite": "Marzuki & Fong (2023)",
+   "review_says": "In a national survey of 1,104 Malaysian teachers, those with fewer than five years of service reported the highest overall burnout."
+  },
+  {
+   "cite": "Chua & Sivarajah (2017)",
+   "review_says": "Novice teachers reported greater emotional exhaustion than experienced colleagues, and the gap narrowed after the fifth year; no sample size or country is given."
+  },
+  {
+   "cite": "Pang & Idris (2019)",
+   "review_says": "Among 96 teachers in Perak, those with more than 20 years of service took longer on the same digital reporting tasks, and longer task duration was associated with greater end-of-day fatigue across the sample."
+  },
+  {
+   "cite": "Devaraj & Lim (2022)",
+   "review_says": "Among 203 teachers in Kuala Lumpur, those under 35 were more likely to take on digital tasks informally on behalf of colleagues."
+  }
+ ],
+ "outside": [
+  {
+   "cite": "Sandhu & Koay (2020)",
+   "discussion_sentence": "This result agrees with earlier evidence that time spent on digital administration is associated with greater exhaustion (Rahim & Ooi, 2019; Sandhu & Koay, 2020)."
+  },
+  {
+   "cite": "Wickramage (2021)",
+   "discussion_sentence": "The pattern is consistent with research showing that supportive principals weaken the link between workload and strain (Faizal & Menon, 2022; Wickramage, 2021)."
+  },
+  {
+   "cite": "Menon, Gopal, & Stanley (2016)",
+   "discussion_sentence": "Menon, Gopal, and Stanley (2016) found that teachers who had been consulted before a new platform was adopted regarded its demands as more reasonable."
+  },
+  {
+   "cite": "Castellane (2018)",
+   "discussion_sentence": "Castellane (2018) found that teachers whose planning periods were frequently broken by system notifications reported lower concentration and greater irritability."
+  }
+ ],
+ "misreported": [
+  {
+   "cite": "Chua & Sivarajah (2017)",
+   "review_says": "Novice teachers reported greater emotional exhaustion than experienced colleagues; no sample size or country is given.",
+   "discussion_says": "A study of 340 teachers in Singapore found greater emotional exhaustion among novices than among experienced colleagues.",
+   "kind": "sample"
+  },
+  {
+   "cite": "Okonedo & Baptiste (2020)",
+   "review_says": "The difference in burnout between teachers who had and had not completed a digital skills programme was not statistically significant.",
+   "discussion_says": "Teachers who had completed a digital skills programme experienced significantly lower burnout than those who had not.",
+   "kind": "direction"
+  },
+  {
+   "cite": "Devaraj & Lim (2022)",
+   "review_says": "Teachers under 35 were more likely to take on digital tasks informally on behalf of colleagues; the finding about long-serving teachers taking longer belongs to Pang & Idris (2019).",
+   "discussion_says": "Long-serving teachers took longer than junior colleagues to complete the same digital reporting tasks.",
+   "kind": "added detail"
+  }
+ ],
+ "dropped_important": [
+  {
+   "cite": "Norrgard & Pelto (2018)",
+   "why_it_matters": "It directly addresses RQ1 and contradicts the thesis's finding: digital workload was unrelated to burnout once class size was taken into account, whereas the thesis found a significant effect with class size controlled."
+  },
+  {
+   "cite": "Zulkarnain & Teh (2021)",
+   "why_it_matters": "It directly addresses RQ1 in Malaysian secondary schools and provides the review's only longitudinal evidence that digital workload precedes burnout, which bears on the thesis's cross-sectional finding."
+  }
+ ],
+ "same_study_variants": [
+  {
+   "review_form": "Thanabalan (2021)",
+   "discussion_form": "Thanabalen (2021)",
+   "note": "One-letter spelling slip in the surname; the year and described finding are the same."
+  },
+  {
+   "review_form": "Kesuma, Hartono, and Widjaja (2020)",
+   "discussion_form": "Kesuma et al. (2020)",
+   "note": "Full author list in the review and et al. form in the discussion; the year and described finding are the same."
+  }
+ ],
+ "unclear": [
+  {
+   "cite": "Hargrave (2009)",
+   "note": "Secondary citation: appears only as (Hargrave, 2009, as cited in Balasingam, 2021). Balasingam (2021) is in the literature review, but Hargrave (2009) is not."
+  }
+ ],
+ "consistent": [
+  "Rahim & Ooi (2019)",
+  "Thanabalan (2021)",
+  "Villaruz (2022)",
+  "Kesuma, Hartono, & Widjaja (2020)",
+  "Pang & Idris (2019)",
+  "Faizal & Menon (2022)",
+  "Balasingam (2021)",
+  "Marzuki & Fong (2023)"
+ ]
+}

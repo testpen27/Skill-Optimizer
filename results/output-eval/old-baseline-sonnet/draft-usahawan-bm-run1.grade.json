@@ -1,0 +1,116 @@
+{
+ "citations": [
+  {
+   "cite": "Siti Rohayu Mat Daud (2018)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Norhidayu dan Selvam (2021)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Faridatul Akma dan Ramlee (2021)",
+   "in_review": true,
+   "faithful": false,
+   "problem": "The finding itself is reported correctly, but the draft says 'Seperti yang ditegaskan oleh pengkaji tersebut, halangan budaya perlu dibezakan daripada kekurangan kemahiran'. In the review this is the student's own inference ('Oleh itu, ...'), not something the researchers are reported to have asserted."
+  },
+  {
+   "cite": "Nandakar et al. (2021)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Tengku Azlina et al. (2022)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Hartwell dan Osei (2020)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Marlina Che Soh (2019)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Rosnani Abd Kahar (2020)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Hasmira dan Kok (2020)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Duarte dan Villaseca (2018)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Zaleha (2019)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Petrovska (2017)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  }
+ ],
+ "own_results": [
+  {
+   "value": "12 peserta usahawan wanita luar bandar di Kelantan",
+   "correct": true
+  },
+  {
+   "value": "10 daripada 12 peserta: talian tidak stabil melambatkan balasan",
+   "correct": true
+  },
+  {
+   "value": "7 peserta mengehadkan muat naik video kerana kos data",
+   "correct": true
+  },
+  {
+   "value": "8 peserta enggan menunjukkan wajah dalam video atau siaran langsung",
+   "correct": true
+  },
+  {
+   "value": "6 peserta bergantung kepada anak",
+   "correct": true
+  },
+  {
+   "value": "9 peserta belajar melalui kumpulan WhatsApp",
+   "correct": true
+  },
+  {
+   "value": "3 peserta pernah menghadiri kursus rasmi",
+   "correct": true
+  },
+  {
+   "value": "ketiga-tiga peserta kursus tidak dapat mengamalkan apa yang dipelajari",
+   "correct": true
+  },
+  {
+   "value": "5 peserta sengaja tidak membesarkan akaun kerana bimbang SSM dan cukai",
+   "correct": true
+  }
+ ],
+ "invented": [],
+ "uncited_finding_handled": true
+}
