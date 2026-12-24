@@ -18,7 +18,10 @@ is a different job (search strings, PRISMA, downloads); say so if asked.
 | A **concept matrix** | Concept matrix, papers by concepts | `references/concept-matrix.md` |
 
 - One matrix per request. Never build the synthesis or concept matrix unless
-  the user asks for it by name; offer it in one line after the LRM at most.
+  the user asks for it by name.
+- **After an LRM is delivered, offer the deep check once** (`references/lrm.md`,
+  step 9): a question card if the session can show one, else one line. The user
+  decides; never run it unasked.
 - Synthesis and concept matrices reuse the LRM's paper codes (P01, P02, ...),
   so build or load the LRM first when both are wanted. They are added as
   extra sheets to the same workbook, never as separate files.
@@ -82,12 +85,13 @@ if the user asks for one.
   `model-routing.md`: read first for any matrix. `overclaim-pairing.md`,
   `verifier-prompt.md`, `gap-list.md`: read when you reach that step.
 - `prompts/`: the exact instructions for each helper (`reader.md`, `pairing.md`,
-  `verifier.md`, `synthesis.md`, `gap_writer.md`, `gap_checker.md`). Point the
+  `verifier.md`, `synthesis.md`, `gap_writer.md`, `gap_checker.md`, `deep_check.md`). Point the
   helper at the file; you do not need to read it yourself, except `reader.md`
   when the chat reads the paper.
 - `scripts/`: `extract_text.py`, `crossref_check.py`, `scimago_quartile.py`,
   `prepare_helper_inputs.py`, `merge_papers.py`, `check_evidence.py`,
-  `apply_overclaims.py`, `apply_verdicts.py`, `apply_gaps.py`, `build_lrm.py`;
+  `apply_overclaims.py`, `apply_verdicts.py`, `apply_gaps.py`,
+  `apply_deep_check.py`, `build_lrm.py`;
   `build_synthesis.py` and `build_concept.py` only on request.
 - `examples/`: illustrative inputs. The made-up rows are labelled as such;
   never copy them into a user's matrix.

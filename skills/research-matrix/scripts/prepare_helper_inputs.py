@@ -3,13 +3,15 @@
 
     python3 prepare_helper_inputs.py lrm.json --kind pairing --out pairing_in/
     python3 prepare_helper_inputs.py lrm.json --kind verify  --out verify_in/ --papers papers
+    python3 prepare_helper_inputs.py lrm.json --kind deep    --out deep_in/ --papers papers
     python3 prepare_helper_inputs.py lrm.json --kind gaps    --out gaps_in/ --title "Research title"
     python3 prepare_helper_inputs.py lrm.json --kind synthesis --out synth_in/ --title "Research title"
 
 pairing and verify write one <id>.json per paper (the formats in
 references/overclaim-pairing.md and references/verifier-prompt.md); gaps writes
 one gap_input.json for the whole set (references/gap-list.md); synthesis writes one
-synthesis_input.json (prompts/synthesis.md). The session never
+synthesis_input.json (prompts/synthesis.md); deep writes one <id>.json per paper that was not
+read from its abstract only and has a saved text (prompts/deep_check.md). The session never
 re-types these: that costs output tokens and is a chance to change a word.
 
 With --papers, verify gives each methodology, results, discussion and limitations quote its
@@ -28,7 +30,7 @@ import os
 import sys
 
 from check_evidence import context_of, missing_group, paper_text
-from common import clean_doi, fold, scrub, split_sentences
+from common import clean_doi, fold, is_retracted, scrub, split_sentences
 
 COLS = ["introduction", "methodology", "theory", "results", "discussion", "limitations"]
 PAIR_COLS = COLS[:5]
@@ -54,9 +56,10 @@ def sentences(p, cols):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("lrm")
-    ap.add_argument("--kind", required=True, choices=["pairing", "verify", "gaps", "synthesis"])
+    ap.add_argument("--kind", required=True, choices=["pairing", "verify", "gaps", "synthesis", "deep"])
     ap.add_argument("--out", required=True)
     ap.add_argument("--title", default="")
+    ap.add_argument("--keep-retracted", action="store_true", help="count retracted papers in the synthesis and gaps (only if the user asks)")
     ap.add_argument("--papers", help="folder of saved paper texts; adds each quote's context to the verify input")
     a = ap.parse_args(argv)
     try:
@@ -67,6 +70,11 @@ def main(argv=None):
     os.makedirs(a.out, exist_ok=True)
     papers = data.get("papers") or []
     n = 0
+    if a.kind in ("gaps", "synthesis") and not a.keep_retracted:
+        gone = [p for p in papers if is_retracted(p)]
+        if gone:
+            papers = [p for p in papers if not is_retracted(p)]
+            print(f"left out, retracted: {', '.join(pid(p) for p in gone)} (the row stays in the matrix, marked red)")
     if a.kind == "gaps":
         obj = {"title": a.title or data.get("title") or "",
                "papers": [{"id": pid(p), "year": p.get("year"), "type": p.get("type"),
@@ -82,6 +90,26 @@ def main(argv=None):
                               for k in ("methodology", "theory", "results", "discussion")}} for p in papers]}
         json.dump(obj, open(os.path.join(a.out, "synthesis_input.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(f"wrote synthesis_input.json ({len(papers)} papers)")
+        return 0
+    if a.kind == "deep":
+        if not a.papers:
+            print("Error: --kind deep needs --papers, the folder of saved paper texts", file=sys.stderr)
+            return 1
+        ids, skipped = [], []
+        for p in papers:
+            sents = sentences(p, COLS)
+            why = ("abstract only" if p.get("source_basis") == "abstract only" else
+                   "no saved text" if not paper_text(a.papers, p)[0] else None if sents else "empty row")
+            if why:
+                skipped.append(f"{pid(p)} ({why})")
+                continue
+            obj = {"id": pid(p), "type": p.get("type"), "sentences": sents,
+                   "empty_cells": [c for c in COLS if not (p.get(c) or "").strip()]}
+            json.dump(obj, open(os.path.join(a.out, f"{pid(p)}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+            ids.append(pid(p))
+        print(f"wrote {len(ids)} deep-check input file(s) to {a.out}: {', '.join(ids)}")
+        if skipped:
+            print(f"skipped, nothing to reread: {', '.join(skipped)}")
         return 0
     for p in papers:
         ev = p.get("evidence") or {}

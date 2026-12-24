@@ -31,7 +31,10 @@ record. Do not add one.
 ## Steps
 
 1. **Collect the papers.** Take what the user gives you. Every journal paper
-   should have a DOI; ask for it if missing. Thesis, preprint and conference
+   should have a DOI; ask for it if missing. For a paper given only by DOI or
+   link, open its publisher or repository page: if the full text is free to read,
+   save the page or PDF and read that; if not, read the abstract, set
+   `source_basis` to "abstract only" and ask the user for the PDF. Thesis, preprint and conference
    papers get "N/A (thesis/preprint/conference)" as quartile.
 2. **Start `lrm.json`.** Format at the top of `scripts/build_lrm.py`. Put the
    DOI in each paper, and a short stable `id` (`tufekci2013`). Authors are
@@ -46,7 +49,11 @@ record. Do not add one.
    only reported. The title is never overwritten. If the sandbox blocks
    `api.crossref.org`, scrape `https://api.crossref.org/works/<doi>` with
    Firecrawl, save each result as `<doi with / replaced by _>.json` in a
-   folder, and add `--offline <folder>`.
+   folder, and add `--offline <folder>`. If the tool puts its result in a file, copy
+   that file, checking that the DOI inside is the right one: the folder may hold
+   results of other fetches. An arXiv DOI (`10.48550/...`) is registered with
+   DataCite, not Crossref: without network, fetch `https://api.datacite.org/dois/<doi>`
+   instead and save it the same way.
    The same lookup reads the record's **retraction and correction notices**
    (Crossref's `updated-by` field, fed by the Retraction Watch database) into
    `notices`. A retracted paper gets a red code cell and a red "RETRACTED
@@ -54,10 +61,14 @@ record. Do not add one.
    an amber line. Tell the user straight away if a paper is retracted and let
    them decide what to do with it. No notice means none was found, not a
    guarantee: Retraction Watch is most complete for retractions and less so
-   for corrections.
+   for corrections. Unless the user says otherwise, the row stays, marked red, and the
+   scripts leave the paper out of the synthesis and the gap list, because its findings
+   no longer count as evidence (`--keep-retracted` on both scripts puts it back).
    It also reports a **preprint whose published version exists**, and `--check`
    later warns when the same work is in the list twice. Ask the user which version
-   to keep; never merge or drop one yourself.
+   to keep; never merge or drop one yourself. Until they answer, the row cites the
+   version that was read, and the published one is named beside it. arXiv records
+   often lack that link, so search the title once for a published version.
 4. **Look up the quartile.** For each journal paper:
    ```
    python3 scripts/scimago_quartile.py --issn <issn> --year <publication year> --category "<user's field>"
@@ -107,7 +118,7 @@ record. Do not add one.
    script lists, fix by hand any rewording it refused, and settle every "CHECK THE
    GROUP" line from the paper before going on. Only then draft the table in
    chat for the user (same columns), so they can correct it before the workbook
-   is built.
+   is built; go straight on if nobody can answer.
 7. **Synthesis paragraph and gap list**, both from the verified rows.
    The paragraph (`opus`, `prompts/synthesis.md`) covers recurring theories,
    dominant methods, quartile balance and what the findings agree or differ on; it
@@ -137,6 +148,34 @@ record. Do not add one.
    or open the `LRM` sheet and look at it before sharing. If the paper list
    changes, rebuild the draft and the workbook together; the build replaces the
    `Summary` and `LRM` sheets and keeps any other sheets.
+9. **Offer the deep check, once, after the workbook is shared.** Offer it only for
+   the LRM, and only when at least one paper was read in full. Use a question card
+   if the session has a tool for asking the user a question (`AskUserQuestion`);
+   otherwise end the message with the question on its own line:
+
+   > Do you want a deep check? A stronger model rereads each full paper against
+   > its row and corrects what it can prove. It takes a few more minutes and
+   > uses roughly half as much again as building the matrix did.
+
+   Without helpers (no `Agent` tool) write "I reread" instead of "A stronger model
+   rereads": it is then a second reading by the same model.
+   The two choices are "Yes, run it" and "No, keep it as it is". Wait for the answer:
+   **never run it unasked**, and never ask again after a no. If the user asked for it
+   from the start, run it after step 7 and skip the offer.
+   ```
+   python3 scripts/prepare_helper_inputs.py lrm.json --kind deep --out deep_in/ --papers papers
+   python3 scripts/apply_deep_check.py lrm.json --from deep_out/ --papers papers
+   python3 scripts/check_evidence.py lrm.json --papers papers --write
+   ```
+   Between the first two commands, start the helper (`opus`, up to 3 papers each,
+   `prompts/deep_check.md`; never the helper that verified the rows). The script applies a
+   correction only if its quotes are in the paper and its words and numbers come from
+   them. Settle each REFUSED line from the paper yourself. Its last line says whether the
+   synthesis, the gap list or neither must be written again (step 7); then rebuild. Results
+   cells may pass the 60-word aim after a deep check (up to about 90): leave them.
+   Tell the user what changed: each major correction (before and after), the number
+   of minor ones, and every "paper conflict", where the paper contradicts itself.
+   A deep check finds more, not everything: never call the matrix error-free.
 
 ## What the workbook states about itself
 

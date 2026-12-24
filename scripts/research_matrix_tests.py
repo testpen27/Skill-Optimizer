@@ -495,6 +495,86 @@ ok("evidence: numbers the paper spells out count as numbers",
 import build_lrm as BL
 ok("workbook: two authors in a sentence are joined with 'and' (APA 7)", BL.short_cite({"authors": ["Tan, A.", "Lee, B."], "year": 2024}) == "Tan and Lee (2024)")
 ok("workbook: the year range comes from the papers when none is given", BL.year_span([{"year": 2026}, {"year": "2021"}, {}]) == "2021-2026" and BL.year_span([]) == "")
+# ---- bugs found by the end-to-end run of 2026-12-23
+AV, CC, SQ, CM = (__import__(m) for m in ("apply_verdicts", "crossref_check", "scimago_quartile", "common"))
+ok("tidy: '.22' keeps its space", AV.tidy("Effects fell to .22 and .18 , respectively .") == "Effects fell to .22 and .18, respectively.", AV.tidy("Effects fell to .22 and .18 , respectively ."))
+ok("crossref: an article number is used when there are no pages; e-numbers print as Article", CC.crossref_pages({"article-number": "1505856"}) == "Article 1505856" and CC.crossref_pages({"page": "e0298220"}) == "Article e0298220" and CC.crossref_pages({"page": "10-20"}) == "10\u201320" and CC.crossref_pages({}) is None)
+ok("crossref: 'e0298220' and 'Article e0298220' are the same page", CC.compare({"pages": "e0298220"}, {"page": "e0298220"}) == [] and CC.compare({"pages": "Article e0298220"}, {"page": "e0298220"}) == [])
+sqt = {"Education": {2025: "Q1"}, "Developmental and Educational Psychology": {2025: "Q2"}}
+ok("scimago: the field itself, not a longer name that contains the word", SQ.cell_text(sqt, 2025, "Education")[0] == "Q1 (SJR 2025, Education)", SQ.cell_text(sqt, 2025, "Education"))
+ok("scimago: 'Health' still finds 'Health Informatics'", SQ.cell_text({"Health Informatics": {2025: "Q2"}}, 2025, "Health")[0] == "Q2 (SJR 2025, Health Informatics)")
+os.makedirs(f"{T}/dc", exist_ok=True)
+json.dump({"data": {"attributes": {"creators": [{"familyName": "Chan", "givenName": "Cecilia Ka Yuk"}, {"familyName": "Hu", "givenName": "Wenjie"}], "titles": [{"title": "Students' Voices"}], "publisher": "arXiv", "publicationYear": 2023,
+    "relatedIdentifiers": [{"relatedIdentifierType": "DOI", "relationType": "IsVersionOf", "relatedIdentifier": "10.1186/x"}]}}}, open(f"{T}/dc/10.48550_arxiv.2305.00290.json", "w"))
+dcl = wj("dc.json", {"title": "T", "papers": [{"id": "c", "title": "Students' voices", "doi": "10.48550/arXiv.2305.00290", "quartile": "N/A (thesis/preprint/conference)"}]})
+rc, out = run("crossref_check.py", dcl, "--offline", f"{T}/dc", "--apply", "--write")
+dcp = json.load(open(dcl))["papers"][0]
+ok("crossref: an arXiv DOI is checked against DataCite", rc == 0 and dcp["authors"] == ["Chan, C. K. Y.", "Hu, W."] and dcp["registry"] == "DataCite" and dcp["crossref"] == "verified" and dcp["versions"][0]["doi"] == "10.1186/x", out)
+tc = BL.title_cell(dcp); ok("workbook: a preprint's title is italic and its server is not (APA 7)", tc[0].font.i and not tc[2].font.i, tc)
+rt = {"id": "r", "title": "R", "year": 2024, "type": "Quantitative", "methodology": "M.", "notices": [{"type": "retraction", "date": "2024-04-18"}]}
+rl = wj("ret.json", {"title": "T", "papers": [rt, {**rt, "id": "s", "notices": []}]})
+rc, out = run("prepare_helper_inputs.py", rl, "--kind", "synthesis", "--out", f"{T}/rs")
+ids = lambda f: [p["id"] for p in json.load(open(f))["papers"]]
+ok("retracted paper: left out of the synthesis input, and said so", ids(f"{T}/rs/synthesis_input.json") == ["s"] and "left out, retracted: r" in out, out)
+run("prepare_helper_inputs.py", rl, "--kind", "gaps", "--out", f"{T}/rs", "--keep-retracted")
+ok("retracted paper: kept when the user asks", ids(f"{T}/rs/gap_input.json") == ["r", "s"])
+open(f"{T}/syn.txt", "w").write("The set is small."); run("apply_gaps.py", rl, "--synthesis", f"{T}/syn.txt")
+rd = json.load(open(rl)); ok("retracted paper: the synthesis says it was left out", "One retracted paper is shown" in rd["synthesis"] and rd["retracted_left_out"] == 1, rd["synthesis"])
+wj("rg.json", {"gaps": [{"gap": "Among these papers, r and s lack X.", "kind": "across papers", "papers": ["r", "s"], "basis": "b"}]})
+wj("rv.json", {"verdicts": [{"id": "gap.1", "verdict": "narrow", "narrowed": "The authors of s lack X.", "papers": ["s", "zz"]}]})
+run("apply_gaps.py", rl, "--gaps", f"{T}/rg.json", "--verdicts", f"{T}/rv.json")
+ok("gaps: a narrowed gap drops the papers the checker dropped, and gains none", json.load(open(rl))["gaps"][0]["papers"] == ["s"])
+
+crs = [("P01", {"id": "chan2023", "authors": ["Chan, C.", "Hu, W."], "year": 2023}), ("P02", {"id": "li2025", "authors": ["Li, Y.", "Xu, X.", "Bo, Z."], "year": 2025})]
+ok("workbook: ids in the synthesis become citations, APA 7 inside and outside parentheses", BL.cite_ids("In chan2023 and elsewhere (chan2023, li2025) a model (TAM).", crs) == "In Chan and Hu (2023) and elsewhere (Chan & Hu, 2023; Li et al., 2025) a model (TAM).", BL.cite_ids("In chan2023 and elsewhere (chan2023, li2025) a model (TAM).", crs))
+ok("rewording: a possessive is not a foreign word", AV.foreign_words("The study's framework", "a study with a framework") == [] and AV.foreign_words("The nurse's framework", "a study with a framework") == ["nurse"])
+
+# ---- deep check
+dtx = ("Title. We asked 792 adults. Verification was asked only of the 274 respondents who post news. Media literacy training was associated with "
+       "more verification (OR = 2.85). Trust in scientists was not significant after adjustment (p = 0.094). A pilot study was run first.")
+os.makedirs(f"{T}/dp", exist_ok=True); open(f"{T}/dp/d1.txt", "w").write(dtx); open(f"{T}/dp/d2.txt", "w").write(dtx)
+def drow(i, **k):
+    return {"id": i, "title": "T", "authors": ["Tan, A."], "year": 2020, "source_basis": "full text", "methodology": "The study surveyed 792 adults.",
+            "results": "Training was associated with more verification (OR = 2.85). A pilot was run.",
+            "evidence": {"methodology": [{"q": "We asked 792 adults", "loc": "M"}], "results": [{"q": "associated with more verification (OR = 2.85)", "loc": "R"}, {"q": "A pilot study was run first", "loc": "R"}]},
+            "overclaims": [{"field": "results", "text": "Training was associated with more verification (OR = 2.85).", "abstract": "Title", "body": "We asked 792 adults"}], **k}
+dl = wj("deep.json", {"title": "T", "papers": [drow("d1"), drow("d2"), drow("d3", source_basis="abstract only"), drow("d4")]})
+rc, out = run("prepare_helper_inputs.py", dl, "--kind", "deep", "--out", f"{T}/deep_in", "--papers", f"{T}/dp")
+ok("deep input: only papers with a full text", rc == 0 and sorted(os.listdir(f"{T}/deep_in")) == ["d1.json", "d2.json"] and "d3 (abstract only)" in out and "d4 (no saved text)" in out, out)
+ok("deep input: names the empty cells", json.load(open(f"{T}/deep_in/d1.json"))["empty_cells"] == ["introduction", "theory", "discussion", "limitations"])
+ok("deep input: refuses to run without the papers", run("prepare_helper_inputs.py", dl, "--kind", "deep", "--out", f"{T}/deep_in")[0] == 1)
+os.makedirs(f"{T}/deep_out", exist_ok=True)
+S1, S2 = "Training was associated with more verification (OR = 2.85).", "A pilot was run."
+json.dump({"id": "d1", "problems": [
+    {"id": "results.1", "sentence": S1, "severity": "major", "kind": "limit left out", "what": "subgroup", "quotes": [{"q": "Verification was asked only of the 274 respondents who post news", "loc": "Methods"}],
+     "fix": "Among the 274 respondents who post news, training was associated with more verification (OR = 2.85)."},
+    {"id": "results.2", "sentence": S2, "severity": "minor", "kind": "wrong", "what": "x", "quotes": [{"q": "A pilot study was run first"}], "fix": "A large pilot with 55 nurses was run."},
+    {"id": "methodology.1", "sentence": "Something else.", "severity": "minor", "what": "x", "quotes": [{"q": "We asked 792 adults"}], "fix": "The study asked adults."}],
+  "omissions": [{"cell": "results", "what": "null", "quotes": [{"q": "Trust in scientists was not significant after adjustment (p = 0.094)", "loc": "Table 5"}], "add": "Trust in scientists was not significant after adjustment (p = 0.094)."},
+                {"cell": "results", "what": "invented", "quotes": [{"q": "Trust in doctors was significant"}], "add": "Trust in doctors was significant."}]}, open(f"{T}/deep_out/d1.json", "w"))
+rc, out = run("apply_deep_check.py", dl, "--from", f"{T}/deep_out", "--papers", f"{T}/dp")
+d = {p["id"]: p for p in json.load(open(dl))["papers"]}
+ok("deep check: a proven correction and a proven omission are written into the cell", d["d1"]["results"] == "Among the 274 respondents who post news, training was associated with more verification (OR = 2.85). A pilot was run. Trust in scientists was not significant after adjustment (p = 0.094).", d["d1"]["results"] + out)
+ok("deep check: invented words, a sentence not in the cell and an invented quote are refused", out.count("REFUSED") == 3 and "55" in out and "nurses" in out and "quote not in the paper" in out and d["d1"]["methodology"] == "The study surveyed 792 adults.", out)
+ok("deep check: says which step 7 parts to redo", "write the synthesis paragraph again (step 7)" in out and "gap list again" not in out, out)
+ok("deep check: the counts are kept, and an overclaim follows its corrected sentence", d["d1"]["deep_check"] == {"major": 1, "minor": 2, "omissions": 2, "applied": 2, "refused": 3} and d["d1"]["overclaims"][0]["text"].startswith("Among the 274"), d["d1"])
+ok("deep check: a paper with no reply is listed and never marked as checked", "NOT CHECKED d2" in out and "deep_check" not in d["d2"] and "d3" not in out.replace("d3.", ""), out)
+ADC = __import__("apply_deep_check")
+dfl = ce.paged(dtx)[0]
+ok("deep check: a 'not' the paper does not have is refused; small words such as 'there' are not", "'not'" in (ADC.refusal("Training was not associated with verification.", "", ["Media literacy training was associated with more verification"], d["d2"], dtx, dfl) or "")
+   and ADC.refusal("There was a pilot study first.", "", ["A pilot study was run first"], d["d2"], dtx, dfl) is None)
+nsq = ["Trust in scientists 0.446 0.007 0.271 0.094", "A p-value < 0.05 was considered statistically significant"]
+nst = "Trust. " + ". ".join(nsq) + "."
+ok("deep check: 'not significant' may rest on a table row's p-value, but not on a significant one",
+   ADC.refusal("Trust in scientists was not statistically significant (0.094).", "", nsq, d["d2"], nst, ce.paged(nst)[0]) is None
+   and "'not'" in (ADC.refusal("Trust in scientists was not statistically significant.", "", ["Trust in scientists was considered statistically significant (p < 0.05)"], d["d2"], "Trust in scientists was considered statistically significant (p < 0.05).", ce.paged("Trust in scientists was considered statistically significant (p < 0.05).")[0]) or ""))
+ok("deep check: the words for talking about the paper are allowed", ADC.refusal("The authors report a pilot study.", "", ["A pilot study was run first"], d["d2"], dtx, dfl) is None)
+ok("deep check: an abstract quote cannot support the results", ADC.body_only("results", [{"q": "x", "loc": "Abstract, p. 1"}, {"q": "y", "loc": "Table 2"}]) == [{"q": "y", "loc": "Table 2"}] and len(ADC.body_only("introduction", [{"q": "x", "loc": "Abstract"}])) == 1)
+ok("deep check: corrected cells still pass the evidence check", "d1" not in "".join(l for l in run("check_evidence.py", dl, "--papers", f"{T}/dp")[1].splitlines() if l.startswith("ERROR")), run("check_evidence.py", dl, "--papers", f"{T}/dp")[1])
+ok("workbook: the Summary sheet says which rows were deep-checked", "deep check: 2 correction(s), 3 suggestion(s) not applied" in BL.read_from(d["d1"]) and "deep" not in BL.read_from(d["d2"]))
+os.makedirs(f"{T}/reread", exist_ok=True); json.dump({"id": "d1", "results": "New.", "evidence": {}}, open(f"{T}/reread/d1.json", "w"))
+run("merge_papers.py", dl, "--from", f"{T}/reread")
+ok("merge: a row that is read again loses its deep-check mark", "deep_check" not in [p for p in json.load(open(dl))["papers"] if p["id"] == "d1"][0])
 sq, st = ce.paged(mk)
 ok("evidence: a quote gets its printed page", ce.page_of("We followed 40 pupils", sq, st) == "p. 102", ce.page_of("We followed 40 pupils", sq, st))
 ok("evidence: page markers never break a quote match", ce.quote_found("Fluency rose", sq) and "[[page" not in sq)

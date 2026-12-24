@@ -1,0 +1,58 @@
+deep check: {'papers': 3, 'major': 2, 'minor': 4, 'omissions': 5, 'applied': 8, 'refused': 3}
+NOT CHECKED melki2021: no usable reply
+FIXED peng2024 methodology.2 [minor, limit left out]: The results rest only on the four misinformation articles. The other two (one factual, one uncertain) were mixed in so participants would not assume everything was false.
+    was: Participants thought aloud while reading six randomly displayed articles.
+    now: Participants thought aloud while reading six randomly displayed articles; the results were based on their discussion of the four misinformation articles.
+REFUSED peng2024 results.1 [minor, limit left out]: This describes one of the twelve strategies tested. It does not say the stories were misinformation or that the others used such cues to spot it, which is the main answer to the first question.
+    was: Some were swayed by realistic stories, while others used vivid details to verify accuracy.
+    now: Some participants were tricked by persuasive strategies such as realistic stories, while others were able to spot the same strategies and conclude that misinformation was at play.
+    why refused: not in the quotes: such; settle it from the paper
+FIXED peng2024 results [omission]: The second question (why older adults fall for misinformation) is answered with individual factors only; the paper found three categories.
+    now: The study organizes factors contributing to why older adults fall for misinformation into three categories: information factors, individual factors, and the interplay of these.
+NOT CHECKED kozuh2023: no usable reply
+REFUSED greece2026 discussion.1 [major, paper conflict]: The link between trust in scientists and fake news detection is significant only before adjustment. In the paper's own Table 5 the adjusted result is not significant (p = 0.094).
+    was: Lower trust in scientists is associated with greater misinformation susceptibility and reduced ability to detect fake news.
+    now: The authors conclude that lower trust in scientists is associated with greater misinformation susceptibility and reduced fake news detection, but Table 5 shows no significant adjusted association with detection.
+    why refused: a 'not' that neither the old sentence nor the quotes have; settle it from the paper
+FIXED greece2026 methodology.2 [minor, limit left out]: Only the three-item integrity subscale of the Trust in Scientists Scale was used, not the 12-item scale.
+    was: Measures were the Trust in Scientists Scale, the Conspiracy Mentality Questionnaire and the Online Misinformation Susceptibility Scale, plus two fabricated and two factual headlines.
+    now: Measures were the integrity subscale of the Trust in Scientists Scale, the Conspiracy Mentality Questionnaire and the Online Misinformation Susceptibility Scale, plus two fabricated and two factual headlines.
+FIXED greece2026 results [omission]: The null adjusted result for a main predictor is missing: trust in scientists did not predict fake news detection once other variables were controlled.
+    now: Trust in scientists was positively associated with fake news detection in the unadjusted but not the adjusted model (adjusted beta = 0.271, p-value 0.094).
+FIXED greece2026 results [omission]: Interest in politics points the opposite way for detection: more interest went with poorer fake news detection, while the cell only shows less interest going with higher susceptibility.
+    now: The study found a negative association between interest in politics and fake news detection (adjusted coefficient beta = −0.152).
+FIXED factcheck2023 results.4 [major, limit left out]: The eight come from a random sample of 100 PolitiFact statements. Next to the 938 and 513 in the Methodology cell, a reader would take the overlap to be far smaller than it was.
+    was: Only eight PolitiFact statements were also checked by Snopes, with no veracity disagreements.
+    now: In a random sample of 100 PolitiFact statements, only eight were also checked by Snopes and 21 by FactCheck.org, with no veracity disagreements.
+FIXED factcheck2023 results.1 [minor, limit left out]: The 513 are only the statements PolitiFact placed in its four deceptive categories; true and mostly true ones are not in this figure.
+    was: 22.6% of PolitiFact-checked statements (116/513) were not in The Washington Post database.
+    now: 22.6% of statements classified by PolitiFact as half true, mostly false, false or pants on fire (116/513) were not in The Washington Post database.
+REFUSED factcheck2023 discussion [omission]: The third question, whether truth-default theory applies to fact-checking, is asked in the Introduction but never answered.
+    now: The authors conclude that truth-default theory can be applied to non-interactive settings of consequence, such as political and journalistic fact-checking.
+    why refused: not in the quotes: such; settle it from the paper
+FIXED factcheck2023 discussion [omission]: The first question, how fact-checkers vary in what triggers a check, also has no answer in the row.
+    now: The authors observed that the sampling frame for each source can be different, which leads to disagreements in whether statements are checked.
+NEXT: check_evidence.py --write, then step 7 again (the synthesis and gap list rest on the old cells), then rebuild
+WARN:  paper 1 (melki2021) results: the quote is hedged ("likely") but the cell is not
+WARN:  paper 1 (melki2021) discussion: the quote is hedged ("likely") but the cell is not
+WARN:  paper 5 (factcheck2023) results: the quote is hedged ("appear") but the cell is not
+OK: 5 papers, 0 errors, 3 warnings
+Matrix.xlsx
+crossref
+gaps_check
+gaps_in
+gaps_out
+helper_out
+lrm.json
+make.py
+pairing_in
+pairing_out
+papers
+pdfs
+render
+scimago
+show.py
+synth_in
+synth_out
+verify_in
+verify_out

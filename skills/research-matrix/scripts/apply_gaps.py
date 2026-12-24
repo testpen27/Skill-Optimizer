@@ -11,7 +11,8 @@ Either reply may carry text around the JSON, or correct itself with a second
 object: the LAST object with the right key is used.
 
   keep    the gap goes in as written
-  narrow  the gap goes in with the checker's "narrowed" text (no text: dropped)
+  narrow  the gap goes in with the checker's "narrowed" text (no text: dropped) and, if it gives
+          "papers", only with those of the gap's own papers
   cut     the gap is dropped
 A gap with no verdict was not checked and is dropped. Papers are named by id or
 DOI; one that is not in lrm.json is removed from the gap, and a gap left with
@@ -36,7 +37,7 @@ import json
 import sys
 
 from apply_overclaims import last_object_with
-from common import is_pcode, resolve_paper, scrub
+from common import is_pcode, is_retracted, resolve_paper, scrub
 
 KINDS = {"stated by authors", "across papers"}
 
@@ -47,6 +48,7 @@ def main(argv=None):
     ap.add_argument("--synthesis", help="the synthesis helper's paragraph (text file)")
     ap.add_argument("--gaps", help="the writing helper's reply (JSON file)")
     ap.add_argument("--verdicts", help="the checking helper's reply (JSON file)")
+    ap.add_argument("--keep-retracted", action="store_true", help="the user asked for retracted papers to be counted")
     ap.add_argument("--unchecked", action="store_true", help="write the gaps without a check (not recommended)")
     a = ap.parse_args(argv)
     if not a.gaps and not a.synthesis:
@@ -62,6 +64,11 @@ def main(argv=None):
         if not text:
             print(f"Error: {a.synthesis} is empty", file=sys.stderr)
             return 1
+        gone = [] if a.keep_retracted else [p for p in data.get("papers") or [] if is_retracted(p)]
+        if gone:
+            text += (f" {'One' if len(gone) == 1 else len(gone)} retracted paper{'s are' if len(gone) > 1 else ' is'} shown in the matrix but left out "
+                     f"of this synthesis and of the gap list.")
+        data["retracted_left_out"] = len(gone)
         data["synthesis"] = scrub(text)
         with open(a.lrm, "w", encoding="utf-8") as fh:
             json.dump(data, fh, ensure_ascii=False, indent=2)
@@ -104,6 +111,8 @@ def main(argv=None):
                 continue
             if how == "narrow":
                 text = v["narrowed"].strip()
+                left = [k for k in v.get("papers") or [] if k in (g.get("papers") or [])]
+                g = {**g, "papers": left or g.get("papers")}      # the checker may drop a paper, never add one
             elif how != "keep":
                 counts["bad"] += 1
                 continue

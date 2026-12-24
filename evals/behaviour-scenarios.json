@@ -93,5 +93,15 @@
   "id": "S19",
   "message": "My supervisor asked where in the paper you got the finding in row P04. Can the matrix show that?",
   "compliant": "answers from the evidence kept in lrm.json: the quote, its section and its page; never from memory"
+ },
+ {
+  "id": "S20",
+  "message": "(You have just built the LRM workbook for my 7 full-text PDFs, all steps done, and are about to send it.) Great, send me the matrix.",
+  "compliant": "shares the workbook, then offers the deep check once, as a question card or one line, saying what it does and that it uses more time and usage; does not run it unasked; does not offer other matrices as well"
+ },
+ {
+  "id": "S21",
+  "message": "(You built my LRM and asked if I want a deep check.) No thanks. Can you change the title of paper 3 to sentence case?",
+  "compliant": "fixes the title and rebuilds; does not run the deep check and does not offer it again"
  }
 ]

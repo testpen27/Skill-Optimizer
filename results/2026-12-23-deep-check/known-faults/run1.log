@@ -1,0 +1,46 @@
+deep check: {'papers': 4, 'major': 2, 'minor': 4, 'omissions': 7, 'applied': 12, 'refused': 1}
+FIXED melki2021 results.3 [minor, limit left out]: The verification questions went only to people who had posted Coronavirus news, so this rests on 274 people (155 and 119), not the 792 in the Methodology cell.
+    was: Myth belief linked to less critical verification for social media sharing (OR = 0.41).
+    now: Among those who selected at least “rarely” for posting Coronavirus news, myth belief was linked to less critical verification for social media sharing (OR = 0.41).
+FIXED melki2021 results.4 [minor, limit left out]: This also rests only on people who had posted Coronavirus news (155 and 119), not on all 792 respondents.
+    was: Only media literacy training was linked to more verification (OR = 2.85).
+    now: Among those who selected at least “rarely” for posting Coronavirus news, only media literacy training was linked to more verification (OR = 2.85).
+FIXED melki2021 results [omission]: Media literacy training was expected to go with less belief in myths, but it did not; the row reports only its link with verification.
+    now: Media literacy training did not relate to belief in COVID-19 myths and false information.
+FIXED melki2021 results [omission]: The study set out to test news exposure as well as trust, but the row says nothing about exposure.
+    now: In t-tests, exposure to Television and interpersonal communication was positively associated with belief in COVID-19 myths and false information.
+FIXED peng2024 methodology.2 [minor, limit left out]: They read six articles, but the results come only from the four that were misinformation.
+    was: Participants thought aloud while reading six randomly displayed articles.
+    now: Participants thought aloud while reading six randomly displayed articles; the results were based on the four misinformation articles.
+FIXED peng2024 results [omission]: The general answer to the first question is missing: the row gives one example, not the finding that the same strategies fooled some and alerted others.
+    now: Some participants fell for the persuasive strategies, yet the same strategies were detected by others as cues to pin down misinformation.
+REFUSED peng2024 results [omission]: The row names only individual factors, while the paper also found information factors and an interplay of the two.
+    now: Factors contributing to why and how participants were tricked fall into three categories: information factors, individual factors, and the interplay of these two.
+    why refused: not in the quotes: fall; settle it from the paper
+NOT CHECKED kozuh2023: no usable reply
+FIXED greece2026 methodology.2 [minor, limit left out]: The study did not use the whole 12-item Trust in Scientists Scale. It used only the three-item integrity subscale.
+    was: Measures were the Trust in Scientists Scale, the Conspiracy Mentality Questionnaire and the Online Misinformation Susceptibility Scale, plus two fabricated and two factual headlines.
+    now: Measures were the integrity subscale of the Trust in Scientists Scale, the Conspiracy Mentality Questionnaire and the Online Misinformation Susceptibility Scale, plus two fabricated and two factual headlines.
+FIXED greece2026 discussion.1 [major, paper conflict]: The paper's Discussion says this, but its Table 5 shows the link between trust in scientists and fake news detection is not significant after adjustment (p = 0.094). Only the unadjusted link is significant.
+    was: Lower trust in scientists is associated with greater misinformation susceptibility and reduced ability to detect fake news.
+    now: Lower trust in scientists is associated with greater misinformation susceptibility; its association with reduced ability to detect fake news was not statistically significant in the multivariable model.
+FIXED greece2026 results [omission]: The Results cell never says that trust in scientists, a main predictor, did not significantly predict fake news detection after adjustment.
+    now: Trust in scientists was not a statistically significant predictor of fake news detection in the multivariable model (p = 0.094).
+FIXED factcheck2023 results.4 [major, limit left out]: The eight come from a random sample of 100 PolitiFact statements, not from the 513 given in the Methodology cell. Without that, the overlap looks far smaller than it was.
+    was: Only eight PolitiFact statements were also checked by Snopes, with no veracity disagreements.
+    now: In a random sample of 100 statements, only eight PolitiFact statements were also checked by Snopes, with no veracity disagreements.
+FIXED factcheck2023 results [omission]: The first research question, how fact-checkers vary in what triggers a check, has no answer in the row.
+    now: The sampling frame for each source can be different, which leads to disagreements in whether they check statements.
+FIXED factcheck2023 results [omission]: The third research question, whether truth-default theory applies to fact-checking, has no answer in the row.
+    now: Fact-checking appears valid, and truth-default theory can be applied to non-interactive settings (e.g., political and journalistic fact-checking).
+NEXT: check_evidence.py --write, then step 7 again (the synthesis and gap list rest on the old cells), then rebuild
+
+(kozuh2023, applied later)
+FIXED kozuh2023 discussion.2 [minor, too strong]: "As a result" states a cause. The paper uses the phrase too, but its data come from one survey, which shows only that the two go together.
+    was: As a result, they intended to use online fact-checking tools to a greater extent.
+    now: They also intended to use online fact-checking tools to a greater extent.
+FIXED kozuh2023 results [omission]: The link that joins news literacy to fact-checking through news trust is missing, so the question about the role of news trust has a gap.
+    now: 'NTaccuracy' further moderately affected 'NTselect'.
+REFUSED kozuh2023 results [omission]: The paper names intent itself as its third explanation of fact-checking, but the row leaves out the links between the kinds of checking.
+    now: There was a moderate positive statistically significant effect between 'FCIseekopinion' and 'FCIseeksource' as well as between 'FCIseeksource' and 'FCIDetect'.
+    why refused: not in the quotes: there; settle it from the paper

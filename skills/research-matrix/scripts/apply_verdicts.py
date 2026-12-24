@@ -53,7 +53,7 @@ def tidy(t):
     """Mend the seams a removal leaves (doubled commas, ', and.', 'used and X') without adding a word.
     Returns the sentence, or "" when what is left is a fragment, which the caller drops whole."""
     t = re.sub(r"\s{2,}", " ", t)
-    t = re.sub(r"\s+([,.;:])", r"\1", t)
+    t = re.sub(r"\s+([,;:]|\.(?!\d))", r"\1", t)            # but keep the space in "to .22"
     t = re.sub(r"\bthat,\s*(?:and|or) that\b", "that", t)
     t = re.sub(r"[,;]\s*(?=[,;])", "", t)                      # ",," -> ","
     t = re.sub(r"[,;]?\s*\b(?:and|or|but)(?:\s+that)?\s*(?=[.!?]?$)", "", t)   # trailing ", and." / " and that."
@@ -68,12 +68,13 @@ def tidy(t):
 
 
 _GRAMMAR = set("a an the of and or in on at to for with by as than that this these those it its their is are was were "
-               "be been being not no only when after before between among from which who may might could also".split())
+               "be been being not no only when after before between among from which who may might could also there they them both but while then whose such where what how why each other others some did do does has have had".split())
 
 
 def foreign_words(new, allowed):
     """Content words and numbers of `new` that `allowed` (the quotes, context and sentence) does not hold.
     A word also counts as held when a word with the same first five letters is there (lower/lowered)."""
+    new = re.sub(r"['\u2019]s\b", "", new)          # "study's" is the word "study"
     have = set(re.findall(r"[^\W\d_]+", allowed.lower()))
     stems = {w[:5] for w in have if len(w) >= 5}
     out = [w for w in re.findall(r"[^\W\d_]+", new.lower())

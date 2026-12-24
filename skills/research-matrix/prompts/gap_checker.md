@@ -17,11 +17,12 @@ For each gap, in order (ids gap.1, gap.2, ...), decide:
    thing and all of them name the same one, narrow the gap to it instead.
 
 Verdict per gap: "keep", "narrow" (give the rewritten gap in "narrowed", closer
-to what the cells show, with kind and papers unchanged) or "cut". You never add
+to what the cells show, with kind unchanged, and in "papers" those of its cited ids that
+still show it) or "cut". You never add
 a gap and never add words that the cells do not support.
 
 Reply with ONE JSON object only, no fence:
-{"verdicts":[{"id":"gap.1","verdict":"keep|narrow|cut","reason":"one short sentence","narrowed":""}]}
+{"verdicts":[{"id":"gap.1","verdict":"keep|narrow|cut","reason":"one short sentence","narrowed":"","papers":["id"]}]}
 
 ## Task
 

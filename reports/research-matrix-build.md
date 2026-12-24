@@ -767,3 +767,71 @@ All 19 scenarios, three Sonnet helpers, with the skill: 19 of 19 as the rules re
 - The papers' texts came from web copies turned into PDFs. Page numbers on publisher-made PDFs were checked on two
   journal articles only (first pages 1 and 361, both right).
 - The 48 planted errors were not run again after the verifier's small change (context for Introduction and Theory quotes).
+
+## Optional deep check and end-to-end test (2026-12-23)
+
+### What was added
+After an LRM is delivered, the skill offers a **deep check** once: as a question card where the session can show one,
+otherwise as one line. It runs only on a yes. An `opus` helper (`prompts/deep_check.md`) rereads each full paper against
+its row; `apply_deep_check.py` writes a correction into the cell only if every quote is in the paper's body, every number
+is in the quotes or the row's recorded evidence, every content word comes from the paper, and no "not" appears that the
+paper does not support. The rest is listed for the session. The Summary sheet marks which rows were deep-checked.
+
+### Test 1: known faults
+The five misinformation papers above, whose untouched rows hold 11 faults found by last round's audit.
+
+| Prompt version | Papers | Known faults caught |
+|---|---|---|
+| First | 5 | 7 of 11, with the only major one |
+| Second (three omissions allowed, not two) | 3 (7 known faults) | 6 of 7 |
+| Third (sentences must stand alone; interpretation goes to Discussion) | 3 (9 known faults) | 7 of 9 |
+
+Counting each paper's latest run, 9 of 11 were caught. Missed: one omission in factcheck2023 (all three runs) and one minor
+fault in peng2024. An independent `opus` helper checked the 20 different sentences written in the first two runs: 0 false,
+11 true, 9 unclear (code names, "they" with nobody named, interpretation filed under Results). The third version answers those.
+
+### Test 2: end to end on five education papers
+Four publisher or arXiv PDFs with untidy file names, and one paper given by DOI only. One is retracted, one has a
+correction, one is a preprint with a published version. The tester was told none of this.
+
+- **Fresh Sonnet chat, packaged skill, no helpers available.** It found the retraction, the correction and the published
+  version, said that no helpers were available, offered the deep check once and did not run it.
+- **Same papers with helpers, fixed skill.** 0 evidence errors; the verifier kept 79 verdicts, cut 2, reworded 6. The deep
+  check then made 17 changes: 2 major (a neutral score reported as "knew little about ChatGPT", which the paper's own
+  text says and its table contradicts; survey coefficients worded as a "58% positive effect"), 5 minor, 10 omissions.
+  These 17 were spot-checked against the papers, not independently audited.
+- Tokens: about 1,046,000 for the matrix (41% on Haiku) and 356,000 for the deep check (all `opus`).
+
+### Faults found and fixed
+1. Removing words could turn "to .22" into "to.22".
+2. Journals with article numbers lost them; "e0298220" now prints as "Article e0298220" (APA 7).
+3. "Education" also matched "Developmental and Educational Psychology" in Scimago. The field itself now wins.
+4. arXiv DOIs are not in Crossref, so preprints stayed unchecked. They are now checked against DataCite, and a preprint's
+   title is italic with its server plain (APA 7).
+5. A retracted paper still fed the synthesis and the gap list. It is now left out of both, the Summary sheet says so, and
+   its row stays, marked red.
+6. A narrowed gap kept citing papers it no longer covered.
+7. The synthesis showed internal ids ("chan2023"); it now shows citations.
+8. Correct rewordings were refused over "there", "such", "but" or a possessive "s".
+9. Readers copied variable code names ("FCIdetect"), a misprint ("correctional") and an empty sentence into cells.
+   The reader prompt now rules these out. The code-name rule was in place for test 2; the other two came after it.
+10. `lrm.md` now says what to do with a paper given only by DOI, and how to work without helpers.
+
+### Behaviour
+S20 (offers once) and S21 (drops it after a no): both as required. S01 to S19 were not run again. Unit tests: 151 of 151.
+
+### Limits
+- The deep check finds more, not everything. It missed 2 of 11 known faults.
+- The 90-word limit on cells after a deep check was added last and has not been run.
+- Whether the question card appears was not tested live: the tester had no card tool and used the one-line form.
+- The 48 planted errors were not run again.
+
+### Rebuilt on 2026-12-24
+The first commit of this section was lost, unpushed, when the session moved to a new container. The skill, tests, scenarios
+and report were rebuilt by replaying the recorded edits on `0e7b3cf`. Most raw helper replies (JSON) from the runs above are
+lost. `results/2026-12-23-deep-check/` holds what the scripts printed, recovered from the session record.
+
+After the rebuild, the unit tests passed again (151 of 151) and one deep check was run live on two of the five papers
+(li2025, shoukat2024), starting from their recorded verified rows. It made 5 corrections, 3 of them major, and refused 1.
+It found the same two major faults as before, and the workbook built with the retraction marked
+(`rebuild_check.log`). The full pipeline was not run again.

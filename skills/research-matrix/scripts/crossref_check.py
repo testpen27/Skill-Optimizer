@@ -11,8 +11,9 @@ differs. Crossref is treated as the record of truth for the citation.
                  Name each file after its DOI with "/" replaced by "_"
                  (10.1177_0002764213479369.json). The file can be the raw JSON
                  from https://api.crossref.org/works/<doi>, or a Firecrawl
-                 scrape of that URL. Use this where the network is blocked.
-  --apply        copy Crossref's authors, year, journal, volume, issue, pages
+                 scrape of that URL. An arXiv DOI (10.48550/...) is not in Crossref:
+                 save https://api.datacite.org/dois/<doi> the same way. Use this where the network is blocked.
+  --apply        copy Crossref's authors, year, journal, volume, issue, pages (or article number)
                  and ISSN into lrm.json (never the title: Crossref keeps the
                  publisher's capitalisation, APA 7 wants sentence case).
   --write        save the "crossref" status (verified / mismatch / unchecked)
@@ -44,7 +45,7 @@ import sys as _sys
 
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 
-from common import author_string, clean_doi, dash, fold, load_json_loose, read_text, strip_markup
+from common import author_string, clean_doi, fold, load_json_loose, page_text, read_text, strip_markup
 
 UA = "research-matrix/1.0 (academic citation check)"
 
@@ -65,7 +66,7 @@ def offline_path(directory, doi):
     return None
 
 
-def fetch(doi, offline=None):
+def fetch(doi, offline=None, datacite=False):
     """Return the Crossref 'message' dict, or (None, reason)."""
     if offline:
         path = offline_path(offline, doi)
@@ -73,18 +74,46 @@ def fetch(doi, offline=None):
             return None, f"no saved response for {doi} in {offline}"
         data = load_json_loose(read_text(path))
     else:
-        url = "https://api.crossref.org/works/" + urllib.parse.quote(doi, safe="/()")
+        url = ("https://api.datacite.org/dois/" if datacite else "https://api.crossref.org/works/") + urllib.parse.quote(doi, safe="/()")
         req = urllib.request.Request(url, headers={"User-Agent": UA})
         try:
             with urllib.request.urlopen(req, timeout=25) as r:
                 data = load_json_loose(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
+            if e.code == 404 and not datacite:      # arXiv and other repository DOIs live at DataCite
+                return fetch(doi, datacite=True)
             return None, f"Crossref answered HTTP {e.code} for {doi}"
         except (urllib.error.URLError, TimeoutError, OSError) as e:
             return None, f"cannot reach Crossref ({e}); fetch the URL another way and use --offline"
+    if isinstance(data, dict) and isinstance(data.get("data"), dict) and data["data"].get("attributes"):
+        return from_datacite(data["data"]), None
     if not isinstance(data, dict) or "message" not in data:
         return None, f"could not read a Crossref record for {doi}"
     return data["message"], None
+
+
+def from_datacite(d):
+    """A DataCite record (arXiv and other repositories register there, not with Crossref) in Crossref's shape."""
+    at = d.get("attributes") or {}
+    msg = {"registry": "DataCite", "title": [(at.get("titles") or [{}])[0].get("title") or ""],
+           "container-title": [at.get("publisher") if isinstance(at.get("publisher"), str) else
+                               (at.get("publisher") or {}).get("name") or ""],
+           "author": [{"family": c["familyName"], "given": c.get("givenName") or ""} if c.get("familyName")
+                      else {"name": c.get("name") or ""} for c in at.get("creators") or []],
+           "relation": {"is-preprint-of": [{"id-type": "doi", "id": r.get("relatedIdentifier")}
+                                           for r in at.get("relatedIdentifiers") or []
+                                           if r.get("relatedIdentifierType") == "DOI"
+                                           and r.get("relationType") in ("IsVersionOf", "IsPreprintOf", "IsPreviousVersionOf")]}}
+    if at.get("publicationYear"):
+        msg["issued"] = {"date-parts": [[int(at["publicationYear"])]]}
+    return msg
+
+
+def crossref_pages(msg):
+    """The page range, or the article number of a journal that has no page range, in APA 7 form."""
+    if msg.get("page"):
+        return page_text(msg["page"])
+    return f"Article {msg['article-number']}" if msg.get("article-number") else None
 
 
 def print_year(msg):
@@ -169,8 +198,9 @@ def compare(paper, msg):
         theirs_v = str(msg.get(key) or "").strip()
         if theirs_v and str(paper.get(field) or "").strip() != theirs_v:
             diffs.append((field, paper.get(field), theirs_v))
-    pg = msg.get("page")
-    if pg and paper.get("pages") and dash(str(paper["pages"])) != dash(pg):
+    pg = crossref_pages(msg)
+    bare = lambda t: re.sub(r"^article\s+", "", page_text(t), flags=re.I)
+    if pg and paper.get("pages") and bare(paper["pages"]) != bare(pg):
         diffs.append(("pages", paper.get("pages"), pg))
     return diffs
 
@@ -185,7 +215,7 @@ def apply_record(paper, msg):
         "journal": strip_markup((msg.get("container-title") or [""])[0]) or None,
         "volume": msg.get("volume"),
         "issue": msg.get("issue"),
-        "pages": dash(msg["page"]) if msg.get("page") else None,
+        "pages": crossref_pages(msg),
         "issn": (msg.get("ISSN") or [None])[0],
     }
     for k, v in new.items():
@@ -217,6 +247,9 @@ def main(argv=None):
             print(f"{tag}\n    unchecked: {why}")
             continue
         diffs = compare(p, msg)
+        p.pop("registry", None)
+        if msg.get("registry"):
+            p["registry"] = msg["registry"]
         p["notices"] = crossref_notices(msg)
         p["versions"] = crossref_versions(msg)
         for v in p["versions"]:
@@ -244,7 +277,7 @@ def main(argv=None):
                 print(f"{tag}\n    MISMATCH remains: " + "; ".join(f"{f}: {m!r} vs {t!r}" for f, m, t in left))
             else:
                 p["crossref"] = "verified"
-                print(f"{tag}\n    verified against Crossref")
+                print(f"{tag}\n    verified against {msg.get('registry') or 'Crossref'}")
     if a.write:
         with open(a.lrm, "w", encoding="utf-8") as fh:
             json.dump(data, fh, ensure_ascii=False, indent=2)

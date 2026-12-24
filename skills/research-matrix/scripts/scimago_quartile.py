@@ -15,7 +15,7 @@ year available is used, and said so, if the paper is newer than the data).
                  Firecrawl scrape. Use this where the network is blocked.
   --search-page  a saved copy of journalsearch.php?q=<issn>&tip=iss, used to
                  find the journal id when only the ISSN is known.
-  --category     only report categories whose name contains this text
+  --category     the user's field: that category, else categories with this word in their name
                  (the user's field, e.g. Education).
 
 Nothing is guessed. Order of answers:
@@ -137,7 +137,10 @@ def cell_text(table, year, category=None):
     note = None
     if use > latest:  # newer than anything Scimago has for this journal in any category
         note, use = f"{year} is newer than Scimago's data; used {latest}", latest
-    cats = {c: ys for c, ys in table.items() if not category or fold(category) in fold(c)}
+    whole = re.compile(rf"\b{re.escape(fold(category or ''))}\b")          # "Education" is not "Educational Psychology"
+    cats = {c: ys for c, ys in table.items() if not category or whole.search(fold(c))}
+    exact = {c: ys for c, ys in cats.items() if category and fold(c) == fold(category) and ys.get(use)}
+    cats = exact or cats                                                # the field itself beats a longer name that holds it
     parts = []
     for cat in sorted(cats, key=lambda c: (cats[c].get(use, "Q9"), c)):
         q = cats[cat].get(use)

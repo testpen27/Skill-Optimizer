@@ -75,7 +75,7 @@ import re
 import sys
 
 from common import (FONT, NAVY, RED, apa_authors, is_pcode, resolve_paper, clean_doi, dash, fold, fresh_sheet, open_workbook,
-                    print_setup, protect_text, save, scrub, set_widths, sort_key, style_body, style_header, xl)
+                    page_text, print_setup, retraction_of, protect_text, save, scrub, set_widths, sort_key, style_body, style_header, xl)
 
 # A note in brackets may itself hold one bracket pair: "Social Sciences (miscellaneous)".
 _NOTE = r"\((?:[^()]|\([^()]*\))*\)"
@@ -94,7 +94,6 @@ WIDTHS = [7, 13, 22, 42, 34, 36, 22, 36, 36, 36, 22]
 WORD_LIMITS = {"introduction": 40, "methodology": 50, "theory": 25, "results": 60, "discussion": 60, "limitations": 60}
 FIRST_PERSON = re.compile(r"\b(?:[Ww]e|[Oo]ur|[Oo]urs|[Mm]y|[Mm]e|us)\b"
                           r"|\bI (?:found|argue|think|believe|show|suggest|propose|examine|conclude|used|did)\b")
-RETRACTED = {"retraction", "withdrawal", "removal"}
 CONCERN = {"expression_of_concern", "expression of concern"}
 AMBER_TEXT = "9C5700"
 # Text colour for a finding where the abstract claims more than the body reports.
@@ -106,13 +105,7 @@ def status_of(paper):
     """-> (level, text) for the paper's retraction/correction state, or (None, '').
     level is 'red' (retracted) or 'amber' (expression of concern or correction)."""
     notes = sorted(paper.get("notices") or [], key=lambda n: n.get("date") or "")
-    retracted = None
-    for n in notes:
-        t = (n.get("type") or "").lower()
-        if t in RETRACTED:
-            retracted = n
-        elif t == "reinstatement":
-            retracted = None
+    retracted = retraction_of(paper)
     if retracted:
         return "red", "RETRACTED" + (f" {retracted['date'][:10]}" if retracted.get("date") else "")
     if re.match(r"\s*retracted\b", paper.get("title") or "", re.I):
@@ -277,6 +270,10 @@ def read_from(p):
     parts = [p.get("source_basis") or "not recorded"] + list(p.get("text_notes") or [])
     parts += [f"a published version exists: https://doi.org/{v['doi']}" for v in p.get("versions") or []
               if v.get("kind") == "published version"]
+    d = p.get("deep_check")
+    if d:
+        parts.append(f"deep check: {d.get('applied', 0)} correction(s)"
+                     + (f", {d['refused']} suggestion(s) not applied" if d.get("refused") else ""))
     return "; ".join(parts)
 
 
@@ -316,8 +313,20 @@ def short_cite(p):
     return f"{who} ({p.get('year') or 'n.d.'}{p.get('_ysuffix', '')})"
 
 
+def paren_cite(p):
+    """The same citation inside parentheses, APA 7: 'Tan & Lee, 2024'."""
+    who, year = short_cite(p).rsplit(" (", 1)
+    return f"{who.replace(' and ', ' & ')}, {year.rstrip(')')}"
+
+
 def cite_ids(text, rows):
-    """Show paper ids and DOIs written in a gap's text as short citations (display only)."""
+    """Show paper ids and DOIs written in a gap's or the synthesis text as short citations (display only)."""
+    by_id = {p["id"]: p for _, p in rows if p.get("id")}
+
+    def inside(m):
+        ids = [x for x in re.split(r"\s*(?:[,;]|\band\b|&)\s*", m.group(1).strip()) if x]
+        return "(" + "; ".join(paren_cite(by_id[i]) for i in ids) + ")" if ids and all(i in by_id for i in ids) else m.group(0)
+    text = re.sub(r"\(([^()]*)\)", inside, text)
     for code, p in rows:
         for ident in sorted([i for i in (p.get("id"), p.get("doi")) if i], key=len, reverse=True):
             text = re.sub(rf"(?<![\w.-]){re.escape(ident)}(?![\w-])", short_cite(p), text)
@@ -333,6 +342,9 @@ def authors_text(p):
     return f"{apa_authors(p.get('authors') or [])} ({p.get('year') or 'n.d.'}{p.get('_ysuffix', '')})"
 
 
+PREPRINT_SERVER = re.compile(r"(?:arXiv|bioRxiv|medRxiv|PsyArXiv|SocArXiv|EdArXiv|OSF|SSRN|Research Square|Preprints(?:\.org)?)\b", re.I)
+
+
 def title_cell(p):
     """The Title cell as rich text: [flag] / title. / Journal, vol(issue), pages. / DOI."""
     from openpyxl.cell.rich_text import CellRichText, TextBlock
@@ -346,13 +358,14 @@ def title_cell(p):
     if level:
         parts.append(TextBlock(font(b=True, color=RED if level == "red" else AMBER_TEXT), text + "\n"))
     title = (p.get("title") or "").strip()
-    parts.append(TextBlock(font(), title if title.endswith((".", "?", "!")) else title + "."))
     j = (p.get("journal") or "").strip()
+    preprint = bool(PREPRINT_SERVER.match(j)) and not p.get("volume")     # APA 7: a preprint's title is italic, its server is not
+    parts.append(TextBlock(font(i=True) if preprint else font(), title if title.endswith((".", "?", "!")) else title + "."))
     if j:
         parts.append(TextBlock(font(), "\n"))
-        parts.append(TextBlock(font(i=True), j + (f", {p['volume']}" if p.get("volume") else "")))
+        parts.append(TextBlock(font() if preprint else font(i=True), j + (f", {p['volume']}" if p.get("volume") else "")))
         tail = (f"({p['issue']})" if p.get("issue") else "") + \
-               (f", {dash(str(p['pages']))}" if p.get("pages") else "") + "."
+               (f", {page_text(p['pages'])}" if p.get("pages") else "") + "."
         parts.append(TextBlock(font(), tail))
     if doi_url(p):
         parts.append(TextBlock(font(color="0563C1"), "\n" + doi_url(p)))
@@ -445,7 +458,7 @@ def add_sheets(wb, data):
     labels = [(3, "Field", data.get("field") or ""), (4, "Years", data.get("years") or year_span([p for _, p in rows])),
               (5, "Papers", f"=COUNTA(A{first}:A{last})"),
               (6, "Order", "A-Z by first author's family name; codes assigned in that order"),
-              (7, "Crossref verified", f'=COUNTIF(B{first}:B{last},"verified")&" of "&COUNTA(A{first}:A{last})'),
+              (7, "Citations verified", f'=COUNTIF(B{first}:B{last},"verified*")&" of "&COUNTA(A{first}:A{last})'),
               (8, "Retracted or corrected", f'=COUNTIF(D{first}:D{last},"?*")'),
               (9, "Quartiles", "SJR (Scimago) quartile for the year and subject area shown in each LRM row. It is not the "
                               "Web of Science (JCR) quartile, which can differ")]
@@ -459,7 +472,7 @@ def add_sheets(wb, data):
                                     f"follows the body. Hover over the cell for both quotes."
                                     + (f" {n_side} paper(s) have further abstract-vs-body notes in the last column below." if n_side else "")).font = \
         Font(name=FONT, size=10, color=OVERCLAIM_TEXT)
-    hdr = ["Code", "Crossref check", "Quartile source", "Retraction / correction notice", "Read from",
+    hdr = ["Code", "Citation check", "Quartile source", "Retraction / correction notice", "Read from",
            "Abstract vs body, not shown in the LRM"]
     for j, h in enumerate(hdr, 1):
         sm.cell(row=11, column=j, value=h)
@@ -468,7 +481,7 @@ def add_sheets(wb, data):
         level, text = status_of(p)
         q = p.get("quartile") or ""
         sm.cell(row=i, column=1, value=code)
-        sm.cell(row=i, column=2, value=p.get("crossref", "unchecked"))
+        sm.cell(row=i, column=2, value=(p.get("crossref") or "unchecked") + (" (DataCite)" if p.get("registry") == "DataCite" else ""))
         sm.cell(row=i, column=3, value="Scimago (SJR)" if q.startswith("Q") else q)
         sm.cell(row=i, column=4, value=text)
         sm.cell(row=i, column=5, value=read_from(p))
@@ -485,10 +498,10 @@ def add_sheets(wb, data):
         row = last + 2
         sm.cell(row=row, column=1, value="Synthesis").font = Font(name=FONT, size=11, bold=True, color=NAVY)
         sm.merge_cells(start_row=row + 1, start_column=1, end_row=row + 1, end_column=6)
-        c = sm.cell(row=row + 1, column=1, value=data["synthesis"])
+        c = sm.cell(row=row + 1, column=1, value=cite_ids(data["synthesis"], rows))
         c.font = Font(name=FONT, size=10)
         c.alignment = Alignment(wrap_text=True, vertical="top")
-        sm.row_dimensions[row + 1].height = max(60, 15 * (len(data["synthesis"]) // 100 + 1))
+        sm.row_dimensions[row + 1].height = max(60, 15 * (len(data["synthesis"]) // 160 + 2))
     gaps = [g for g in data.get("gaps") or [] if isinstance(g, dict) and (g.get("gap") or "").strip()]
     gap_formula_cells = set()
     if gaps:
@@ -498,7 +511,7 @@ def add_sheets(wb, data):
         sm.merge_cells(start_row=row + 1, start_column=1, end_row=row + 1, end_column=6)
         note = sm.cell(row=row + 1, column=1, value=(
             "The reviewer's reading of these papers, not claims of the papers themselves: absence among "
-            f"these {n} papers is not absence in the literature. 'Stated by authors' gaps come from the "
+            f"these {n - (data.get('retracted_left_out') or 0)} papers is not absence in the literature. 'Stated by authors' gaps come from the "
             "limitation and future-research cells."))
         note.font = Font(name=FONT, size=9, italic=True)
         note.alignment = Alignment(wrap_text=True, vertical="top")

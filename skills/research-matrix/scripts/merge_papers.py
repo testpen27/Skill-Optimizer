@@ -75,6 +75,7 @@ def main(argv=None):
                 # quartile and notices, and a reading helper's file does not hold those.
                 cur = data["papers"][index[k]]
                 cur.update({f: v for f, v in p.items() if f not in KEEP})
+                cur.pop("deep_check", None)     # a row that was read again has not been deep-checked
                 replaced += 1
             else:
                 index[k] = len(data["papers"])

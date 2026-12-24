@@ -28,6 +28,7 @@ papers.
 | Checking the gap list: keep, narrow or cut each gap against the cells, including papers it does not cite | Helper, `opus`, a different helper from the writer | high | A gap is an absence claim; checking it needs the strongest reading and an independent model. The checker only removes or narrows |
 | Synthesis-matrix cells and concept-matrix marks | Helpers, `sonnet`, 3 papers each | high | Same reading discipline: every cell or X carries a quote |
 | Verifying synthesis cells / concept marks | Helper, `opus` | high | Same ABC check as the LRM |
+| **Deep check, only if the user says yes** (`lrm.md`, step 9): rereading each whole paper against its row | Helper, `opus`, up to 3 papers each, never the one that verified | high | The verifier sees only quotes, so it cannot see a main result nobody quoted or a limit stated pages away |
 | Looking at the built workbook, final report to the user | Session | — | The session owns what the user sees |
 
 Reading is the bulk of the tokens, which is why it runs on the cheapest model;
@@ -68,8 +69,9 @@ with only this, using absolute paths:
 | Synthesis paragraph | `synthesis.md` | `opus` | `synth_in/` | `synth_out/synthesis.txt` |
 | Gap writer | `gap_writer.md` | `sonnet` | `gaps_in/` | `gaps_out/gaps.json` |
 | Gap checker (a different helper) | `gap_checker.md` | `opus` | `gaps_in/`, `gaps_out/` | `gaps_check/verdicts.json` |
+| Deep checker, up to 3 papers each, only on request | `deep_check.md` | `opus` | `papers/`, `deep_in/` | `deep_out/<id>.json` |
 
-The last three take no paper ids. If a helper cannot read the skill folder, copy
+The synthesis and gap helpers take no paper ids. If a helper cannot read the skill folder, copy
 `prompts/` into the working folder first. `scripts/prepare_helper_inputs.py`
 builds every `*_in/` folder. Helpers write their files and reply in one line;
 scripts merge them, so nobody re-types a cell. Tell the user if a reader's reply
@@ -109,7 +111,8 @@ starting:
 > The checks still run, as separate passes.
 
 Then run every step in the session, in the same order and with the same prompt
-files: save the text, collect quotes, draft, run `check_evidence.py`, then verify
+files, and write the same output files (`helper_out/`, `pairing_out/`, `verify_out/`,
+`gaps_check/` and so on), so the scripts work unchanged: save the text, collect quotes, draft, run `check_evidence.py`, then verify
 each cell against its quotes as a **separate pass after all cells are drafted**,
 reading the quotes again rather than recalling the paper.
 

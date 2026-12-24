@@ -78,9 +78,31 @@ def sort_key(paper):
             fold(" ".join(au[1:])), year_num(paper), fold(paper.get("title") or ""))
 
 
+RETRACTED = {"retraction", "withdrawal", "removal"}
+
+
+def retraction_of(paper):
+    """The notice that retracts this paper, or None. A later reinstatement cancels it."""
+    out = None
+    for n in sorted(paper.get("notices") or [], key=lambda n: n.get("date") or ""):
+        t = (n.get("type") or "").lower()
+        out = n if t in RETRACTED else None if t == "reinstatement" else out
+    return out
+
+
+def is_retracted(paper):
+    return bool(retraction_of(paper) or re.match(r"\s*retracted\b", paper.get("title") or "", re.I))
+
+
 def dash(pages):
     """APA prints page ranges with an en dash."""
     return re.sub(r"\s*[-‐-‒−]\s*", "–", (pages or "").strip())
+
+
+def page_text(pages):
+    """APA 7 pages: a range as it is, an article number ("e0298220") as "Article e0298220"."""
+    t = dash(str(pages or ""))
+    return f"Article {t}" if re.fullmatch(r"e\d+", t, re.I) else t
 
 
 def clean_doi(doi):

@@ -1,0 +1,66 @@
+synthesis written: 256 words
+gaps written: 3  (kept 3, narrowed 0, cut 1, unchecked 0, no paper left 0, malformed 0)
+Warnings (the workbook still builds):
+- paper 3 (A comparative analysis of blended learni): RETRACTED 2024-04-18; do not cite it as sound evidence without saying so
+- paper 5 (Exploring the impact of generative AI Ch): results is 64 words (aim for 60 or fewer)
+- methodology: 3 of 5 cells start with "the study"; vary the wording (the authors, the researchers, the study, the team)
+- theory: 3 of 4 cells start with "the study"; vary the wording (the authors, the researchers, the study, the team)
+- discussion: 3 of 5 cells start with "the study"; vary the wording (the authors, the researchers, the study, the team)
+- limitations: 3 of 5 cells start with "the sample"; vary the wording (the authors, the researchers, the study, the team)
+OK: 5 papers
+Warnings (the workbook still builds):
+- paper 3 (A comparative analysis of blended learni): RETRACTED 2024-04-18; do not cite it as sound evidence without saying so
+- paper 5 (Exploring the impact of generative AI Ch): results is 64 words (aim for 60 or fewer)
+- methodology: 3 of 5 cells start with "the study"; vary the wording (the authors, the researchers, the study, the team)
+- theory: 3 of 4 cells start with "the study"; vary the wording (the authors, the researchers, the study, the team)
+- discussion: 3 of 5 cells start with "the study"; vary the wording (the authors, the researchers, the study, the team)
+- limitations: 3 of 5 cells start with "the sample"; vary the wording (the authors, the researchers, the study, the team)
+Wrote ChatGPT-Education-Matrix.xlsx
+deep check: {'papers': 5, 'major': 2, 'minor': 5, 'omissions': 10, 'applied': 16, 'refused': 1}
+FIXED chan2023 theory [omission]: The theory cell is empty, but the paper frames its focus on student perception with Biggs' 3P model, in the abstract, the literature review and the conclusion.
+    now: According to John Biggs’ 3P (Presage-Process-Product) model, student perceptions significantly influence learning approaches and outcomes.
+FIXED chan2023 results [omission]: The cell gives only the null correlation (concerns and knowledge) and leaves out that willingness to use GenAI was significantly correlated with knowledge and with frequency of use.
+    now: Students’ willingness to use GenAI was positively correlated with knowledge of GenAI (r=0.189; p<0.001) and frequency of use (r=0.326; p<0.001).
+FIXED li2025 results.1 [major, paper conflict]: The text says students knew little about ChatGPT, but Table 2 shows a mean at the middle of the 1 to 5 scale that does not differ significantly from 3. That is a neutral answer, not low knowledge.
+    was: Students were familiar with the concept of AI (μ = 3.329, p < 0.01), but knew little about ChatGPT (μ = 2.988, not significant).
+    now: Students were familiar with the concept of AI (μ = 3.329, p < 0.01), but familiarity with ChatGPT was neutral (μ = 2.988, not significant).
+FIXED li2025 discussion.1 [minor, paper conflict]: The limited knowledge of ChatGPT is the authors' reading. Their Table 2 shows only a neutral, non-significant mean for familiarity with ChatGPT.
+    was: Students were moderately familiar with AI, but their knowledge of ChatGPT remained limited.
+    now: The authors' findings showed students were moderately familiar with AI but their knowledge of ChatGPT remained limited, although their Table 2 shows a neutral result for ChatGPT (2.988).
+FIXED li2025 results [omission]: The cell says only that students knew little about ChatGPT and leaves out that they had used it and were significantly open to using it for coursework, which the abstract leads with.
+    now: Students had experience using ChatGPT and are open to using ChatGPT and similar tools for course tasks (μ = 3.521, p < 0.01).
+FIXED li2025 results [omission]: The second research question asks about risks and benefits, but the cell lists the risks and names no perceived benefits as such.
+    now: Respondents perceived benefits of AI in education, including personalized learning, efficiency, information retrieval, career guidance, research support, and mental health support.
+FIXED shoukat2024 methodology.1 [minor, wrong]: 'Correctional' is a misprint in the paper's methods section. The abstract calls the study correlational.
+    was: Correctional investigation of quantitative data from Bachelor of Science students at four universities (two public, two private) in Faisalabad Division, Pakistan.
+    now: Correlational study of quantitative data from Bachelor of Science students at four universities (two public, two private) in Faisalabad Division, Pakistan.
+FIXED shoukat2024 results.2 [major, too strong]: These are model coefficients from one questionnaire on students' perceptions, with no comparison group. '58% positive effect' reads as a measured gain caused by blended learning.
+    was: Blended learning had a .58 or 58% positive effect on academic motivation and a .62 or 62% positive effect on learning outcomes, both at 0.01 significance.
+    now: In the survey model, blended learning had a positive relationship with students' academic motivation (beta coefficient .58) and learning outcomes (.62), both at a 0.01 level of significance.
+FIXED shoukat2024 results.3 [minor, limit left out]: The sentence does not say whose effects became insignificant or on what. They are the paths from blended learning, and the paper reads the drop as mediation, not as no link.
+    was: With teachers' practices as mediator, effects became insignificant (.22, .18).
+    now: Teachers' practices had a mediating effect: after their induction, blended learning's coefficient was reduced to .22 for academic motivation and .18 for learning outcomes, and became insignificant.
+FIXED shoukat2024 discussion.2 [minor, limit left out]: The authors' claim stands without its limit: the study looked at students' perceptions of the impacts, not at measured motivation or achievement.
+    was: It states that the findings demonstrate blended learning's effectiveness as a transformative approach.
+    now: The authors state that the findings demonstrate blended learning's effectiveness as a transformative approach, but the study focused on students' perceptions of its impacts on their motivation and learning outcomes.
+REFUSED shoukat2024 results [omission]: The paths through teachers' practices are missing, including the strongest path of the model (.66). Without them the mediation result cannot be understood.
+    now: The model showed positive paths from blended learning to teachers' practices (.66), and from teachers' practices to academic motivation (.49) and learning outcomes (.54).
+    why refused: not in the quotes: paths; settle it from the paper
+FIXED shoukat2024 results [omission]: The cell gives only the lowest-rated factor. The first research question also asks about teachers' practice, which students rated higher.
+    now: Students had a higher level of agreement with teachers' practices of blended instruction (Mean = 3.54, SD = 1.007) than with the blended learning environment.
+FIXED hasib2025 results.4 [minor, limit left out]: The sentence reads as if the interviewees in general confessed to plagiarism. The paper's own summary of the finding limits it to some students.
+    was: Interviewees confessed they used ChatGPT to write assignments by plagiarism, and take measures including manual paraphrasing to evade detection.
+    now: Some students admitted to using ChatGPT for plagiarism in assignments and open-book exams, and take measures including manual paraphrasing to evade detection.
+FIXED hasib2025 results [omission]: RQ1 asks how students perceive ChatGPT, but the cell reports only false references and misuse, not that most interviewees rated it better than existing methods.
+    now: The majority of the interviewees believed that ChatGPT is more efficient and effective than existing methods.
+FIXED hasib2025 results [omission]: The cell shows students as setting integrity aside and leaves out that some participants did acknowledge ethical concerns.
+    now: Some participants acknowledged potential ethical concerns about using ChatGPT, particularly during exams.
+FIXED nasr2025 results [omission]: The third research question (guided use) has no answer: the cell only says that five themes were found. A reader is left with 'no participant completed all four phases', while the two guided students are reported to have done so.
+    now: After guided GenAI use, the two students in the interviews completed all four stages of cognitive presence, including the resolution absent from their conversation scripts.
+FIXED nasr2025 results [omission]: The cell gives only the better half of the chat script result. The other half showed no or low critical thinking in a passive pattern, which is the contrast in the paper's title.
+    now: The other three of the six students were coded at Levels 1–2 (no/low critical thinking), in a passive, AI-directed pattern.
+NEXT: check_evidence.py --write, then step 7 again (the synthesis and gap list rest on the old cells), then rebuild
+WARN:  paper 1 (chan2023): numbers of table(s) 4, 5 could not be read
+WARN:  paper 5 (nasr2025): numbers of table(s) 1, 2, 3, 4, A1, A2, A3 could not be read
+WARN:  paper 5 (nasr2025) limitations: the quote is hedged ("may") but the cell is not
+OK: 5 papers, 0 errors, 3 warnings

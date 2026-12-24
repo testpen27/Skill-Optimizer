@@ -1,0 +1,32 @@
+deep check: {'papers': 3, 'major': 2, 'minor': 2, 'omissions': 3, 'applied': 5, 'refused': 2}
+NOT CHECKED melki2021: no usable reply
+NOT CHECKED peng2024: no usable reply
+FIXED kozuh2023 results [omission]: The paths among the three fact-checking intents are missing, though the abstract names intent as one of the three explanations of fact-checking.
+    now: The more users intended to check other users' opinions, the more they intended to seek other sources and, finally, use online tools for fact-checking.
+FIXED greece2026 methodology.2 [minor, limit left out]: Trust was measured with only the three-item integrity subscale, not the full 12-item Trust in Scientists Scale.
+    was: Measures were the Trust in Scientists Scale, the Conspiracy Mentality Questionnaire and the Online Misinformation Susceptibility Scale, plus two fabricated and two factual headlines.
+    now: Measures were the integrity subscale of the Trust in Scientists Scale, the Conspiracy Mentality Questionnaire and the Online Misinformation Susceptibility Scale, plus two fabricated and two factual headlines.
+REFUSED greece2026 discussion.1 [major, paper conflict]: The Discussion says this, but in Table 5 the link between trust in scientists and fake news detection is not significant after adjustment (p = 0.094). It holds only in the unadjusted analysis.
+    was: Lower trust in scientists is associated with greater misinformation susceptibility and reduced ability to detect fake news.
+    now: Lower trust in scientists is associated with greater misinformation susceptibility, and with reduced ability to detect fake news in the univariate but not the multivariable model.
+    why refused: a 'not' that neither the old sentence nor the quotes have; settle it from the paper
+REFUSED greece2026 results [omission]: The cell gives no result for trust in scientists and fake news detection, a main aim: the link disappears after adjustment.
+    now: Trust in scientists was positively correlated with fake news detection (r = 0.144), but was not significant in the multivariable model (p = 0.094).
+    why refused: not in the quotes: but; settle it from the paper
+FIXED greece2026 results [omission]: Interest in politics went with lower susceptibility but also with poorer fake news detection, which the abstract reports; the cell shows only the first.
+    now: There was a negative association between interest in politics and fake news detection (adjusted coefficient beta = −0.152).
+FIXED factcheck2023 methodology.2 [minor, limit left out]: The 513 are only the statements PolitiFact rated half true or worse. True and mostly true statements were left out.
+    was: Final sample n = 513 statements.
+    now: Final sample n = 513 statements, classified by PolitiFact in the half true, mostly false, false, and pants on fire categories.
+FIXED factcheck2023 results.4 [major, limit left out]: The eight come from a random sample of 100 PolitiFact statements. Next to the 938 and 513 in the Methodology cell, the sentence reads as eight out of all of them.
+    was: Only eight PolitiFact statements were also checked by Snopes, with no veracity disagreements.
+    now: In a random sample of 100 PolitiFact statements, only eight were also checked by Snopes and 21 by FactCheck.org, with no veracity disagreements.
+NEXT: check_evidence.py --write, then step 7 again (the synthesis and gap list rest on the old cells), then rebuild
+WARN:  paper 1 (melki2021) results: the quote is hedged ("likely") but the cell is not
+WARN:  paper 1 (melki2021) discussion: the quote is hedged ("likely") but the cell is not
+WARN:  paper 5 (factcheck2023) results: the quote is hedged ("appear") but the cell is not
+OK: 5 papers, 0 errors, 3 warnings
+crossref
+papers
+pdfs
+scimago

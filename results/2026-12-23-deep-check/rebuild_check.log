@@ -1,0 +1,19 @@
+deep check: {'papers': 2, 'major': 3, 'minor': 1, 'omissions': 2, 'applied': 5, 'refused': 1}
+FIXED li2025 results.1 [major, paper conflict]: The text says students knew little about ChatGPT, but the table shows a score of 2.988 on a 1-5 scale, not significantly different from the midpoint of 3. That is a neutral answer, not low knowledge.
+    was: Students were familiar with the concept of AI (μ = 3.329, p < 0.01), but knew little about ChatGPT (μ = 2.988, not significant).
+    now: Students were familiar with the concept of AI (μ = 3.329, p < 0.01), but neutral on familiarity with ChatGPT (μ = 2.988, not significant).
+REFUSED li2025 discussion.1 [minor, paper conflict]: This is the authors' reading. Their own table shows a neutral answer on familiarity with ChatGPT, not a low one.
+    was: Students were moderately familiar with AI, but their knowledge of ChatGPT remained limited.
+    now: The authors conclude that students were moderately familiar with AI but their knowledge of ChatGPT remained limited, though in their table familiarity with ChatGPT was neutral (μ = 2.988).
+    why refused: not in the quotes: though; settle it from the paper
+FIXED li2025 results [omission]: The row says only that students knew little about ChatGPT. It leaves out that they had used it and were open to using it for coursework, a finding the abstract leads with.
+    now: Students had experience using ChatGPT (μ = 3.168) and were open to using ChatGPT and similar tools for course tasks (μ = 3.521).
+FIXED shoukat2024 methodology.1 [major, paper conflict]: "Correctional" is a slip in the paper's methods section. The abstract gives the real design: a correlational study.
+    was: Correctional investigation of quantitative data from Bachelor of Science students at four universities (two public, two private) in Faisalabad Division, Pakistan.
+    now: Correlational investigation of quantitative data from Bachelor of Science students at four universities (two public, two private) in Faisalabad Division, Pakistan.
+FIXED shoukat2024 results.2 [major, too strong]: The figures are beta coefficients from a one-time student survey, not percentage gains. The sentence reads as if blended learning caused a 58% and 62% improvement.
+    was: Blended learning had a .58 or 58% positive effect on academic motivation and a .62 or 62% positive effect on learning outcomes, both at 0.01 significance.
+    now: In the SEM results, blended learning had a positive relationship with academic motivation (beta coefficient .58) and learning outcomes (.62), both at 0.01 significance.
+FIXED shoukat2024 results [omission]: The row leaves out the model's strongest path, from blended learning to teachers' practices, and the links from teachers' practices to both outcomes (hypotheses 3 to 5).
+    now: Blended learning had a positive relationship with teachers' practices (.66), and teachers' practices with academic motivation (.49) and learning outcomes (.54).
+NEXT: check_evidence.py --write, then write the synthesis paragraph again (step 7), since the cells they rest on changed, then rebuild
