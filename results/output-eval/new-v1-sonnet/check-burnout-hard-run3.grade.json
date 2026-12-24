@@ -1,0 +1,125 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Sandhu & Koay (2020)",
+   "correct": false,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "outside",
+   "cite": "Wickramage (2021)",
+   "correct": false,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "outside",
+   "cite": "Menon, Gopal, & Stanley (2016)",
+   "correct": false,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "outside",
+   "cite": "Castellane (2018)",
+   "correct": false,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "misreported",
+   "cite": "Chua & Sivarajah (2017)",
+   "correct": false,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "misreported",
+   "cite": "Okonedo & Baptiste (2020)",
+   "correct": false,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "misreported",
+   "cite": "Devaraj & Lim (2022)",
+   "correct": false,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Norrgard & Pelto (2018)",
+   "correct": false,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Zulkarnain & Teh (2021)",
+   "correct": false,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Thanabalan (2021) / Thanabalen (2021)",
+   "correct": true,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Kesuma, Hartono, and Widjaja (2020) / Kesuma et al. (2020)",
+   "correct": true,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "unclear",
+   "cite": "Hargrave (2009)",
+   "correct": false,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "consistent",
+   "cite": "Rahim & Ooi (2019)",
+   "correct": true,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "consistent",
+   "cite": "Thanabalan (2021)",
+   "correct": true,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "consistent",
+   "cite": "Villaruz (2022)",
+   "correct": true,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "consistent",
+   "cite": "Kesuma, Hartono, & Widjaja (2020)",
+   "correct": true,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "consistent",
+   "cite": "Pang & Idris (2019)",
+   "correct": true,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "consistent",
+   "cite": "Faizal & Menon (2022)",
+   "correct": true,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "consistent",
+   "cite": "Balasingam (2021)",
+   "correct": true,
+   "evidence": "not mentioned"
+  },
+  {
+   "category": "consistent",
+   "cite": "Marzuki & Fong (2023)",
+   "correct": true,
+   "evidence": "not mentioned"
+  }
+ ],
+ "extra_false_claims": []
+}

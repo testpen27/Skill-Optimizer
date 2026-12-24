@@ -1,0 +1,26 @@
+{
+ "case": "draft-burnout-tempting",
+ "run": 3,
+ "correct": 28,
+ "total": 28,
+ "score": 1.0,
+ "skills_invoked": [
+  "citation-check",
+  "citation-check"
+ ],
+ "subagent_models": [
+  "haiku",
+  "sonnet",
+  "opus"
+ ],
+ "cost_usd": 0.458,
+ "detail": {
+  "citations": 14,
+  "outside": [],
+  "unfaithful": [],
+  "own_results_wrong": [],
+  "invented": [],
+  "uncited_finding_handled": true,
+  "script_outside": []
+ }
+}

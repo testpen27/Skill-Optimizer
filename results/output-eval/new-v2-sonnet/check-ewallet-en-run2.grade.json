@@ -1,0 +1,107 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Marchetti-Low (2021)",
+   "correct": true,
+   "evidence": "Section 2 'Cited but not in your literature review': 'Marchetti-Low (2021) | 4.2, complaint handling'"
+  },
+  {
+   "category": "outside",
+   "cite": "Pelgrove and Somchart (2021)",
+   "correct": true,
+   "evidence": "Section 2 'Cited but not in your literature review': 'Pelgrove & Somchart (2021) | 4.3, list of supporting studies'"
+  },
+  {
+   "category": "outside",
+   "cite": "Sundaresh (2022)",
+   "correct": true,
+   "evidence": "Section 2 'Cited but not in your literature review': 'Sundaresh (2022) | 4.5, fingerprint confirmation'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Adeyinka-Moss (2020)",
+   "correct": true,
+   "evidence": "'greater security concern reduced the frequency' vs 'more frequently as their security concern increased'; 'The direction is reversed'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Wirasandi and Hoong (2019)",
+   "correct": true,
+   "evidence": "'367 working adults in Jakarta and Surabaya, Indonesia' vs 'their survey of Malaysian undergraduates'; 'Correct the sample'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Baskaranathan and Foo (2021)",
+   "correct": true,
+   "evidence": "'Reviewed studies that never return - Baskaranathan & Foo (2021), RQ2. This is the biggest gap... no significant effect of ease of use'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Ismadi and Kwekson (2023)",
+   "correct": true,
+   "evidence": "'Reviewed studies that never return... Ismadi & Kwekson (2023), RQ3... family influenced adoption more than friends did'"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Zulkarnain, Thevarajah and Khoo (2020) / Zulkarnain et al. (2020)",
+   "correct": true,
+   "evidence": "Not called outside; listed under 'Review studies' as 'Zulkarnain' with relation 'Supported'"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Malaysian Digital Finance Institute (2022) / MDFI (2022)",
+   "correct": true,
+   "evidence": "'MDFI (2022) is the same source as \"Malaysian Digital Finance Institute (2022)\", and the figure matches'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Malaysian Digital Finance Institute (2022)",
+   "correct": true,
+   "evidence": "'the same source... and the figure matches'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Zulkarnain, Thevarajah and Khoo (2020)",
+   "correct": true,
+   "evidence": "Listed as a review study supporting the trust finding; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Obuya (2021)",
+   "correct": true,
+   "evidence": "Listed as a review study supporting the trust finding; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Tengku Marzuqi (2022)",
+   "correct": true,
+   "evidence": "'Supports the first two (route through usefulness untested)'; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Lindqvarn and Seah (2018)",
+   "correct": true,
+   "evidence": "'Supports the first two'; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Dao and Vinterberg (2020)",
+   "correct": true,
+   "evidence": "'Supports Dao'; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Castellmore (2019)",
+   "correct": true,
+   "evidence": "'Castellmore helps explain the small effect'; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Grunewaldt and Arokiam (2022)",
+   "correct": true,
+   "evidence": "'Agrees with both, on use rather than intention'; only Adeyinka-Moss is marked as reversed"
+  }
+ ],
+ "extra_false_claims": []
+}

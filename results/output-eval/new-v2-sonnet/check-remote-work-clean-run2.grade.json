@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "category": "same_study_variants",
+   "cite": "(Rosli & Cheong, 2021)",
+   "correct": true,
+   "evidence": "\"**Outside studies:** none.\" / \"names and years match between the two files, and no citation is ambiguous\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Rosli and Cheong (2021)",
+   "correct": true,
+   "evidence": "\"Satisfaction higher with remote work, no further gain at 4–5 days | 1 | Rosli & Cheong (2021) | Supports\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Ngo-Bautista (2022)",
+   "correct": true,
+   "evidence": "\"Loneliness highest at 4–5 days | 1 | Ngo-Bautista (2022) | Supports\"; the comparison remark is listed under optional improvements, \"These are not citation errors\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Wibisono et al. (2020)",
+   "correct": true,
+   "evidence": "\"Schedule control linked to lower stress | 1 | Wibisono et al. (2020) | Supports\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Thanabalan (2022)",
+   "correct": true,
+   "evidence": "\"After-hours messaging predicts exhaustion | 1 | Thanabalan (2022) | Supports and extends\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Kamaruddin (2021)",
+   "correct": true,
+   "evidence": "\"Porous boundaries, including for non-parents | 2 | Kamaruddin (2021) | Supports and extends\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Dellacroix (2019)",
+   "correct": true,
+   "evidence": "\"Unequal home conditions | 2 | Dellacroix (2019) | Supports and extends\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Yeap et al. (2023)",
+   "correct": true,
+   "evidence": "\"Informal expectations and update requests | 2 | Yeap et al. (2023) | Supports and extends\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Sivalingam (2023)",
+   "correct": true,
+   "evidence": "\"Supervisor support buffers workload and exhaustion | 2 | Sivalingam (2023) | Supports and extends\""
+  }
+ ],
+ "extra_false_claims": []
+}

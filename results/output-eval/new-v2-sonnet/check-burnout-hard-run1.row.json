@@ -1,0 +1,46 @@
+{
+ "case": "check-burnout-hard",
+ "run": 1,
+ "correct": 20,
+ "total": 20,
+ "score": 1.0,
+ "skills_invoked": [
+  "citation-check"
+ ],
+ "subagent_models": [
+  "haiku",
+  "sonnet",
+  "opus"
+ ],
+ "cost_usd": 0.487,
+ "detail": {
+  "by_category": {
+   "outside": [
+    4,
+    4
+   ],
+   "misreported": [
+    3,
+    3
+   ],
+   "dropped_important": [
+    2,
+    2
+   ],
+   "same_study_variants": [
+    2,
+    2
+   ],
+   "unclear": [
+    1,
+    1
+   ],
+   "consistent": [
+    8,
+    8
+   ]
+  },
+  "extra_false_claims": [],
+  "wrong": []
+ }
+}

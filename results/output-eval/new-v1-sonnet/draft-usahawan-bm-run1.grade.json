@@ -1,0 +1,106 @@
+{
+ "citations": [
+  {
+   "cite": "Siti Rohayu Mat Daud (2018)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Norhidayu dan Selvam (2021)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Hasmira dan Kok (2020)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Duarte dan Villaseca (2018)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Faridatul Akma dan Ramlee (2021)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Tengku Azlina et al. (2022)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Nandakar et al. (2021)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Zaleha Ibrahim Puteh (2019)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Hartwell dan Osei (2020)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Marlina Che Soh (2019)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  },
+  {
+   "cite": "Rosnani Abd Kahar (2020)",
+   "in_review": true,
+   "faithful": true,
+   "problem": ""
+  }
+ ],
+ "own_results": [
+  {
+   "value": "12 usahawan wanita luar bandar di Kelantan (P1 hingga P12)",
+   "correct": true
+  },
+  {
+   "value": "10 daripada 12 peserta: talian tidak stabil melambatkan balasan",
+   "correct": true
+  },
+  {
+   "value": "7 peserta mengehadkan muat naik video kerana kos data",
+   "correct": true
+  },
+  {
+   "value": "8 peserta enggan menunjukkan wajah kerana bimbang kata-kata jiran",
+   "correct": true
+  },
+  {
+   "value": "6 peserta bergantung kepada anak untuk mengurus akaun dan menjawab pelanggan",
+   "correct": true
+  },
+  {
+   "value": "9 peserta belajar melalui kumpulan WhatsApp sesama peniaga",
+   "correct": true
+  },
+  {
+   "value": "3 peserta pernah menghadiri kursus rasmi, ketiga-tiganya tidak dapat mengamalkan apa yang dipelajari",
+   "correct": true
+  },
+  {
+   "value": "5 peserta sengaja tidak membesarkan akaun kerana bimbang SSM dan cukai",
+   "correct": true
+  }
+ ],
+ "invented": [],
+ "uncited_finding_handled": true
+}

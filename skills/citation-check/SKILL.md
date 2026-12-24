@@ -1,6 +1,6 @@
 ---
 name: citation-check
-description: Check that the findings and discussion of a thesis or paper cite only the studies in its own literature review, report them as the review does, and bring the relevant ones back. Also guards a findings or discussion draft so no outside or invented study gets in. Use when checking or drafting findings, discussion, dapatan or perbincangan against the literature review, sorotan literatur or kajian lepas. Not for critiquing a paper's quality.
+description: "Keep the findings and discussion of a thesis or paper tied to its own literature review. Use whenever writing, drafting or redoing a findings or discussion section or chapter (dapatan, perbincangan, Bab 4 or 5) for someone's thesis or manuscript, even if they don't mention the literature review, so no outside or invented study gets cited. Also use to check an existing discussion against the literature review (sorotan literatur, kajian lepas, RRL): sources cited later but never reviewed, studies reported differently from the review, and reviewed studies that never return. Not for critiquing a paper's quality, formatting references, or writing the literature review itself."
 ---
 
 # Citation check
@@ -89,6 +89,8 @@ Run this on the finished stage 2 output before the user sees it.
 5. **The user's own results**: numbers and directions match what the user gave.
 
 Fix each failure, then recheck the parts you changed. A draft goes out only when checks 1, 2 and 5 pass with nothing left to fix. If something cannot be settled from the texts given, say so in the report instead of guessing.
+
+The guard is not the last step; the report is. The user has seen nothing so far: not the ledger, not the stage 2 output, not any working file. Once the guard has answered, your next message is the full report below, written out in the reply. Never end on a note that the check is done or that the report is coming.
 
 ## Report
 

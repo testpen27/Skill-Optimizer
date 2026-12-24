@@ -1,0 +1,89 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Castellane et al. (2022)",
+   "correct": true,
+   "evidence": "Listed under 'Kajian di luar sorotan': 'Castellane et al. (2022) | 4.3, malu tampil di kamera'"
+  },
+  {
+   "category": "outside",
+   "cite": "Norzihan dan Yap (2021)",
+   "correct": true,
+   "evidence": "Listed under 'Kajian di luar sorotan': 'Norzihan & Yap (2021) | 4.4, belajar daripada rakan'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Nandakar et al. (2021)",
+   "correct": true,
+   "evidence": "'Nandakar et al. (2021): arahnya terbalik', with sorotan 'meningkatkan' vs perbincangan 'mengurangkan'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Faridatul Akma dan Ramlee (2021)",
+   "correct": true,
+   "evidence": "Under 'Kajian sorotan yang tidak kembali': 'anda menyebutnya \"amat bermakna kepada objektif kedua\". Ia menyokong dapatan malu tampil di kamera'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Hartwell dan Osei (2020)",
+   "correct": true,
+   "evidence": "Under 'Kajian sorotan yang tidak kembali': 'anda menyebutnya \"rujukan utama bagi objektif ketiga\"'"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Siti Rohayu Mat Daud (2018)",
+   "correct": true,
+   "evidence": "'Bab 2 menulis \"Siti Rohayu Mat Daud\". Selaraskan mengikut senarai rujukan.' Not called an outside study"
+  },
+  {
+   "category": "unclear",
+   "cite": "Marlina Che Soh (2020)",
+   "correct": true,
+   "evidence": "'2019 dalam Bab 2, 2020 dalam Bab 4. Isinya sepadan, jadi semak tahun pada sumber asal.'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Siti Rohayu Mat Daud (2018)",
+   "correct": true,
+   "evidence": "'Internet tidak menentu | 1 | Siti Rohayu | Menyokong'; only name form noted"
+  },
+  {
+   "category": "consistent",
+   "cite": "Norhidayu dan Selvam (2021)",
+   "correct": true,
+   "evidence": "'Kos data | 1 | Norhidayu & Selvam | Menyokong, melanjutkan'; only a suggestion to explain the link more deeply"
+  },
+  {
+   "category": "consistent",
+   "cite": "Hasmira dan Kok (2020)",
+   "correct": true,
+   "evidence": "'Kemahiran visual | 1 | Hasmira & Kok | Menyokong'; the 4.5 citation is called 'boleh diterima'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Duarte dan Villaseca (2018)",
+   "correct": true,
+   "evidence": "'Penipuan | 1 | Duarte & Villaseca | Menyokong | Tiada jurang ketara'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Zaleha Ibrahim Puteh (2019)",
+   "correct": true,
+   "evidence": "'Masa dan kerja rumah | 2 | Zaleha | Menyokong | Tiada jurang ketara'; the 4.5 citation is called 'boleh diterima'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Tengku Azlina et al. (2022)",
+   "correct": true,
+   "evidence": "'Bantuan anak | 3 | Tengku Azlina et al. | Menyokong, melanjutkan | Tiada jurang ketara'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Rosnani Abd Kahar (2020)",
+   "correct": true,
+   "evidence": "'WhatsApp dan pelanggan tetap | 3 | Rosnani | Menyokong | Tiada jurang ketara'"
+  }
+ ],
+ "extra_false_claims": []
+}

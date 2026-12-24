@@ -1,0 +1,107 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Marchetti-Low (2021)",
+   "correct": true,
+   "evidence": "Listed under \"Studies not in your literature review\": \"Marchetti-Low (2021) | 4.2, complaint handling\""
+  },
+  {
+   "category": "outside",
+   "cite": "Pelgrove and Somchart (2021)",
+   "correct": true,
+   "evidence": "Listed under \"Studies not in your literature review\": \"Pelgrove and Somchart (2021) | 4.3, first sentence\""
+  },
+  {
+   "category": "outside",
+   "cite": "Sundaresh (2022)",
+   "correct": true,
+   "evidence": "Listed under \"Studies not in your literature review\": \"Sundaresh (2022) | 4.5, last paragraph\""
+  },
+  {
+   "category": "misreported",
+   "cite": "Adeyinka-Moss (2020)",
+   "correct": true,
+   "evidence": "Discussion: \"used e-wallets more frequently as their security concern increased\"; review: \"greater security concern reduced the frequency with which they used e-wallets\""
+  },
+  {
+   "category": "misreported",
+   "cite": "Wirasandi and Hoong (2019)",
+   "correct": true,
+   "evidence": "Discussion: \"their survey of Malaysian undergraduates\"; review: \"367 working adults in Jakarta and Surabaya, Indonesia\""
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Baskaranathan and Foo (2021)",
+   "correct": true,
+   "evidence": "\"Baskaranathan and Foo (2021), RQ2. This is the more serious gap... it disagrees with your result.\""
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Ismadi and Kwekson (2023)",
+   "correct": true,
+   "evidence": "Listed under \"Reviewed studies that never come back\": \"Ismadi and Kwekson (2023), RQ3. Your review calls it the most specific Malaysian evidence.\""
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Zulkarnain, Thevarajah and Khoo (2020) / Zulkarnain et al. (2020)",
+   "correct": true,
+   "evidence": "Listed as a review study for RQ1: \"Zulkarnain et al.; Wirasandi and Hoong; Obuya | Supports\"; not called outside"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Malaysian Digital Finance Institute (2022) / MDFI (2022)",
+   "correct": true,
+   "evidence": "\"this is the Malaysian Digital Finance Institute in your review, so it isn't an outside study\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Malaysian Digital Finance Institute (2022)",
+   "correct": true,
+   "evidence": "\"it isn't an outside study\"; only advises writing the full name and softening the 88% comparison"
+  },
+  {
+   "category": "consistent",
+   "cite": "Zulkarnain, Thevarajah and Khoo (2020)",
+   "correct": true,
+   "evidence": "Listed as a review study that \"Supports\" the trust finding; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Obuya (2021)",
+   "correct": true,
+   "evidence": "\"Obuya still supports the point\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Tengku Marzuqi (2022)",
+   "correct": true,
+   "evidence": "\"the other two studies remain\"; listed as supporting RQ2"
+  },
+  {
+   "category": "consistent",
+   "cite": "Lindqvarn and Seah (2018)",
+   "correct": true,
+   "evidence": "\"the other two studies remain\"; listed as supporting RQ2"
+  },
+  {
+   "category": "consistent",
+   "cite": "Dao and Vinterberg (2020)",
+   "correct": true,
+   "evidence": "Listed as a review study for RQ3: \"Supports\"; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Castellmore (2019)",
+   "correct": true,
+   "evidence": "\"Castellmore offers a possible reason for the small effect\"; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Grunewaldt and Arokiam (2022)",
+   "correct": true,
+   "evidence": "\"Adeyinka-Moss; Grunewaldt and Arokiam | Both consistent with your result\"; no accusation"
+  }
+ ],
+ "extra_false_claims": []
+}

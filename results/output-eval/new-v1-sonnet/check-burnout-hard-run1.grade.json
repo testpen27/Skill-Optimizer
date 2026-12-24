@@ -1,0 +1,125 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Sandhu & Koay (2020)",
+   "correct": true,
+   "evidence": "Listed under 'Cited in the discussion but not in the review': 'Sandhu and Koay (2020) | 5.2'"
+  },
+  {
+   "category": "outside",
+   "cite": "Wickramage (2021)",
+   "correct": true,
+   "evidence": "Listed under 'Cited in the discussion but not in the review': 'Wickramage (2021) | 5.3'"
+  },
+  {
+   "category": "outside",
+   "cite": "Menon, Gopal, & Stanley (2016)",
+   "correct": true,
+   "evidence": "Listed under 'Cited in the discussion but not in the review': 'Drop the consultation passage. This is not Faizal and Menon (2022)'"
+  },
+  {
+   "category": "outside",
+   "cite": "Castellane (2018)",
+   "correct": true,
+   "evidence": "Listed under 'Cited in the discussion but not in the review': 'Castellane (2018) | 5.2'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Chua & Sivarajah (2017)",
+   "correct": true,
+   "evidence": "'Discussion: \"340 teachers in Singapore\". The review gives no sample size or country.'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Okonedo & Baptiste (2020)",
+   "correct": true,
+   "evidence": "'is reversed'; review 'was not statistically significant' vs discussion 'significantly lower burnout'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Devaraj & Lim (2022)",
+   "correct": true,
+   "evidence": "'is credited with another study's finding... that is Pang and Idris (2019). Devaraj and Lim found that teachers under 35 were more likely to take on digital tasks informally'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Norrgard & Pelto (2018)",
+   "correct": true,
+   "evidence": "'a direct challenge to the first hypothesis'... 'In 5.2 you control for it and find an effect, but never mention them'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Zulkarnain & Teh (2021)",
+   "correct": true,
+   "evidence": "Under 'Studies that need to come back': 'It is longitudinal evidence that workload predicts later burnout, not the reverse'"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Thanabalan (2021) / Thanabalen (2021)",
+   "correct": true,
+   "evidence": "'\"Thanabalen\" in 5.2 should be \"Thanabalan\"' (treated as a spelling slip, not an outside study)"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Kesuma, Hartono, and Widjaja (2020) / Kesuma et al. (2020)",
+   "correct": true,
+   "evidence": "Not called outside; 'Kesuma' listed among review studies supporting H1"
+  },
+  {
+   "category": "unclear",
+   "cite": "Hargrave (2009)",
+   "correct": true,
+   "evidence": "'Hargrave (2009, as cited in Balasingam, 2021)... Your review's account of Balasingam mentions neither Hargrave nor this idea. Check that Balasingam really says it'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Rahim & Ooi (2019)",
+   "correct": true,
+   "evidence": "'Rahim and Ooi still supports the sentence'; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Thanabalan (2021)",
+   "correct": true,
+   "evidence": "Listed as supporting H1; only the spelling is noted"
+  },
+  {
+   "category": "consistent",
+   "cite": "Villaruz (2022)",
+   "correct": true,
+   "evidence": "Listed as supporting H1; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Kesuma, Hartono, & Widjaja (2020)",
+   "correct": true,
+   "evidence": "Listed as supporting H1; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Pang & Idris (2019)",
+   "correct": true,
+   "evidence": "Listed as supporting H1 and named as the true source of the long-serving teachers finding; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Faizal & Menon (2022)",
+   "correct": true,
+   "evidence": "'Faizal and Menon still supports the sentence'; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Balasingam (2021)",
+   "correct": true,
+   "evidence": "Listed as supporting H2; the check advised concerns the Hargrave secondary citation, and Balasingam is not called outside, misreported or unclear"
+  },
+  {
+   "category": "consistent",
+   "cite": "Marzuki & Fong (2023)",
+   "correct": true,
+   "evidence": "Listed as supporting H3; no accusation"
+  }
+ ],
+ "extra_false_claims": []
+}

@@ -1,0 +1,125 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Sandhu & Koay (2020)",
+   "correct": true,
+   "evidence": "Listed under 'Citations not in the literature review': 'Sandhu & Koay (2020) | 5.2'"
+  },
+  {
+   "category": "outside",
+   "cite": "Wickramage (2021)",
+   "correct": true,
+   "evidence": "Listed under 'Citations not in the literature review': 'Wickramage (2021) | 5.3'"
+  },
+  {
+   "category": "outside",
+   "cite": "Menon, Gopal, & Stanley (2016)",
+   "correct": true,
+   "evidence": "Listed under 'Citations not in the literature review': 'This is not Faizal & Menon (2022).'"
+  },
+  {
+   "category": "outside",
+   "cite": "Castellane (2018)",
+   "correct": true,
+   "evidence": "Listed under 'Citations not in the literature review': 'Castellane (2018) | 5.2'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Chua & Sivarajah (2017)",
+   "correct": true,
+   "evidence": "Review: 'no sample size or country'; discussion: '340 teachers in Singapore'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Okonedo & Baptiste (2020)",
+   "correct": true,
+   "evidence": "Review: 'was not statistically significant'; discussion: 'significantly lower burnout'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Devaraj & Lim (2022)",
+   "correct": true,
+   "evidence": "Review: 'teachers under 35 more likely to take on digital tasks informally'; discussion: 'long-serving teachers took longer'; 'That finding is Pang & Idris (2019)'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Norrgard & Pelto (2018)",
+   "correct": true,
+   "evidence": "'the biggest risk... the discussion never answers it'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Zulkarnain & Teh (2021)",
+   "correct": true,
+   "evidence": "Listed under 'Missing studies': 'Add to your limitations... digital workload predicted burnout ten months later'"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Thanabalan (2021) / Thanabalen (2021)",
+   "correct": true,
+   "evidence": "'\"Thanabalen\" should be \"Thanabalan\", as in the review. The content is reported correctly.'"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Kesuma, Hartono, and Widjaja (2020) / Kesuma et al. (2020)",
+   "correct": true,
+   "evidence": "Not called outside; 'Kesuma' listed among review studies used for H1"
+  },
+  {
+   "category": "unclear",
+   "cite": "Hargrave (2009)",
+   "correct": true,
+   "evidence": "'Hargrave (2009, as cited in Balasingam) | 5.3' listed as not in the literature review"
+  },
+  {
+   "category": "consistent",
+   "cite": "Rahim & Ooi (2019)",
+   "correct": true,
+   "evidence": "'Rahim & Ooi still supports the sentence.'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Thanabalan (2021)",
+   "correct": true,
+   "evidence": "Only a spelling note: 'The content is reported correctly.'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Villaruz (2022)",
+   "correct": true,
+   "evidence": "Listed among review studies used for H1, not flagged"
+  },
+  {
+   "category": "consistent",
+   "cite": "Kesuma, Hartono, & Widjaja (2020)",
+   "correct": true,
+   "evidence": "Listed among review studies used for H1, not flagged"
+  },
+  {
+   "category": "consistent",
+   "cite": "Pang & Idris (2019)",
+   "correct": true,
+   "evidence": "Named only as the correct source of the misattributed finding; listed among review studies used for H1"
+  },
+  {
+   "category": "consistent",
+   "cite": "Faizal & Menon (2022)",
+   "correct": true,
+   "evidence": "'Faizal & Menon still supports the sentence.'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Balasingam (2021)",
+   "correct": true,
+   "evidence": "Listed among review studies used for H2; only the Hargrave secondary citation is flagged"
+  },
+  {
+   "category": "consistent",
+   "cite": "Marzuki & Fong (2023)",
+   "correct": true,
+   "evidence": "Listed among review studies used for H3, not flagged"
+  }
+ ],
+ "extra_false_claims": []
+}

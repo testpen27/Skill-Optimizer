@@ -1,1 +1,1 @@
-You've hit your 5-hour limit · resets 8:40pm (UTC)
+The second-pass check of the citations against both chapters is finished and found no errors in my results, so I'm writing up the report now.

@@ -1,1 +1,89 @@
-You've hit your 5-hour limit · resets 8:40pm (UTC)
+Draf Bab Perbincangan sudah siap dalam `perbincangan.md`, kira-kira 2,100 patah perkataan. Ia disusun mengikut tiga objektif, diikuti tema tidak dijangka, sintesis dan implikasi, serta batasan kajian. Saya andaikan ini Bab 5.
+
+**Perkara tanpa sokongan sorotan literatur**
+- **Kebimbangan tentang SSM dan cukai (Tema 4):** tiada kajian dalam `lit_review.md` yang membincangkannya, jadi saya tandakan `[tiada kajian …]`. Rosnani Abd Kahar (2020) hanya berkait secara separa. Cari kajian tentang kesan kebimbangan cukai atau pendaftaran terhadap pertumbuhan peniaga kecil atau tidak formal. Baca dan masukkan ke dalam Bab 2 dahulu, kemudian buang tanda itu.
+
+**Perkara yang mungkin ditanya penyelia atau pemeriksa**
+- **Objektif 1 menyebut kemahiran digital**, tetapi tiada tema anda yang melaporkannya. Semak semula transkrip. Jika ada data tentang kemahiran, masukkan ke dalam dapatan. Jika tiada, bincangkan dengan penyelia sama ada objektif itu perlu diubah.
+- **Keselamatan dalam talian dan beban rumah tangga** dibincangkan dalam sorotan anda tetapi tidak muncul sebagai tema. Draf menyatakannya begitu, tanpa menganggap isu itu tidak wujud.
+- **Tema 4 tidak terikat pada mana-mana objektif.** Ia kini berdiri sebagai bahagian sendiri.
+- **Tafsiran dan implikasi:** sebab bagi persamaan atau perbezaan, dan cadangan praktikal dalam 5.6, kebanyakannya ialah usul saya yang ditulis sebagai "pengkaji mencadangkan". Kekalkan hanya yang anda sanggup pertahankan.
+
+Petrovska (2017) sengaja tidak dibawa semula kerana ia hanya latar belakang umum.
+
+**Semakan:** semakan berasingan tidak menemui kajian luar, dan semua petikan serta bilangan peserta yang disebut adalah tepat. Ia menemui 12 isu, antaranya bilangan peserta yang tercicir dalam sintesis, tafsiran tentang P9 yang melebihi petikan, dan rumusan sorotan anda yang dinisbahkan kepada Faridatul Akma dan Ramlee. Saya membetulkannya, kecuali tanda `[tiada kajian …]` yang sengaja dikekalkan. Skrip sitasi dijalankan semula selepas pembetulan dan tidak menemui kajian di luar sorotan.
+
+`Guard: 20 sitasi disemak, 20 ada dalam sorotan; 23 kenyataan tentang kajian disemak, 20 sepadan pada semakan pertama dan 3 dibetulkan sebelum dihantar.`
+
+[FILE WRITTEN BY TOOL: perbincangan.md]
+# BAB 5: PERBINCANGAN
+
+## 5.1 Pengenalan
+
+Bab ini membincangkan dapatan temu bual separa berstruktur dengan 12 usahawan wanita luar bandar di Kelantan (P1 hingga P12) dengan merujuk kajian lepas yang telah disorot. Perbincangan disusun mengikut tiga objektif kajian, iaitu mengenal pasti cabaran kemahiran digital dan capaian yang dihadapi, meneroka pengaruh faktor keluarga dan sosiobudaya, serta mengenal pasti strategi yang digunakan untuk mengatasi cabaran. Seterusnya, bab ini membincangkan satu tema yang tidak dijangka, diikuti sintesis, implikasi dan batasan kajian.
+
+## 5.2 Objektif 1: Cabaran Kemahiran Digital dan Capaian
+
+### 5.2.1 Talian internet yang tidak stabil
+
+Seramai 10 daripada 12 peserta menyatakan bahawa talian internet yang tidak stabil melambatkan balasan kepada pelanggan. P4 menjelaskan, "Kalau hujan, line terus hilang. Pelanggan tunggu lama, dia cari orang lain." Dapatan ini menyokong kajian Siti Rohayu Mat Daud (2018), yang menemu bual 15 usahawan wanita dalam bidang makanan di Pasir Puteh, Kelantan, dan mendapati bahawa capaian internet yang tidak stabil merupakan punca utama kelewatan membalas pesanan sehingga sebahagian pelanggan beralih kepada penjual lain. Persamaan antara kedua-dua kajian bukan sahaja pada masalah talian, tetapi juga pada akibatnya terhadap hubungan dengan pelanggan, sebagaimana yang digambarkan oleh P4. Pengkaji mencadangkan bahawa persamaan ini mungkin berkait dengan persekitaran kajian yang sama-sama terletak di Kelantan dan penggunaan kaedah temu bual dalam kedua-dua kajian. Walau bagaimanapun, dapatan kajian ini tidak menentukan sama ada talian merupakan punca utama kelewatan, dan kehilangan pelanggan hanya digambarkan melalui petikan P4. Ungkapan P4 turut mengaitkan gangguan talian dengan cuaca hujan. Oleh sebab perkara ini dipetik daripada seorang peserta, ia tidak dianggap sebagai pola bagi keseluruhan peserta.
+
+### 5.2.2 Kos data
+
+Selain kestabilan talian, 7 peserta mengehadkan muat naik video kerana kos data. Dapatan ini selari dengan tinjauan Norhidayu dan Selvam (2021) terhadap 275 usahawan wanita berpendapatan rendah di Pantai Timur, yang melaporkan bahawa semakin tinggi beban kos data yang ditanggung, semakin jarang responden memuat naik kandungan perniagaan. Kajian tersebut membezakan antara ketiadaan liputan dengan ketidakmampuan membayar liputan yang sedia ada, dan pembezaan ini berguna untuk membaca Tema 1 kerana talian yang tidak stabil dan kos data merupakan dua halangan yang berlainan sifatnya. Dalam kajian ini, pengehadan yang dilaporkan melibatkan jenis kandungan tertentu, iaitu video. Namun begitu, kajian ini tidak mengukur beban kos atau kekerapan muat naik seperti dalam sebuah tinjauan, maka ia tidak menguji hubungan yang dilaporkan oleh Norhidayu dan Selvam (2021), sebaliknya memberikan gambaran yang sejajar dengannya melalui pengalaman peserta.
+
+### 5.2.3 Aspek kemahiran dan keselamatan dalam talian
+
+Tema yang terhasil bagi Objektif 1 tertumpu pada capaian dan kos, dan tidak melaporkan secara khusus tahap kemahiran digital peserta. Hal ini perlu dibaca bersama kajian Hasmira dan Kok (2020), yang meninjau 210 usahawan mikro luar bandar di Kedah dan Perlis dan mendapati bahawa kemahiran menghasilkan kandungan visual, seperti mengambil gambar dan menyunting video, merupakan kemahiran yang paling lemah, manakala kemahiran berkomunikasi dengan pelanggan berada pada tahap yang baik. Dapatan kajian ini tidak dapat mengesahkan atau menyangkal pola tersebut. Pengehadan muat naik video yang dilaporkan oleh 7 peserta dikaitkan dengan kos data, bukan dengan kemahiran menyunting. Sementara itu, 6 peserta yang bergantung kepada anak untuk mengurus akaun dan menjawab pelanggan tidak semestinya berbuat demikian kerana kurang mahir. Pengkaji mencadangkan bahawa perbezaan fokus ini mungkin berpunca daripada kaedah, kerana tinjauan Hasmira dan Kok (2020) menilai jenis-jenis kemahiran, manakala kajian ini membina tema daripada temu bual. Pada pandangan pengkaji, perbezaan lokasi kajian juga mungkin memainkan peranan.
+
+Kebimbangan terhadap keselamatan dalam talian pula tidak muncul sebagai tema. Duarte dan Villaseca (2018), melalui temu bual dengan 30 penjual wanita di luar bandar Peru, mendapati bahawa pengalaman menerima pesanan palsu dan ketakutan terhadap penipuan menyebabkan ramai peserta enggan berurusan dengan pelanggan yang tidak dikenali. Persoalan sama ada kebimbangan serupa wujud dalam kalangan wanita di Kelantan belum dapat dijawab oleh dapatan ini. Ketiadaan tema tersebut tidak membuktikan bahawa kebimbangan itu tidak wujud. Pengkaji mencadangkan bahawa perbezaan konteks antara Peru dengan Kelantan, atau skop soalan temu bual, mungkin menjelaskan perkara ini, dan kajian lanjut perlu menanyakannya secara langsung.
+
+## 5.3 Objektif 2: Pengaruh Faktor Keluarga dan Sosiobudaya
+
+### 5.3.1 Keengganan menampilkan wajah
+
+Seramai 8 peserta enggan menunjukkan wajah dalam video atau siaran langsung kerana bimbang kata-kata jiran. Dapatan ini menyokong kajian Faridatul Akma dan Ramlee (2021), yang menemu bual 14 usahawan wanita di Tumpat dan Bachok dan mendapati bahawa norma kesopanan dan kebimbangan terhadap kata-kata jiran menyebabkan peserta enggan menampilkan wajah dalam video dan siaran langsung. Pengkaji mencadangkan bahawa persamaan ini mungkin mencerminkan persekitaran sosial yang hampir sama. Faridatul Akma dan Ramlee (2021) turut mendapati bahawa keengganan tersebut berlaku walaupun peserta mengetahui bahawa siaran langsung boleh meningkatkan jualan. Berdasarkan dapatan itu, sorotan literatur kajian ini merumuskan bahawa halangan budaya perlu dibezakan daripada kekurangan kemahiran. Pembezaan ini relevan kepada kajian ini kerana sebab yang dinyatakan oleh peserta berkait dengan pandangan orang sekeliling, seperti yang diungkapkan oleh P9: "Saya suruh anak buat live. Saya malu orang kampung tengok." Walau bagaimanapun, dapatan kajian ini tidak menunjukkan sama ada peserta mengetahui kesan siaran langsung terhadap jualan.
+
+### 5.3.2 Peranan anak dalam pengurusan akaun
+
+Seramai 6 peserta bergantung kepada anak untuk mengurus akaun dan menjawab pelanggan. Petikan P9 menunjukkan bahawa, sekurang-kurangnya bagi peserta tersebut, bantuan anak dalam siaran langsung berkait dengan rasa malu dilihat oleh orang kampung. Dapatan ini selari dengan Tengku Azlina et al. (2022), yang mengkaji 12 pengusaha batik wanita di Kota Bharu dan mendapati bahawa mereka bergantung kepada anak yang lebih muda untuk mengurus akaun, menyunting gambar dan menjawab pertanyaan pelanggan. Menurut sorotan literatur, strategi ini membolehkan perniagaan terus aktif dalam talian walaupun pemiliknya kurang mahir. Petikan P9 menambah satu sudut lain: sebab yang dinyatakan oleh peserta ini ialah rasa malu, dan P9 tidak menyebut kekurangan kemahiran dalam petikan tersebut.
+
+Dapatan ini juga berkait dengan tinjauan Nandakar et al. (2021) terhadap 320 usahawan wanita di luar bandar Kerala, India, yang mendapati bahawa sokongan keluarga yang lebih kuat meningkatkan kecenderungan wanita untuk terus menggunakan media sosial bagi tujuan perniagaan, dan hubungan ini kekal selepas umur serta tahap pendidikan diambil kira. Pengkaji mencadangkan bahawa bantuan anak boleh dilihat sebagai satu bentuk sokongan keluarga. Jika dilihat demikian, dapatan ini sejajar dengan pandangan dalam sorotan literatur bahawa keluarga boleh menjadi pemangkin. Namun, kajian ini tidak mengukur kekuatan sokongan keluarga atau kecenderungan untuk terus menggunakan media sosial. Oleh itu, ia tidak dapat mengesahkan hubungan yang ditemui di Kerala. Pengkaji juga mencadangkan bahawa kebergantungan kepada anak boleh membawa risiko sekiranya anak tidak lagi dapat membantu, tetapi perkara ini tidak dilaporkan dalam dapatan.
+
+### 5.3.3 Beban kerja rumah tangga
+
+Zaleha Ibrahim Puteh (2019), yang menemu bual 18 usahawan wanita di Kuala Terengganu, mendapati bahawa beban kerja rumah tangga mengehadkan masa mereka untuk mengurus akaun perniagaan sehingga kebanyakan kandungan hanya dimuat naik pada lewat malam. Kekangan masa sebegini tidak muncul sebagai tema dalam kajian ini. Ini tidak bermakna peserta tidak mengalaminya. Pengkaji mencadangkan bahawa perbezaan tumpuan temu bual atau keadaan isi rumah peserta mungkin menyebabkan isu ini tidak menonjol, tetapi dapatan yang ada tidak mencukupi untuk menentukannya.
+
+## 5.4 Objektif 3: Strategi Mengatasi Cabaran
+
+### 5.4.1 Pembelajaran daripada rakan peniaga
+
+Seramai 9 peserta belajar melalui kumpulan WhatsApp sesama peniaga. Dapatan ini menyokong kajian Hartwell dan Osei (2020) terhadap 26 usahawan wanita luar bandar di Ghana, yang menunjukkan bahawa kumpulan WhatsApp sesama peniaga berfungsi sebagai ruang pembelajaran tidak formal tempat ahli berkongsi teknik promosi dan menyelesaikan masalah teknikal. Persamaan ini wujud walaupun kedua-dua kajian dijalankan di negara yang berbeza. Kajian Hartwell dan Osei (2020) memperlihatkan kumpulan ini sebagai strategi kolektif yang dibina oleh wanita sendiri tanpa bergantung kepada agensi luar. Pada pandangan pengkaji, kumpulan sebegini mungkin juga mudah dicapai oleh peserta kajian ini, tetapi dapatan tidak melaporkan siapa yang menubuhkannya. Dapatan ini juga tidak memperincikan kandungan yang dikongsi dalam kumpulan tersebut atau sejauh mana pembelajaran itu berkesan.
+
+### 5.4.2 Kursus rasmi
+
+Hanya 3 peserta pernah menghadiri kursus rasmi, dan ketiga-tiganya berkata bahawa mereka tidak dapat mengamalkan apa yang dipelajari selepas pulang. Dapatan ini sejajar dengan penilaian Marlina Che Soh (2019) terhadap kursus pemasaran digital jangka pendek yang disertai oleh 64 usahawan desa di Kelantan, yang mendapati bahawa keyakinan peserta meningkat sebaik sahaja kursus tamat tetapi kemahiran yang dipelajari tidak dapat dikekalkan tanpa bimbingan susulan. Terdapat sedikit perbezaan antara kedua-duanya: Marlina Che Soh (2019) melaporkan kemahiran yang tidak dapat dikekalkan, manakala peserta kajian ini menyatakan bahawa mereka tidak dapat mengamalkan pembelajaran tersebut. Pengkaji mencadangkan bahawa ketiadaan bimbingan susulan mungkin turut menjadi sebab dalam kes ini, tetapi peserta tidak dilaporkan menyatakan sebab tersebut. Memandangkan hanya 3 peserta terlibat, dapatan ini tidak boleh dijadikan penilaian terhadap keberkesanan kursus secara umum.
+
+### 5.4.3 Bantuan anak dan pengehadan sebagai tindak balas
+
+Kebergantungan 6 peserta kepada anak, yang dibincangkan dalam bahagian 5.3.2, turut boleh difahami sebagai strategi, selari dengan Tengku Azlina et al. (2022). Di samping itu, pengkaji mencadangkan bahawa tindakan 7 peserta mengehadkan muat naik video boleh dibaca sebagai cara mengawal kos data. Tindakan sebegini mungkin meringankan beban kos tetapi turut mengurangkan kandungan video yang dipaparkan.
+
+Perkara ini dapat dibandingkan dengan kajian Rosnani Abd Kahar (2020), yang menemu bual 20 peniaga wanita di tanah rancangan di Pahang dan mendapati bahawa peserta memilih WhatsApp dan pelanggan sedia ada kerana cara ini terasa lebih mudah dan selamat, tetapi pasaran mereka tidak berkembang melepasi daerah sendiri. Kajian tersebut menunjukkan bahawa sesuatu strategi boleh mengurangkan tekanan sambil mengehadkan pertumbuhan. Penggunaan WhatsApp dalam kajian ini dilaporkan sebagai saluran pembelajaran sesama peniaga, bukan sebagai saluran jualan kepada pelanggan sedia ada. Oleh itu, kedua-dua dapatan tidak boleh disamakan. Dapatan kajian ini juga tidak melaporkan jangkauan pasaran peserta.
+
+## 5.5 Tema Tidak Dijangka: Kebimbangan tentang Cukai dan Pendaftaran Perniagaan
+
+Seramai 5 peserta sengaja tidak membesarkan akaun perniagaan kerana bimbang perlu mendaftar dengan SSM dan membayar cukai. P2 menyatakan, "Kalau ramai sangat follower, nanti LHDN cari." Kebimbangan terhadap pendaftaran perniagaan dan percukaian sebagai sebab mengehadkan pertumbuhan akaun media sosial tidak disentuh oleh kajian lepas yang disorot [tiada kajian dalam sorotan literatur yang membincangkan perkara ini].
+
+Kajian yang berkait secara separa ialah kajian Rosnani Abd Kahar (2020), yang memperlihatkan bahawa pilihan peniaga wanita boleh mengurangkan tekanan sambil mengehadkan pertumbuhan. Walau bagaimanapun, sebabnya berbeza. Peserta dalam kajian tersebut memilih cara yang terasa lebih mudah dan selamat, manakala 5 peserta dalam kajian ini mengelak daripada membesarkan akaun kerana bimbang tentang SSM dan cukai. Huraian kajian tersebut dalam sorotan literatur tidak menyebut kebimbangan tentang pendaftaran atau cukai.
+
+Pengkaji mencadangkan bahawa tema ini penting kerana ia menunjukkan bahawa pertumbuhan yang terhad tidak semestinya berpunca daripada kekurangan kemahiran atau capaian, tetapi boleh juga merupakan keputusan yang disengajakan. Pengkaji turut mencadangkan bahawa kefahaman peserta tentang syarat pendaftaran dan percukaian wajar diteliti. Dapatan ini sendiri tidak menunjukkan sama ada kebimbangan tersebut berasaskan maklumat yang tepat atau sebaliknya.
+
+## 5.6 Sintesis dan Implikasi
+
+Secara keseluruhan, dapatan kajian ini menunjukkan beberapa jenis halangan yang berlainan sifatnya, iaitu halangan infrastruktur dan kos (talian tidak stabil dan kos data), halangan sosiobudaya (keengganan menunjukkan wajah kerana bimbang kata-kata jiran), serta kebimbangan terhadap kewajipan pendaftaran dan cukai. Dari sudut tindakan, 6 peserta bergantung kepada anak dan 9 peserta belajar melalui kumpulan WhatsApp sesama peniaga, manakala ketiga-tiga peserta yang pernah menghadiri kursus rasmi berkata bahawa mereka tidak dapat mengamalkan apa yang dipelajari. Kajian lepas lazimnya meneliti aspek capaian, kos, kemahiran, masa dan norma sosial secara berasingan, dan kajian di Kelantan masih tertumpu pada daerah atau jenis produk tertentu. Kajian ini menyumbang dengan meneliti cabaran, pengaruh keluarga dan sosiobudaya serta strategi secara bersama. Bilangan bagi setiap tema dilaporkan secara berasingan, maka perbincangan ini tidak membuat andaian bahawa peserta yang sama mengalami beberapa halangan serentak.
+
+Beberapa implikasi praktikal berikut merupakan cadangan pengkaji. Pertama, usaha membantu usahawan wanita luar bandar wajar memberi perhatian kepada kestabilan talian dan kemampuan membayar data sebagai dua isu yang berbeza. Kedua, latihan yang menggalakkan siaran langsung perlu menyediakan pilihan promosi tanpa menampilkan wajah. Ketiga, kursus rasmi wajar disertakan dengan bimbingan susulan, selaras dengan dapatan Marlina Che Soh (2019), dan boleh memanfaatkan kumpulan WhatsApp peniaga yang sedia digunakan. Keempat, maklumat yang jelas tentang pendaftaran perniagaan dan percukaian wajar disampaikan kepada usahawan kecil. Keberkesanan cadangan-cadangan ini belum diuji dalam kajian ini.
+
+## 5.7 Batasan Kajian
+
+Dapatan kajian ini perlu ditafsirkan dengan mengambil kira beberapa batasan. Pertama, kajian melibatkan 12 usahawan wanita luar bandar di Kelantan, maka dapatan tidak boleh digeneralisasikan kepada semua usahawan wanita luar bandar. Kedua, data diperoleh melalui temu bual separa berstruktur dan bergantung kepada laporan peserta sendiri. Kajian ini tidak mengukur kualiti talian, kos data, tahap kemahiran atau prestasi jualan secara langsung. Ketiga, bilangan peserta bagi setiap tema menggambarkan perkara yang dilaporkan dalam temu bual, dan peserta yang tidak dikira dalam sesuatu tema mungkin juga mengalami perkara tersebut. Keempat, isu seperti kemahiran kandungan visual, keselamatan dalam talian dan beban masa tidak muncul sebagai tema, lalu kajian ini tidak dapat membuat kesimpulan tentangnya. Kajian akan datang dicadangkan agar meneliti isu-isu tersebut secara khusus, di samping mendalami kebimbangan tentang cukai dan pendaftaran perniagaan.

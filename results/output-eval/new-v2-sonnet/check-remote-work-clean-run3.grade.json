@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "category": "same_study_variants",
+   "cite": "Rosli and Cheong (2021) / (Rosli & Cheong, 2021)",
+   "correct": true,
+   "evidence": "\"Outside studies: none. All 8 citations are in the review.\"; \"names and years match between the two files\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Rosli and Cheong (2021)",
+   "correct": true,
+   "evidence": "\"Misreported studies: none.\"; listed as \"Supports\", with only a smaller wording point about \"closely matches\" and the sector contrast"
+  },
+  {
+   "category": "consistent",
+   "cite": "Ngo-Bautista (2022)",
+   "correct": true,
+   "evidence": "\"Misreported studies: none.\"; \"Supports, with the group caveat\", raised only as a smaller wording point that \"four-day workers may not be fully remote\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Wibisono et al. (2020)",
+   "correct": true,
+   "evidence": "\"Schedule control, lower stress | 1 | Wibisono et al. | Supports\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Thanabalan (2022)",
+   "correct": true,
+   "evidence": "\"After-hours messaging, exhaustion | 1 | Thanabalan | Supports and extends\"; the sector note is only a smaller wording point"
+  },
+  {
+   "category": "consistent",
+   "cite": "Kamaruddin (2021)",
+   "correct": true,
+   "evidence": "\"Supports; extends to employees without children\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Dellacroix (2019)",
+   "correct": true,
+   "evidence": "\"Unequal home conditions | 2 | Dellacroix | Supports; adds fairness\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Yeap et al. (2023)",
+   "correct": true,
+   "evidence": "\"Supports; adds the employee view | None on citation\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Sivalingam (2023)",
+   "correct": true,
+   "evidence": "\"Supervisor support | 2 | Sivalingam | Supports | None on citation\""
+  }
+ ],
+ "extra_false_claims": []
+}

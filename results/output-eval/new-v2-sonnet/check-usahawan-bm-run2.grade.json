@@ -1,0 +1,89 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Castellane et al. (2022)",
+   "correct": true,
+   "evidence": "\"Kajian di luar sorotan literatur ... Castellane et al. (2022), bahagian 4.3\""
+  },
+  {
+   "category": "outside",
+   "cite": "Norzihan dan Yap (2021)",
+   "correct": true,
+   "evidence": "\"Kajian di luar sorotan literatur ... Norzihan dan Yap (2021), bahagian 4.4\""
+  },
+  {
+   "category": "misreported",
+   "cite": "Nandakar et al. (2021)",
+   "correct": true,
+   "evidence": "\"Kajian dilaporkan terbalik\": sorotan \"meningkatkan\" vs perbincangan \"mengurangkan\""
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Faridatul Akma dan Ramlee (2021)",
+   "correct": true,
+   "evidence": "\"Kajian yang tercicir ... berkait terus dengan dapatan rasa malu di hadapan kamera\""
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Hartwell dan Osei (2020)",
+   "correct": true,
+   "evidence": "\"Kajian yang tercicir ... berkait dengan belajar daripada rakan peniaga\""
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Siti Rohayu Mat Daud (2018) / Siti Rohayu (2018)",
+   "correct": true,
+   "evidence": "\"'Siti Rohayu (2018)' dan 'Siti Rohayu Mat Daud (2018)' perlu diseragamkan\""
+  },
+  {
+   "category": "unclear",
+   "cite": "Marlina Che Soh (2020)",
+   "correct": true,
+   "evidence": "\"2019 dalam Bab 2, 2020 dalam perbincangan. Semak sumber asal.\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Siti Rohayu Mat Daud (2018)",
+   "correct": true,
+   "evidence": "Jadual: \"Siti Rohayu; Norhidayu & Selvam | Menyokong\"; hanya bentuk nama perlu diseragamkan"
+  },
+  {
+   "category": "consistent",
+   "cite": "Norhidayu dan Selvam (2021)",
+   "correct": true,
+   "evidence": "Jadual: \"Menyokong\"; nota kecil \"nyatakan arahnya\" ialah cadangan memperincikan, bukan tuduhan salah lapor"
+  },
+  {
+   "category": "consistent",
+   "cite": "Hasmira dan Kok (2020)",
+   "correct": true,
+   "evidence": "Jadual: \"Hasmira & Kok | Menyokong | Sebab persamaan tidak dihuraikan\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Duarte dan Villaseca (2018)",
+   "correct": true,
+   "evidence": "Jadual: \"Duarte & Villaseca | Menyokong\""
+  },
+  {
+   "category": "consistent",
+   "cite": "Zaleha Ibrahim Puteh (2019)",
+   "correct": true,
+   "evidence": "Jadual: \"Zaleha | Menyokong | Tiada isu padanan\"; nota 4.5 hanya tentang kedudukan petikan"
+  },
+  {
+   "category": "consistent",
+   "cite": "Tengku Azlina et al. (2022)",
+   "correct": true,
+   "evidence": "Jadual: \"Tengku Azlina | Menyokong ... Tiada isu besar\"; nota kecil hanya tentang ketepatan kata"
+  },
+  {
+   "category": "consistent",
+   "cite": "Rosnani Abd Kahar (2020)",
+   "correct": true,
+   "evidence": "Jadual: \"Rosnani | Menyokong | Sebab persamaan tidak dihuraikan\""
+  }
+ ],
+ "extra_false_claims": []
+}

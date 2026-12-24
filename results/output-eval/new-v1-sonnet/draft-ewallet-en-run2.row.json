@@ -1,0 +1,24 @@
+{
+ "case": "draft-ewallet-en",
+ "run": 2,
+ "correct": 22,
+ "total": 22,
+ "score": 1.0,
+ "skills_invoked": [
+  "citation-check"
+ ],
+ "subagent_models": [
+  "haiku",
+  "opus"
+ ],
+ "cost_usd": 0.356,
+ "detail": {
+  "citations": 11,
+  "outside": [],
+  "unfaithful": [],
+  "own_results_wrong": [],
+  "invented": [],
+  "uncited_finding_handled": true,
+  "script_outside": []
+ }
+}

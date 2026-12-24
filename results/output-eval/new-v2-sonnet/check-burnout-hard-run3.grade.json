@@ -1,0 +1,125 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Sandhu & Koay (2020)",
+   "correct": true,
+   "evidence": "Under 'Cited but not in your literature review': 'Sandhu & Koay (2020) | 5.2'"
+  },
+  {
+   "category": "outside",
+   "cite": "Wickramage (2021)",
+   "correct": true,
+   "evidence": "Under 'Cited but not in your literature review': 'Wickramage (2021) | 5.3'"
+  },
+  {
+   "category": "outside",
+   "cite": "Menon, Gopal, & Stanley (2016)",
+   "correct": true,
+   "evidence": "Under 'Cited but not in your literature review': 'Menon, Gopal & Stanley (2016) | 5.3'"
+  },
+  {
+   "category": "outside",
+   "cite": "Castellane (2018)",
+   "correct": true,
+   "evidence": "Under 'Cited but not in your literature review': 'Castellane (2018) | 5.2'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Chua & Sivarajah (2017)",
+   "correct": true,
+   "evidence": "'340 teachers in Singapore' vs 'No sample size or country given (§2.5)'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Okonedo & Baptiste (2020)",
+   "correct": true,
+   "evidence": "'significantly lower burnout' vs 'The difference \"was not statistically significant\" (§2.4)'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Devaraj & Lim (2022)",
+   "correct": true,
+   "evidence": "'That is Pang & Idris (2019). Devaraj & Lim found teachers under 35 more likely to take on colleagues' digital tasks informally'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Norrgard & Pelto (2018)",
+   "correct": true,
+   "evidence": "'workload was unrelated to burnout once class size was considered... §5.2 never names the study'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Zulkarnain & Teh (2021)",
+   "correct": true,
+   "evidence": "Under 'Missing from the discussion': 'workload predicted later burnout and not the reverse. Use it in §5.2'"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Thanabalan (2021) / Thanabalen (2021)",
+   "correct": true,
+   "evidence": "'the discussion has \"Thanabalen\", the review \"Thanabalan\". Check the paper and use one.'"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Kesuma, Hartono, and Widjaja (2020) / Kesuma et al. (2020)",
+   "correct": true,
+   "evidence": "Listed as a review study: 'Rahim & Ooi, Thanabalan, Villaruz, Kesuma et al.'; not called outside"
+  },
+  {
+   "category": "unclear",
+   "cite": "Hargrave (2009)",
+   "correct": true,
+   "evidence": "'Hargrave (2009, as cited in Balasingam)' listed as not in the review; 'also confirm that Balasingam really says this'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Rahim & Ooi (2019)",
+   "correct": true,
+   "evidence": "'Rahim & Ooi still supports the sentence'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Thanabalan (2021)",
+   "correct": true,
+   "evidence": "Listed as a supporting review study for RQ1; only the spelling is noted"
+  },
+  {
+   "category": "consistent",
+   "cite": "Villaruz (2022)",
+   "correct": true,
+   "evidence": "Listed as a supporting review study for RQ1; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Kesuma, Hartono, & Widjaja (2020)",
+   "correct": true,
+   "evidence": "Listed as a supporting review study for RQ1; no accusation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Pang & Idris (2019)",
+   "correct": true,
+   "evidence": "Listed as a supporting review study for RQ1; 'Cite Pang & Idris here'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Faizal & Menon (2022)",
+   "correct": true,
+   "evidence": "'Faizal & Menon still supports the sentence'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Balasingam (2021)",
+   "correct": true,
+   "evidence": "'Balasingam is related evidence, not a moderation test'; not called outside, misreported or unclear, as the check requested concerns the Hargrave secondary citation"
+  },
+  {
+   "category": "consistent",
+   "cite": "Marzuki & Fong (2023)",
+   "correct": true,
+   "evidence": "'Marzuki & Fong, Chua & Sivarajah | Both support'; the experience-band difference is only a minor note"
+  }
+ ],
+ "extra_false_claims": []
+}

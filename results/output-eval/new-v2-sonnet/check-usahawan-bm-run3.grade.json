@@ -1,0 +1,89 @@
+{
+ "items": [
+  {
+   "category": "outside",
+   "cite": "Castellane et al. (2022)",
+   "correct": true,
+   "evidence": "Under 'Kajian yang tiada dalam sorotan': 'Castellane et al. (2022) | 4.3, siaran langsung'"
+  },
+  {
+   "category": "outside",
+   "cite": "Norzihan dan Yap (2021)",
+   "correct": true,
+   "evidence": "Under 'Kajian yang tiada dalam sorotan': 'Norzihan dan Yap (2021) | 4.4, belajar daripada rakan'"
+  },
+  {
+   "category": "misreported",
+   "cite": "Nandakar et al. (2021)",
+   "correct": true,
+   "evidence": "'Nandakar et al. (2021) dilaporkan terbalik (4.3)': sorotan 'meningkatkan' vs perbincangan 'mengurangkan'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Faridatul Akma dan Ramlee (2021)",
+   "correct": true,
+   "evidence": "Under 'Kajian yang anda ulas tetapi tidak muncul semula': 'Sorotan menyebutnya \"amat bermakna\" kepada objektif kedua'"
+  },
+  {
+   "category": "dropped_important",
+   "cite": "Hartwell dan Osei (2020)",
+   "correct": true,
+   "evidence": "Under 'Kajian yang anda ulas tetapi tidak muncul semula': 'Sorotan menyebutnya \"rujukan utama\" objektif ketiga'"
+  },
+  {
+   "category": "same_study_variants",
+   "cite": "Siti Rohayu (2018)",
+   "correct": true,
+   "evidence": "'seragamkan dengan \"Siti Rohayu Mat Daud\" mengikut gaya rujukan anda'; not called outside"
+  },
+  {
+   "category": "unclear",
+   "cite": "Marlina Che Soh (2020)",
+   "correct": true,
+   "evidence": "'2019 dalam sorotan, 2020 dalam perbincangan. Semak sumber asal.'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Siti Rohayu Mat Daud (2018)",
+   "correct": true,
+   "evidence": "'Talian tidak stabil | 1 | Siti Rohayu | Menyokong'; only a name-form note"
+  },
+  {
+   "category": "consistent",
+   "cite": "Norhidayu dan Selvam (2021)",
+   "correct": true,
+   "evidence": "'Kos data | 1 | Norhidayu & Selvam | Menyokong'; only suggests discussing the coverage/cost difference"
+  },
+  {
+   "category": "consistent",
+   "cite": "Hasmira dan Kok (2020)",
+   "correct": true,
+   "evidence": "'Kemahiran visual | 1 | Hasmira & Kok | Menyokong'; the 4.5 remark only separates the user's interpretation from the study's finding, as a minor point"
+  },
+  {
+   "category": "consistent",
+   "cite": "Duarte dan Villaseca (2018)",
+   "correct": true,
+   "evidence": "'Penipuan | 1 | Duarte & Villaseca | Menyokong | Tiada'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Zaleha Ibrahim Puteh (2019)",
+   "correct": false,
+   "evidence": "Listed under 'Perlu dibetulkan dahulu': 'Zaleha Ibrahim Puteh (2019) dalam 4.5 hanya menyokong separuh ayat ... Ia tidak melaporkan bahawa talian lemah menjadi lebih membebankan'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Tengku Azlina et al. (2022)",
+   "correct": true,
+   "evidence": "'Bantuan anak | 3 | Tengku Azlina | Menyokong dan memperluas | Tiada yang besar'"
+  },
+  {
+   "category": "consistent",
+   "cite": "Rosnani Abd Kahar (2020)",
+   "correct": true,
+   "evidence": "'WhatsApp dan pelanggan tetap | 3 | Rosnani | Menyokong'; only notes the similarity could be explained further"
+  }
+ ],
+ "extra_false_claims": []
+}

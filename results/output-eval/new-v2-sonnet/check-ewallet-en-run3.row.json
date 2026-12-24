@@ -1,0 +1,42 @@
+{
+ "case": "check-ewallet-en",
+ "run": 3,
+ "correct": 17,
+ "total": 17,
+ "score": 1.0,
+ "skills_invoked": [
+  "citation-check"
+ ],
+ "subagent_models": [
+  "haiku",
+  "sonnet",
+  "opus"
+ ],
+ "cost_usd": 0.346,
+ "detail": {
+  "by_category": {
+   "outside": [
+    3,
+    3
+   ],
+   "misreported": [
+    2,
+    2
+   ],
+   "dropped_important": [
+    2,
+    2
+   ],
+   "same_study_variants": [
+    2,
+    2
+   ],
+   "consistent": [
+    8,
+    8
+   ]
+  },
+  "extra_false_claims": [],
+  "wrong": []
+ }
+}

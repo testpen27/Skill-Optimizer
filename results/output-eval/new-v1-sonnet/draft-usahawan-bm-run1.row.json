@@ -1,0 +1,26 @@
+{
+ "case": "draft-usahawan-bm",
+ "run": 1,
+ "correct": 20,
+ "total": 20,
+ "score": 1.0,
+ "skills_invoked": [
+  "citation-check",
+  "citation-check"
+ ],
+ "subagent_models": [
+  "haiku",
+  "sonnet",
+  "opus"
+ ],
+ "cost_usd": 0.715,
+ "detail": {
+  "citations": 11,
+  "outside": [],
+  "unfaithful": [],
+  "own_results_wrong": [],
+  "invented": [],
+  "uncited_finding_handled": true,
+  "script_outside": []
+ }
+}

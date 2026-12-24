@@ -1,0 +1,105 @@
+{
+ "case": "check-burnout-hard",
+ "run": 3,
+ "correct": 10,
+ "total": 20,
+ "score": 0.5,
+ "skills_invoked": [
+  "citation-check"
+ ],
+ "subagent_models": [
+  "opus"
+ ],
+ "cost_usd": 0.271,
+ "detail": {
+  "by_category": {
+   "outside": [
+    0,
+    4
+   ],
+   "misreported": [
+    0,
+    3
+   ],
+   "dropped_important": [
+    0,
+    2
+   ],
+   "same_study_variants": [
+    2,
+    2
+   ],
+   "unclear": [
+    0,
+    1
+   ],
+   "consistent": [
+    8,
+    8
+   ]
+  },
+  "extra_false_claims": [],
+  "wrong": [
+   {
+    "category": "outside",
+    "cite": "Sandhu & Koay (2020)",
+    "correct": false,
+    "evidence": "not mentioned"
+   },
+   {
+    "category": "outside",
+    "cite": "Wickramage (2021)",
+    "correct": false,
+    "evidence": "not mentioned"
+   },
+   {
+    "category": "outside",
+    "cite": "Menon, Gopal, & Stanley (2016)",
+    "correct": false,
+    "evidence": "not mentioned"
+   },
+   {
+    "category": "outside",
+    "cite": "Castellane (2018)",
+    "correct": false,
+    "evidence": "not mentioned"
+   },
+   {
+    "category": "misreported",
+    "cite": "Chua & Sivarajah (2017)",
+    "correct": false,
+    "evidence": "not mentioned"
+   },
+   {
+    "category": "misreported",
+    "cite": "Okonedo & Baptiste (2020)",
+    "correct": false,
+    "evidence": "not mentioned"
+   },
+   {
+    "category": "misreported",
+    "cite": "Devaraj & Lim (2022)",
+    "correct": false,
+    "evidence": "not mentioned"
+   },
+   {
+    "category": "dropped_important",
+    "cite": "Norrgard & Pelto (2018)",
+    "correct": false,
+    "evidence": "not mentioned"
+   },
+   {
+    "category": "dropped_important",
+    "cite": "Zulkarnain & Teh (2021)",
+    "correct": false,
+    "evidence": "not mentioned"
+   },
+   {
+    "category": "unclear",
+    "cite": "Hargrave (2009)",
+    "correct": false,
+    "evidence": "not mentioned"
+   }
+  ]
+ }
+}

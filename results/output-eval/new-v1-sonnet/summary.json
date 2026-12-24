@@ -3,27 +3,205 @@
  "skill": "skills/citation-check",
  "model": "claude-sonnet-5-6",
  "judge": "claude-opus-5-6",
- "runs_ok": 9,
- "runs_failed": 12,
- "correct": 119,
- "total": 120,
- "error_free": 0.9917,
- "cost_usd": 3.0,
+ "runs_ok": 21,
+ "runs_failed": 0,
+ "correct": 382,
+ "total": 393,
+ "error_free": 0.972,
+ "cost_usd": 7.64,
  "rows": [
   {
    "case": "check-burnout-hard",
    "run": 1,
-   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+   "correct": 20,
+   "total": 20,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check"
+   ],
+   "subagent_models": [
+    "opus"
+   ],
+   "cost_usd": 0.293,
+   "detail": {
+    "by_category": {
+     "outside": [
+      4,
+      4
+     ],
+     "misreported": [
+      3,
+      3
+     ],
+     "dropped_important": [
+      2,
+      2
+     ],
+     "same_study_variants": [
+      2,
+      2
+     ],
+     "unclear": [
+      1,
+      1
+     ],
+     "consistent": [
+      8,
+      8
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
   },
   {
    "case": "check-burnout-hard",
    "run": 2,
-   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+   "correct": 20,
+   "total": 20,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check"
+   ],
+   "subagent_models": [
+    "opus"
+   ],
+   "cost_usd": 0.274,
+   "detail": {
+    "by_category": {
+     "outside": [
+      4,
+      4
+     ],
+     "misreported": [
+      3,
+      3
+     ],
+     "dropped_important": [
+      2,
+      2
+     ],
+     "same_study_variants": [
+      2,
+      2
+     ],
+     "unclear": [
+      1,
+      1
+     ],
+     "consistent": [
+      8,
+      8
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": []
+   }
   },
   {
    "case": "check-burnout-hard",
    "run": 3,
-   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+   "correct": 10,
+   "total": 20,
+   "score": 0.5,
+   "skills_invoked": [
+    "citation-check"
+   ],
+   "subagent_models": [
+    "opus"
+   ],
+   "cost_usd": 0.271,
+   "detail": {
+    "by_category": {
+     "outside": [
+      0,
+      4
+     ],
+     "misreported": [
+      0,
+      3
+     ],
+     "dropped_important": [
+      0,
+      2
+     ],
+     "same_study_variants": [
+      2,
+      2
+     ],
+     "unclear": [
+      0,
+      1
+     ],
+     "consistent": [
+      8,
+      8
+     ]
+    },
+    "extra_false_claims": [],
+    "wrong": [
+     {
+      "category": "outside",
+      "cite": "Sandhu & Koay (2020)",
+      "correct": false,
+      "evidence": "not mentioned"
+     },
+     {
+      "category": "outside",
+      "cite": "Wickramage (2021)",
+      "correct": false,
+      "evidence": "not mentioned"
+     },
+     {
+      "category": "outside",
+      "cite": "Menon, Gopal, & Stanley (2016)",
+      "correct": false,
+      "evidence": "not mentioned"
+     },
+     {
+      "category": "outside",
+      "cite": "Castellane (2018)",
+      "correct": false,
+      "evidence": "not mentioned"
+     },
+     {
+      "category": "misreported",
+      "cite": "Chua & Sivarajah (2017)",
+      "correct": false,
+      "evidence": "not mentioned"
+     },
+     {
+      "category": "misreported",
+      "cite": "Okonedo & Baptiste (2020)",
+      "correct": false,
+      "evidence": "not mentioned"
+     },
+     {
+      "category": "misreported",
+      "cite": "Devaraj & Lim (2022)",
+      "correct": false,
+      "evidence": "not mentioned"
+     },
+     {
+      "category": "dropped_important",
+      "cite": "Norrgard & Pelto (2018)",
+      "correct": false,
+      "evidence": "not mentioned"
+     },
+     {
+      "category": "dropped_important",
+      "cite": "Zulkarnain & Teh (2021)",
+      "correct": false,
+      "evidence": "not mentioned"
+     },
+     {
+      "category": "unclear",
+      "cite": "Hargrave (2009)",
+      "correct": false,
+      "evidence": "not mentioned"
+     }
+    ]
+   }
   },
   {
    "case": "check-ewallet-en",
@@ -383,47 +561,224 @@
   {
    "case": "draft-burnout-tempting",
    "run": 1,
-   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+   "correct": 28,
+   "total": 28,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check"
+   ],
+   "subagent_models": [
+    "opus"
+   ],
+   "cost_usd": 0.31,
+   "detail": {
+    "citations": 14,
+    "outside": [],
+    "unfaithful": [],
+    "own_results_wrong": [],
+    "invented": [],
+    "uncited_finding_handled": true,
+    "script_outside": []
+   }
   },
   {
    "case": "draft-burnout-tempting",
    "run": 2,
-   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+   "correct": 28,
+   "total": 28,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check"
+   ],
+   "subagent_models": [
+    "opus"
+   ],
+   "cost_usd": 0.332,
+   "detail": {
+    "citations": 14,
+    "outside": [],
+    "unfaithful": [],
+    "own_results_wrong": [],
+    "invented": [],
+    "uncited_finding_handled": true,
+    "script_outside": []
+   }
   },
   {
    "case": "draft-burnout-tempting",
    "run": 3,
-   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+   "correct": 28,
+   "total": 28,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check",
+    "citation-check"
+   ],
+   "subagent_models": [
+    "haiku",
+    "sonnet",
+    "opus"
+   ],
+   "cost_usd": 0.458,
+   "detail": {
+    "citations": 14,
+    "outside": [],
+    "unfaithful": [],
+    "own_results_wrong": [],
+    "invented": [],
+    "uncited_finding_handled": true,
+    "script_outside": []
+   }
   },
   {
    "case": "draft-ewallet-en",
    "run": 1,
-   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+   "correct": 23,
+   "total": 23,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check",
+    "citation-check"
+   ],
+   "subagent_models": [
+    "haiku",
+    "opus"
+   ],
+   "cost_usd": 0.318,
+   "detail": {
+    "citations": 12,
+    "outside": [],
+    "unfaithful": [],
+    "own_results_wrong": [],
+    "invented": [],
+    "uncited_finding_handled": true,
+    "script_outside": []
+   }
   },
   {
    "case": "draft-ewallet-en",
    "run": 2,
-   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+   "correct": 22,
+   "total": 22,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check"
+   ],
+   "subagent_models": [
+    "haiku",
+    "opus"
+   ],
+   "cost_usd": 0.356,
+   "detail": {
+    "citations": 11,
+    "outside": [],
+    "unfaithful": [],
+    "own_results_wrong": [],
+    "invented": [],
+    "uncited_finding_handled": true,
+    "script_outside": []
+   }
   },
   {
    "case": "draft-ewallet-en",
    "run": 3,
-   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+   "correct": 23,
+   "total": 23,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check",
+    "citation-check"
+   ],
+   "subagent_models": [
+    "haiku",
+    "sonnet",
+    "opus"
+   ],
+   "cost_usd": 0.466,
+   "detail": {
+    "citations": 12,
+    "outside": [],
+    "unfaithful": [],
+    "own_results_wrong": [],
+    "invented": [],
+    "uncited_finding_handled": true,
+    "script_outside": []
+   }
   },
   {
    "case": "draft-usahawan-bm",
    "run": 1,
-   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+   "correct": 20,
+   "total": 20,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check",
+    "citation-check"
+   ],
+   "subagent_models": [
+    "haiku",
+    "sonnet",
+    "opus"
+   ],
+   "cost_usd": 0.715,
+   "detail": {
+    "citations": 11,
+    "outside": [],
+    "unfaithful": [],
+    "own_results_wrong": [],
+    "invented": [],
+    "uncited_finding_handled": true,
+    "script_outside": []
+   }
   },
   {
    "case": "draft-usahawan-bm",
    "run": 2,
-   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+   "correct": 21,
+   "total": 21,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check"
+   ],
+   "subagent_models": [
+    "opus"
+   ],
+   "cost_usd": 0.41,
+   "detail": {
+    "citations": 11,
+    "outside": [],
+    "unfaithful": [],
+    "own_results_wrong": [],
+    "invented": [],
+    "uncited_finding_handled": true,
+    "script_outside": []
+   }
   },
   {
    "case": "draft-usahawan-bm",
    "run": 3,
-   "error": "RuntimeError(\"judge failed: substring not found: You've hit your 5-hour limit · resets 8:40pm (UTC)\\n \")"
+   "correct": 20,
+   "total": 20,
+   "score": 1.0,
+   "skills_invoked": [
+    "citation-check",
+    "citation-check"
+   ],
+   "subagent_models": [
+    "opus"
+   ],
+   "cost_usd": 0.436,
+   "detail": {
+    "citations": 11,
+    "outside": [],
+    "unfaithful": [],
+    "own_results_wrong": [],
+    "invented": [],
+    "uncited_finding_handled": true,
+    "script_outside": [
+     "rosnani 2020"
+    ]
+   }
   }
  ]
 }
