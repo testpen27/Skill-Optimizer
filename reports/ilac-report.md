@@ -397,7 +397,25 @@ The rewrite (946 characters):
 > literature reviews, slides, legal letters), quick questions about the
 > law, or personal legal advice.
 
-**Hard hold-out** (`evals/trigger-holdout.json`, 12 unseen queries, 10 runs each): running for both descriptions; results to follow here.
+**Hard hold-out** (`evals/trigger-holdout.json`, 12 queries the optimizer
+never saw, 10 runs each):
+
+| Description | Queries | Runs | File |
+|---|---|---|---|
+| Owner's December description | 12/12 | 118/120 | `results/holdout-december-description.json` |
+| Optimizer's rewrite | 11/12 | 109/120 | `results/holdout-optimizer-rewrite.json` |
+
+The rewrite fired 10/10 on "translate my finished COM741 ILAC report into
+Bahasa Melayu", which should not trigger. Its "any work ... at every stage
+of the report's life" wording buys the citations query at the cost of
+pulling in anything done to a finished report. The owner's description
+missed nothing here; its only soft spot was a case report requested for a
+"communication law class" with no ILAC wording (8/10).
+
+So the owner's description is the better of the two and stays in the
+skill. The open question is the citations request: whether "fix the
+references of my finished ILAC report" should load this skill is the
+owner's call.
 
 ### 8.6 Limits of this round
 
