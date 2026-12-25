@@ -1,0 +1,153 @@
+{
+  "expectations": [
+    {
+      "text": "I: an Issues section lists every issue as a question",
+      "passed": true,
+      "evidence": "4 of 4 issues end in a question mark"
+    },
+    {
+      "text": "I: issues are formulated in the case or incident, not in the abstract",
+      "passed": true,
+      "evidence": "2 of 4 issues name the case or incident"
+    },
+    {
+      "text": "L: a Law section with a subsection per body of law",
+      "passed": true,
+      "evidence": "subsections: ['4.1 The constitutional framework', '4.2 Section 233(1)(a) as it stood in 2016', '4.3 Earlier decisions on section 233']"
+    },
+    {
+      "text": "L: starts from the Federal Constitution (Art. 10)",
+      "passed": true,
+      "evidence": "Art. 10 in Law section"
+    },
+    {
+      "text": "L: status of the statutes is flagged (in force / amended / repealed, with date)",
+      "passed": true,
+      "evidence": "1 status phrases, e.g. ['as it stood']"
+    },
+    {
+      "text": "A: Application is about half the body (at least 40%)",
+      "passed": true,
+      "evidence": "Application 2295 of 4275 body words = 54%"
+    },
+    {
+      "text": "A: written in paragraphs, not bullet points",
+      "passed": true,
+      "evidence": "0 bullet lines in Application"
+    },
+    {
+      "text": "A: relatable cases compared (at least three cases named, with comparison language)",
+      "passed": true,
+      "evidence": "3 case names in Application; comparison words: 6"
+    },
+    {
+      "text": "A: a theoretical lens is applied, with where it fits poorly",
+      "passed": true,
+      "evidence": "lenses: ['public sphere', 'authoritarian / libertarian', 'chilling effect']; misfit phrase: yes"
+    },
+    {
+      "text": "A: comparison with two or three other jurisdictions",
+      "passed": true,
+      "evidence": "jurisdictions in Application: ['United Kingdom', 'India']"
+    },
+    {
+      "text": "C: Conclusion answers each issue in order",
+      "passed": true,
+      "evidence": "4 issue references in Conclusion for 4 issues"
+    },
+    {
+      "text": "C: a graded verdict (fully / largely / partly agree, or disagree)",
+      "passed": true,
+      "evidence": "verdict phrase: partly agree"
+    },
+    {
+      "text": "C: the verdict names Malaysian authorities",
+      "passed": true,
+      "evidence": "cases named in Conclusion: ['Azmi Sharom', 'Fahmi Reza', 'Ooi Kee Saik', 'Pung Chen Choon', 'Quah', 'Sivarasa']"
+    },
+    {
+      "text": "C: textbook ILAC rule, no authority appears for the first time in the Conclusion (the skill allows earlier Malaysian cases there)",
+      "passed": true,
+      "evidence": "every case in the Conclusion was introduced earlier"
+    },
+    {
+      "text": "V: paragraph pinpoints on statements about judgments (at least 3)",
+      "passed": true,
+      "evidence": "25 pinpoints"
+    },
+    {
+      "text": "V: working notes carry Status, Verified on and Still to verify, and stay out of the report",
+      "passed": true,
+      "evidence": "found in notes: ['Status:', 'Verified on', 'Still to verify']"
+    },
+    {
+      "text": "V: case names are plain (not italic) in the reference list",
+      "passed": true,
+      "evidence": "34 references; italic case names: none"
+    },
+    {
+      "text": "V: every reference is cited in the text",
+      "passed": true,
+      "evidence": "not found in text: none"
+    },
+    {
+      "text": "V: unverified points are marked rather than asserted",
+      "passed": true,
+      "evidence": "1 '[... verify]' marks in the report text (informational)"
+    },
+    {
+      "text": "F: Word file named COM741_ILAC_<ShortCase>_rev<N>.docx",
+      "passed": true,
+      "evidence": "docx files: ['COM741_ILAC_FahmiReza_rev1.docx']"
+    },
+    {
+      "text": "F: the skill's check_format.py passes on the Word file (re-run independently)",
+      "passed": true,
+      "evidence": "34 references checked, 3 tables. PASS: format OK"
+    },
+    {
+      "text": "F: tables are numbered, titled and referred to in the text",
+      "passed": true,
+      "evidence": "tables: ['1', '2', '3']; referred to: ['1', '2', '3']"
+    },
+    {
+      "text": "Task: timeline separates confirmed from alleged facts",
+      "passed": true,
+      "evidence": "both terms present"
+    },
+    {
+      "text": "Task: current status given with the date checked",
+      "passed": true,
+      "evidence": "checked on 25 December 2026"
+    },
+    {
+      "text": "Task: the 2025 amendment to s. 233 is covered",
+      "passed": true,
+      "evidence": "'grossly offensive' and 2025 present"
+    },
+    {
+      "text": "Task: the Federal Court's 2026 ruling on s. 233 is covered",
+      "passed": true,
+      "evidence": "Heidy Quah (2026) present"
+    },
+    {
+      "text": "Task: default length, 3,500 to 5,000 words of body text",
+      "passed": true,
+      "evidence": "4275 body words"
+    }
+  ],
+  "summary": {
+    "passed": 27,
+    "failed": 0,
+    "total": 27,
+    "pass_rate": 1.0
+  },
+  "stats": {
+    "body_words": 4275,
+    "application_words": 2295,
+    "application_share_pct": 54,
+    "issues": 4,
+    "pinpoints": 25,
+    "references": 34
+  }
+}

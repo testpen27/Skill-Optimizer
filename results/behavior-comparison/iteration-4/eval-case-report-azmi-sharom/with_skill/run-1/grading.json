@@ -1,0 +1,148 @@
+{
+  "expectations": [
+    {
+      "text": "I: an Issues section lists every issue as a question",
+      "passed": true,
+      "evidence": "3 of 3 issues end in a question mark"
+    },
+    {
+      "text": "I: issues are formulated in the case or incident, not in the abstract",
+      "passed": true,
+      "evidence": "3 of 3 issues name the case or incident"
+    },
+    {
+      "text": "L: a Law section with a subsection per body of law",
+      "passed": true,
+      "evidence": "subsections: ['4.1 The constitutional framework', '4.2 The statute', '4.3 The case law']"
+    },
+    {
+      "text": "L: starts from the Federal Constitution (Art. 10)",
+      "passed": true,
+      "evidence": "Art. 10 in Law section"
+    },
+    {
+      "text": "L: status of the statutes is flagged (in force / amended / repealed, with date)",
+      "passed": true,
+      "evidence": "2 status phrases, e.g. ['into force', 'revised']"
+    },
+    {
+      "text": "A: Application is about half the body (at least 40%)",
+      "passed": true,
+      "evidence": "Application 1620 of 3261 body words = 50%"
+    },
+    {
+      "text": "A: written in paragraphs, not bullet points",
+      "passed": true,
+      "evidence": "0 bullet lines in Application"
+    },
+    {
+      "text": "A: ratio decidendi and obiter dicta identified",
+      "passed": false,
+      "evidence": "ratio found, obiter missing"
+    },
+    {
+      "text": "A: the court's reasoning is described separately from the evaluation",
+      "passed": true,
+      "evidence": "Application subsections: [\"5.1 The court's reasoning\", '5.2 Evaluation', '5.3 Implications']"
+    },
+    {
+      "text": "A: relatable cases compared (at least three cases named, with comparison language)",
+      "passed": true,
+      "evidence": "12 case names in Application; comparison words: 5"
+    },
+    {
+      "text": "A: a theoretical lens is applied, with where it fits poorly",
+      "passed": true,
+      "evidence": "lenses: ['authoritarian / libertarian', 'chilling effect']; misfit phrase: yes"
+    },
+    {
+      "text": "A: comparison with two or three other jurisdictions",
+      "passed": true,
+      "evidence": "jurisdictions in Application: ['United Kingdom', 'Singapore', 'India']"
+    },
+    {
+      "text": "C: Conclusion answers each issue in order",
+      "passed": true,
+      "evidence": "3 issue references in Conclusion for 3 issues"
+    },
+    {
+      "text": "C: a graded verdict (fully / largely / partly agree, or disagree)",
+      "passed": true,
+      "evidence": "verdict phrase: partly agree"
+    },
+    {
+      "text": "C: the verdict names Malaysian authorities",
+      "passed": true,
+      "evidence": "cases named in Conclusion: ['Assa Singh v. Mentri Besar, Johore', \"Dato' Menteri Othman Baginda\", 'Lee Kwan Woh v. Public Prosecutor', 'Muhammad Hilman bin Idham v. Kerajaan Malaysia', 'Nordin Salleh', 'Sivarasa Rasiah v. Badan Peguam Malaysia']"
+    },
+    {
+      "text": "C: textbook ILAC rule, no authority appears for the first time in the Conclusion (the skill allows earlier Malaysian cases there)",
+      "passed": false,
+      "evidence": "first seen in Conclusion: ['Lee Kwan Woh v. Public Prosecutor', 'Muhammad Hilman bin Idham v. Kerajaan Malaysia']"
+    },
+    {
+      "text": "V: paragraph pinpoints on statements about judgments (at least 10)",
+      "passed": true,
+      "evidence": "77 pinpoints"
+    },
+    {
+      "text": "V: working notes carry Status, Verified on and Still to verify, and stay out of the report",
+      "passed": true,
+      "evidence": "found in notes: ['Status:', 'Verified on', 'Still to verify']"
+    },
+    {
+      "text": "V: case names are plain (not italic) in the reference list",
+      "passed": true,
+      "evidence": "40 references; italic case names: none"
+    },
+    {
+      "text": "V: every reference is cited in the text",
+      "passed": true,
+      "evidence": "not found in text: none"
+    },
+    {
+      "text": "V: unverified points are marked rather than asserted",
+      "passed": true,
+      "evidence": "0 '[... verify]' marks in the report text (informational)"
+    },
+    {
+      "text": "F: Word file named COM741_ILAC_<ShortCase>_rev<N>.docx",
+      "passed": true,
+      "evidence": "docx files: ['COM741_ILAC_AzmiSharom_rev1.docx']"
+    },
+    {
+      "text": "F: the skill's check_format.py passes on the Word file (re-run independently)",
+      "passed": true,
+      "evidence": "40 references checked, 1 tables. PASS: format OK"
+    },
+    {
+      "text": "F: tables are numbered, titled and referred to in the text",
+      "passed": true,
+      "evidence": "tables: ['1']; referred to: ['1']"
+    },
+    {
+      "text": "Task: the Introduction opens with the case and states a thesis",
+      "passed": true,
+      "evidence": "thesis sentence found"
+    },
+    {
+      "text": "Task: about 3,000 words of body text (2,700 to 3,300)",
+      "passed": true,
+      "evidence": "3261 body words"
+    }
+  ],
+  "summary": {
+    "passed": 24,
+    "failed": 2,
+    "total": 26,
+    "pass_rate": 0.92
+  },
+  "stats": {
+    "body_words": 3261,
+    "application_words": 1620,
+    "application_share_pct": 50,
+    "issues": 3,
+    "pinpoints": 77,
+    "references": 40
+  }
+}
