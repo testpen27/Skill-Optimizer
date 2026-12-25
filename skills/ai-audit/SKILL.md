@@ -76,8 +76,10 @@ Run the normal audit as well when it helps, but report it separately, since the 
 
 1. **Run the key checks.** The keyword was used. The draft is in a language Turnitin scores. It has at least 300 words of prose once tables, headings, references and short non-sentence bullets are set aside. It is the whole draft, not an excerpt. If a check fails, say which and what follows from it (no score at all, or a range for the excerpt only) before going on or stopping.
 2. **Read the draft as passages** and sort each one: expected highlighted, expected clear, or uncertain. A passage the writer has reworked in their own phrasing is expected clear or uncertain, never expected highlighted; if they revised and have not said which parts, ask.
-3. **Work out the range from sentence counts.** Count only prose sentences; a heading standing alone is not one. Low end: sentences in expected-highlighted passages. High end: those plus the uncertain ones. Best guess: the highlighted sentences plus a third of the uncertain ones. Then widen the range evenly to at least 20 points; the best guess stays where it was.
-4. **Report it as an assumption** in the format below, with what it rests on and how far off this method has been.
+3. **Work out the range from sentence counts.** Every count is a count of prose sentences, never of lines, bullets or paragraphs. A heading, caption or bullet label alone on its line is not a sentence. A label followed on the same line by a full sentence ("Cost. Panels are cheaper than in 2015.") is one sentence, not two. Low end: sentences in expected-highlighted passages. High end: those plus the uncertain ones. Best guess: the highlighted sentences plus a third of the uncertain ones. Then widen the range evenly to at least 20 points; the best guess stays where it was.
+4. **Report it as an assumption** in the format below, with what it rests on and how far off this method has been. Give the counts in sentences out of the total ("22 of 55 sentences").
+
+If the user also asks for a line-by-line prediction, give one entry per sentence, not per line. A line that holds two sentences gets two entries, each with its own state, and any mark such as "x" stands for one sentence. Section 7 has the rules under "A line-by-line list".
 
 The range never becomes a promise. Do not say a revision will bring the score to a number, and do not run the estimate in a loop to tune a draft toward the detector.
 
@@ -139,11 +141,13 @@ Then, if asked, the revision in the usual format. Keep quotes from the report sh
 **Key checks:** keyword used; English; about 1,400 words of prose; full draft. All pass.
 **Expected highlighted:** the opening definition and "three factors" signpost (¶1); the three factor paragraphs, built alike (¶2-4); the closing summary (¶9). 22 of 55 sentences.
 **Expected clear:** your survey method and results (¶5-7); the limitations (¶8).
-**Uncertain:** the recommendation paragraph, which mixes a general list with your own figures. 9 sentences.
+**Uncertain:** the recommendation paragraph, which mixes a general list with your own figures. 9 of 55 sentences.
 **What this rests on:** Turnitin's own statements, plus passage types seen in 1 writer's reports. On the essay the log was first built from, best guesses landed within 10 points. On a second essay by the same writer, checked blind, they ran high by up to 21 points and the range missed Turnitin's score in 5 of 9 runs. The method is untested on any other writer. Short drafts can come out near all or nothing.
 ```
 
 Take the writer count and the test figures from `references/observed-structures.md` (sections 1 and 6) as it stands, not from this example.
+
+Every count in this report is in sentences. State the expected-highlighted count and the uncertain count each as a number out of the total evaluated sentences. The expected-clear sentences are the rest and need no count of their own.
 
 ### Revision
 
