@@ -239,7 +239,10 @@ def main():
     args = ap.parse_args()
 
     check_data(json.loads(Path(args.data_json).read_text()))
-    check_pdf(Path(args.report_pdf), Path(args.png_dir) if args.png_dir else None)
+    # Absolute paths: a file name beginning with "-" must not be read as an
+    # option by the poppler tools this script calls.
+    check_pdf(Path(args.report_pdf).resolve(),
+              Path(args.png_dir).resolve() if args.png_dir else None)
 
     for m in passed:
         print(f"  ok     {m}")
