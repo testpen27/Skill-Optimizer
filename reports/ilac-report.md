@@ -1,11 +1,16 @@
 # ilac-report
 
-The owner's `ilac-legal-report` skill (COM741 Media Law), renamed `ilac-report`
-at the owner's request, revised from research on how ILAC is taught and
-assessed, behaviour-tested against the original with skill-creator, given a
-per-step model plan, and put through the description optimizer.
+The owner's COM741 Media Law skill, on this branch as `ilac-report`.
 
-Original files: `evals/original-SKILL.md`, `evals/original-plugin.json`.
+**Current state (25 December 2026).** The skill on this branch is the
+owner's December version, imported from the copy installed in their account
+(section 8). Sections 1 to 7 describe the earlier October round: the
+owner's first `ilac-legal-report`, renamed, revised from research,
+behaviour-tested and put through the description optimizer. That October
+skill and its two reference files are in git history at `9c46080`.
+
+Original files of the October round: `evals/original-SKILL.md`,
+`evals/original-plugin.json`.
 
 ## 1. Research: how ILAC is done in academic work
 
@@ -218,3 +223,200 @@ skill-creator's `package_skill.py`. The owner's upload also carried a
 name needs changing to `ilac-report` too. The account still syncs the old
 `ilac-legal-report`; installing the new one alongside it would put two
 competing skills in front of Claude, so remove the old one when installing.
+
+## 8. December version (25 December 2026)
+
+### 8.1 What is on the branch now
+
+The copy of the skill installed in the owner's account (still named
+`ilac-legal-report`) had moved on from the branch. It is about twice as
+long and laid out differently: numbered sections 1.0 to 6.0 instead of one
+ILAC block per issue, the Application doubling as the discussion, the
+Conclusion as a verdict on the case, paragraph pinpoints on every statement
+about a judgment, a verification log, and a Word file built and checked by
+two scripts carried in the skill. The owner confirmed it is the current
+version. It was imported unchanged except for the frontmatter name
+(`ilac-report`, as the owner asked in October). It has no reference files,
+so the October `references/` folder (law-status snapshot, model routing)
+left the skill with it.
+
+### 8.2 Does the skill follow the ILAC scheme? On paper
+
+Checked against the academic sources in section 1.
+
+| Part | What the sources ask | December skill |
+|---|---|---|
+| Issue | A precise legal question, not a topic | Yes. Each issue is a question formulated in the case and tied to the court's questions, with a weak and a strong example. |
+| Law | The rules that answer it, broken into elements, from the highest source down | Yes. Constitution, statute, case law, foreign sources; elements; terms explained; status of each statute; the law as it stood at the decision. |
+| Application | The heaviest part; law applied to fact element by element; both sides; reasoning from precedent | Yes, and beyond. About half the body. Court's reasoning first, then evaluation: fit to facts, gaps, relatable cases as analogous or distinguishable, both sides at full strength, procedure. |
+| Conclusion | A direct answer to each issue; nothing new | Partly. It answers each issue, then adds a graded verdict on the court and may introduce earlier Malaysian cases the court should have used. |
+
+Three departures from the textbook form, all deliberate in the skill:
+
+1. **The Conclusion argues.** Textbook ILAC keeps evaluation in the
+   Application and lets the Conclusion only answer. Here the verdict, and
+   new authorities in support of it, sit in the Conclusion. A marker who
+   applies the textbook rule ("no new material in the conclusion") could
+   mark this down. The fix that keeps the owner's design is to introduce
+   those earlier cases in 4.0 Law or 5.3 Evaluation and only rely on them
+   in the Conclusion.
+2. **One I, one L, one A, one C for the whole report**, not a block per
+   issue. That matches how case notes are usually laid out, and the skill
+   keeps the block-per-issue form as an alternative. Inside each section
+   the skill still works issue by issue.
+3. **Theory, comparison and newsroom lessons sit inside the Application**
+   (5.4 Implications) instead of in a separate Discussion.
+
+What the October version had and this one does not: a brief-first step
+with a word budget and cut order, the tests for telling ratio from obiter,
+the issue-spotting check, the rule that each party gets its own law and
+application, the dated law-status snapshot, and the model routing.
+
+### 8.3 Does the output follow it? Three test runs
+
+One run per task, Sonnet helpers told to read the skill and follow it,
+output saved as the skill prescribes (working copy `draft.md`, Word file,
+run log). Tasks in `evals/evals.json`; outputs, grading and timing under
+`results/behavior-comparison/iteration-4/`. Graded by
+`results/behavior-comparison/grade_december.py` (mechanical checks on the
+draft, plus an independent re-run of the skill's own `check_format.py` on
+the Word file) and by reading each report (`judgements.json`).
+
+| Task | Checks passed | Body words | Application share | Pinpoints | Word file |
+|---|---|---|---|---|---|
+| Case analysis, *PP v Azmi Sharom*, "about 3,000 words" | 27/30 | 3,261 | 50% | 77 | passes |
+| Incident report, Fahmi Reza and s. 233, no length given | 29/30 | 4,275 | 54% | 25 | passes |
+| Tutorial scenario, 1,500 words maximum, one theory only | 28/29 | 1,488 | 42% | 17 | passes |
+
+All three reports had: every issue as a question; a Law section starting
+from Art. 10 with statute status; the Application in paragraphs at 42 to
+54% of the body, with relatable cases compared and a theory applied with
+its limits; a Conclusion that answers each issue and gives a graded
+verdict naming Malaysian authorities; the verification log in the working
+notes; plain case names in the reference list; a correctly named Word file
+that passes the format check; tables numbered, titled and referred to.
+
+The five failed checks:
+
+- **Case analysis: no obiter identified.** The ratio is stated; obiter
+  dicta are not mentioned.
+- **Case analysis: two cases first appear in the Conclusion** (*Lee Kwan
+  Woh*, *Hilman*). The skill allows this; it is departure 1 above showing
+  up in the output.
+- **Case analysis and incident report: sources beyond the main judgment
+  were not checked.** The scraping tool ran out of credits, so later cases,
+  statute text and scholarship came from search summaries. Both runs
+  listed these under "Still to verify"; the case analysis did not mark them
+  in the report text. No Fahmi Reza judgment was read, so that report's
+  account of the courts' reasoning has no pinpoints and its verdict is
+  labelled provisional. This is a limit of the test environment more than
+  of the skill.
+- **Scenario: one comparator jurisdiction, not two or three.** The run
+  dropped the comparison to stay under 1,500 words. The skill gives no cut
+  order for a tight limit, so the choice was the run's own.
+
+The scenario followed the brief's two rules (1,488 words; social
+responsibility theory only) and analysed the influencer and TikTok
+separately, although the December skill no longer has the "brief first"
+step.
+
+### 8.4 Problems in the skill that the runs exposed
+
+- **`check_format.py` false positive.** A webpage reference with no comma
+  before its title, whose title is a case name (for example
+  `Columbia Global Freedom of Expression. (n.d.). *Kedar Nath Singh v.
+  State of Bihar*.`), is flagged as an italic case name. Reproduced. The
+  run "fixed" it by removing the italics, which makes the reference wrong.
+- **`build_report.py`** keeps a table title with its table only when no
+  blank line separates them, and has no option to keep a table on one
+  page. Two runs added a post-processing step.
+- **The verdict scale assumes a judgment.** For an incident or a
+  hypothetical there is no decision to agree with; the runs wrote
+  "provisional: partly agree".
+- **"Issues from the court's leave questions or grounds"** does not cover
+  a reference of constitutional questions (*Azmi Sharom* reached the
+  Federal Court that way) or an incident.
+- **An incident that reached the courts** has no rule: incident layout or
+  case layout? The Fahmi Reza run mixed them and said so.
+- **Conclusion point 3 asks for a full citation**; Step 5 asks for the
+  italic short name in the text. The runs chose differently.
+- **The model report** (`claude/ILAC_Mkini_v_Raub_full_draft.md`) lives in
+  the owner's COM741 project. Outside that project the skill's first
+  instruction cannot be followed, and the skill does not say what to do
+  then.
+- **Size.** `SKILL.md` is 559 lines and about 5,000 words, 295 lines of it
+  the two scripts. skill-creator's guidance is under 500 lines with scripts
+  shipped as files, so they are run instead of retyped each time.
+
+None of these were changed. The round was a check, not a revision.
+
+### 8.5 Trigger accuracy
+
+Same harness as section 5, with three differences: probes on Sonnet 5.6,
+rewrites on Fable 5.2, and 10 runs per query (the README's recommendation)
+instead of 3. Competitors: `article-critique`,
+`chapter-discussion-checker`, `research-matrix`, `pre-research`,
+`ai-audit`, `docx`, `pdf`, `pptx`, `xlsx`, `deep-research`, `learn`,
+`docs`. User-level skills excluded, so the installed `ilac-legal-report`
+could not take the triggers. Control: 2/2 on a clear positive, 0/2 on a
+clear negative.
+
+**Eval set** (`evals/trigger-eval.json`, now 24 queries, 12 and 12). Two
+queries added for the December scope: revising an existing ILAC draft into
+"rev3 as the word file" (should trigger) and formatting a non-ILAC essay as
+an APA 7 Word file (should not). One label changed before any run: "fix the
+APA 7 reference list and in-text citations of my ILAC report" moved from
+should-not to should-trigger, because the December skill is now the only
+place the lecturer-confirmed citation rule lives.
+
+| Description | Train (16 queries) | Held-out (8 queries) |
+|---|---|---|
+| Owner's December description | 15/16 (147/160 runs) | 8/8 (80/80 runs) |
+| Optimizer's rewrite | 16/16 (160/160 runs) | 8/8 (80/80 runs) |
+
+The owner's description never fired on the fix-my-citations request (0/10)
+and fired 7/10 on an "IRAC-style breakdown" of the Malaysiakini contempt
+case. Every other query was unanimous. With the old label on the citations
+query it would have scored 24/24. Run output:
+`results/description-optimization/2026-12-25_032704/`.
+
+The rewrite (946 characters):
+
+> Use this skill for any work on a media law ILAC or IRAC case analysis,
+> case report or legal report for COM741 (Media Law & Regulations), at
+> every stage of the report's life. That covers writing a new analysis of a
+> court judgment, a media incident or a lecturer's hypothetical scenario,
+> and comparing how jurisdictions treat a media law issue. It equally
+> covers a report that already exists, even when the content must stay
+> untouched: revising a draft after lecturer feedback, adding or checking
+> pinpoints, verifying quotations and authorities, fixing APA 7 legal
+> citations and the reference list, or rebuilding the single-spaced Word
+> file. The skill holds the course's own citation and format rules, which
+> differ from generic APA, so consult it whenever an ILAC report is being
+> fixed or formatted. Do not use it for other document types (essays,
+> literature reviews, slides, legal letters), quick questions about the
+> law, or personal legal advice.
+
+**Hard hold-out** (`evals/trigger-holdout.json`, 12 unseen queries, 10 runs each): running for both descriptions; results to follow here.
+
+### 8.6 Limits of this round
+
+- One run per task, on Sonnet helpers. The owner's own sessions may run a
+  stronger model.
+- The helpers had no Lexis files, no COM741 project and not the model
+  report, and the scraping tool's credits ran out mid-run, so source
+  checking was thinner than in the owner's real use.
+- The mechanical grader was written after the first run came back, and
+  four of its checks were corrected after they failed reports that plainly
+  met them (a question followed by "(Question ii)", "brought into force",
+  "the fit is incomplete", "On the second,"). The checks are heuristics; the
+  per-check evidence is in each `grading.json`.
+- No baseline was run this round, so the numbers say what the skill's
+  output looks like, not how much the skill adds.
+- The legal content of the three reports was not verified.
+
+### 8.7 Packaging
+
+`dist/ilac-report.skill` holds the December `SKILL.md` only. The account
+still syncs `ilac-legal-report`; upload the new package and remove the old
+skill, or the two will compete.
