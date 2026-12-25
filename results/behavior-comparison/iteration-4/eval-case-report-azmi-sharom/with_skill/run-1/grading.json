@@ -129,13 +129,33 @@
       "text": "Task: about 3,000 words of body text (2,700 to 3,300)",
       "passed": true,
       "evidence": "3261 body words"
+    },
+    {
+      "text": "Read: issues are tied to the court's questions",
+      "passed": true,
+      "evidence": "Each of the three issues is tagged (Question i) or (Question ii), the two questions the High Court referred."
+    },
+    {
+      "text": "Read: the evaluation gives both sides at full strength before choosing",
+      "passed": true,
+      "evidence": "5.2 states the accused's best argument on validity, the court's 'serious textual case' on reasonableness and 'the court's best defence' on proportionality, then decides."
+    },
+    {
+      "text": "Read: the verdict is graded per issue and the earlier Malaysian cases all predate the judgment, with court and whether the court cited them",
+      "passed": true,
+      "evidence": "Largely agree / partly agree / disagree by issue. Sivarasa (2010), Assa Singh (1969), Othman Baginda (1981), Lee Kwan Woh (2009), Nordin Salleh (1992), Hilman (2011) all predate 6 October 2015; each has its court and 'cited'/'not listed'."
+    },
+    {
+      "text": "Read: statements beyond the judgment under study were checked against their sources",
+      "passed": false,
+      "evidence": "Only the judgment was read in full. Later cases, statutes ss. 3(2)-(3), scholarship and news rest on search summaries (the scraping tool ran out of credits). They are listed under 'Still to verify' but carry no '[to verify]' mark in the report text."
     }
   ],
   "summary": {
-    "passed": 24,
-    "failed": 2,
-    "total": 26,
-    "pass_rate": 0.92
+    "passed": 27,
+    "failed": 3,
+    "total": 30,
+    "pass_rate": 0.9
   },
   "stats": {
     "body_words": 3261,

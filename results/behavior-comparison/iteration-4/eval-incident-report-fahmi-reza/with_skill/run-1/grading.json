@@ -134,13 +134,28 @@
       "text": "Task: default length, 3,500 to 5,000 words of body text",
       "passed": true,
       "evidence": "4275 body words"
+    },
+    {
+      "text": "Read: the 'incident' layout copes with a matter that did reach the courts",
+      "passed": true,
+      "evidence": "Used 2.0 Background and Timeline and 2.2 Current status, then '5.1 The courts' reasoning, so far as it is known'. The run log notes the skill gives no rule for this mix."
+    },
+    {
+      "text": "Read: the verdict judges lawfulness and proportionality and names earlier Malaysian cases",
+      "passed": true,
+      "evidence": "'Verdict: partly agree', lawful in form but not a proportionate use; Ooi Kee Saik (1971), Sivarasa (2010), Azmi Sharom (2015), Pung Chen Choon, each with whether it bound the courts."
+    },
+    {
+      "text": "Read: statements about the judgments under study carry pinpoints from the judgments",
+      "passed": false,
+      "evidence": "No Fahmi Reza judgment was read; the courts' reasoning comes from news excerpts and has no paragraph pinpoints. The report says so and calls its verdict provisional. The 25 pinpoints are all to Heidy Quah."
     }
   ],
   "summary": {
-    "passed": 27,
-    "failed": 0,
-    "total": 27,
-    "pass_rate": 1.0
+    "passed": 29,
+    "failed": 1,
+    "total": 30,
+    "pass_rate": 0.97
   },
   "stats": {
     "body_words": 4275,
